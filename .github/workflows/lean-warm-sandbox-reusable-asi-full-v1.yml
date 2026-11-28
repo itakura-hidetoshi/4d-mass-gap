@@ -17,7 +17,7 @@ env:
   MATHLIB_NO_CACHE_ON_UPDATE: "1"
   EXACT_HEAD: ${{ inputs.source_head }}
   PACK: ${{ inputs.pack }}
-  BASELINENE_COMMIT: ${{ inputs.baseline_commit }}
+  BASELINE_COMMIT: ${{ inputs.baseline_commit }}
 jobs:
   warm-sandbox:
     runs-on: ubuntu-22.04
@@ -48,7 +48,7 @@ jobs:
           p = json.loads(path.read_text())
           base = p["baseline_commit"]
           assert re.fullmatch(r"[0-9a-f]{40}", base)
-          assert base == os.environ["BASELINENE_COMMIT"]
+          assert base == os.environ["BASELINE_COMMIT"]
           assert re.fullmatch(r"[0-9a-f]{40}", os.environ["EXACT_HEAD"])
           assert p["imports"] and all(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.]*", x) for x in p["imports"])
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
@@ -61,19 +61,19 @@ jobs:
         uses: actions/cache/restore@v5
         with:
           path: ~/.elan
-          key: ${{ runner.os }}-elan-${{ hasiFiles('lean-toolchain') }}
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
       - name: Restore mathlib once
         id: deps
         uses: actions/cache/restore@v5
         with:
           path: .lake/packages
-          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hasiFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
       - name: Restore exact certified full project
         id: project
         uses: actions/cache/restore@v5
         with:
           path: .lake/build
-          key: ${{ runner.os }}-lean-fast-project-v1-${{ hasiFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.meta.outputs.base }}
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.meta.outputs.base }}
       - name: Verify exact full cache and warm requested imports
         env:
           ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
