@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "baseline_commit": "ae80937040d2e8ee29632351ee0ac4439c4d1d32",
+  "baseline_mgap4d_tree": "985722c806f2512efc0505aacb4ec615e6130a2b",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalSurvivorGrowthObstructionV5_PZ37ASG",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASH",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_rightProjected",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_survivorSpan",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_rightProjected_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_span_eq_all",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_span_finite",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_span_le_survivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_span_le_of_cover",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_rankApprox",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_count_le_span",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASH_count_le_cover"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37ash/full-v1/ASH_R2A.lean.txt",
+          "blob": "d2e1a0734dc2de510a68c84edf917a825e99c7f4"
+        }
+      ]
+    }
+  ]
+}
