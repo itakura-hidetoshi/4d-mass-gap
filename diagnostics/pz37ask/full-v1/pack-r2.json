@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "baseline_commit": "042cc5f02e0d875dcc01d89d571ae2c84ed5435e",
+  "baseline_mgap4d_tree": "2c16744ad617fcf990c7adedd1e131f52b0a2109",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalSphereNormalFormV5_PZ37ASJ",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASK",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_normalLift",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_lift_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_pattern_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_survives",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_normalSurvivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_mem_normalSurvivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_weighted_expansion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_rightLp_expansion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_projected_expansion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_span_eq_normalSurvivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_span_le_normalSurvivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_normalSurvivors_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_span_le_normal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_count_le_normalSurvivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASK_count_le_normal"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37ask/full-v1/ASK_R2A.lean.txt",
+          "blob": "e21dbdcedef770b35ccee8cbd35cedab157f4f82"
+        }
+      ]
+    }
+  ]
+}
