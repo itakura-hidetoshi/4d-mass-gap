@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "baseline_commit": "58cadb3733fabdf41c7dbd9fa89f2cb11952f278",
+  "baseline_mgap4d_tree": "42d10f0c13b63da8c47d67ff6da76498c64dc0bf",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalSphereNormalSurvivorSpanV5_PZ37ASK",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASL",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_pattern",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_pattern_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_localMultiplicity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_degreeWeight_succ",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_local_two_sums",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_step",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_range_formula",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_local_total",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_pattern_fiber_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_survivor_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_local_ge_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_local_ge_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_survivors_ge_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASL_survivors_ge_numeric"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37asl/full-v1/ASL_R2A.lean.txt",
+          "blob": "0def3c1413c1ead52b75df443f954ed37889d39f"
+        }
+      ]
+    }
+  ]
+}
