@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "baseline_commit": "34df53ccd9e2d30430cc76da9ee75c69551ed02e",
+  "baseline_mgap4d_tree": "2058a671feff952df7f42f74d112881ba6a2f573",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalRemoteGramKernelV5_PZ37ASW",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASX",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_eligible",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_pattern_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_replace_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_replaced_not_eligible",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_eligible_back",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_replace_kept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_weighted_replace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_pull_replace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_project_replace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_normalize_exists",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_kept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_kept_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_kept_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_span_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_rank_le_kept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_deleted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_card_split",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_nullity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_nullity_split",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_rank_add_deleted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_badSlot",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad6",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad6_at",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad_even",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad_inj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_badSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_allowed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_allowed_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_bad_implies",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_tuple_allowed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_restrict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_restrict_inj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_kept_card_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_rank_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_rank_min",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_count_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_familyIndex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_anchor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_eligible",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_replace_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_project_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_index_inj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_productDeleted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_productDeleted_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_family_kept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_productDeleted_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_deleted_ge_product",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_deleted_ge_checkerboard",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASX_nullity_ge_residual"
+      ],
+      "candidates": [
+        {
+          "id": "R3A",
+          "path": "diagnostics/pz37asx/full-v1/ASX_R3A.lean.txt",
+          "blob": "e314c3929b2b680240f792063d26b00a2f0c090b"
+        },
+        {
+          "id": "R3B",
+          "path": "diagnostics/pz37asx/full-v1/ASX_R3B.lean.txt",
+          "blob": "229ec81dc599371308f0348e70d88db305ea1b86"
+        }
+      ]
+    }
+  ]
+}
