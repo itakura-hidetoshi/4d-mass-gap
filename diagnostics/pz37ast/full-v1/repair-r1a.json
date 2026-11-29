@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "head": "c10432b148fc5b815176798ab7812c07e653c841",
+  "blob": "e982f5fa714d5cbbc92c2901ff0799aa54b1a9ea",
+  "sha256": "6ff262718ee1ab4fdb6564caaef3df86867496504d1d32ceb55f002616fb46cf",
+  "run": 46227993211,
+  "job": 141237288022,
+  "direct_seconds": 39.2,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "baseline": "99d085f74e492aa2465b460169708fc521589c0e",
+  "error_count": 11,
+  "diagnostics": [
+    "Candidate.lean:186:39: error: no macro or `[quot_precheck]` instance for syntax kind `coeSortNotation` found",
+    "Candidate.lean:189:36: error: elaboration function for `_private.codeai_candidates.WarmV1.AST.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termBlack` has not been implemented",
+    "Candidate.lean:192:53: error: unsolved goals",
+    "Candidate.lean:196:8: error: declaration uses `sorry`",
+    "Candidate.lean:203:48: error: unsolved goals",
+    "Candidate.lean:209:8: error: declaration uses `sorry`",
+    "Candidate.lean:277:10: error: elaboration function for `_private.codeai_candidates.WarmV1.AST.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termBlack` has not been implemented",
+    "Candidate.lean:381:27: error: elaboration function for `_private.codeai_candidates.WarmV1.AST.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termBlack` has not been implemented",
+    "Candidate.lean:391:31: error: elaboration function for `_private.codeai_candidates.WarmV1.AST.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termBlack` has not been implemented",
+    "Candidate.lean:398:8: error: declaration uses `sorry`",
+    "Candidate.lean:428:2: error: failed to synthesize"
+  ],
+  "structural_repair": "Remove unsupported coeSortNotation in lambda-valued local Black notation; use explicit original finite subtype at each occurrence, preserving definition and all instances. Last actual diagnostic at source line 428 is unrestricted simpa in rank_anchor_volume, not count_le: simp searches Module.Free for the concrete physical span. Replace with precisely the three natural simplification rules Finset.card_empty, pow_zero, mul_one and exact h; no global timeout increase or lint suppression. Preserve all statement content and audit targets.",
+  "replacement": {
+    "candidate": "R2A",
+    "blob": "19e5f8abb276b5d9def6c0ceee185771e71751c7",
+    "audit_count": 37
+  },
+  "policy": "Retain failed source and pack; do not recompute R1A."
+}
