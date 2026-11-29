@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "baseline_commit": "6f771e85100e56ff7b882c816aeeaa59dd18301a",
+  "baseline_mgap4d_tree": "50a88d02bf1b8dc1e57b32f01b34be314cc2923d",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalCheckerboardStarCompressionV5_PZ37AST",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASU",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_noLoop",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_back_ne",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_star_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_incidence_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_star_boundary",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_slots",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_pattern",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_evenPatterns",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_oddCount",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_evenTuples",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_E6",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_fiber_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_weighted_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_oddCount_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_coeff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_even_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_bad6",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_bad_even",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_bad_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_badSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_allowed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_bad_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_allowed_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_tuple",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_tuple_even",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_tuple_allowed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_restrict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_restrict_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_kept_card_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_rank_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_count_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_safe",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_safe_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_safe_mem_kept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_safeFamily",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_safeFamily_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_kept_card_ge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_kept_card_ge_eight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASU_exponential_obstruction"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37asu/full-v1/ASU_R2A.lean.txt",
+          "blob": "7f5492f1e791d656a65a6633dbcaf72827511744"
+        }
+      ]
+    }
+  ]
+}
