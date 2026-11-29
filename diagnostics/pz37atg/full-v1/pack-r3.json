@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "baseline_commit": "22e95ef378a658554b1bca21b29724dd04fff090",
+  "baseline_mgap4d_tree": "94ad2563b30fa1b3189f067b67ab4e74b4047060",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalActualWilsonAnchorDefectV5_PZ37ATF",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicEvenSpecialUnitaryOneSlabRightTargetKernelHarnack",
+    "Mathlib.MeasureTheory.Measure.OpenPos",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATG",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_center_sq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_center_inv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_center_comm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_center_energy",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_flipAt",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_flipAt_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_star_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_starSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_star_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_star_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_link_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_link_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_link_delta",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_cross_delta",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_slab_delta",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score_bounds",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score_event",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_kernel_ratio",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_kernel_event",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_patch",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_patch_harnack",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_star_harnack",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_local_defect_sq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_descent_of_local_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_chi_square",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_shifted_moment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score_update",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score_fiber_moment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_score_fiber_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_weighted_moment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_fiber_harnack_sq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_exp_abs_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATG_relative_coefficient_pos"
+      ],
+      "candidates": [
+        {
+          "id": "R3A",
+          "path": "diagnostics/pz37atg/full-v1/ATG_R3A.lean.txt",
+          "blob": "1ab8d2e7b4dc5a49720decf07ab4095acaf38053"
+        }
+      ]
+    }
+  ]
+}
