@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "head": "8ecc0ba8a3644c93f086185fe92810d876d11417",
+  "blob": "3fe8e17ac07bafbb916762f5fd6900881c930256",
+  "sha256": "51476d42d08792714603f2b81d0b7cd42670cb2c36cf605452cd762468cc5b4f",
+  "run": 46211245732,
+  "job": 141185258341,
+  "direct_seconds": 41.695,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "baseline": "0ba8cbb7f8474fd0f2864289c18dacbd99664380",
+  "diagnostics": [
+    {
+      "line": 97,
+      "reason": "second unfold target absent after reducing side length",
+      "repair": "change exact arithmetic proposition then omega"
+    },
+    {
+      "line": 139,
+      "reason": "ZMod 2 numeral equality not reduced by simp",
+      "repair": "explicit natCast_eq_zero_iff_even"
+    },
+    {
+      "line": 157,
+      "reason": "dependent sigma under match over if; simp did not reduce if",
+      "repair": "rewrite local index before reducing multiset"
+    },
+    {
+      "line": 162,
+      "reason": "same under negative branch",
+      "repair": "rewrite local index to zero before rfl"
+    },
+    {
+      "line": 288,
+      "reason": "add_le_add_left added on wrong side",
+      "repair": "add_le_add le_rfl hp"
+    }
+  ],
+  "replacement": {
+    "candidate": "R2A",
+    "blob": "139e45d8a00cfdefbaad87359052918174fe701f"
+  },
+  "policy": "Retain failed source and pack; do not recompute R1A."
+}
