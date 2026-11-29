@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "baseline_commit": "e9079a4244a071214e77a77c39738df1949bc870",
+  "baseline_mgap4d_tree": "546834b87aa6f156919477f39bf8c47c739c92a7",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalQuotientExcitationTransferV5_PZ37ATC",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATD",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_reconstruct_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_coords_reconstruct",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairCoords",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairCoords_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairReconstruct",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairReconstruct_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairCoords_reconstruct",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_rawFunction",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_raw_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_average",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_average_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_average_bounds",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_average_memLp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_averageL2",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_averageL2_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_weighted_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairPull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairPull_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pair_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_averageL2_norm_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_pairPull_tensor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_kernel_pairing",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_normalizedAverage",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATD_excitation_inner"
+      ],
+      "candidates": [
+        {
+          "id": "R3A",
+          "path": "diagnostics/pz37atd/full-v1/ATD_R3A.lean.txt",
+          "blob": "ff38d8365db750865a509eaaa1d0fc5d472074ab"
+        }
+      ]
+    }
+  ]
+}
