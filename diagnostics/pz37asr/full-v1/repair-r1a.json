@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "head": "4e82417f75ae96188914f482c94527634a5ae232",
+  "blob": "ed50d5144346ca1dbddd59e3259af42ce046f6dc",
+  "sha256": "2071a3f8620098ec72c4d10a4255bdca050e576afc0290c9e7c7310f3959f682",
+  "run": 46221710414,
+  "job": 141217681878,
+  "direct_seconds": 40.546,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "baseline": "2dd17005d083a30536a7a6b34ac5dca524be836e",
+  "error_count": 3,
+  "diagnostics": [
+    "2026-11-29T03:48:45.2483450Z codeai_candidates/WarmV1/ASR/R1A/Candidate.lean:134:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "2026-11-29T03:48:45.2492451Z codeai_candidates/WarmV1/ASR/R1A/Candidate.lean:215:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "2026-11-29T03:48:45.2505716Z codeai_candidates/WarmV1/ASR/R1A/Candidate.lean:216:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+  ],
+  "structural_repair": "Explicit change of congrArg lambda-redex equality before rewriting local square evaluations; remove duplicate dependent-if rewrites because first rewrite already rewrites both identical branches. Preserve all statements, assumptions and audit targets.",
+  "replacement": {
+    "candidate": "R2A",
+    "blob": "61486174aca6a42e364d4e39544a5b4e023e548e",
+    "audit_count": 29
+  },
+  "policy": "Retain failed source and pack; do not recompute R1A."
+}
