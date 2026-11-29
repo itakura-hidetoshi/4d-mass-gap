@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "stage": "ASV",
+  "status": "TEST_REQUIRED",
+  "baseline_commit": "e4837e1d69875863d9866e184a0bfae8943d92a1",
+  "failed_candidate": {
+    "id": "R1B",
+    "head": "795d1f48b1b976632c35dff669560af9d6783746",
+    "blob": "e4a44ad5da551f4f04c48b30c7a5a3f1699362b1",
+    "sha256": "aa3c383358bf28c092caf3a6f9bfcf58fc41192a39f875e3ebe7472fdc872659",
+    "run_id": 46235915316,
+    "job_id": 141261846413,
+    "artifact_id": 15300031397,
+    "direct_seconds": 49.213,
+    "exit_code": 1,
+    "mcp_called": false,
+    "diagnostics": [
+      "197:10: error: typeclass instance problem is stuck",
+      "259:64: error: unsolved goals",
+      "334:13: error: This simp argument is unused:",
+      "349:60: error: This simp argument is unused:"
+    ]
+  },
+  "observed_root_causes": [
+    "inner_self_eq_zero scalar field is unresolved",
+    "Fin 3 vector notation at coordinate 2 did not simplify to the off-diagonal entry of the identity matrix",
+    "redundant simp rule at reflexive local index test",
+    "Complex.mul_re redundant for quaternion J real-entry action"
+  ],
+  "repair": [
+    "Explicit real scalar for inner_self_eq_zero",
+    "Definitional reduction to matrix entry and direct identity evaluation",
+    "Two explicit self-index equalities composed with the original congrFun equality",
+    "Remove unused Complex.mul_re"
+  ],
+  "next": {
+    "id": "R2A",
+    "blob": "bca05003fa353e18c638e20d74aeae3618159431"
+  },
+  "policy": "Append-only. Do not rerun R1B. R1A remains untested. No theorem statement, assumption, pin, or linter setting change."
+}
