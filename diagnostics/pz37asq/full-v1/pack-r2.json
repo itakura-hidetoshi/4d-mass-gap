@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "baseline_commit": "b3f90b048ddc4ce823aeefa19ef51aaa0657a126",
+  "baseline_mgap4d_tree": "070faf89121c8ed48153b02fe72e20d8ec256e9e",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalIndependentGaugeKernelDirectionsV5_PZ37ASP",
+    "Mathlib.MeasureTheory.Measure.OpenPos",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASQ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remote",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remoteSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remote_spec",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_bitCoord",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_bitPoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_coord_one_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_coord_one_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_coord_K_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_coord_K_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_bit_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_index",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_index_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_weighted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_reprGenerator",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_generator",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_generator_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_generator_toLp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remote_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_weighted_swap",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_pull_swap",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_difference",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_difference_raw",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_difference_gauge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_repr",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_repr_toLp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_probe",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_anchor_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_spectator_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_probe_prod_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_probe_prod_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_repr_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_independent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_family",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_family_independent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_gauge_dim",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_shift_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_incidentSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_direction_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_incident_le_six",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remote_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_gauge_dim_numeric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_rank_discount",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_count_discount"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37asq/full-v1/ASQ_R2A.lean.txt",
+          "blob": "b80cae32d9177cf4c9a26ba946aa9595bbf672a9"
+        }
+      ]
+    }
+  ]
+}
