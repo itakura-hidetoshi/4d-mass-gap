@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "baseline_commit": "3ff9ab0833050f78e1ab0f11d56823d3d8cb46ec",
+  "baseline_mgap4d_tree": "238ccd9a2a4296a789c9d22b40eb3589b5804b63",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalAnchorHaarDescentV5_PZ37ATA",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATB",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_white",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_commute",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_coords_equivariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action_undo",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_action_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_pull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_pull_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_intertwine",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_split_pull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_fullFixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_whiteFixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_full_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_pullback_full_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_fixedPullback",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_fixedPullback_surjective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATB_fixedEquiv"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37atb/full-v1/ATB_R2A.lean.txt",
+          "blob": "bbcbaaeff9535add1ef85e069cf99e4ad582f8da"
+        }
+      ]
+    }
+  ]
+}
