@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "stage": "ASW",
+  "status": "PREFLIGHT_ONLY_TEST_REQUIRED",
+  "old_candidate": {
+    "id": "R1A",
+    "blob": "79c14f632566c2d6cae27ef08b2c4692d7f314a2",
+    "head": "64d28108e78293d4d5399c1707124f3990d2545f",
+    "executed": false
+  },
+  "new_candidate": {
+    "id": "R1B",
+    "blob": "bde029690a372e1114a63873292c5cdf091e3638"
+  },
+  "reason": "After rewriting the constant spectator branch, definitional equality is expected to be closed by rw. Remove the unnecessary trailing rfl before submission to avoid a no-goal/unused-tactic diagnostic; R1A remains untested. No theorem statement or premise change."
+}
