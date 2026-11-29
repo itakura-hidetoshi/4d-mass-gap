@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "baseline_commit": "418a2fb32d895b8e95a45995c0dd8f478d9d44f1",
+  "baseline_mgap4d_tree": "fa203f3139bfafebdd8311b122d15a660f8658c1",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalCheckerboardGaugeQuotientV5_PZ37ASY",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASZ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_freeHaar",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_anchorHaar",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_anchor_not_free",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_split",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_split_fst",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_split_snd",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_split_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom_black",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom_white",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_gaugeFrom_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_fiber",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_fiber_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_fiber_joint_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_skew_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_coords_fiber",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_joint_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_coords_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_coords_map",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_coords_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_pullback",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_pullback_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_pullback_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASZ_pullback_fixed"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37asz/full-v1/ASZ_R2A.lean.txt",
+          "blob": "0d2274ec4bf020024eaed51575643694fc4b7086"
+        },
+        {
+          "id": "R2B",
+          "path": "diagnostics/pz37asz/full-v1/ASZ_R2B.lean.txt",
+          "blob": "7b450b35dd0f38ac10dbacaa1766c958e84f3ce9"
+        }
+      ]
+    }
+  ]
+}
