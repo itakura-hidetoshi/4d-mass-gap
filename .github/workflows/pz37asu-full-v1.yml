@@ -1,4 +1,4 @@
-name: PZ37ASU exact-cache sandbox — latest append-only candidate pack
+name: PZ37AST exact-cache sandbox — latest append-only candidate pack
 on:
   pull_request:
     paths:
@@ -51,17 +51,17 @@ jobs:
                       "Confirm exact merged cache is visible")):
                       print("Exact AST canonical cache published by no-build relay")
                       break
-                  rebuild = next(j for j in jobs if j["name"] == "Changed Lean fasu check")
+                  rebuild = next(j for j in jobs if j["name"] == "Changed Lean fast check")
                   if all(passed(rebuild, name) for name in (
                       "Restore the exact checkout's pinned manifest",
-                      "Run changed Lean fasu check",
+                      "Run changed Lean fast check",
                       "Save MGAP4D project olean cache from trusted branches")):
                       print("Exact AST canonical cache published after successful full fallback verification")
                       break
-                  raise RuntimeError("Infrasuructure HOLD: neither certified cache publication path succeeded")
+                  raise RuntimeError("Infrastructure HOLD: neither certified cache publication path succeeded")
               time.sleep(10)
           else:
-              raise RuntimeError("Infrasuructure HOLD: AST cache publication not confirmed")
+              raise RuntimeError("Infrastructure HOLD: AST cache publication not confirmed")
           PY
       - uses: actions/checkout@v6
         with:

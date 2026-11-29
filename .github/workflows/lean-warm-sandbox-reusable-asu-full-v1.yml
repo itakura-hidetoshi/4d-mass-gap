@@ -67,13 +67,13 @@ jobs:
         uses: actions/cache/restore@v5
         with:
           path: .lake/packages
-          key: ${{ runner.os }}-lean-fasu-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
       - name: Restore exact certified full project
         id: project
         uses: actions/cache/restore@v5
         with:
           path: .lake/build
-          key: ${{ runner.os }}-lean-fasu-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.meta.outputs.base }}
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.meta.outputs.base }}
       - name: Verify exact full cache and warm requested imports
         env:
           ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
@@ -82,7 +82,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$ELAN_HIT" != true || "$DEPS_HIT" != true || "$PROJECT_HIT" != true ]]; then
-            echo "::error::Infrasuructure HOLD: exact baseline cache unavailable; proof untested."
+            echo "::error::Infrastructure HOLD: exact baseline cache unavailable; proof untested."
             exit 2
           fi
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
