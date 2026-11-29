@@ -1,4 +1,4 @@
-name: PZ37AST exact-cache sandbox — latest append-only candidate pack
+name: PZ37ASU exact-cache sandbox — latest append-only candidate pack
 on:
   pull_request:
     paths:
