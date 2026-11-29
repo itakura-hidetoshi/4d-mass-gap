@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "head": "1865623e9b93654ec6a57814023a2a6485b8f416",
+  "blob": "a441a52460363a469b1063583c4d2e7bd09233fd",
+  "sha256": "909ef2526e014062d7389cd0fd529361dcc518b4170029c355213fbba6270201",
+  "run": 46216279667,
+  "job": 141201058775,
+  "direct_seconds": 38.096,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "baseline": "b3f90b048ddc4ce823aeefa19ef51aaa0657a126",
+  "error_count": 21,
+  "diagnostics": [
+    "Candidate.lean:236:62: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:237:64: error: unsolved goals",
+    "Candidate.lean:242:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:265:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:302:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:335:53: error: unsolved goals",
+    "Candidate.lean:337:13: error: This simp argument is unused:",
+    "Candidate.lean:340:19: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:356:19: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:387:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:404:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:438:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:444:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:456:2: error: declaration uses `sorry`",
+    "Candidate.lean:459:54: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:484:33: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:527:53: error: Application type mismatch: The argument",
+    "Candidate.lean:530:16: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:555:91: error: elaboration function for `_private.codeai_candidates.WarmV1.ASQ.R1A.Candidate.0.MGAP4D.MathlibAnalytic.termRemote` has not been implemented",
+    "Candidate.lean:562:0: error: declaration `MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_gauge_dim_numeric` contains universe level metavariables at the expression",
+    "Candidate.lean:563:8: error: (kernel) unknown constant 'MGAP4D.MathlibAnalytic.p4Q2PZ37ASQ_remote_spec'"
+  ],
+  "structural_repairs": [
+    "Replace lambda-valued local Remote notation with explicitly typed named predicate and local decidability instance; preserve original endpoint condition.",
+    "Resolve anchor and spectator probe values before dependent conditional simplification; use explicit if_pos and dif_pos.",
+    "Use explicitly typed projection functions Bool × Dir → Dir/Bool, and Link H → Vtx H, to avoid elaborator selecting wrong product domain.",
+    "Unfold membership to the exact finite filter for remote and incident set extraction; preserve all original dimension and spectral targets."
+  ],
+  "replacement": {
+    "candidate": "R2A",
+    "blob": "b80cae32d9177cf4c9a26ba946aa9595bbf672a9",
+    "audit_count": 44
+  },
+  "policy": "Retain failed source and pack; do not recompute R1A."
+}
