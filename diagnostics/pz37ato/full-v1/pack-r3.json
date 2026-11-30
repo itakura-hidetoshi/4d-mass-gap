@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "baseline_commit": "348ab4f95326b2f285dccd5bf355d4d9027ac873",
+  "baseline_mgap4d_tree": "571114d7ba4834134ddd65f545dc474d1ac86f1e",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalSpatialHalfWeightCrossingAverageV5_PZ37ATN",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalFiniteSeparableTaylorSlabV5_PZ37ARV",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATO",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialCross",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialAverage",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_weightedAverage",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialCross_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialAverage_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialCross_abs",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_cross_tail",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_partialAverage_abs",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_average_tail",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_weighted_tail",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_weighted_eq_slab_average",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_average_tendsto",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_averageRight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_averageRight_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_averageRight_invariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATO_weighted_separable"
+      ],
+      "candidates": [
+        {
+          "id": "R3A",
+          "path": "diagnostics/pz37ato/full-v1/ATO_R3A.lean.txt",
+          "blob": "32dfa366f2f8ad5b6da3a54ac2c97d1f964a2eac"
+        }
+      ]
+    }
+  ]
+}
