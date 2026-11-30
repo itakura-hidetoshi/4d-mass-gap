@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "baseline_commit": "68c17d9329426ea00b72d3d456375d3d8435a579",
+  "baseline_mgap4d_tree": "133b445d141c15121abdad8746aa33712b9b6d17",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalCenteredQuotientBudgetV5_PZ37ATI",
+    "Mathlib.MeasureTheory.Function.LpSpace.Indicator",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalProjectedPairTransferMomentV5_PZ37ARD",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2ThreeModeKrylovAdjacentPairHaarOriginalRightFiberVarianceFubiniTransport",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferWilsonGroundStateJointOneLinkSplitDirectFiberBridge",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicEvenSpecialUnitaryOneSlabRightTargetKernelHarnack",
+    "Mathlib.MeasureTheory.Measure.OpenPos",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATJ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_star_disjoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_score_other_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_score_off_update",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_factor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_factor_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weight_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weight_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weight_update",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_flipPair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_flipPair_eq_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_flipPair_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_harnack",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weighted_fiber",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_weighted_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_difference",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_difference_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_pointwise_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_global_difference_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_memLp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partialL2",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_empty",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_meanL2",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partialL2_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_difference_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_mean_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_contraction",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_mean_descend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_descend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_coefficient_bounds",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_partial_power",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_raw_exponential",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_normalized_exponential",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATJ_normalized_growth"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37atj/full-v1/ATJ_R2A.lean.txt",
+          "blob": "b6a2989391776e5fbeb96bb98f42ac4113b9068b"
+        }
+      ]
+    }
+  ]
+}
