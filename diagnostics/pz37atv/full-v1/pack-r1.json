@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "baseline_commit": "bc9d59a8f0939d0073207c047d3c746c9de8f50b",
+  "baseline_mgap4d_tree": "8c16edb02216a5619b994ea6a17c38aee01e9a70",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalFourVertexHaarContractionV5_PZ37ATU",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATV",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_Path",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_rev",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_join",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_hol",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_hol_rev",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_hol_join",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_hol_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_hol_covariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_incoming",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_outgoing",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_char",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_char_rev",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_char_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_char_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_two_closed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_pairSum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_pairSum_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_four_closed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_pairSum_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_four_spectator",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_four_full",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATV_four_weighted"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37atv/full-v1/ATV_R1A.lean.txt",
+          "blob": "cf8d18207c57b788da634284f2052c14dad0696f"
+        }
+      ]
+    }
+  ]
+}
