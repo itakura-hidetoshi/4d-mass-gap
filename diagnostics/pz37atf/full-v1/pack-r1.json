@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "baseline_commit": "9740818c6f7220642c0af4e5217a057c66e45bc9",
+  "baseline_mgap4d_tree": "8d8744b30d12a8a87c4649cea587f9a54d96c798",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalQuotientKernelOrthogonalDefectV5_PZ37ATE",
+    "Mathlib.MeasureTheory.Measure.OpenPos",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATF",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_energy_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_energy_center",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_energy_center_inv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_flip_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_one_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_flip_link_energy",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_linkList_length",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_spatial_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_cross_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_cross_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_slab_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_slab_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_kernel_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_kernel_flip",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_kernel_flip_lt",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_gauge_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_pairGauge_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_raw_nonfixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_raw_strict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_raw_residual_pos",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_normalized_strict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATF_normalized_residual_pos"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37atf/full-v1/ATF_R1A.lean.txt",
+          "blob": "cd2585a4bbdcf5d3cafb916e7cffcff333eae838"
+        }
+      ]
+    }
+  ]
+}
