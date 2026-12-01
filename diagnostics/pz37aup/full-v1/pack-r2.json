@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "baseline_commit": "1b130eba038ebc8f9541e62abd0d70187ec51940",
+  "baseline_mgap4d_tree": "5fa22f0817de0db910918ff646f73870bfc84531",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalFundamentalHaarChannelV5_PZ37AUO",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUP",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_chi_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_relative_sym",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_relative_center",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_chi_square",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_chi_shift_square",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_chi_square_pair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_cyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_inv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_center",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_shift_center",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_mean_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_shift_mean_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_weight_convolution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_first_second_convolution_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_second_first_convolution_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_average_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_natural",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_project_channel_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_project_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_first_second_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_second_first_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_odd_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_residual",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_average_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_channel_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_even_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_linear",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_isProj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_trace_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_even_rank_balance",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_remainder",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_sum_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_remainder_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_remainder_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_remainder_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_energy_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_two_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_two_complete",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_four_remainder_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUP_four_remainder_nonzero"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37aup/full-v1/AUP_R2A.lean.txt",
+          "blob": "32a14f3440da6faac5543e898940304deb5095c4"
+        }
+      ]
+    }
+  ]
+}
