@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "baseline_commit": "e9e4f33b919aa51a679da7100897659fb0e7a7cc",
+  "source_head": "7ee4b3ce0ca432e333e27ff53330bad77a41e85b",
+  "source_blob": "a7fedf0c8f1950ab43912f426f8d0c17c7b9ff38",
+  "source_sha256": "5dde1b54291c5e809c0dbbae99f081d0652cf59eb461014117ac9cd93ec140de",
+  "run_id": 46764312998,
+  "job_id": 143063526759,
+  "artifact_id": 15549346957,
+  "artifact_digest": "sha256:46af58140213b16bcdec561ca6abc0267996f5518881be638f33831a585270ce",
+  "direct_seconds": 28.206,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "obstructions": [
+    {
+      "lines": [
+        51,
+        52
+      ],
+      "kind": "conditional_simp_after_subst",
+      "repair": "simp with block unfolding, no explicit unused if_pos"
+    },
+    {
+      "lines": [
+        120,
+        133,
+        185
+      ],
+      "kind": "rectangular_matrix_heterogeneous_multiplication",
+      "repair": "use pinned mathlib Matrix.mul_sum and Matrix.sum_mul"
+    },
+    {
+      "line": 143,
+      "kind": "notation_collision_Matroid_IsMinor",
+      "repair": "explicit spaces around natural-number ≤; no change of proposition"
+    }
+  ],
+  "preservation": "Retain R1A and pack-r1 unchanged; append R2A, pack-r2, receipt."
+}
