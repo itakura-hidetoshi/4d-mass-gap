@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "baseline_commit": "cdd36f5855f2ece4f91a67206ba4cb8b1b83f85e",
+  "baseline_mgap4d_tree": "94f5210ac08587c18781bdf78346ae0b2ccb8a9d",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalFiniteNetworkRewriteV5_PZ37ATW",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATX",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_net_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_off_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_closed_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_Incoming",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_inEdge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_outEdge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_out_val",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_Scan",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_scan",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_retarget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_Found",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_two",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_four",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_Outcome",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_search",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_found_rewrite",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_found_weighted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_found_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_found_eliminated",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATX_scan_touch"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37atx/full-v1/ATX_R2A.lean.txt",
+          "blob": "85700e77c1f3bce58da9e334fa2de75ddae2f2c0"
+        }
+      ]
+    }
+  ]
+}
