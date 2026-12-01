@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "baseline_commit": "1ee69fa91af9c90c77af4ef7b9338cadd750df5d",
+  "baseline_mgap4d_tree": "3bed97476def4b1d19c0d8f4e072971de47a1dd3",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalIntertwinerDescentResidualV5_PZ37AUM",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUN",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_left_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_right_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_descend_boundary",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_lift_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_residual",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_boundary",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_self_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_comp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_residual_mul_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_boundary_mul_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_comp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_split_comp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_inter_add",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_descend_add",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_descend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_reconstruct_residual",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_pair_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_transpose",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_residual_transpose",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_gram_split",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_trace_energy_split",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_trace_energy_nonneg",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUN_boundary_energy_le"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37aun/full-v1/AUN_R1A.lean.txt",
+          "blob": "ad55dd9bb7fbdfa7d4cdabb14238cf1d84013990"
+        }
+      ]
+    }
+  ]
+}
