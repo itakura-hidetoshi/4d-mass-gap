@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "baseline_commit": "07a6e9ac22e11c8b3ad3f9ef97680609e419741d",
+  "baseline_mgap4d_tree": "78ef0741bacf9a0e123be147db67bdd4298bf3c1",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalIndexedHaarParityV5_PZ37ATQ",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2ThreeModeKrylovAdjacentPairHaarQuaternionWilsonHaarContractionV5_PZ35D4",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATR",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_single",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_single_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_single_commute",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action_incoming",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action_outgoing",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_action_continuous",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_vertexAverage",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_vertexAverage_measurable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_vertexAverage_invariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_vertexAverage_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_vertexAverage_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_local_after_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_global_after_local",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_chi_cyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_character_contract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_path_contract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATR_weighted_path_contract"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37atr/full-v1/ATR_R2A.lean.txt",
+          "blob": "363370b0280d4aac1f193d76d02fbd3c4e7224e2"
+        }
+      ]
+    }
+  ]
+}
