@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "baseline_commit": "3fe7928e3fec52b183d673063de1027dcaed8424",
+  "baseline_mgap4d_tree": "f324846d67af503b3ee3967b98dd44adac792036",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalInvariantCatalanDimensionV5_PZ37AUK",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUL",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_dim",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_Index",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_dim_even",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_dim_odd",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_column",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_symmetric_entry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_basis_column_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_column_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_entry_resolution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_frame",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_frame_gram",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_frame_project",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_atom",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_atom_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_atom_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_atom_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_atom_orthogonal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_project_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_encode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_decode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_encode_decode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_decode_encode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_fixed_decode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_frame_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_frame_dual_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_project_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_decode_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_glue_matrix",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_glue_entry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_glue_gauge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_glue_repeated",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUL_glue_odd"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37aul/full-v1/AUL_R2A.lean.txt",
+          "blob": "0f15440ba216973b0e17d61b56618aab54a9e16a"
+        }
+      ]
+    }
+  ]
+}
