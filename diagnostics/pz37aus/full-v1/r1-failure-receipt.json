@@ -1,0 +1,13 @@
+{
+  "status": "DIRECT_FAILED",
+  "run_id": 46661145626,
+  "job_id": 142690893775,
+  "head": "e3719b8d4ef0134fc5ac72c82f8aa3716a507fde",
+  "source_blob": "db211fe0c50dc7f8f93e470eb7348620977621bc",
+  "source_sha256": "d7c1b048499a4b98d1b9b813ada7776fd49a7a488f1aaa79c7ad49124cc901d6",
+  "artifact_id": 15494849497,
+  "artifact_sha256": "a1e87806544da9ee33a9f86d962257e3a1aca7b2631c14cce98f84094dcdb124",
+  "direct_seconds": 40.096,
+  "mcp_executed": false,
+  "retained": true
+}
