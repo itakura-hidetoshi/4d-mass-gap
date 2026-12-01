@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "baseline_commit": "37d202ad45a22737f9aacc0ee02f4ef992ff33da",
+  "baseline_mgap4d_tree": "19478c0c161402d05d6a2fa4012982408b8d732c",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalSpinTwoHaarChannelV5_PZ37AUR",
+    "Mathlib.RingTheory.Polynomial.Chebyshev",
+    "Mathlib.Topology.Algebra.Polynomial",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUS",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haarPoly",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_add",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_sub",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_C_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_moment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_haar_X_pow",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_moment_even",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_moment_odd",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_moment_recurrence",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_integration_by_parts",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_radialOperator",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_radial_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_recurrence",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_eigen",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_offdiag",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_norm_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_norm_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_norm_step",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_poly_orthonormal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_orthonormal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_at_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_inv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_cyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_recurrence",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_character_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_inv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_cyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_at_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_mean",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_convolution_at_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_two",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_three",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_weight_four",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_natural",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_two",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_three",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_four",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUS_channel_mul_of_convolution"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37aus/full-v1/AUS_R1A.lean.txt",
+          "blob": "db211fe0c50dc7f8f93e470eb7348620977621bc"
+        }
+      ]
+    }
+  ]
+}
