@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "baseline_commit": "0de28566da6018e7ebbf19462f2a70bd4b39c79b",
+  "baseline_mgap4d_tree": "c54728b99cc860add90e78cc2f14fa1e32581894",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalCenterSelectionV5_PZ37ATZ",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalHaarFourthMomentV5_PZ37ATT",
+    "Mathlib.Data.Nat.Factorial.Basic",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUA",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairVector",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pair_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pair_norm_sq_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairSphere",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pair_inner_six",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairGrid",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_grid_six",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairCenter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pair_coordinates",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pair_orbit",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_orbit_six",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_sum_translate",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_scalar_sixth",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_coordinate_diag_sixth",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairCount",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_pairCount_small",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_budget_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_budget_strict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_factorBudget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_factorBudget_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_factorBudget_decrease",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_networkBudget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUA_networkBudget_decrease"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37aua/full-v1/AUA_R2A.lean.txt",
+          "blob": "b9dace0710f6c61b2800d5bef73419f31af2fbaa"
+        }
+      ]
+    }
+  ]
+}
