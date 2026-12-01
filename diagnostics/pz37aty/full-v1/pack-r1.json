@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "baseline_commit": "6faa47b231deb7e2a8d548b0dc843ccc91f8133a",
+  "baseline_mgap4d_tree": "f7778a1b47f0fa2050277f76a81a4d0c10be493d",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalEndpointScanCertifiedSearchV5_PZ37ATX",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATY",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_quiet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_off_quiet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_quiet_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_quiet_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_closed_separation",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_appendMon",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_attach",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_appendMon_val",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_attach_val",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_appendMon_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_attach_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_attach_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_exprQuiet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_attach_quiet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_Lift",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_output",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_local_exact",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_rank_lt",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_quiet_output",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_strict_retained",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_strict_if_rest_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_weighted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_two",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_four",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_zero_active_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_Outcome",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_search",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_rewrite",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_rewrite_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_rewrite_weighted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_rewrite_off",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_sequence_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATY_no_infinite_rewrite"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37aty/full-v1/ATY_R1A.lean.txt",
+          "blob": "47491232317a3edab616c5db51fa898bb667d6a6"
+        }
+      ]
+    }
+  ]
+}
