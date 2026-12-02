@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "stage": "AVB R2A",
+  "classification": "DIRECT_LEAN_FAILURE",
+  "baseline_commit": "803ec41b98ef02594e294384fac93f6fdab131e1",
+  "source_head": "79a0f097078df633efcd6525847812ad586638bf",
+  "source_blob": "ee38af2bfd2685ef0bc9d6bd9cdff7eaf4b280bf",
+  "pack_blob": "91102f0bebab45cb88ea49b47a714f1a33977d71",
+  "run_id": 46817451533,
+  "job_id": 143242619790,
+  "record": {
+    "baseline_commit": "803ec41b98ef02594e294384fac93f6fdab131e1",
+    "blob": "ee38af2bfd2685ef0bc9d6bd9cdff7eaf4b280bf",
+    "candidate": "R2A",
+    "complete": true,
+    "direct_seconds": 32.499,
+    "exit_code": 1,
+    "group": "AVB",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "fb80532649ca74c8a828a92774786448b17e103d79d6b6a59bff607c6f17e68b",
+    "source_head": "79a0f097078df633efcd6525847812ad586638bf",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "baseline_tree_preserved": true,
+  "artifact": {
+    "id": 15574197170,
+    "digest": "sha256:bca3426941a406ad14073a33bbc1bc8398a348250e443fdb5eda92c90a2cbc2e"
+  },
+  "observed_errors": [
+    "2026-12-02T05:32:13.9993194Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:251:11: error(lean.unknownIdentifier): Unknown identifier `p4Q2PZ37AUY_left_entry_cont`",
+    "2026-12-02T05:32:14.0023420Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:272:24: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined",
+    "2026-12-02T05:32:14.0047074Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:274:12: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce",
+    "2026-12-02T05:32:14.0049353Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:268:54: error: unsolved goals",
+    "2026-12-02T05:32:14.0055455Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:266:0: error: internal exception #3",
+    "2026-12-02T05:32:14.0056708Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:281:2: error: unexpected token 'calc'; expected command",
+    "2026-12-02T05:32:14.0058028Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:286:8: error: (kernel) unknown constant 'MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_trace_rank'",
+    "2026-12-02T05:32:14.0059530Z codeai_candidates/WarmV1/AVB/R2A/Candidate.lean:328:8: error: (kernel) unknown constant 'MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_trace_rank'"
+  ],
+  "repairs": [
+    {
+      "line": 251,
+      "cause": "AUY helper absent from AVA import closure",
+      "change": "derive entry continuity by finite sum of continuous tensor coefficients, exactly the existing AUY argument, without extra module dependency"
+    },
+    {
+      "line": 271,
+      "cause": "invalid local where structure syntax",
+      "change": "explicit IsProj constructor with named idempotence fact and mulVec composition; same projection and rank statement"
+    }
+  ],
+  "replacement": {
+    "candidate": "R3A",
+    "blob": "842ff3116fdd22b96291963160c8325e6bd86d8d"
+  },
+  "source_promoted": false,
+  "independent_ci_success": false
+}
