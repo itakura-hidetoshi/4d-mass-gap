@@ -1,0 +1,99 @@
+{
+  "schema": "avl-codeai-repair-input-v1",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "canonical_head": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "canonical_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "source_head": "6c1889587c96a0aa3754b7d476aa9f52d717dad6",
+  "source_blob": "af2fa596fdc20e2645b8b42f851d84b3e12dafa1",
+  "source_path": "diagnostics/pz37avl/codeai-r6-v1/AVL_R6A.lean.txt",
+  "run_id": 46988014959,
+  "job_id": 143847096858,
+  "artifact_id": 15663282725,
+  "artifact_digest": "sha256:f0d629a24a6e2db82e6a5c898c0ceb151a3fa7123414d013d4b162e6e8ca58dc",
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 143.106,
+    "head": "6c1889587c96a0aa3754b7d476aa9f52d717dad6",
+    "independent_ci_success": false,
+    "mcp_calls": 0,
+    "mcp_client_starts": 0,
+    "memory_promoted": false,
+    "records": [
+      {
+        "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+        "blob": "af2fa596fdc20e2645b8b42f851d84b3e12dafa1",
+        "candidate": "R6A",
+        "complete": true,
+        "direct_seconds": 143.105,
+        "exit_code": 1,
+        "group": "AVL",
+        "independent_ci_success": false,
+        "mcp_called": false,
+        "mcp_seconds": 0,
+        "memory_promoted": false,
+        "obstruction": "Lean exit status is not zero",
+        "sha256": "3dfdd16dbc36498c96b9e495da7a9551baf8724f2acde5c93796245625241077",
+        "source_head": "6c1889587c96a0aa3754b7d476aa9f52d717dad6",
+        "source_promoted": false,
+        "status": "DIRECT_FAILED"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "native_emission": {
+    "candidate_blob": "af2fa596fdc20e2645b8b42f851d84b3e12dafa1",
+    "candidate_selected": false,
+    "candidate_sha256": "3dfdd16dbc36498c96b9e495da7a9551baf8724f2acde5c93796245625241077",
+    "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+    "execution_authority_granted": false,
+    "failed_source_blob": "2b00886132464f0146f3162c3d5d2cbac1df4952",
+    "failure_run": 46985420590,
+    "live_model_inference": false,
+    "mode": "authored_strategy",
+    "native_status": "ready",
+    "provider_boundary": "CANDIDATE",
+    "repair_context_digest": "1fbfa7bc65a70d7134a8756866e9f3a491ffa00fc75c3b0da6d25423a58c1ac1"
+  },
+  "diagnostics": [
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:329:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:331:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:333:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:339:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:341:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:346:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:354:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:362:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:369:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:376:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:329:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:331:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:333:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:339:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:341:4: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:346:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:354:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:362:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:369:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R6A/Candidate.lean:376:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (2000000) has been reached"
+  ],
+  "prior_mcp_called": false,
+  "root_cause": "UNCONFIRMED: failures begin with imported AVK references; probe exact restored imports before further repair",
+  "earlier_failure_sources": [
+    {
+      "pr": 7321,
+      "head": "4a466bc81e4ffa983b6845ea4845c22bb874aaf3"
+    },
+    {
+      "pr": 7322,
+      "head": "dce554be1b5e0388e86cc3428af32ff39a45cf1d"
+    },
+    {
+      "pr": 7323,
+      "head": "6c1889587c96a0aa3754b7d476aa9f52d717dad6"
+    }
+  ],
+  "memory_promotion": "HOLD",
+  "failure_rerun": false
+}
