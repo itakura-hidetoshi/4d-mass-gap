@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "source": "GitHub Actions job log",
+  "run_id": 46866422606,
+  "job_id": 143409024674,
+  "artifact_id": 15595933697,
+  "artifact_digest": "sha256:78c874ace7a3544c8d8d8235d92a30dd9f133c90bada9cc2f6e85dc2fd9f2149",
+  "record": {
+    "baseline_commit": "aac0fb44066fe78c1d46c172bd9ad54667acb9ea",
+    "blob": "be55e05f31aabb3d20733bc6434eff4ac6d5b772",
+    "candidate": "R1A",
+    "complete": true,
+    "direct_seconds": 25.416,
+    "exit_code": 1,
+    "group": "AVI",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "7dbb28315e1295709aad4bc5c25fedf2478bf5566c54e6fec59aa6762baf3d5b",
+    "source_head": "abe2809f9b6dbb3578fff82bd693ffbb2c2ac4d2",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "observed_diagnostics": [
+    "Unexpected token at line 361; subsequent unknown identifiers and overlap theorem failures",
+    "fixedCut and allCuts audit output contains sorryAx; initial direct diagnostic text is truncated by runner to last 10000 characters"
+  ],
+  "repair_hypotheses": [
+    "ASCII index names and explicit instance binders",
+    "Explicit cut product case split and finite sum proofs"
+  ],
+  "authority": "failure evidence only; no source or memory promotion"
+}
