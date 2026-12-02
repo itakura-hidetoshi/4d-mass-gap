@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "baseline_commit": "080f16ee36929034c4e017392afb863e56b27d99",
+  "baseline_mgap4d_tree": "ca27e5a8b92330125c6bae007ce6e7d9bf75da6d",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalAllDegreeHaarCharacterV5_PZ37AUS",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Eval.Coeff",
+    "Mathlib.Algebra.Polynomial.Degree.Lemmas",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUT",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_unit_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_unit_pair_norm_sq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_even_moment_poly",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_odd_moment_poly",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_gramPower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_gram_coeff_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_gram_coeff_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_mixedPower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_mixedPower_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_mixedPower_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_convolutionPoly",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_convolution_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_convolution_pair_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_convolution_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_convolution_pairing_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_chebyshev_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_chebyshev_leading",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUT_character_convolution_degree"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37aut/full-v1/AUT_R2A.lean.txt",
+          "blob": "72a36237fc150a2ea0a0cbba4244feafededee81"
+        }
+      ]
+    }
+  ]
+}
