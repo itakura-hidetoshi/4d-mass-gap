@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "group": "AVH",
+  "candidate": "R2A",
+  "baseline_commit": "fd77325dc377836663534f5516f639218c33013f",
+  "source_head": "59f23da88670b57cd2de46c01ff27a9ed26bd659",
+  "source_blob": "ac81f9cae6d2f055413432ea8331f7844e038899",
+  "source_sha256": "953c3670642d8bcbf46be7199aa9302165d0cb7529a568e91cc8a4fa2b683022",
+  "pack_blob": "d1ffb645f339ab1920cbe479c5d87affb31bc538",
+  "run_id": 46859204242,
+  "job_id": 143383810926,
+  "artifact_id": 15591554617,
+  "artifact_sha256": "bab9d768417c6bb77ac87ad5529e864af1b8c4e23be0b5fabccb312f89a34afa",
+  "status": "DIRECT_FAILED",
+  "direct_seconds": 35.761,
+  "exit_code": 1,
+  "complete": true,
+  "mcp_called": false,
+  "baseline_tree_preserved": true,
+  "source_promoted": false,
+  "independent_ci_success": false,
+  "diagnostics": [
+    "Candidate.lean:177:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "Candidate.lean:185:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "Candidate.lean:201:40: error: Type mismatch",
+    "Candidate.lean:290:2: error: 'change JH Adeg q s (LQ d e f j k m l s) * JH Adeg q s (LQ d e f j k m' l s) = 0' tactic does nothing",
+    "Candidate.lean:299:2: error: 'change JH Adeg q s (RQ d e f j k m l s) * JH Adeg q s (RQ d e f j k m' l s) = 0' tactic does nothing"
+  ],
+  "repair_candidate": "R3A",
+  "repair_blob": "8076b44bf719d682eba2e12701cdf9ef87fcedc7",
+  "repair_kind": "Typed entry equalities avoiding unreduced congrArg beta redex; explicit Sigma equality using pinned sigma_mk_injective, explicit Fin.sum_univ_eq_sum_range function and bound; remove two unused change tactics. All theorem/definition headers and 36 audit names retained, no linter or budget changes.",
+  "log_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46859204242/job/143383810926"
+}
