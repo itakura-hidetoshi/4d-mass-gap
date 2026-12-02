@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "baseline_commit": "a0f0faf3ba2681f09aa63d107acaa23a0d0ed050",
+  "source_head": "752743baf493089b40aec4a7ad5ce400cbb8179b",
+  "source_blob": "29731a7601e8104b08c4a57fe58507692825b941",
+  "source_sha256": "cd9543cf4d937c385beb642449d87c2cd78962799f1f49e1bc07b1255df5193a",
+  "run_id": 46808217747,
+  "job_id": 143213044291,
+  "artifact_id": 15569174420,
+  "artifact_digest": "sha256:f5d74a5abda48921c966de89899663eadd2b6adfa9b97489bd88559356f06972",
+  "direct_seconds": 21.103,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "obstructions": [
+    {
+      "lines": [
+        54,
+        57
+      ],
+      "kind": "conditional_rewrite_only_one_occurrence",
+      "repair": "simp only for both conditional branches"
+    },
+    {
+      "lines": [
+        81,
+        127,
+        172,
+        188
+      ],
+      "kind": "pointwise_beta_redex_in_integral_congr_ae",
+      "repair": "explicit change to pointwise equalities; use weight inversion and mul_comm without ambiguous rewrites"
+    }
+  ],
+  "preservation": "Retain R1A and pack-r1 unchanged; append R2A, pack-r2, receipt."
+}
