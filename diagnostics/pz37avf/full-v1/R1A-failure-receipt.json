@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "group": "AVF",
+  "candidate": "R1A",
+  "baseline_commit": "65c6a8cbd8fd5d388b5d92e39d7282ba39d3df72",
+  "source_head": "9cbab7e5dcf29f450b67c9de017751340385bc22",
+  "source_blob": "58db4e4a071b52c06f4e689e53d33b8e0e8f4ff7",
+  "source_sha256": "3c9c2be4e8d4c6a9c8766b441657bc5f189826e2517e10d1fc88e257fcc4f304",
+  "pack_blob": "4e948e65b3496de02f6806dcb0f9262f26989603",
+  "run_id": 46840910758,
+  "job_id": 143321770425,
+  "artifact_id": 15584796654,
+  "artifact_sha256": "e32b113231bec57b633f58c4075355ecf1f4396e92ff47ab511b5be1c4e75b11",
+  "status": "DIRECT_FAILED",
+  "direct_seconds": 34.267,
+  "exit_code": 1,
+  "mcp_called": false,
+  "baseline_tree_preserved": true,
+  "source_promoted": false,
+  "independent_ci_success": false,
+  "diagnostics": [
+    "Candidate.lean:148:0: error: Missing name after `end`: Expected the current scope name `Path`",
+    "Candidate.lean:148:4: error: unexpected token 'Path'; expected command",
+    "Candidate.lean:164:30: error: Ambiguous term",
+    "Candidate.lean:211:2: error: Type mismatch",
+    "Candidate.lean:265:11: error: Ambiguous term",
+    "Candidate.lean:266:32: error: Ambiguous term",
+    "Candidate.lean:292:14: error: Ambiguous term",
+    "Candidate.lean:328:34: error: Ambiguous term",
+    "Candidate.lean:337:14: error: Ambiguous term",
+    "Candidate.lean:343:0: error: Missing name after `end`: Expected the current scope name `Path`",
+    "Candidate.lean:344:0: error: Invalid name after `end`: Expected `Path`, but found `MGAP4D.MathlibAnalytic`"
+  ],
+  "obstructions": [
+    "Section Path name collides with local notation Path; cascading scope/ambiguity errors.",
+    "Gram entry elaboration does not unfold matrix product and synthesis to the scalar sum; supply explicit simplification and arguments."
+  ],
+  "repair_candidate": "R2A",
+  "repair_blob": "46c6a7843282049f9ceadbd376fe3ebbb197e8c3",
+  "log_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46840910758/job/143321770425"
+}
