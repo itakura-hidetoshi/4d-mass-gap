@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "GitHub Actions job log",
+  "run_id": 46880134718,
+  "job_id": 143456754057,
+  "artifact_id": 15603101874,
+  "artifact_digest": "sha256:ca2e9e3407ce784285b511801be2aaedebf6c419eda147175d93bd55b267c29a",
+  "record": {
+    "baseline_commit": "557d7c8a8758de55f49e0c1e29799329a76c70b8",
+    "blob": "b44368206da09c5251f3863443850fced4ab0575",
+    "candidate": "R1A",
+    "complete": true,
+    "direct_seconds": 47.509,
+    "exit_code": 1,
+    "group": "AVJ",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "6691ca51e2a303e9a39aaee1ee9926ee494dd051b14e70f70072207450acbd21",
+    "source_head": "9d0817d0e27b5b772afb54be0275bd61f80548a7",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "observed_diagnostics": [
+    "Col notation elaboration function missing in Generated section; generated appears without L argument, cascading into generated_complete and left/right completeness",
+    "Unknown identifier p4Q2PZ37AVJ_local_expand and column_mem",
+    "F.transpose parsed as unknown identifier; dependent HMul fails"
+  ],
+  "structural_reason": "Visible direct log is tail-truncated. Col macro uses named arguments in a scope with local n notation and repeats across sections; explicit positional parameters avoid that elaboration path. Failed generation declaration did not retain L. F is a local notation rather than a variable.",
+  "repair_hypothesis": "Remove both Col macros and Gen macro; use explicit positional @column degrees/type/frame, explicit generated applications, and parenthesized (F).transpose. Preserve all intended statements and audit targets; no claim of success before direct and MCP checks.",
+  "authority": "failure evidence only; no source or memory promotion"
+}
