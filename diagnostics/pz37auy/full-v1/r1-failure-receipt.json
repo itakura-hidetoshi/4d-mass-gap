@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "baseline_commit": "66176ba57eec3f13f7130e0e31edaddd3cf33375",
+  "source_head": "c47e3b153a8b2aa9a7405362121e3a698b255bda",
+  "source_blob": "c0567889cbc393774b7caf079c8e0652a4dbdb8f",
+  "source_sha256": "42a4a003530e79d02aacd2efbecf66de029cc3cf3bb4ad3937c34c0f5cd16f3c",
+  "run_id": 46800360989,
+  "job_id": 143187131466,
+  "artifact_id": 15566408987,
+  "artifact_digest": "sha256:769bddd0e655886b62144ae6a8dcc13dee218675163aaf0ae6830c07fd08217b",
+  "direct_seconds": 22.356,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "obstructions": [
+    {
+      "line": 129,
+      "kind": "rewrite_under_integral_binder",
+      "repair": "simp_rw Finset.mul_sum"
+    },
+    {
+      "lines": [
+        156,
+        157
+      ],
+      "kind": "polymorphic_ite_rewrite",
+      "repair": "simp only using both conditional branches"
+    },
+    {
+      "lines": [
+        214,
+        218
+      ],
+      "kind": "decidable_instance_not_definitionally_equal",
+      "repair": "prove leaf accept directly; simplify recursive equations under ite; explicit conditional facts for join"
+    }
+  ],
+  "preservation": "Retain R1A and pack-r1 unchanged; append R2A, pack-r2, receipt."
+}
