@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "group": "AVG",
+  "candidate": "R2A",
+  "baseline_commit": "eee9e8b80c47c4766291aa195c1a37e8d00bd41f",
+  "source_head": "32ed2a34eddc6a6280d17c7714ab7845cd22163b",
+  "source_blob": "c6e27ba9972fca81c81c6d0f934bc65c34c884f2",
+  "source_sha256": "f545dc245cb701275763b562ea53a0f55818f6aab7867ffae167493e2962e95f",
+  "pack_blob": "c50449d5a667ab13d5f4c4c669286032a182dbfa",
+  "run_id": 46849237207,
+  "job_id": 143349439321,
+  "artifact_id": 15589390151,
+  "artifact_sha256": "2e4dcbdb715665778db85081b3775f001d712d17951645635d586a6c8ff57ee8",
+  "status": "DIRECT_FAILED",
+  "direct_seconds": 63.293,
+  "exit_code": 1,
+  "complete": true,
+  "mcp_called": false,
+  "baseline_tree_preserved": true,
+  "source_promoted": false,
+  "independent_ci_success": false,
+  "diagnostics": [
+    "Candidate.lean:308:55: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "Candidate.lean:351:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached",
+    "Candidate.lean:363:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached"
+  ],
+  "repair_candidate": "R3A",
+  "repair_blob": "97a349e8c758a7f8024372e8266935f45a3e5272",
+  "repair_kind": "Rectangular Matrix.sum_mul instead of square-matrix Finset.sum_mul; exact typed family equalities and explicit supported_resolution arguments instead of apply and simp_rw; unchanged theorem statements, definitions, imports, budgets and audit targets.",
+  "log_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46849237207/job/143349439321"
+}
