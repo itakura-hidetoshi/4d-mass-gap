@@ -1,0 +1,55 @@
+{
+  "run_id": 46972051489,
+  "job_id": 143789315505,
+  "artifact_id": 15655382454,
+  "artifact_digest": "sha256:588dd3fec5551535a01d3afcd56724a430fbfc9a73f371f81b0b0c57813e6b45",
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 405.534,
+    "head": "f084e2d0b95addf4e0f163d341cac1a3caf2ed90",
+    "independent_ci_success": false,
+    "mcp_calls": 0,
+    "mcp_client_starts": 0,
+    "memory_promoted": false,
+    "records": [
+      {
+        "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+        "blob": "a972843a91e21884667a26e556f91fcbd9593719",
+        "candidate": "R1A",
+        "complete": true,
+        "direct_seconds": 405.534,
+        "exit_code": 1,
+        "group": "AVL",
+        "independent_ci_success": false,
+        "mcp_called": false,
+        "mcp_seconds": 0,
+        "memory_promoted": false,
+        "obstruction": "Lean exit status is not zero",
+        "sha256": "dc4b3f9a2e7406520915296e612c305a26b174a85f0e2e17a57dfa94cb745e01",
+        "source_head": "f084e2d0b95addf4e0f163d341cac1a3caf2ed90",
+        "source_promoted": false,
+        "status": "DIRECT_FAILED"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "diagnostics": [
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:113:25: error: Application type mismatch: The argument",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:117:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:128:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:126:13: error: This simp argument is unused:",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:134:27: error: Application type mismatch: The argument",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:135:13: error: This simp argument is unused:",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:167:0: error: automatically included section variable(s) unused in theorem `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport`:",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:200:33: error(lean.unknownIdentifier): Unknown identifier `«Tot».mulVec`",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:202:8: error(lean.unknownIdentifier): Unknown identifier `«Tot».mulVec`",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:210:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:217:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:224:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:232:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R1A/Candidate.lean:249:5: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached"
+  ],
+  "repair": "Explicit Fin.cast for right-associated total channel; staged congrArg and Finset.sum_congr; omit unused Fintype α; parenthesized matrix notation; typed actual AVI resolutions and frames, explicit local/global coefficient index types; keep all 21 previous declaration names and mathematical claims. No previous candidate rerun."
+}
