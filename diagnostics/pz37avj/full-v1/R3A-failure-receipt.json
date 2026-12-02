@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "source": "GitHub Actions job log",
+  "run_id": 46885921197,
+  "job_id": 143477048789,
+  "artifact_id": 15607815391,
+  "artifact_digest": "sha256:04551ad44ff3139d40ad93c0700876872a55ace7cef3efc241cb798a24a70ed6",
+  "record": {
+    "baseline_commit": "557d7c8a8758de55f49e0c1e29799329a76c70b8",
+    "blob": "4d11c4cf77eeca4d816fb1c4dc3327e42d083e16",
+    "candidate": "R3A",
+    "complete": true,
+    "direct_seconds": 37.901,
+    "exit_code": 1,
+    "group": "AVJ",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "c2b090df0e3192d0d0176a1dba6557d6bce9c9e80da9689f6a3864fae973705d",
+    "source_head": "e52163bf0da685ae81c23500205161200d1c3468",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "observed_diagnostics": [
+    "generated_complete line 265: map_sum rewrite did not find occurrence in (fun B => T B) applied to a finite sum",
+    "column_mem, local_expand, generated, sew_outer_span and sewn_gram audit output standard axioms; generated_complete and three dependent declarations contain sorryAx"
+  ],
+  "structural_reason": "congrArg used an explicit lambda instead of the coerced linear map, so rewrite matching failed on the beta-redex.",
+  "repair_hypothesis": "Use congrArg (⇑T) directly; retain all theorem statements, proof structure, and audit targets.",
+  "authority": "failure evidence only; no source or memory promotion"
+}
