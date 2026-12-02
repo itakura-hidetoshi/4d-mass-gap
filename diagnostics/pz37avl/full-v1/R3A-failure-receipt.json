@@ -1,0 +1,51 @@
+{
+  "run_id": 46979401666,
+  "job_id": 143816028923,
+  "artifact_id": 15658477269,
+  "artifact_digest": "sha256:f647be8deceb9b8c107bf7cfd7789aebd6571224cafff6bc47c8d174eb45b16f",
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 296.782,
+    "head": "bfe9357ea65bf205d575c03c1dc35d775639e6ba",
+    "independent_ci_success": false,
+    "mcp_calls": 0,
+    "mcp_client_starts": 0,
+    "memory_promoted": false,
+    "records": [
+      {
+        "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+        "blob": "a01b1df98368a1166d5c9c443fd6124339513c67",
+        "candidate": "R3A",
+        "complete": true,
+        "direct_seconds": 296.781,
+        "exit_code": 1,
+        "group": "AVL",
+        "independent_ci_success": false,
+        "mcp_called": false,
+        "mcp_seconds": 0,
+        "memory_promoted": false,
+        "obstruction": "Lean exit status is not zero",
+        "sha256": "564a11daf178807d3b9808b9dd222eeb1ae337ee3f7a0eeafce15c49e62ceb98",
+        "source_head": "bfe9357ea65bf205d575c03c1dc35d775639e6ba",
+        "source_promoted": false,
+        "status": "DIRECT_FAILED"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "diagnostics": [
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:147:16: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:165:16: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:267:7: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:270:7: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:279:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:287:8: error: declaration uses `sorry`",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:295:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:303:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:319:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "codeai_candidates/WarmV1/AVL/R3A/Candidate.lean:315:33: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (2000000) has been reached"
+  ],
+  "repair": "Replace unnecessary sequencing with congrArg; derive the exact local column types from the existing certified synthesis matrices, instead of independently re-elaborating dependent index expressions. Generic quotient range and projector coordinate lemmas isolate expensive dependent elaboration. Keep all 33 prior declaration names and mathematical claims, with definitionally intended exact type aliases; add 6 declarations. Only R4A selected; no disabled gate."
+}
