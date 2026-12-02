@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "baseline_commit": "803ec41b98ef02594e294384fac93f6fdab131e1",
+  "baseline_mgap4d_tree": "b3b0ee4deea93976809afec273f33b882ce49536",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalProjectedCharacterFusionV5_PZ37AVA",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Reindex",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AVB",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_transpose",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_zero_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_zero_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_add_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_add_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_sum_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_sum_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_kron_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_tensor_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_comm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_input_complete",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusionProject",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_symmetric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_fixed_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_complete",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_total_complete",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_trace_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_trace_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_zero_of_forbidden",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_fusion_nonzero_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVB_rank_budget"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37avb/full-v1/AVB_R2A.lean.txt",
+          "blob": "ee38af2bfd2685ef0bc9d6bd9cdff7eaf4b280bf"
+        }
+      ]
+    }
+  ]
+}
