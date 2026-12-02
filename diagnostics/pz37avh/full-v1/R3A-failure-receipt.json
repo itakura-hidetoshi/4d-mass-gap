@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "group": "AVH",
+  "candidate": "R3A",
+  "baseline_commit": "fd77325dc377836663534f5516f639218c33013f",
+  "source_head": "a3ae787fc2340b5b84f4d99c66e67d537d8516a1",
+  "source_blob": "8076b44bf719d682eba2e12701cdf9ef87fcedc7",
+  "source_sha256": "15ad90642ff31f3ad2cea6ffa81ed2800de0860b8fef283cc849ecb911829a47",
+  "pack_blob": "7bafe9a8f180c30dc3ebb7d9b94e8f94bb5f432d",
+  "run_id": 46860279476,
+  "job_id": 143387521575,
+  "artifact_id": 15593507861,
+  "artifact_sha256": "93764290264a974aec4c028dd5c17e8539de3f03f3619f4b3604b98c5a1f7474",
+  "status": "DIRECT_FAILED",
+  "direct_seconds": 26.101,
+  "exit_code": 1,
+  "complete": true,
+  "mcp_called": false,
+  "baseline_tree_preserved": true,
+  "source_promoted": false,
+  "independent_ci_success": false,
+  "diagnostics": [
+    "Candidate.lean:181:35: error: Application type mismatch: The argument",
+    "Candidate.lean:182:8: error: Tactic `rewrite` failed: motive is not type correct:"
+  ],
+  "repair_candidate": "R4A",
+  "repair_blob": "7986696979a5f434623897ff1a381e0155273e21",
+  "repair_kind": "Explicit sigma_mk_injective carrier and dependent family, case split on same-fiber equality, independent if_neg reductions; avoids dependent Decidable motive rewrite. Only family_gram proof changes; all definitions, theorem statements and audit names preserved.",
+  "log_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46860279476/job/143387521575"
+}
