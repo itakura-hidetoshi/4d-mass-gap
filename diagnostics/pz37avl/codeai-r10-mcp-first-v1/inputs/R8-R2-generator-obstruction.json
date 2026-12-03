@@ -1,0 +1,126 @@
+{
+  "schema": "avl-r8-observed-generator-obstruction-v1",
+  "source_head": "84beb537d85a0667f8584c64cee82a9d47262a96",
+  "canonical_head": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "run_id": 46993669192,
+  "job_id": 143867229671,
+  "artifact_id": 15666196819,
+  "artifact_digest": "sha256:1392cd61a6dcee0c40dbfe37fd93cd8c77a1d548bf01458438be5cbb1d65ac5c",
+  "artifact_bytes_reobserved": false,
+  "observation": {
+    "blob": "c135266ec323f306ab08f0c2f052fdf6a7dc71a5",
+    "candidate": "ParentTypeProbe",
+    "complete": true,
+    "direct_obstruction": "Lean exit status is not zero",
+    "direct_seconds": 35.368,
+    "exit_code": 1,
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_observation": {
+      "errors": [
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 27,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 42,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 57,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 72,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 87,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 102,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 117,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 132,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 147,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        },
+        {
+          "column": 24,
+          "lean_tags": null,
+          "line": 162,
+          "message": "Function expected at\n  toJson (Option.map (fun e => Array.map (fun n => n.toString) e.getUsedConstants) v).getD\nbut this term has type\n  Json\n\nNote: Expected a function because this term is being applied to the argument\n  #[]",
+          "severity": "error"
+        }
+      ],
+      "partial": false,
+      "source_sha256": "2f96421689d020d0b1b97be16493e271d706bb5a433047445608e4b63b2d4a8b",
+      "success": false
+    },
+    "mcp_seconds": 19.806,
+    "memory_promoted": false,
+    "sha256": "2f96421689d020d0b1b97be16493e271d706bb5a433047445608e4b63b2d4a8b",
+    "source_head": "84beb537d85a0667f8584c64cee82a9d47262a96",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 55.175,
+    "head": "84beb537d85a0667f8584c64cee82a9d47262a96",
+    "independent_ci_success": false,
+    "internal_loop_obstruction": "HOLD: ValueError: parent kernel/MCP obstruction: Lean exit status is not zero",
+    "mcp_calls": 1,
+    "mcp_client_starts": 1,
+    "mcp_goal_selection": null,
+    "memory_promoted": false,
+    "native_generation": null,
+    "parent_type_observation": null,
+    "records": [],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "root_obstruction": "Generated parent-type probe parsed toJson before applying Option.getD to its default array. Both direct Lean and complete real MCP diagnosed this expression.",
+  "repair": "Bind proof-dependency array as its own Lean let expression, then serialize it. Preserve original target contract; move coordinate expression construction into Lean native MetaM.",
+  "candidate_generation_reached": false,
+  "proof_authority": false,
+  "memory_promoted": false
+}
