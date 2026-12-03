@@ -1,0 +1,900 @@
+{
+  "schema": "avl-r14-incomplete-full-source-observation-v1",
+  "source_head": "a213b572925eae60b09bbd2c55df055f84b0db65",
+  "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "baseline_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "run_id": 47023632282,
+  "job_id": 143971212196,
+  "artifact_id": 15679933552,
+  "artifact_digest": "sha256:e5ff732dc83bf7da380c87a7c264c7249a70233a655a39c814ce029310668c58",
+  "artifact_bytes_reobserved": true,
+  "artifact_member_sha256": {
+    "kernel-search-3/observation/mcp-raw.json": "bc12263c26607dfa8b1d89e9a3bcd57cc48dda531121b9663f1d2d6765b8c149",
+    "kernel-search-3/observation/Candidate.lean": "128868f1332ef4c4226d79c1a355fccd5a1734abbee6f932083289d69a44487e",
+    "internal-repair/R4/GeneratedHelper.lean.txt": "fe11d1acc0a4ae2c4e9f1d30ab3c4afca5c03b31b316c24904d32027ae789df1",
+    "internal-repair/R1/GeneratedHelper.lean.txt": "f0624484fcd165b9af67ee92bc30214baac69561d04049909ce4b3090680137b",
+    "mcp-goal-0/rule-order.json": "a366212b288dee68e364a0ea85e28c89520d58d240410bb2680843f160e5be3d"
+  },
+  "failed_full_source_blob": "13f62afe40c286b0c709d0c360c956ed3c43e3e9",
+  "failed_search_helper_blob": "77c29d6684dfae33c331e9afdb58a0dddbada2df",
+  "materialized_template_blob": "f951f78dd9bfee7815c9ab31399b3cc3baad1e2e",
+  "source_line_count": 668,
+  "source_declarations": [
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+      "line": 264
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+      "line": 282
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+      "line": 287
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+      "line": 296
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+      "line": 314
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+      "line": 325
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+      "line": 337
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+      "line": 344
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+      "line": 348
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+      "line": 351
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+      "line": 363
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+      "line": 382
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+      "line": 407
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+      "line": 412
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+      "line": 420
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+      "line": 429
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+      "line": 443
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+      "line": 446
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+      "line": 456
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+      "line": 467
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+      "line": 480
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+      "line": 495
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+      "line": 504
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+      "line": 522
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+      "line": 526
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+      "line": 532
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+      "line": 534
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+      "line": 539
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+      "line": 540
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+      "line": 545
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+      "line": 548
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+      "line": 551
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+      "line": 560
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+      "line": 572
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+      "line": 573
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+      "line": 574
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+      "line": 580
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate",
+      "line": 588
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed",
+      "line": 599
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed",
+      "line": 603
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_coordinate_injective",
+      "line": 607
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_coordinate_injective",
+      "line": 611
+    },
+    {
+      "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_genuine_edge15",
+      "line": 617
+    }
+  ],
+  "terminal_observation": {
+    "blob": "13f62afe40c286b0c709d0c360c956ed3c43e3e9",
+    "candidate": "R13Search3Search",
+    "complete": null,
+    "direct_called": false,
+    "direct_seconds": 0,
+    "exit_code": null,
+    "failure_stage": "real_lean_mcp",
+    "gate_order": [
+      "real_lean_mcp"
+    ],
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_gate": "HOLD",
+    "mcp_obstruction": "Obstruction: MCP still elaborating: partial output cannot certify anything",
+    "mcp_seconds": 132.444,
+    "memory_promoted": false,
+    "sha256": "128868f1332ef4c4226d79c1a355fccd5a1734abbee6f932083289d69a44487e",
+    "source_head": "a213b572925eae60b09bbd2c55df055f84b0db65",
+    "source_promoted": false,
+    "status": "MCP_OBSTRUCTION"
+  },
+  "actual_partial_mcp": {
+    "partial": true,
+    "success": false,
+    "timed_out": true,
+    "failed_dependencies": [],
+    "still_elaborating_lines": [
+      [
+        603,
+        603
+      ],
+      [
+        605,
+        605
+      ],
+      [
+        607,
+        607
+      ],
+      [
+        609,
+        609
+      ],
+      [
+        611,
+        611
+      ],
+      [
+        613,
+        613
+      ],
+      [
+        617,
+        617
+      ],
+      [
+        620,
+        620
+      ],
+      [
+        626,
+        626
+      ],
+      [
+        627,
+        669
+      ]
+    ],
+    "items_count": 1,
+    "first_info_line": 601,
+    "first_info_json_encoded_line_bytes": 245312360,
+    "raw_response_bytes": 496398864
+  },
+  "partial_generated_candidate": {
+    "slot": "left_fixed",
+    "source_term": "p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n  (Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n    (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)))\n  (p4Q2PZ37AVK_left_range a b c d q j k l m (↑t) s) (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t) x",
+    "source_term_sha256": "d1570f6f2baf057056e0064180a4918f4c71ccab87b97a075f440c8357e460a2",
+    "status": "KERNEL_TERM_GENERATED",
+    "authority": "UNVERIFIED_PARTIAL_OBSERVATION"
+  },
+  "goal_selection": {
+    "direct_route_found": true,
+    "goal_excerpt": "a b c d q j k l m s : ℕ\nt : Fin (a + b + c + 1)\nx :\n  (((m : Fin (a + b + 1)) ×\n          Idx ((fun m => J (a + b + c) (a + b + c) (↑t) (p4Q2PZ37AVE_leftProject a b c j k m l ↑t)) ↑m)) ×\n        Idx (p4Q2PZ37AVC_vertexProject (a + b + c) d q (↑t) m s) →\n      ℝ) ⧸\n    (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s).mulVecLin.ker\n⊢ Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n      ((QS (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)) x) =\n    (QS (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)) x",
+    "goal_field": "goals_before",
+    "goal_sha256": "2dfa8b51e6bdf2c479c980dc5f5c0d48d32b711744018edc2ddab19b33be365c",
+    "ranked_first_goal_rules": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support"
+    ],
+    "residual_counts": [
+      [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+        1
+      ],
+      [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+        3
+      ]
+    ],
+    "rule_pool": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+    ],
+    "status": "MCP_GOAL_ROUTE_OBSERVED",
+    "trial_sha256": "1433b5c8297553250e819bfe2c08df04f8a497aedae13625401673bc01c1abb1"
+  },
+  "coordinate_generation": {
+    "coordinate_expression_digest": "610f6bd16c3ed3d11ba300f0d1cbcbb639f7da69081519d306e1709a12f5de64",
+    "count": 2,
+    "input_template_sha256": "dff7094fe38a3f05e1b1b67fec5b67fbda980a2013ac6dfb672e0ba99f49a340",
+    "observation": {
+      "blob": "94f7c99e538b33dc5bd8dbbcd46303761d9efd9f",
+      "candidate": "CoordinateR12_0",
+      "complete": true,
+      "direct_audit": {
+        "audited_declarations": [
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate"
+        ],
+        "axioms": {
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel": [],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val": [],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "error_count": 0,
+        "sorryAx": false,
+        "warning_count": 0
+      },
+      "direct_called": true,
+      "direct_diagnostics": [],
+      "direct_gate": "SUCCESS",
+      "direct_log_sha256": "3b71a41ac18480a907e1f0b56f3fc08811d050bad773889e47f3c968a5f5fa40",
+      "direct_seconds": 12.084,
+      "exit_code": 0,
+      "gate_order": [
+        "real_lean_mcp",
+        "direct_lean"
+      ],
+      "group": "AVL",
+      "independent_ci_success": false,
+      "mcp_audit": {
+        "audited_declarations": [
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate"
+        ],
+        "axioms": {
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel": [],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val": [],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "error_count": 0,
+        "sorryAx": false,
+        "warning_count": 0
+      },
+      "mcp_called": true,
+      "mcp_diagnostics": [],
+      "mcp_gate": "SUCCESS",
+      "mcp_observation": {
+        "errors": [],
+        "partial": false,
+        "source_sha256": "3401fa3f848a10bec5b677ffa2efbc6a6222965f1eae2e7096cbc62a6a57e064",
+        "success": true
+      },
+      "mcp_seconds": 51.564,
+      "memory_promoted": false,
+      "sha256": "3401fa3f848a10bec5b677ffa2efbc6a6222965f1eae2e7096cbc62a6a57e064",
+      "source_head": "92411d4aeafcea5e3cd22b4f07bfefbde08aa32d",
+      "source_promoted": false,
+      "status": "DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY"
+    },
+    "output_template_sha256": "0a7f2f3fe053954c242be5405e18dd331025629e8c6187ab4b7da44cd0500275",
+    "parent_type_digest": "f48c8312833640723d86d4a78cf19da96faf56bb99216740f0c6fbd608370302",
+    "scratch_sha256": "3401fa3f848a10bec5b677ffa2efbc6a6222965f1eae2e7096cbc62a6a57e064",
+    "source_promoted": false,
+    "status": "KERNEL_COORDINATES_GENERATED"
+  },
+  "internal_repair_transitions": [
+    {
+      "actual_error": {
+        "line": 369,
+        "message": "a b c d q j k l m s : ℕ\nt : Fin (sorry + sorry + sorry + 1)\nx :\n  (((m : Fin (a + b + 1)) ×\n          Idx ((fun m => J (a + b + c) (a + b + c) (↑t) (p4Q2PZ37AVE_leftProject a b c j k m l ↑t)) ↑m)) ×\n        Idx (p4Q2PZ37AVC_vertexProject (a + b + c) d q (↑t) m s) →\n      ℝ) ⧸\n    (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s).mulVecLin.ker\n⊢ Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n      ((QS (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)) x) =\n    (QS (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)) x",
+        "origin": "real_lean_mcp_goal",
+        "severity": "context"
+      },
+      "authority_granted": false,
+      "candidate_id": "R13Helper1",
+      "candidate_selected": false,
+      "native_receipt_digest": "e38c071f3b7256ba76e56973d1eff91e68bc80dd291f1f3580e6088a24d4f417",
+      "native_status": "ready",
+      "new_helper_sha256": "f0624484fcd165b9af67ee92bc30214baac69561d04049909ce4b3090680137b",
+      "observation_origin": "real_lean_mcp_goal",
+      "prior_helper_sha256": "0a7f2f3fe053954c242be5405e18dd331025629e8c6187ab4b7da44cd0500275",
+      "prior_source_sha256": "ea5a2a93d07109f636061ec8e679e9b9aa4a1e338e77dd390b347133d93cf7d8",
+      "stage": "goal_context"
+    },
+    {
+      "actual_error": {
+        "column": 3,
+        "lean_tags": null,
+        "line": 105,
+        "message": "Unknown identifier `liftIO`",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "authority_granted": false,
+      "candidate_id": "R13Helper2",
+      "candidate_selected": false,
+      "native_receipt_digest": "f7d42da93f753b4c52e3e479b57c2cae5eb280970d3d8ef1924997025feccc39",
+      "native_status": "ready",
+      "new_helper_sha256": "10e05c671cf63ece53255ac2bff19783872132c62643af4c0e86ee69cdd58032",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "d289b7ac9ea7462528667e722ee4e4c6962e8c8e277148efcc4c05641642862b",
+      "prior_source_sha256": "d99bc44a3d1f133a6928aae147005664c7eacf6308674d7775b4af8ccdc0b15b",
+      "stage": "search"
+    },
+    {
+      "actual_error": {
+        "column": 11,
+        "lean_tags": null,
+        "line": 108,
+        "message": "Unknown identifier `liftIO`",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "authority_granted": false,
+      "candidate_id": "R13Helper3",
+      "candidate_selected": false,
+      "native_receipt_digest": "eac60080b7529dce6cab2c8ca79fa2e85e4e0932d578b76b8cdad77b25a6a98e",
+      "native_status": "ready",
+      "new_helper_sha256": "a904a8e6d8d993c9bf380a1c0a6b5f71c1c1599e56e173b11538084751df48b0",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "10e05c671cf63ece53255ac2bff19783872132c62643af4c0e86ee69cdd58032",
+      "prior_source_sha256": "73773e25c18add5a68dbe10ebeebb1eb306ac5e6a30102610397260433a72f41",
+      "stage": "search"
+    },
+    {
+      "actual_error": {
+        "column": 3,
+        "lean_tags": null,
+        "line": 110,
+        "message": "Unknown identifier `liftIO`",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "authority_granted": false,
+      "candidate_id": "R13Helper4",
+      "candidate_selected": false,
+      "native_receipt_digest": "18ab5e1f70c0b55b6213d57995bc04cb88d4a7fe79ed2ad510e25fb9bb3352be",
+      "native_status": "ready",
+      "new_helper_sha256": "fe11d1acc0a4ae2c4e9f1d30ab3c4afca5c03b31b316c24904d32027ae789df1",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "a904a8e6d8d993c9bf380a1c0a6b5f71c1c1599e56e173b11538084751df48b0",
+      "prior_source_sha256": "1f3fa0c4ee66162e1c8f38dd52ec1754b7a58c305f9ae2368d95684fa449821b",
+      "stage": "search"
+    }
+  ],
+  "complete_source_evaluation": false,
+  "source_promoted": false,
+  "memory_promoted": false
+}
