@@ -1,0 +1,792 @@
+{
+  "schema": 1,
+  "source_head": "58b6a65eeaf95a4bf08e103452ba0812c04fa281",
+  "run_id": 47037535143,
+  "job_id": 144017484395,
+  "artifact_id": 15687400412,
+  "artifact_sha256": "79dbb349341c7fcdfba78793fe2691f97f1953b5adf2f04d613f557af7466560",
+  "artifact_bytes_reobserved": true,
+  "member_sha256": {
+    "kernel-search-0/observation/Candidate.lean": "2c8653567745aaef650abfd2a2fe50efe50325f85ec72b6ce3edc1629ff4d267",
+    "internal-repair/R1/GeneratedHelper.lean.txt": "5cb8c150257b38ef31be9f822ede2a94f079fb37f671663026c0cfb658a43a4f",
+    "kernel-search-0/observation/mcp-observation-1.json": "e813378917c8880d5a69fb00df3c28f79562e56dd117e702ecf2ab61bb6aa7a7",
+    "kernel-search-0/observation/receipt.json": "1aec3d7dfabd39fe58dd3a3649348173cbd14ea0d68dc81f6d565f2dac809cb7",
+    "internal-repair/R1/repair-transition.json": "7b192a298c0dee7e0f1cbb2ef17288733f32e16ff69ee216380f72c55b8d9cc2"
+  },
+  "record": {
+    "blob": "e18d1b22e593fa1b2b537a9052cc938847d40d50",
+    "candidate": "R16Search0Search",
+    "complete": null,
+    "direct_called": false,
+    "direct_seconds": 0,
+    "exit_code": null,
+    "failure_stage": "real_lean_mcp",
+    "full_source_evaluation": {
+      "accounted_declarations": 43,
+      "all_diagnostics": [
+        {
+          "column": 57,
+          "lean_tags": null,
+          "line": 830,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t\nhas type\n  ∀\n    v ∈\n      Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n        (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nbut is expected to have type\n  ∀ v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nin the application\n  p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n    (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))) ?m.94\n    (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 76,
+          "lean_tags": null,
+          "line": 839,
+          "message": "Application type mismatch: The argument\n  a_1\nhas type\n  v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nbut is expected to have type\n  v ∈\n    Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n      (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nin the application\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s (↑t) v a_1",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "complete": true,
+      "expected_declarations": 43,
+      "last_audit_line": 902,
+      "observed_scope": [
+        1,
+        902
+      ],
+      "origin": "real_lean_mcp",
+      "partial": false,
+      "proof_authority": false,
+      "rows": [
+        {
+          "audit_line": 860,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 489,
+          "diagnostics": [],
+          "end_line": 506,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 861,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 507,
+          "diagnostics": [],
+          "end_line": 511,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 862,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 512,
+          "diagnostics": [],
+          "end_line": 520,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 863,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 521,
+          "diagnostics": [],
+          "end_line": 538,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 864,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 539,
+          "diagnostics": [],
+          "end_line": 549,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 865,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 550,
+          "diagnostics": [],
+          "end_line": 561,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 866,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 562,
+          "diagnostics": [],
+          "end_line": 568,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 867,
+          "axioms": [],
+          "declaration_line": 569,
+          "diagnostics": [],
+          "end_line": 572,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 868,
+          "axioms": [],
+          "declaration_line": 573,
+          "diagnostics": [],
+          "end_line": 575,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 869,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 576,
+          "diagnostics": [],
+          "end_line": 587,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 870,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 588,
+          "diagnostics": [],
+          "end_line": 606,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 871,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 607,
+          "diagnostics": [],
+          "end_line": 631,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 872,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 632,
+          "diagnostics": [],
+          "end_line": 636,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 873,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 637,
+          "diagnostics": [],
+          "end_line": 644,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 874,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 645,
+          "diagnostics": [],
+          "end_line": 653,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 875,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 654,
+          "diagnostics": [],
+          "end_line": 667,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 876,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 668,
+          "diagnostics": [],
+          "end_line": 670,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 877,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 671,
+          "diagnostics": [],
+          "end_line": 680,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 878,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 681,
+          "diagnostics": [],
+          "end_line": 691,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 879,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 692,
+          "diagnostics": [],
+          "end_line": 704,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 880,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 705,
+          "diagnostics": [],
+          "end_line": 719,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 881,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 720,
+          "diagnostics": [],
+          "end_line": 728,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 882,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 729,
+          "diagnostics": [],
+          "end_line": 746,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 883,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 747,
+          "diagnostics": [],
+          "end_line": 750,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 884,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 751,
+          "diagnostics": [],
+          "end_line": 756,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 885,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 757,
+          "diagnostics": [],
+          "end_line": 758,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 886,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 759,
+          "diagnostics": [],
+          "end_line": 763,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 887,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 764,
+          "diagnostics": [],
+          "end_line": 764,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 888,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 765,
+          "diagnostics": [],
+          "end_line": 769,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 889,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 770,
+          "diagnostics": [],
+          "end_line": 772,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 890,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 773,
+          "diagnostics": [],
+          "end_line": 775,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 891,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 776,
+          "diagnostics": [],
+          "end_line": 784,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 892,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 785,
+          "diagnostics": [],
+          "end_line": 796,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 893,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 797,
+          "diagnostics": [],
+          "end_line": 797,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 894,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 798,
+          "diagnostics": [],
+          "end_line": 798,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 895,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 799,
+          "diagnostics": [],
+          "end_line": 804,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 896,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 805,
+          "diagnostics": [],
+          "end_line": 812,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 897,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration_line": 813,
+          "diagnostics": [],
+          "end_line": 823,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate",
+          "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+        },
+        {
+          "audit_line": 898,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext",
+            "sorryAx"
+          ],
+          "declaration_line": 824,
+          "diagnostics": [
+            {
+              "column": 57,
+              "lean_tags": null,
+              "line": 830,
+              "message": "Application type mismatch: The argument\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t\nhas type\n  ∀\n    v ∈\n      Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n        (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nbut is expected to have type\n  ∀ v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nin the application\n  p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n    (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))) ?m.94\n    (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t)",
+              "origin": "real_lean_mcp",
+              "severity": "error"
+            }
+          ],
+          "end_line": 831,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed",
+          "status": "AXIOM_OBSTRUCTION"
+        },
+        {
+          "audit_line": 899,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext",
+            "sorryAx"
+          ],
+          "declaration_line": 832,
+          "diagnostics": [
+            {
+              "column": 76,
+              "lean_tags": null,
+              "line": 839,
+              "message": "Application type mismatch: The argument\n  a_1\nhas type\n  v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nbut is expected to have type\n  v ∈\n    Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n      (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nin the application\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s (↑t) v a_1",
+              "origin": "real_lean_mcp",
+              "severity": "error"
+            }
+          ],
+          "end_line": 840,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed",
+          "status": "AXIOM_OBSTRUCTION"
+        },
+        {
+          "audit_line": 900,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext",
+            "sorryAx"
+          ],
+          "declaration_line": 841,
+          "diagnostics": [],
+          "end_line": 844,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_coordinate_injective",
+          "status": "AXIOM_OBSTRUCTION"
+        },
+        {
+          "audit_line": 901,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext",
+            "sorryAx"
+          ],
+          "declaration_line": 845,
+          "diagnostics": [],
+          "end_line": 850,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_coordinate_injective",
+          "status": "AXIOM_OBSTRUCTION"
+        },
+        {
+          "audit_line": 902,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext",
+            "sorryAx"
+          ],
+          "declaration_line": 851,
+          "diagnostics": [],
+          "end_line": 859,
+          "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_genuine_edge15",
+          "status": "AXIOM_OBSTRUCTION"
+        }
+      ],
+      "source_lines": 902,
+      "source_sha256": "2c8653567745aaef650abfd2a2fe50efe50325f85ec72b6ce3edc1629ff4d267",
+      "still_elaborating_lines": null,
+      "terminal": true
+    },
+    "gate_order": [
+      "real_lean_mcp"
+    ],
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_diagnostics": [
+      {
+        "column": 57,
+        "lean_tags": null,
+        "line": 830,
+        "message": "Application type mismatch: The argument\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t\nhas type\n  ∀\n    v ∈\n      Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n        (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nbut is expected to have type\n  ∀ v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nin the application\n  p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n    (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))) ?m.94\n    (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t)",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 76,
+        "lean_tags": null,
+        "line": 839,
+        "message": "Application type mismatch: The argument\n  a_1\nhas type\n  v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nbut is expected to have type\n  v ∈\n    Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n      (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nin the application\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s (↑t) v a_1",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      }
+    ],
+    "mcp_gate": "HOLD",
+    "mcp_observation": {
+      "errors": [
+        {
+          "column": 57,
+          "lean_tags": null,
+          "line": 830,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t\nhas type\n  ∀\n    v ∈\n      Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n        (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nbut is expected to have type\n  ∀ v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)),\n    Matrix.mulVec (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t) v = v\nin the application\n  p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n    (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))) ?m.94\n    (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t)",
+          "severity": "error"
+        },
+        {
+          "column": 76,
+          "lean_tags": null,
+          "line": 839,
+          "message": "Application type mismatch: The argument\n  a_1\nhas type\n  v ∈ Submodule.map ?m.81 (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nbut is expected to have type\n  v ∈\n    Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n      (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s))\nin the application\n  p4Q2PZ37AVL_supported_fixed a b c d q j k l m s (↑t) v a_1",
+          "severity": "error"
+        }
+      ],
+      "partial": false,
+      "source_sha256": "2c8653567745aaef650abfd2a2fe50efe50325f85ec72b6ce3edc1629ff4d267",
+      "success": false
+    },
+    "mcp_obstruction": "ValueError: MCP semantic obstruction",
+    "mcp_seconds": 68.379,
+    "memory_promoted": false,
+    "sha256": "2c8653567745aaef650abfd2a2fe50efe50325f85ec72b6ce3edc1629ff4d267",
+    "source_head": "58b6a65eeaf95a4bf08e103452ba0812c04fa281",
+    "source_promoted": false,
+    "status": "MCP_OBSTRUCTION"
+  },
+  "transition": {
+    "actual_error": {
+      "column": 1,
+      "lean_tags": null,
+      "line": 664,
+      "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    "affected_slots": [
+      "genuine_edge15",
+      "left_coordinate_injective",
+      "right_coordinate_injective"
+    ],
+    "all_observed_errors": [
+      {
+        "column": 1,
+        "lean_tags": null,
+        "line": 664,
+        "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 1,
+        "lean_tags": null,
+        "line": 668,
+        "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 3,
+        "lean_tags": null,
+        "line": 677,
+        "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      }
+    ],
+    "authority_granted": false,
+    "candidate_id": "R16Helper1",
+    "candidate_selected": false,
+    "native_receipt_digest": "93a6958af863c0d205752983bf49b158a17c2d2736ed9422f1e1f50af7a0b419",
+    "native_status": "ready",
+    "new_helper_sha256": "5cb8c150257b38ef31be9f822ede2a94f079fb37f671663026c0cfb658a43a4f",
+    "observation_origin": "real_lean_mcp",
+    "prior_helper_sha256": "bf67f8ab44c2fcc8e30ebb1016096865192076773492446285d1ab04f86f6c50",
+    "prior_source_sha256": "fc9954b6067b7b11f40d12ea911e11e55536f8996cb011754c7eef4b260437bd",
+    "repair_rule": "complete_residual_explicit_telescope_specialization",
+    "stage": "search"
+  },
+  "residual_routes": [
+    {
+      "goal_hash": "4095437590",
+      "observations": [
+        {
+          "goal_hash": "4095437590",
+          "rule": "left_coordinate_injective",
+          "status": "MATCH_EXPLICIT_TYPED_APPLICATION"
+        }
+      ],
+      "proof_expr_hash": "1574658694",
+      "slot": "left_coordinate_injective",
+      "source_term": "p4Q2PZ37AVL_coordinate_injective_of_project (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_global1 a b c d q j k l m s) (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n  (p4Q2PZ37AVL_global1_project a b c d q j k l m s) fun avlX =>\n  p4Q2PZ37AVL_total_fixed a b c d q j k l m s t ((QS (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)) avlX)\n    (p4Q2PZ37AVL_left_fixed a b c d q j k l m s t avlX)",
+      "status": "KERNEL_TERM_GENERATED",
+      "line": 843,
+      "source_term_sha256": "95051baecabfd8259653af520183a2288176887cbb858891528ac23d75216583"
+    },
+    {
+      "goal_hash": "1233623440",
+      "observations": [
+        {
+          "goal_hash": "1233623440",
+          "rule": "right_coordinate_injective",
+          "status": "MATCH_EXPLICIT_TYPED_APPLICATION"
+        }
+      ],
+      "proof_expr_hash": "1116778029",
+      "slot": "right_coordinate_injective",
+      "source_term": "p4Q2PZ37AVL_coordinate_injective_of_project (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_global5 a b c d q j k l m s) (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n  (p4Q2PZ37AVL_global5_project a b c d q j k l m s) fun avlX =>\n  p4Q2PZ37AVL_total_fixed a b c d q j k l m s t ((QS (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (↑t) s)) avlX)\n    (p4Q2PZ37AVL_right_fixed a b c d q j k l m s t avlX)",
+      "status": "KERNEL_TERM_GENERATED",
+      "line": 847,
+      "source_term_sha256": "4137495c3d41f646b63f9d774d5125e114bcd6ffabc850b4a19fa82d5845ca52"
+    },
+    {
+      "goal_hash": "4292820799",
+      "observations": [
+        {
+          "goal_hash": "4292820799",
+          "rule": "genuine_edge15",
+          "status": "MATCH_EXPLICIT_TYPED_APPLICATION"
+        }
+      ],
+      "proof_expr_hash": "319526540",
+      "slot": "genuine_edge15",
+      "source_term": "p4Q2PZ37AVL_coordinate_transport_of_project (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (↑t) s) (p4Q2PZ37AVL_localMatrixF a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_global1 a b c d q j k l m s) (p4Q2PZ37AVL_global5 a b c d q j k l m s)\n  (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s)) (p4Q2PZ37AVK_genuine_transport a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVK_genuine_left_inverse a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVK_genuine_right_inverse a b c d q j k l m (↑t) s) (p4Q2PZ37AVL_global5_project a b c d q j k l m s) x\n  (p4Q2PZ37AVL_total_fixed a b c d q j k l m s t ((QS (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (↑t) s)) x)\n    (p4Q2PZ37AVL_right_fixed a b c d q j k l m s t x))",
+      "status": "KERNEL_TERM_GENERATED",
+      "line": 854,
+      "source_term_sha256": "68b485b6d83c39d8caa48b0bf7943760031df22c17cb3a75ae084a49a2245193"
+    }
+  ],
+  "authority": "CONDITIONAL_KERNEL_APPLICATIONS_IN_FAILED_ENVIRONMENT_REVALIDATE_ALL_DECLARATIONS"
+}

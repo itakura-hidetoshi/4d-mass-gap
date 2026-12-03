@@ -1,0 +1,1543 @@
+{
+  "schema": 1,
+  "source_head": "9dd7bac206363370cfc95147dfa60be3657dcf68",
+  "run_id": 47033495562,
+  "job_id": 144003920380,
+  "artifact_id": 15684629055,
+  "artifact_sha256": "7ca251f724f87653c04e0148366fbe9b94d654c96848571decbd7ee9237d9a0a",
+  "artifact_bytes_reobserved": true,
+  "terminal_mcp_member": "kernel-search-1/observation/mcp-observation-5.json",
+  "terminal_mcp_member_sha256": "ecbae039e1e91b4a0c4566e78dfe4eced67b81f315f35f54a8a42d9c155ec0a2",
+  "member_sha256": {
+    "kernel-search-0/observation/Candidate.lean": "b793630d1348059d386763a97863c5d4b3e20908b2b2250eb9212cba03689b17",
+    "kernel-search-1/observation/Candidate.lean": "fc9954b6067b7b11f40d12ea911e11e55536f8996cb011754c7eef4b260437bd",
+    "internal-repair/R1/GeneratedHelper.lean.txt": "9f95d05c9c88d6812a0bc62ba0c767a8bac4e8de2f961cbb3293c2e4d13dc3ea",
+    "internal-repair/R2/GeneratedHelper.lean.txt": "bf67f8ab44c2fcc8e30ebb1016096865192076773492446285d1ab04f86f6c50"
+  },
+  "records": [
+    {
+      "blob": "d2a30a89b0870b5e0e0432beea1ceef1e72eb224",
+      "candidate": "R15Search0Search",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 43,
+        "all_diagnostics": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 664,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 668,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 677,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 43,
+        "last_audit_line": 725,
+        "observed_scope": [
+          1,
+          725
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 683,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 321,
+            "diagnostics": [],
+            "end_line": 338,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 684,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 339,
+            "diagnostics": [],
+            "end_line": 343,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 685,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 344,
+            "diagnostics": [],
+            "end_line": 352,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 686,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 353,
+            "diagnostics": [],
+            "end_line": 370,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 687,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 371,
+            "diagnostics": [],
+            "end_line": 381,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 688,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 382,
+            "diagnostics": [],
+            "end_line": 393,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 689,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 394,
+            "diagnostics": [],
+            "end_line": 400,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 690,
+            "axioms": [],
+            "declaration_line": 401,
+            "diagnostics": [],
+            "end_line": 404,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 691,
+            "axioms": [],
+            "declaration_line": 405,
+            "diagnostics": [],
+            "end_line": 407,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 692,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 408,
+            "diagnostics": [],
+            "end_line": 419,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 693,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 420,
+            "diagnostics": [],
+            "end_line": 438,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 694,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 439,
+            "diagnostics": [],
+            "end_line": 463,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 695,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 464,
+            "diagnostics": [],
+            "end_line": 468,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 696,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 469,
+            "diagnostics": [],
+            "end_line": 476,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 697,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 477,
+            "diagnostics": [],
+            "end_line": 485,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 698,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 486,
+            "diagnostics": [],
+            "end_line": 499,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 699,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 500,
+            "diagnostics": [],
+            "end_line": 502,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 700,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 503,
+            "diagnostics": [],
+            "end_line": 512,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 701,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 513,
+            "diagnostics": [],
+            "end_line": 523,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 702,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 524,
+            "diagnostics": [],
+            "end_line": 536,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 703,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 537,
+            "diagnostics": [],
+            "end_line": 551,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 704,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 552,
+            "diagnostics": [],
+            "end_line": 560,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 705,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 561,
+            "diagnostics": [],
+            "end_line": 578,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 706,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 579,
+            "diagnostics": [],
+            "end_line": 582,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 707,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 583,
+            "diagnostics": [],
+            "end_line": 588,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 708,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 589,
+            "diagnostics": [],
+            "end_line": 590,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 709,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 591,
+            "diagnostics": [],
+            "end_line": 595,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 710,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 596,
+            "diagnostics": [],
+            "end_line": 596,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 711,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 597,
+            "diagnostics": [],
+            "end_line": 601,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 712,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 602,
+            "diagnostics": [],
+            "end_line": 604,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 713,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 605,
+            "diagnostics": [],
+            "end_line": 607,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 714,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 608,
+            "diagnostics": [],
+            "end_line": 616,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 715,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 617,
+            "diagnostics": [],
+            "end_line": 628,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 716,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 629,
+            "diagnostics": [],
+            "end_line": 629,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 717,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 630,
+            "diagnostics": [],
+            "end_line": 630,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 718,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 631,
+            "diagnostics": [],
+            "end_line": 636,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 719,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 637,
+            "diagnostics": [],
+            "end_line": 644,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 720,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 645,
+            "diagnostics": [],
+            "end_line": 655,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 721,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 656,
+            "diagnostics": [],
+            "end_line": 659,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 722,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 660,
+            "diagnostics": [],
+            "end_line": 663,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 723,
+            "axioms": [],
+            "declaration_line": 664,
+            "diagnostics": [
+              {
+                "column": 1,
+                "lean_tags": null,
+                "line": 664,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 667,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_coordinate_injective",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 724,
+            "axioms": [],
+            "declaration_line": 668,
+            "diagnostics": [
+              {
+                "column": 1,
+                "lean_tags": null,
+                "line": 668,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 673,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_coordinate_injective",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 725,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 674,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 677,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 682,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_genuine_edge15",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 725,
+        "source_sha256": "b793630d1348059d386763a97863c5d4b3e20908b2b2250eb9212cba03689b17",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVL",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 664,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 668,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 677,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 664,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 668,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 677,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "b793630d1348059d386763a97863c5d4b3e20908b2b2250eb9212cba03689b17",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 599.968,
+      "memory_promoted": false,
+      "sha256": "b793630d1348059d386763a97863c5d4b3e20908b2b2250eb9212cba03689b17",
+      "source_head": "9dd7bac206363370cfc95147dfa60be3657dcf68",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    },
+    {
+      "blob": "5b5bbf4c20f1cc5b2b0c6c15935542dfb6c10fbb",
+      "candidate": "R15Search1Search",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 43,
+        "all_diagnostics": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 664,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 668,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 677,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 43,
+        "last_audit_line": 725,
+        "observed_scope": [
+          1,
+          725
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 683,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 321,
+            "diagnostics": [],
+            "end_line": 338,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 684,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 339,
+            "diagnostics": [],
+            "end_line": 343,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 685,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 344,
+            "diagnostics": [],
+            "end_line": 352,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 686,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 353,
+            "diagnostics": [],
+            "end_line": 370,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 687,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 371,
+            "diagnostics": [],
+            "end_line": 381,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 688,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 382,
+            "diagnostics": [],
+            "end_line": 393,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 689,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 394,
+            "diagnostics": [],
+            "end_line": 400,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 690,
+            "axioms": [],
+            "declaration_line": 401,
+            "diagnostics": [],
+            "end_line": 404,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 691,
+            "axioms": [],
+            "declaration_line": 405,
+            "diagnostics": [],
+            "end_line": 407,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 692,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 408,
+            "diagnostics": [],
+            "end_line": 419,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 693,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 420,
+            "diagnostics": [],
+            "end_line": 438,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 694,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 439,
+            "diagnostics": [],
+            "end_line": 463,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 695,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 464,
+            "diagnostics": [],
+            "end_line": 468,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 696,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 469,
+            "diagnostics": [],
+            "end_line": 476,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 697,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 477,
+            "diagnostics": [],
+            "end_line": 485,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 698,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 486,
+            "diagnostics": [],
+            "end_line": 499,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 699,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 500,
+            "diagnostics": [],
+            "end_line": 502,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 700,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 503,
+            "diagnostics": [],
+            "end_line": 512,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 701,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 513,
+            "diagnostics": [],
+            "end_line": 523,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 702,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 524,
+            "diagnostics": [],
+            "end_line": 536,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 703,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 537,
+            "diagnostics": [],
+            "end_line": 551,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 704,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 552,
+            "diagnostics": [],
+            "end_line": 560,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 705,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 561,
+            "diagnostics": [],
+            "end_line": 578,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 706,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 579,
+            "diagnostics": [],
+            "end_line": 582,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 707,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 583,
+            "diagnostics": [],
+            "end_line": 588,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 708,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 589,
+            "diagnostics": [],
+            "end_line": 590,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 709,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 591,
+            "diagnostics": [],
+            "end_line": 595,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 710,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 596,
+            "diagnostics": [],
+            "end_line": 596,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 711,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 597,
+            "diagnostics": [],
+            "end_line": 601,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 712,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 602,
+            "diagnostics": [],
+            "end_line": 604,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 713,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 605,
+            "diagnostics": [],
+            "end_line": 607,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 714,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 608,
+            "diagnostics": [],
+            "end_line": 616,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 715,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 617,
+            "diagnostics": [],
+            "end_line": 628,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 716,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 629,
+            "diagnostics": [],
+            "end_line": 629,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 717,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 630,
+            "diagnostics": [],
+            "end_line": 630,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 718,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 631,
+            "diagnostics": [],
+            "end_line": 636,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 719,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 637,
+            "diagnostics": [],
+            "end_line": 644,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 720,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 645,
+            "diagnostics": [],
+            "end_line": 655,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 721,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 656,
+            "diagnostics": [],
+            "end_line": 659,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 722,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 660,
+            "diagnostics": [],
+            "end_line": 663,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 723,
+            "axioms": [],
+            "declaration_line": 664,
+            "diagnostics": [
+              {
+                "column": 1,
+                "lean_tags": null,
+                "line": 664,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 667,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_coordinate_injective",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 724,
+            "axioms": [],
+            "declaration_line": 668,
+            "diagnostics": [
+              {
+                "column": 1,
+                "lean_tags": null,
+                "line": 668,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 673,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_coordinate_injective",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 725,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 674,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 677,
+                "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 682,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_genuine_edge15",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 725,
+        "source_sha256": "fc9954b6067b7b11f40d12ea911e11e55536f8996cb011754c7eef4b260437bd",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVL",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 664,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 668,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 677,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 664,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 668,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 677,
+            "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "fc9954b6067b7b11f40d12ea911e11e55536f8996cb011754c7eef4b260437bd",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 566.3,
+      "memory_promoted": false,
+      "sha256": "fc9954b6067b7b11f40d12ea911e11e55536f8996cb011754c7eef4b260437bd",
+      "source_head": "9dd7bac206363370cfc95147dfa60be3657dcf68",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "transitions": [
+    {
+      "actual_error": {
+        "column": 1,
+        "lean_tags": null,
+        "line": 603,
+        "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "affected_slots": [
+        "genuine_edge15",
+        "left_coordinate_injective",
+        "right_coordinate_injective",
+        "right_fixed"
+      ],
+      "all_observed_errors": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 603,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 607,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 611,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 620,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "authority_granted": false,
+      "candidate_id": "R15Helper1",
+      "candidate_selected": false,
+      "native_receipt_digest": "2b183653c86bd560c24ee0d1c8b9464bf90a651d703c3b7facf39b6a5f9c804c",
+      "native_status": "ready",
+      "new_helper_sha256": "9f95d05c9c88d6812a0bc62ba0c767a8bac4e8de2f961cbb3293c2e4d13dc3ea",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "14e3b96cd31cff2cb8a58d8e63d685ca890edf135281ba245ff3de7c35a72c4b",
+      "prior_source_sha256": "7e01a7445043e340b5c7339de7a66b3f239c9978cb1a707675e0dcd7b48e17cd",
+      "repair_rule": "full_observed_four_slot_typed_rule_focus",
+      "stage": "search"
+    },
+    {
+      "actual_error": {
+        "column": 1,
+        "lean_tags": null,
+        "line": 664,
+        "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "affected_slots": [
+        "genuine_edge15",
+        "left_coordinate_injective",
+        "right_coordinate_injective"
+      ],
+      "all_observed_errors": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 664,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 668,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 677,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "authority_granted": false,
+      "candidate_id": "R15Helper2",
+      "candidate_selected": false,
+      "native_receipt_digest": "7d90f193ebd08983add8afaddff0fffdb51b2cfd20ddf25527bf4c9bb9026a8c",
+      "native_status": "ready",
+      "new_helper_sha256": "bf67f8ab44c2fcc8e30ebb1016096865192076773492446285d1ab04f86f6c50",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "9f95d05c9c88d6812a0bc62ba0c767a8bac4e8de2f961cbb3293c2e4d13dc3ea",
+      "prior_source_sha256": "b793630d1348059d386763a97863c5d4b3e20908b2b2250eb9212cba03689b17",
+      "repair_rule": "full_observed_residual_slot_widening",
+      "stage": "search"
+    }
+  ],
+  "inherited_fixed_routes": [
+    {
+      "slot": "left_fixed",
+      "status": "KERNEL_TERM_GENERATED",
+      "goal_hash": "1335152630",
+      "proof_expr_hash": "270769897",
+      "source_term": "p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n  (Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n    (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)))\n  (p4Q2PZ37AVK_left_range a b c d q j k l m (↑t) s) (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t) x",
+      "source_term_sha256": "d1570f6f2baf057056e0064180a4918f4c71ccab87b97a075f440c8357e460a2",
+      "observation_count": 28,
+      "line": 658
+    },
+    {
+      "slot": "right_fixed",
+      "status": "KERNEL_TERM_GENERATED",
+      "goal_hash": "663885412",
+      "proof_expr_hash": "2149330637",
+      "source_term": "p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (↑t) s)\n  (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n  (Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))\n    (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)))\n  (p4Q2PZ37AVK_right_range a b c d q j k l m (↑t) s)\n  (fun v a_1 => p4Q2PZ37AVL_supported_fixed a b c d q j k l m s (↑t) v a_1) x",
+      "source_term_sha256": "df6d583d4e5227f4f3a3c49d222cc4a8bb5c0c5e3634a3d3a4cd1d63852ed14b",
+      "observation_count": 7,
+      "line": 662
+    }
+  ],
+  "authority": "LOCAL_MCP_OBSERVATION_ONLY_REVALIDATE_FULL_NEW_SOURCE"
+}

@@ -1,0 +1,668 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineQuotientRecouplingV5_PZ37AVK
+import Mathlib.Tactic
+
+
+open Lean Meta
+namespace KuuOSR53Search
+structure Trial where
+  status : String
+  proof : Option Expr := none
+  premises : Array Name := #[]
+  probes : Nat := 0
+
+def closedExpr (r53E : Expr) : Bool :=
+  !r53E.hasMVar && !r53E.hasLevelMVar && !r53E.hasFVar && !r53E.hasLooseBVars
+
+def trial (r53Rule : Name) (r53Mode : String) (r53Goal : Expr)
+    (r53Facts : Array Name) : MetaM Trial := withNewMCtxDepth do
+  let r53Const ← mkConstWithFreshMVarLevels r53Rule
+  let (r53InitialArgs, _, r53InitialConclusion) ← forallMetaTelescope (← inferType r53Const)
+  let mut r53Args := r53InitialArgs
+  let mut r53Proof := mkAppN r53Const r53InitialArgs
+  let mut r53Conclusion := r53InitialConclusion
+  if r53Mode != "direct" then
+    unless r53InitialConclusion.isAppOfArity (Name.mkSimple "Iff") 2 do
+      return {status := "HOLD_NOT_IFF"}
+    let r53Sides := r53InitialConclusion.getAppArgs
+    let r53Left := r53Sides[0]!
+    let r53Right := r53Sides[1]!
+    let r53Forward := r53Mode == "iffForward"
+    let r53Premise ← mkFreshExprMVar (some (if r53Forward then r53Left else r53Right))
+    let r53Projection := if r53Forward then mkConst (Name.str (Name.mkSimple "Iff") "mp")
+                        else mkConst (Name.str (Name.mkSimple "Iff") "mpr")
+    r53Proof := mkApp (mkApp3 r53Projection r53Left r53Right r53Proof) r53Premise
+    r53Args := r53Args.push r53Premise
+    r53Conclusion := if r53Forward then r53Right else r53Left
+  let r53Head := r53Conclusion.getAppFn
+  let r53GoalHead := r53Goal.getAppFn
+  if r53Head.isConst && r53GoalHead.isConst && r53Head.constName! != r53GoalHead.constName! then
+    return {status := "HOLD_CONCLUSION_HEAD"}
+  unless ← isDefEq r53Conclusion r53Goal do
+    return {status := "HOLD_CONCLUSION_TYPE"}
+  if r53Args.isEmpty then return {status := "HOLD_DIRECT_RECALL_SEPARATE"}
+  let mut r53Used : Array Name := #[]
+  let mut r53Probes := 0
+  -- Two bounded passes. Matching a proof premise may infer previously open
+  -- type/data arguments. No non-proposition argument is invented.
+  for _ in [:2] do
+    for r53Arg0 in r53Args do
+      let r53Arg ← instantiateMVars r53Arg0
+      if r53Arg.isMVar then
+        let r53Ty ← instantiateMVars (← inferType r53Arg)
+        if ← isProp r53Ty then
+          for r53Fact in r53Facts do
+            let r53FactInfo ← getConstInfo r53Fact
+            if r53FactInfo.levelParams.isEmpty && closedExpr r53FactInfo.type then
+              let r53Saved ← Meta.saveState
+              r53Probes := r53Probes + 1
+              let r53Matched ← try
+                let r53TyHead := r53Ty.getAppFn
+                let r53FactHead := r53FactInfo.type.getAppFn
+                if r53TyHead.isConst && r53FactHead.isConst &&
+                   r53TyHead.constName! != r53FactHead.constName! then pure false
+                else
+                  if ← isDefEq r53Ty r53FactInfo.type then
+                    pure ((← instantiateMVars r53Ty).equal r53FactInfo.type)
+                  else pure false
+              catch _ => pure false
+              if r53Matched then
+                r53Arg.mvarId!.assign (mkConst r53Fact)
+                r53Used := r53Used.push r53Fact
+                break
+              else
+                r53Saved.restore
+  let r53Final ← instantiateMVars r53Proof
+  unless closedExpr r53Final do
+    return {status := "HOLD_UNFILLED_ARGUMENT", premises := r53Used, probes := r53Probes}
+  if r53Used.isEmpty then
+    return {status := "HOLD_NO_PREMISE_RULE", probes := r53Probes}
+  let r53FinalType ← instantiateMVars (← inferType r53Final)
+  unless r53FinalType.equal r53Goal do
+    return {status := "HOLD_TARGET_PRESENTATION", premises := r53Used, probes := r53Probes}
+  return {status := "MATCH_RULE", proof := some r53Final, premises := r53Used, probes := r53Probes}
+
+def safeTrial (r53Rule : Name) (r53Mode : String) (r53Goal : Expr)
+    (r53Facts : Array Name) : MetaM Trial := do
+  try trial r53Rule r53Mode r53Goal r53Facts
+  catch _ => pure {status := "HOLD_COMPARISON_FAILURE"}
+end KuuOSR53Search
+
+/- Local-context adapter for KuuOS R53 typed rule selection.
+The exact original HELPER is inserted before this adapter by the runner.
+Only proof terms produced by the Lean kernel become source candidates. -/
+open Lean Meta Elab Tactic
+namespace AVLNativeCodeAI
+set_option maxRecDepth 2000
+set_option maxHeartbeats 2000000
+
+structure Trace where
+  budget : IO.Ref Nat
+  events : IO.Ref (Array Json)
+
+def event (tr : Trace) (goal : Expr) (rule status : String) : MetaM Unit := do
+  let row := Json.mkObj [("goal", toJson (reprStr goal)),
+    ("rule", toJson rule), ("status", toJson status)]
+  tr.events.modify (fun a => a.push row)
+
+def spend (tr : Trace) : MetaM Bool := do
+  let n ← tr.budget.get
+  if n == 0 then return false
+  tr.budget.set (n-1)
+  return true
+
+/-- R53's closed-application search, extended by native local-context
+application and bounded AND-OR premise search. No non-Prop data is guessed. -/
+partial def solve (goal : MVarId) (rules facts : Array Name) (fuel : Nat)
+    (ancestors : Array Expr) (tr : Trace) : MetaM Bool := goal.withContext do
+  if ← goal.isAssigned then return true
+  let target ← instantiateMVars (← goal.getType)
+  if fuel == 0 || !(← spend tr) then
+    event tr target "" "HOLD_BUDGET"
+    return false
+  if ancestors.any (fun e => e.equal target) then
+    event tr target "" "HOLD_CYCLE"
+    return false
+  let initial ← Meta.saveState
+  if ← goal.assumptionCore then
+    event tr target "local_assumption" "MATCH"
+    return true
+  initial.restore
+  if KuuOSR53Search.closedExpr target then
+    for rule in rules do
+      if !(← spend tr) then return false
+      let saved ← Meta.saveState
+      let result ← KuuOSR53Search.safeTrial rule "direct" target facts
+      event tr target rule.toString result.status
+      if let some proof := result.proof then
+        if KuuOSR53Search.closedExpr proof && (← isDefEq (← inferType proof) target) then
+          goal.assign proof
+          return true
+      saved.restore
+  -- Lean's native application specializes the actual rule type and
+  -- synthesizes instances. Residual propositions are AND obligations.
+  for rule in rules do
+    if !(← spend tr) then return false
+    let saved ← Meta.saveState
+    let success ← try
+      let children ← goal.applyConst rule
+      let mut good := true
+      for child in children do
+        if !(← child.isAssigned) then
+          let prop ← child.withContext do
+            isProp (← instantiateMVars (← child.getType))
+          if prop then
+            unless ← solve child rules facts (fuel-1) (ancestors.push target) tr do
+              good := false
+              break
+      if good then
+        for child in children do
+          unless ← child.isAssigned do
+            good := false
+      if good then
+        let proof ← instantiateMVars (mkMVar goal)
+        if proof.hasMVar || proof.hasLevelMVar || proof.hasLooseBVars then
+          good := false
+        else
+          good ← isDefEq (← inferType proof) target
+      pure good
+    catch _ => pure false
+    if success then
+      event tr target rule.toString "MATCH_KERNEL_APPLICATION"
+      return true
+    saved.restore
+    event tr target rule.toString "HOLD_RESIDUAL_OR_TYPE"
+  let saved ← Meta.saveState
+  let introduced ← try
+    let tp ← whnf target
+    if tp.isForall then
+      let (_, child) ← goal.intro1P
+      solve child rules facts (fuel-1) (ancestors.push target) tr
+    else pure false
+  catch _ => pure false
+  if introduced then
+    event tr target "local_intro" "MATCH"
+    return true
+  saved.restore
+  event tr target "" "HOLD_NO_ROUTE"
+  return false
+
+def observedRules (pool : Array Name) : MetaM (Array Name) := do
+  let env ← getEnv
+  let mut result : Array Name := #[]
+  for n in pool do
+    if let some info := env.find? n then
+      if info.isTheorem then
+        let axs ← Lean.collectAxioms n
+        if axs.all (fun a => a == ``propext || a == ``Classical.choice || a == ``Quot.sound) then
+          result := result.push n
+  return result
+
+set_option pp.fullNames true in
+set_option pp.proofs true in
+elab "avl_codeai_route " label:str : tactic => do
+  let goal ← getMainGoal
+  let pool : Array Name := #[(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_supported_fixed"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_quot_fixed_of_support"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_coordinate_injective_of_project"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_coordinate_transport_of_project"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_total_fixed"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_global1_project"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_global5_project"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_left_fixed"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_right_fixed"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_genuine_transport"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_genuine_left_inverse"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_genuine_right_inverse"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_left_range"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_right_range"),(Name.str (Name.str (Name.str Name.anonymous "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVK_genuine_pair")]
+  let rules ← goal.withContext (observedRules pool)
+  let facts ← goal.withContext do
+    let env ← getEnv
+    return rules.filter (fun n =>
+      match env.find? n with
+      | some ci => ci.levelParams.isEmpty && KuuOSR53Search.closedExpr ci.type
+      | none => false)
+  let tr : Trace := ⟨← IO.mkRef 96, ← IO.mkRef #[]⟩
+  let original ← goal.withContext (instantiateMVars (← goal.getType))
+  let matched ← solve goal rules facts 6 #[] tr
+  let events ← tr.events.get
+  if !matched then
+    let row := Json.mkObj [("slot",toJson label.getString),
+      ("status",toJson "HOLD_NO_ROUTE"),("goal",toJson (reprStr original)),
+      ("observations",toJson events)]
+    logInfo m!"CODEAI_NATIVE_ROUTE {row.compress}"
+    throwError "CodeAI: no complete route for {label.getString}"
+  let proof ← goal.withContext (instantiateMVars (mkMVar goal))
+  unless !proof.hasMVar && !proof.hasLevelMVar && !proof.hasLooseBVars do
+    throwError "CodeAI: incomplete generated proof"
+  let term ← goal.withContext do
+    return (← Meta.ppExpr proof).pretty
+  let row := Json.mkObj [("slot",toJson label.getString),
+    ("status",toJson "KERNEL_TERM_GENERATED"),("goal",toJson (reprStr original)),
+    ("proof_expr",toJson (reprStr proof)),("source_term",toJson term),
+    ("observations",toJson events)]
+  logInfo m!"CODEAI_NATIVE_ROUTE {row.compress}"
+  replaceMainGoal []
+end AVLNativeCodeAI
+
+
+/-! AVL R8 R3 target specification: identify the actual AVI shared triple channel projectors
+with the AVJ supported sectors and compare the AVK quotient recoupling
+with orthogonal coordinates on that same carrier. Only edge 1--5 is
+addressed; no claim of a five-edge local pentagon. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators Kronecker InnerProductSpace
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 2000000
+set_option synthInstance.maxHeartbeats 100000
+set_option maxRecDepth 2000
+
+local notation "Word" => p4Q2PZ37AUJ_Word
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "P" => p4Q2PZ37AUS_channel
+local notation "K" => p4Q2PZ37AVB_kron
+local notation "J" => p4Q2PZ37AVH_project
+local notation "TQ" => p4Q2PZ37AVE_totalProject
+local notation "Z" => p4Q2PZ37AVJ_sector
+local notation "AM" => p4Q2PZ37AVG_assocMatrix
+local notation "O" => p4Q2PZ37AVH_overlap
+local notation "QS" => p4Q2PZ37AVK_quotSynthesis
+local notation "QR" => p4Q2PZ37AVK_quotRecoupling
+local notation "UF" => p4Q2PZ37AVI_frame
+local notation "Idx" => p4Q2PZ37AVD_Index
+private abbrev AVLMat (n : ℕ) := Matrix (Word n) (Word n) ℝ
+
+theorem p4Q2PZ37AVL_assoc_channel (a b c t : ℕ) :
+    AM a b c (P (a+(b+c)) t)=P (a+b+c) t := by
+  ext i j
+  change P (a+(b+c)) t (p4Q2PZ37AVG_assoc a b c i) (p4Q2PZ37AVG_assoc a b c j) =
+    P (a+b+c) t i j
+  unfold p4Q2PZ37AUS_channel p4Q2PZ37AUO_average
+  apply integral_congr_ae
+  apply ae_of_all
+  intro g
+  exact congrArg (fun z : ℝ => p4Q2PZ37AUS_weight t g * z)
+    (congrArg (fun M : AVLMat (a+b+c) => M i j)
+      (p4Q2PZ37AVG_assoc_rep a b c g))
+
+section Sector
+variable (a b c d q j k l m s : ℕ)
+local notation "p" => (a+b+c)
+local notation "n" => (a+b+c+d)
+
+def p4Q2PZ37AVL_sectorProject (t : ℕ) : AVLMat (n+q) :=
+  J n q s (Z a b c d j k l m t s)
+
+local notation "D" => (p4Q2PZ37AVL_sectorProject a b c d q j k l m s)
+
+theorem p4Q2PZ37AVL_triple_mul (t u : ℕ) :
+    TQ a b c j k l t * TQ a b c j k l u =
+      if t=u then TQ a b c j k l u else 0 := by
+  change p4Q2PZ37AVI_cut p (p4Q2PZ37AVC_input a b c j k l) t *
+    p4Q2PZ37AVI_cut p (p4Q2PZ37AVC_input a b c j k l) u = _
+  rw [p4Q2PZ37AVI_cut_mul p _ _ t u (p4Q2PZ37AVC_input_inter a b c j k l),
+    p4Q2PZ37AVC_input_idempotent]
+  rfl
+
+theorem p4Q2PZ37AVL_sector_mul (t u : ℕ) :
+    D t * D u = if t=u then D u else 0 := by
+  unfold p4Q2PZ37AVL_sectorProject
+  rw [p4Q2PZ37AVH_project_mul n q s _ _ (p4Q2PZ37AVJ_sector_inter a b c d j k l m u s)]
+  have h : Z a b c d j k l m t s * Z a b c d j k l m u s =
+      if t=u then Z a b c d j k l m u s else 0 := by
+    change p4Q2PZ37AVI_cut n (K p d (TQ a b c j k l t) (P d m)) s *
+      p4Q2PZ37AVI_cut n (K p d (TQ a b c j k l u) (P d m)) s = _
+    rw [p4Q2PZ37AVI_cut_mul n _ _ s s (p4Q2PZ37AVJ_input_inter a b c d j k l m u),
+      if_pos rfl,← p4Q2PZ37AVB_kron_mul,p4Q2PZ37AVL_triple_mul,
+      p4Q2PZ37AUU_channel_idempotent]
+    by_cases htu : t=u
+    · simp only [if_pos htu]
+      rfl
+    · simp only [if_neg htu,p4Q2PZ37AVB_kron_zero_left,p4Q2PZ37AVI_cut,Matrix.zero_mul]
+  rw [h]
+  by_cases htu : t=u <;> simp only [htu,if_true,if_false,p4Q2PZ37AVH_project_zero]
+
+theorem p4Q2PZ37AVL_sector_complete :
+    (∑ t : Fin (p+1), D t.val) =
+      J n q s (p4Q2PZ37AVI_total a b c d j k l m s) := by
+  have h : (∑ t : Fin (p+1), TQ a b c j k l t.val) =
+      p4Q2PZ37AVC_input a b c j k l :=
+    p4Q2PZ37AVI_cut_complete p _
+  unfold p4Q2PZ37AVL_sectorProject p4Q2PZ37AVH_project p4Q2PZ37AVJ_sector
+  rw [← Matrix.sum_mul,← p4Q2PZ37AVI_kron_sum_left,
+    ← Matrix.sum_mul,← p4Q2PZ37AVI_kron_sum_left,h]
+  rfl
+
+theorem p4Q2PZ37AVL_total_sector (t : Fin (p+1)) :
+    J n q s (p4Q2PZ37AVI_total a b c d j k l m s) * D t.val = D t.val := by
+  rw [← p4Q2PZ37AVL_sector_complete,Matrix.sum_mul]
+  rw [Finset.sum_eq_single t]
+  · rw [p4Q2PZ37AVL_sector_mul,if_pos rfl]
+  · intro u _ hu
+    have hn : u.val≠t.val := fun e => hu (Fin.ext e)
+    rw [p4Q2PZ37AVL_sector_mul,if_neg hn]
+  · intro hn
+    exact (hn (Finset.mem_univ t)).elim
+
+/-- The actual tree1 path projector at fixed ab and abc channels. -/
+theorem p4Q2PZ37AVL_tree1_path (u : Fin (a+b+1)) (t : Fin (p+1)) :
+    (p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree1 a b c d j k l m s) q s).F
+      ((((((),()),u),()),t),()) =
+    J n q s (p4Q2PZ37AVI_cut n
+      (K p d (p4Q2PZ37AVE_leftProject a b c j k u.val l t.val) (P d m)) s) := rfl
+
+/-- The actual tree5 path projector, including the canonical associator. -/
+def p4Q2PZ37AVL_rightLabel (a b c : ℕ) (t : Fin (a+b+c+1)) :
+    Fin (a+(b+c)+1) :=
+  Fin.cast (congrArg (fun x : ℕ => x+1) (Nat.add_assoc a b c)) t
+
+theorem p4Q2PZ37AVL_rightLabel_val (a b c : ℕ) (t : Fin (a+b+c+1)) :
+    (p4Q2PZ37AVL_rightLabel a b c t).val=t.val := rfl
+
+theorem p4Q2PZ37AVL_tree5_path (u : Fin (b+c+1)) (t : Fin (p+1)) :
+    (p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree5 a b c d j k l m s) q s).F
+      ((((),(((),()),u)),p4Q2PZ37AVL_rightLabel a b c t),()) =
+    J n q s (p4Q2PZ37AVI_cut n
+      (K p d (p4Q2PZ37AVG_rightProject a b c j k u.val l t.val) (P d m)) s) := by
+  have h : AM a b c (K a (b+c) (P a j)
+      (p4Q2PZ37AVB_fusionProject b c k l u.val) * P (a+(b+c)) t.val) =
+      p4Q2PZ37AVG_rightProject a b c j k u.val l t.val := by
+    rw [map_mul,p4Q2PZ37AVL_assoc_channel,p4Q2PZ37AVG_right_formula]
+  exact congrArg (fun X : AVLMat p =>
+    J n q s (p4Q2PZ37AVI_cut n (K p d X (P d m)) s)) h
+
+theorem p4Q2PZ37AVL_tree1_sector (t : Fin (p+1)) :
+    (∑ u : Fin (a+b+1),
+      (p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree1 a b c d j k l m s) q s).F
+        ((((((),()),u),()),t),())) = D t.val := by
+  calc
+    _ = ∑ u : Fin (a+b+1), J n q s (p4Q2PZ37AVI_cut n
+        (K p d (p4Q2PZ37AVE_leftProject a b c j k u.val l t.val) (P d m)) s) :=
+      Finset.sum_congr rfl (fun u _ => p4Q2PZ37AVL_tree1_path a b c d q j k l m s u t)
+    _ = _ := by
+      unfold p4Q2PZ37AVH_project p4Q2PZ37AVI_cut p4Q2PZ37AVL_sectorProject p4Q2PZ37AVJ_sector
+      rw [← Matrix.sum_mul,← p4Q2PZ37AVI_kron_sum_left,← Matrix.sum_mul,
+        ← p4Q2PZ37AVI_kron_sum_left]
+      have hsum : (∑ u : Fin (a+b+1), p4Q2PZ37AVE_leftProject a b c j k u.val l t.val) =
+          TQ a b c j k l t.val :=
+        (Fin.sum_univ_eq_sum_range (fun u : ℕ => p4Q2PZ37AVE_leftProject a b c j k u l t.val)
+          (a+b+1)).trans (p4Q2PZ37AVE_leftProject_complete a b c j k l t.val)
+      exact congrArg (fun X : AVLMat p =>
+        J n q s (K p d X (P d m) * P n s)) hsum
+
+theorem p4Q2PZ37AVL_tree5_sector (t : Fin (p+1)) :
+    (∑ u : Fin (b+c+1),
+      (p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree5 a b c d j k l m s) q s).F
+        ((((),(((),()),u)),p4Q2PZ37AVL_rightLabel a b c t),())) = D t.val := by
+  calc
+    _ = ∑ u : Fin (b+c+1), J n q s (p4Q2PZ37AVI_cut n
+        (K p d (p4Q2PZ37AVG_rightProject a b c j k u.val l t.val) (P d m)) s) :=
+      Finset.sum_congr rfl (fun u _ => p4Q2PZ37AVL_tree5_path a b c d q j k l m s u t)
+    _ = _ := by
+      unfold p4Q2PZ37AVH_project p4Q2PZ37AVI_cut p4Q2PZ37AVL_sectorProject p4Q2PZ37AVJ_sector
+      rw [← Matrix.sum_mul,← p4Q2PZ37AVI_kron_sum_left,← Matrix.sum_mul,
+        ← p4Q2PZ37AVI_kron_sum_left]
+      have hsum : (∑ u : Fin (b+c+1), p4Q2PZ37AVG_rightProject a b c j k u.val l t.val) =
+          TQ a b c j k l t.val :=
+        (Fin.sum_univ_eq_sum_range (fun u : ℕ => p4Q2PZ37AVG_rightProject a b c j k u l t.val)
+          (b+c+1)).trans (p4Q2PZ37AVG_right_complete a b c j k l t.val)
+      exact congrArg (fun X : AVLMat p =>
+        J n q s (K p d X (P d m) * P n s)) hsum
+end Sector
+
+section Coordinates
+variable {ρ ι κ α β : Type} [Fintype ρ] [Fintype ι] [Fintype κ]
+  [Fintype α] [Fintype β]
+
+/-- Coordinate map on the exact synthesis quotient, not on a chosen representative. -/
+def p4Q2PZ37AVL_coordinate (A : Matrix ρ ι ℝ) (U : Matrix ρ α ℝ) :
+    ((ι → ℝ) ⧸ LinearMap.ker A.mulVecLin) →ₗ[ℝ] (α → ℝ) :=
+  U.transpose.mulVecLin.comp (QS A)
+
+omit [Fintype κ] [Fintype β] in
+theorem p4Q2PZ37AVL_coordinate_reconstruct (A : Matrix ρ ι ℝ) (U : Matrix ρ α ℝ)
+    (x : _ ⧸ LinearMap.ker A.mulVecLin)
+    (h : (U*U.transpose).mulVec (QS A x)=QS A x) :
+    U.mulVec (p4Q2PZ37AVL_coordinate A U x)=QS A x := by
+  change U.mulVec (U.transpose.mulVec (QS A x)) = _
+  rw [Matrix.mulVec_mulVec,h]
+
+omit [Fintype κ] [Fintype β] in
+theorem p4Q2PZ37AVL_coordinate_injective (A : Matrix ρ ι ℝ) (U : Matrix ρ α ℝ)
+    (h : ∀ x, (U*U.transpose).mulVec (QS A x)=QS A x) :
+    Function.Injective (p4Q2PZ37AVL_coordinate A U) := by
+  intro x y e
+  apply p4Q2PZ37AVK_quotSynthesis_injective A
+  rw [← p4Q2PZ37AVL_coordinate_reconstruct A U x (h x),
+    ← p4Q2PZ37AVL_coordinate_reconstruct A U y (h y),e]
+
+omit [Fintype α] in
+theorem p4Q2PZ37AVL_coordinate_transport [DecidableEq ι] [DecidableEq κ]
+    (A : Matrix ρ ι ℝ) (B : Matrix ρ κ ℝ) (F : Matrix ι κ ℝ)
+    (U : Matrix ρ α ℝ) (V : Matrix ρ β ℝ)
+    (h : A*F=B) (hL : F.transpose*F=1) (hR : F*F.transpose=1)
+    (x : _ ⧸ LinearMap.ker B.mulVecLin)
+    (hv : (V*V.transpose).mulVec (QS B x)=QS B x) :
+    p4Q2PZ37AVL_coordinate A U (QR A B F h hL hR x) =
+      (U.transpose*V).mulVec (p4Q2PZ37AVL_coordinate B V x) := by
+  change U.transpose.mulVec (QS A (QR A B F h hL hR x)) =
+    (U.transpose*V).mulVec (V.transpose.mulVec (QS B x))
+  rw [p4Q2PZ37AVK_quotRecoupling_synthesis,Matrix.mulVec_mulVec,Matrix.mul_assoc,
+    ← Matrix.mulVec_mulVec,hv]
+/-- Recover the actual coefficient type from a matrix, without duplicating
+its dependent expression. -/
+abbrev p4Q2PZ37AVL_columnIndex {r i : Type} (_ : Matrix r i ℝ) : Type := i
+
+omit [Fintype κ] [Fintype α] [Fintype β] in
+theorem p4Q2PZ37AVL_quot_fixed_of_range
+    (A : Matrix ρ ι ℝ) (D : Matrix ρ ρ ℝ)
+    (h : ∀ v ∈ LinearMap.range A.mulVecLin, D.mulVec v=v)
+    (x : _ ⧸ LinearMap.ker A.mulVecLin) :
+    D.mulVec (QS A x)=QS A x := by
+  obtain ⟨v,rfl⟩ := (LinearMap.ker A.mulVecLin).mkQ_surjective x
+  change D.mulVec (A.mulVec v)=A.mulVec v
+  exact h _ ⟨v,rfl⟩
+
+omit [Fintype κ] [Fintype β] in
+theorem p4Q2PZ37AVL_coordinate_injective_of_project
+    (A : Matrix ρ ι ℝ) (U : Matrix ρ α ℝ) (D : Matrix ρ ρ ℝ)
+    (hU : U*U.transpose=D)
+    (h : ∀ x, D.mulVec (QS A x)=QS A x) :
+    Function.Injective (p4Q2PZ37AVL_coordinate A U) := by
+  apply p4Q2PZ37AVL_coordinate_injective
+  intro x
+  rw [hU]
+  exact h x
+
+omit [Fintype α] in
+theorem p4Q2PZ37AVL_coordinate_transport_of_project [DecidableEq ι] [DecidableEq κ]
+    (A : Matrix ρ ι ℝ) (B : Matrix ρ κ ℝ) (F : Matrix ι κ ℝ)
+    (U : Matrix ρ α ℝ) (V : Matrix ρ β ℝ) (D : Matrix ρ ρ ℝ)
+    (h : A*F=B) (hL : F.transpose*F=1) (hR : F*F.transpose=1)
+    (hV : V*V.transpose=D)
+    (x : _ ⧸ LinearMap.ker B.mulVecLin)
+    (hx : D.mulVec (QS B x)=QS B x) :
+    p4Q2PZ37AVL_coordinate A U (QR A B F h hL hR x) =
+      (U.transpose*V).mulVec (p4Q2PZ37AVL_coordinate B V x) := by
+  apply p4Q2PZ37AVL_coordinate_transport
+  rw [hV]
+  exact hx
+omit [Fintype κ] [Fintype α] [Fintype β] in
+theorem p4Q2PZ37AVL_quot_fixed_of_support
+    (A : Matrix ρ ι ℝ) (D : Matrix ρ ρ ℝ)
+    (S : Submodule ℝ (ρ → ℝ))
+    (hRange : LinearMap.range A.mulVecLin = S)
+    (hFixed : ∀ v ∈ S, D.mulVec v=v)
+    (x : _ ⧸ LinearMap.ker A.mulVecLin) :
+    D.mulVec (QS A x)=QS A x := by
+  apply p4Q2PZ37AVL_quot_fixed_of_range A D
+  intro v hv
+  exact hFixed v (hRange ▸ hv)
+end Coordinates
+
+/-- Spell out the exact AVK column index with explicitly instantiated
+degrees, rather than asking elaboration to infer a dependent degree
+through the entire synthesized matrix. -/
+abbrev p4Q2PZ37AVL_localIndexL (a b c d q j k l m s : ℕ)
+    (t : Fin (a+b+c+1)) : Type :=
+  (Sigma (fun u : Fin (a+b+1) =>
+    @p4Q2PZ37AVD_Index ((a+b+c)+(a+b+c))
+      (p4Q2PZ37AVH_project (a+b+c) (a+b+c) t.val
+        (p4Q2PZ37AVE_leftProject a b c j k u.val l t.val)))) ×
+    @p4Q2PZ37AVD_Index (a+b+c+d+q)
+      (p4Q2PZ37AVC_vertexProject (a+b+c) d q t.val m s)
+
+abbrev p4Q2PZ37AVL_localIndexR (a b c d q j k l m s : ℕ)
+    (t : Fin (a+b+c+1)) : Type :=
+  (Sigma (fun u : Fin (b+c+1) =>
+    @p4Q2PZ37AVD_Index ((a+b+c)+(a+b+c))
+      (p4Q2PZ37AVH_project (a+b+c) (a+b+c) t.val
+        (p4Q2PZ37AVG_rightProject a b c j k u.val l t.val)))) ×
+    @p4Q2PZ37AVD_Index (a+b+c+d+q)
+      (p4Q2PZ37AVC_vertexProject (a+b+c) d q t.val m s)
+
+section Genuine
+variable (a b c d q j k l m s : ℕ)
+local notation "p" => (a+b+c)
+local notation "n" => (a+b+c+d)
+local notation "D" => (p4Q2PZ37AVL_sectorProject a b c d q j k l m s)
+local notation "Tot" => (J n q s (p4Q2PZ37AVI_total a b c d j k l m s))
+local notation "Path1" => (((((Unit × Unit) × Fin (a+b+1)) × Unit) × Fin (p+1)) × Unit)
+local notation "Path5" => (((Unit × ((Unit × Unit) × Fin (b+c+1))) × Fin (a+(b+c)+1)) × Unit)
+
+def p4Q2PZ37AVL_resolution1 :
+    p4Q2PZ37AVI_Resolution (n+q) Path1 Tot :=
+  p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree1 a b c d j k l m s) q s
+
+def p4Q2PZ37AVL_resolution5 :
+    p4Q2PZ37AVI_Resolution (n+q) Path5 Tot :=
+  p4Q2PZ37AVI_haar (p4Q2PZ37AVI_tree5 a b c d j k l m s) q s
+
+local notation "X1" => (p4Q2PZ37AVL_resolution1 a b c d q j k l m s)
+local notation "X5" => (p4Q2PZ37AVL_resolution5 a b c d q j k l m s)
+abbrev p4Q2PZ37AVL_index1 : Type :=
+  Sigma (fun i : Path1 => Idx ((X1).F i))
+abbrev p4Q2PZ37AVL_index5 : Type :=
+  Sigma (fun i : Path5 => Idx ((X5).F i))
+local notation "I1" => (p4Q2PZ37AVL_index1 a b c d q j k l m s)
+local notation "I5" => (p4Q2PZ37AVL_index5 a b c d q j k l m s)
+
+def p4Q2PZ37AVL_global1 : Matrix (Word (n+q)) I1 ℝ := UF X1
+def p4Q2PZ37AVL_global5 : Matrix (Word (n+q)) I5 ℝ := UF X5
+
+local notation "U1" => (p4Q2PZ37AVL_global1 a b c d q j k l m s)
+local notation "U5" => (p4Q2PZ37AVL_global5 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVL_global1_project : U1*(U1).transpose=Tot :=
+  p4Q2PZ37AVI_frame_project X1
+
+theorem p4Q2PZ37AVL_global5_project : U5*(U5).transpose=Tot :=
+  p4Q2PZ37AVI_frame_project X5
+
+theorem p4Q2PZ37AVL_supported_fixed (t : ℕ) (v : Word (n+q) → ℝ)
+    (hv : v ∈ (p4Q2PZ37AVG_supportedSpace n q s (Z a b c d j k l m t s)).map
+      (p4Q2PZ37AVC_flat n q).toLinearMap) :
+    (D t).mulVec v=v := by
+  obtain ⟨C,hC,rfl⟩ := hv
+  exact (p4Q2PZ37AVH_matrix_support n q s _
+    (p4Q2PZ37AVJ_sector_inter a b c d j k l m t s)
+    (p4Q2PZ37AVJ_sector_idem a b c d j k l m t s) C).mpr hC
+
+theorem p4Q2PZ37AVL_total_fixed (t : Fin (p+1)) (v : Word (n+q) → ℝ)
+    (h : (D t.val).mulVec v=v) : (Tot).mulVec v=v := by
+  calc
+    _ = (Tot).mulVec ((D t.val).mulVec v) := by rw [h]
+    _ = v := by rw [Matrix.mulVec_mulVec,p4Q2PZ37AVL_total_sector,h]
+
+variable (t : Fin (a+b+c+1))
+local notation "IL" => (p4Q2PZ37AVL_localIndexL a b c d q j k l m s t)
+local notation "IR" => (p4Q2PZ37AVL_localIndexR a b c d q j k l m s t)
+
+/-- Exact aliases of certified AVK functions, including their full natural
+channel domain. The local edge theorems below retain their finite channel. -/
+abbrev p4Q2PZ37AVL_localMatrixL := @p4Q2PZ37AVK_leftSynthesis
+abbrev p4Q2PZ37AVL_localMatrixR := @p4Q2PZ37AVK_rightSynthesis
+abbrev p4Q2PZ37AVL_localMatrixF := @p4Q2PZ37AVK_liftedRecoupling
+local notation "WL" => (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (Fin.val t) s)
+local notation "WR" => (p4Q2PZ37AVL_localMatrixR a b c d q j k l m (Fin.val t) s)
+local notation "FL" => (p4Q2PZ37AVL_localMatrixF a b c d q j k l m (Fin.val t) s)
+local notation "FQ" => (@p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (Fin.val t) s)
+/-- Construct coordinate terms from actual matrix types and imported instances. -/
+def p4Q2PZ37AVL_leftCoordinate :=
+  (fun (avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS : Nat) (avlT : Fin (avlA + avlB + avlC + 1)) => (@MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate (Word (avlA + avlB + avlC + avlD + avlQ)) (((m : Fin (avlA + avlB + 1)) ×
+        Idx
+          ((fun m =>
+              J (avlA + avlB + avlC) (avlA + avlB + avlC) (↑avlT)
+                (MGAP4D.MathlibAnalytic.p4Q2PZ37AVE_leftProject avlA avlB avlC avlJ avlK m avlL ↑avlT))
+            ↑m)) ×
+      Idx (MGAP4D.MathlibAnalytic.p4Q2PZ37AVC_vertexProject (avlA + avlB + avlC) avlD avlQ (↑avlT) avlM avlS)) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1 avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS) (inferInstance) (inferInstance) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis avlA avlB avlC avlD avlQ avlJ avlK avlL avlM (↑avlT) avlS) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1 avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS)))
+def p4Q2PZ37AVL_rightCoordinate :=
+  (fun (avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS : Nat) (avlT : Fin (avlA + avlB + avlC + 1)) => (@MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate (Word (avlA + avlB + avlC + avlD + avlQ)) (((m : Fin (avlB + avlC + 1)) ×
+        Idx
+          ((fun m =>
+              J (avlA + avlB + avlC) (avlA + avlB + avlC) (↑avlT)
+                (MGAP4D.MathlibAnalytic.p4Q2PZ37AVG_rightProject avlA avlB avlC avlJ avlK m avlL ↑avlT))
+            ↑m)) ×
+      Idx (MGAP4D.MathlibAnalytic.p4Q2PZ37AVC_vertexProject (avlA + avlB + avlC) avlD avlQ (↑avlT) avlM avlS)) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5 avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS) (inferInstance) (inferInstance) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis avlA avlB avlC avlD avlQ avlJ avlK avlL avlM (↑avlT) avlS) (MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5 avlA avlB avlC avlD avlQ avlJ avlK avlL avlM avlS)))
+local notation "CL" => (p4Q2PZ37AVL_leftCoordinate a b c d q j k l m s t)
+local notation "CR" => (p4Q2PZ37AVL_rightCoordinate a b c d q j k l m s t)
+
+theorem p4Q2PZ37AVL_left_fixed (x : _ ⧸ LinearMap.ker (WL).mulVecLin) :
+    (D t.val).mulVec (QS WL x)=QS WL x := by
+  avl_codeai_route "left_fixed"
+
+theorem p4Q2PZ37AVL_right_fixed (x : _ ⧸ LinearMap.ker (WR).mulVecLin) :
+    (D t.val).mulVec (QS WR x)=QS WR x := by
+  avl_codeai_route "right_fixed"
+
+theorem p4Q2PZ37AVL_left_coordinate_injective :
+    Function.Injective CL := by
+  avl_codeai_route "left_coordinate_injective"
+
+theorem p4Q2PZ37AVL_right_coordinate_injective :
+    Function.Injective CR := by
+  avl_codeai_route "right_coordinate_injective"
+
+/-- Actual fixed-abc local quotient recoupling is intertwined by
+the genuine AVI global overlap between tree1 and tree5. -/
+theorem p4Q2PZ37AVL_genuine_edge15 (x : _ ⧸ LinearMap.ker (WR).mulVecLin) :
+    CL (FQ x) =
+      (O U1 U5).mulVec (CR x) := by
+  avl_codeai_route "genuine_edge15"
+end Genuine
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_assoc_channel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sectorProject
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_triple_mul
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_mul
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_sector_complete
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_sector
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_path
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightLabel_val
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_path
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree1_sector
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_tree5_sector
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_reconstruct
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_columnIndex
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_range
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_injective_of_project
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_coordinate_transport_of_project
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_quot_fixed_of_support
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localIndexR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution1
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_resolution5
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index1
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_index5
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global1_project
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_global5_project
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_supported_fixed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_total_fixed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_localMatrixF
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_fixed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_fixed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_left_coordinate_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_right_coordinate_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_genuine_edge15
