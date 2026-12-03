@@ -1,0 +1,324 @@
+{
+  "schema": "avl-r12-observed-namespace-obstruction-v1",
+  "source_head": "dac0c8faa3dee4822e27e1e83f51fc14e4bb43c6",
+  "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "baseline_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "run_id": 47016849929,
+  "job_id": 143948424351,
+  "artifact_id": 15676477210,
+  "artifact_digest": "sha256:80d5af2fb1bbb0aed5b4cc455134fa02472eb8bd896c9f6067c19ca05a7584cb",
+  "artifact_bytes_reobserved": false,
+  "observation": {
+    "blob": "c9ecb724eef02628bdf25cee6161702373068afc",
+    "candidate": "CoordinateR11_0",
+    "complete": null,
+    "direct_called": false,
+    "direct_seconds": 0,
+    "exit_code": null,
+    "failure_stage": "real_lean_mcp",
+    "gate_order": [
+      "real_lean_mcp"
+    ],
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_diagnostics": [
+      {
+        "column": 12,
+        "lean_tags": null,
+        "line": 90,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst name : TermElabM Expr\n  \n  Lean.mkConst name : Expr",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 61,
+        "lean_tags": null,
+        "line": 119,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst (Name.mkSimple \"Nat\") : TermElabM Expr\n  \n  Lean.mkConst (Name.mkSimple \"Nat\") : Expr",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 16,
+        "lean_tags": null,
+        "line": 121,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst ((Name.mkSimple \"Nat\").str \"add\") : TermElabM Expr\n  \n  Lean.mkConst ((Name.mkSimple \"Nat\").str \"add\") : Expr",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 3,
+        "lean_tags": null,
+        "line": 501,
+        "message": "elaboration function for `AVLNativeCoordinate.«termAvl_codeai_coordinate_(_)(_)»` has not been implemented\n  avl_codeai_coordinate \"leftCoordinate\"(WL)(U1)",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 3,
+        "lean_tags": null,
+        "line": 503,
+        "message": "elaboration function for `AVLNativeCoordinate.«termAvl_codeai_coordinate_(_)(_)»` has not been implemented\n  avl_codeai_coordinate \"rightCoordinate\"(WR)(U5)",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 25,
+        "lean_tags": null,
+        "line": 504,
+        "message": "Unknown identifier `p4Q2PZ37AVL_leftCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 25,
+        "lean_tags": null,
+        "line": 505,
+        "message": "Unknown identifier `p4Q2PZ37AVL_rightCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 15,
+        "lean_tags": null,
+        "line": 547,
+        "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate`",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      {
+        "column": 15,
+        "lean_tags": null,
+        "line": 548,
+        "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate`",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      }
+    ],
+    "mcp_gate": "HOLD",
+    "mcp_observation": {
+      "errors": [
+        {
+          "column": 12,
+          "lean_tags": null,
+          "line": 90,
+          "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst name : TermElabM Expr\n  \n  Lean.mkConst name : Expr",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 119,
+          "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst (Name.mkSimple \"Nat\") : TermElabM Expr\n  \n  Lean.mkConst (Name.mkSimple \"Nat\") : Expr",
+          "severity": "error"
+        },
+        {
+          "column": 16,
+          "lean_tags": null,
+          "line": 121,
+          "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst ((Name.mkSimple \"Nat\").str \"add\") : TermElabM Expr\n  \n  Lean.mkConst ((Name.mkSimple \"Nat\").str \"add\") : Expr",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 501,
+          "message": "elaboration function for `AVLNativeCoordinate.«termAvl_codeai_coordinate_(_)(_)»` has not been implemented\n  avl_codeai_coordinate \"leftCoordinate\"(WL)(U1)",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 503,
+          "message": "elaboration function for `AVLNativeCoordinate.«termAvl_codeai_coordinate_(_)(_)»` has not been implemented\n  avl_codeai_coordinate \"rightCoordinate\"(WR)(U5)",
+          "severity": "error"
+        },
+        {
+          "column": 25,
+          "lean_tags": null,
+          "line": 504,
+          "message": "Unknown identifier `p4Q2PZ37AVL_leftCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+          "severity": "error"
+        },
+        {
+          "column": 25,
+          "lean_tags": null,
+          "line": 505,
+          "message": "Unknown identifier `p4Q2PZ37AVL_rightCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 547,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate`",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 548,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate`",
+          "severity": "error"
+        }
+      ],
+      "partial": false,
+      "source_sha256": "0cfe1c8a890fccb382554a3d7bbbe8a523fa48731d1c6b6eefa92d90eb62afd8",
+      "success": false
+    },
+    "mcp_obstruction": "ValueError: MCP semantic obstruction",
+    "mcp_seconds": 41.97,
+    "memory_promoted": false,
+    "sha256": "0cfe1c8a890fccb382554a3d7bbbe8a523fa48731d1c6b6eefa92d90eb62afd8",
+    "source_head": "dac0c8faa3dee4822e27e1e83f51fc14e4bb43c6",
+    "source_promoted": false,
+    "status": "MCP_OBSTRUCTION"
+  },
+  "previous_native_repair": {
+    "actual_error": {
+      "column": 3,
+      "lean_tags": null,
+      "line": 445,
+      "message": "CodeAI coordinate: incomplete input matrix expression",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    "authority_granted": false,
+    "candidate_id": "R11Helper1",
+    "candidate_selected": false,
+    "native_receipt_digest": "db800367a13fd7f8f64cf567468fc5b0797431643b58c893dd69460ebadebf59",
+    "native_status": "ready",
+    "new_helper_sha256": "505bc3e01912217f99b9c36ef8b3c7f9d9b7c18c10f625e94edfab9c2a9b2796",
+    "observation_origin": "real_lean_mcp",
+    "prior_helper_sha256": "befd3779672dac6e97a1caf562c8f5c19463757db2eeacb1e1787867d3f9277d",
+    "prior_source_sha256": "0888ef10ab044da824be092e8ecccd60ba8389c884d541231c1308db6f676656",
+    "stage": "coordinate"
+  },
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "coordinate_generation": null,
+    "elapsed_candidate_seconds": 41.99,
+    "head": "dac0c8faa3dee4822e27e1e83f51fc14e4bb43c6",
+    "independent_ci_success": false,
+    "internal_loop_obstruction": "HOLD: coordinate: ValueError: native diagnostic synthesis blocked: ('avl-r11-feedback:provider_exception:ValueError',)",
+    "internal_repair_count": 1,
+    "internal_repair_transitions": [
+      {
+        "actual_error": {
+          "column": 3,
+          "lean_tags": null,
+          "line": 445,
+          "message": "CodeAI coordinate: incomplete input matrix expression",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        "authority_granted": false,
+        "candidate_id": "R11Helper1",
+        "candidate_selected": false,
+        "native_receipt_digest": "db800367a13fd7f8f64cf567468fc5b0797431643b58c893dd69460ebadebf59",
+        "native_status": "ready",
+        "new_helper_sha256": "505bc3e01912217f99b9c36ef8b3c7f9d9b7c18c10f625e94edfab9c2a9b2796",
+        "observation_origin": "real_lean_mcp",
+        "prior_helper_sha256": "befd3779672dac6e97a1caf562c8f5c19463757db2eeacb1e1787867d3f9277d",
+        "prior_source_sha256": "0888ef10ab044da824be092e8ecccd60ba8389c884d541231c1308db6f676656",
+        "stage": "coordinate"
+      }
+    ],
+    "mcp_calls": 1,
+    "mcp_client_starts": 1,
+    "mcp_goal_selection": null,
+    "memory_promoted": false,
+    "native_generation": null,
+    "parent_type_observation": {
+      "direct_log_sha256": "36b4ce5fd1baf1fbecb18144927103ec0a96ca651efe421fffb32d8674c8408f",
+      "evidence_blob": "035775d92f3545664ca97ecf5cb4e91dd5fb1119",
+      "new_parent_probe_calls": 0,
+      "observations": [
+        {
+          "hover_sha256": "ab7d14c083ad97771b8fdee1234cf0c462e0e64ed61204cf501072626c18869f",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+          "type_sha256": "1f73392e251dfb696d54169ac0c22dacc7e7a9e2ea2edd71c8919ba6dec860da"
+        },
+        {
+          "hover_sha256": "92525b7519b066dd733a6f54a15a8158c631cbe01c1873076d68c858fa4de9fd",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+          "type_sha256": "2c227f3aea5c96c3f6ae77207599a8647ae8cbd0793513b8aa30dc3fcc70e2d0"
+        },
+        {
+          "hover_sha256": "bad3cecbd3e300326a9a245626b8abfd3b2058ca37f047b1264b2a2fd16be489",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+          "type_sha256": "5233b95f4ab7428abbb43957a6647b68121ecf7daf889a2798313deb30d91925"
+        },
+        {
+          "hover_sha256": "85181125b7f5eaea2c231fe1949783d4e99ef3629c04508089a5cb52ba660a9e",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+          "type_sha256": "d2ab9624f6a1aef02dbdd5926651bc55b457291bf8a90ad2240b957ffdfc2628"
+        },
+        {
+          "hover_sha256": "96da377c9f7fbe28400cb934be74389341a409e5adf4b9c1ed2cd8a068c812e6",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+          "type_sha256": "aa8c89b166898f52fb04216feab297fd88e1ec85a78e27d56072437bab10a358"
+        },
+        {
+          "hover_sha256": "502f9169c464e69277ace0b277fbfea06dd1982f4231686717706f68fac81e87",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair",
+          "type_sha256": "442e2416fe4af57e10d2b746c46d0e15e9e6f39f3845657c676d2613363df022"
+        }
+      ],
+      "parent_type_digest": "f48c8312833640723d86d4a78cf19da96faf56bb99216740f0c6fbd608370302",
+      "proof_authority": false,
+      "reused_declarations": 10,
+      "reused_from_run": 46995861804,
+      "reused_hover_observations": 6,
+      "rule_pool": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+      ],
+      "scope": "exact historical input to new native applications",
+      "source_sha256": "913f3820b1eb4426cfba1a6263ae0f191591d587f540d032d187b778711160f7",
+      "status": "PARENT_RULES_OBSERVED"
+    },
+    "records": [],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "emitted_helper_source_binding": {
+    "sha256": "505bc3e01912217f99b9c36ef8b3c7f9d9b7c18c10f625e94edfab9c2a9b2796"
+  },
+  "repair_basis": {
+    "kind": "qualify_observed_constant_constructor",
+    "diagnostics": [
+      {
+        "column": 12,
+        "lean_tags": null,
+        "line": 90,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst name : TermElabM Expr\n  \n  Lean.mkConst name : Expr",
+        "severity": "error"
+      },
+      {
+        "column": 61,
+        "lean_tags": null,
+        "line": 119,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst (Name.mkSimple \"Nat\") : TermElabM Expr\n  \n  Lean.mkConst (Name.mkSimple \"Nat\") : Expr",
+        "severity": "error"
+      },
+      {
+        "column": 16,
+        "lean_tags": null,
+        "line": 121,
+        "message": "Ambiguous term\n  mkConst\nPossible interpretations:\n  Term.mkConst ((Name.mkSimple \"Nat\").str \"add\") : TermElabM Expr\n  \n  Lean.mkConst ((Name.mkSimple \"Nat\").str \"add\") : Expr",
+        "severity": "error"
+      }
+    ],
+    "lean_pin": "v4.30.0-rc2",
+    "reason": "MetaM constructs Expr values, so the pure Lean.mkConst constructor is the appropriate interpretation, not the monadic Term.mkConst. Qualify all four matching constructor sites in the local helper, including the unreported identical Fin occurrence; no mathematical target change."
+  },
+  "source_promoted": false,
+  "memory_promoted": false
+}
