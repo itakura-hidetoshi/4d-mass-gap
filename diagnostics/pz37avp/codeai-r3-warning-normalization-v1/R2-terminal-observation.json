@@ -1,0 +1,1309 @@
+{
+  "schema": 1,
+  "kind": "terminal_complete_source_observation",
+  "source_head": "071f2e1348b1e303f614633acc744dd74bfedd8e",
+  "canonical_head": "c39c17fe2feb79bca8af0704e74cf1d2bf1486b7",
+  "source_tree": "3e1489c1964bd23c8b4ed00c7ae350d52320b14e",
+  "pr": 7357,
+  "run_id": 47138332209,
+  "job_id": 144366679115,
+  "artifact_id": 15744260737,
+  "artifact_digest": "sha256:3a92a2bdfac2c6ad6e7c6d7ecd49a397b8230229a1ee980b72d2917327c5688b",
+  "artifact_bytes_verified": true,
+  "artifact_members": {
+    "AVP/AVPR2A1/Candidate.lean": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+    "AVP/AVPR2A2/Candidate.lean": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+    "internal-repair/R1/GeneratedHelper.lean.txt": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+    "summary.json": "03fed1f6356a5ff78a196750627eac781f9e25c96d6a5418f449552b061346f5",
+    "AVP/AVPR2A2/receipt.json": "1c480571b201c8bc3f9b1b2120f0966c11e8bad22db69c520eeb93c5932545cb",
+    "AVP/AVPR2A2/full-source-evaluation.json": "f2bd5dab8e0ac09e5b08e32a38f625ff22cf41df615a76adbd97d36bac29ca01",
+    "AVP/AVPR2A2/mcp-observation-1.json": "bf33f8897d25078a19f07841a22ac13bcae256cb12a022fc375580c25c12d196",
+    "internal-repair/R2/repair-selection.json": "10ccf4febf363e5a7479975fd33728642f2cb56e5e944e94ad211327e13c9f84",
+    "internal-repair/R2/native-repair-synthesis.json": "903eac4b82033e635286960e4a4c399280e0685bd2cae9b2dd8720af377e8bbc",
+    "internal-repair/R2/slot-1-71/goal.json": "1633bb7d90c7636b9860d86a6c98d019dc809072c60630c28ff61f5c5fb031ba",
+    "internal-repair/R2/slot-1-71/trials.json": "40b99ba9f0813ec3fdb46ce2a3dd6800102c5a614c95f3745d8d54d5a714653f"
+  },
+  "summary": {
+    "baseline_commit": "c39c17fe2feb79bca8af0704e74cf1d2bf1486b7",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 158.306,
+    "head": "071f2e1348b1e303f614633acc744dd74bfedd8e",
+    "independent_ci_success": false,
+    "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avp-r2-feedback:provider_exception:ValueError',)",
+    "internal_repair_count": 1,
+    "internal_repair_transitions": [
+      {
+        "actual_error": null,
+        "all_observed_errors": [],
+        "authority_granted": false,
+        "candidate_id": "AVPR2Initial",
+        "candidate_selected": false,
+        "covered_slots": [
+          "word_append",
+          "kron_transport",
+          "transport_rep",
+          "transport_channel",
+          "rows_mul",
+          "rows_project",
+          "rows_gram",
+          "context_transport",
+          "pair_channel",
+          "sew_flat",
+          "lift_input",
+          "lift_total",
+          "context_project",
+          "sector_idem",
+          "total_sector",
+          "transport",
+          "left_range",
+          "right_range",
+          "left_fixed",
+          "right_fixed",
+          "right_total_fixed",
+          "quotient_pair",
+          "local_left_injective",
+          "local_right_injective",
+          "edge23_local",
+          "edge23_global"
+        ],
+        "input_kind": "initial",
+        "native_receipt_digest": "ab3fd32c08bdcafe563f8a2f477b494e0d3bb4f6a13ef09fcc06f11a3b1fa371",
+        "native_status": "ready",
+        "new_helper_sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+        "observation_origin": "authored_recipe",
+        "prior_helper_sha256": "929b2da6ee511c9326946d0a2fba666b46562e2a11cac7a6894653fffaba1fa1",
+        "prior_source_sha256": "929b2da6ee511c9326946d0a2fba666b46562e2a11cac7a6894653fffaba1fa1",
+        "stage": "initial"
+      },
+      {
+        "actual_error": {
+          "column": 66,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 60,
+          "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        "all_observed_errors": [
+          {
+            "column": 66,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 60,
+            "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "authority_granted": false,
+        "candidate_id": "AVPRepair1",
+        "candidate_selected": false,
+        "covered_slots": [
+          "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_word_append"
+        ],
+        "input_kind": "observed_full_source_repair",
+        "native_receipt_digest": "d877c9e521f09e47a25f6eb67d044159d2b6928c3832e8bc7f0473fe56d856b7",
+        "native_status": "ready",
+        "new_helper_sha256": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+        "observation_origin": "real_lean_mcp",
+        "prior_helper_sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+        "prior_source_sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+        "stage": "observed_full_source_repair"
+      }
+    ],
+    "mcp_calls": 6,
+    "mcp_client_starts": 1,
+    "memory_promoted": false,
+    "records": [
+      {
+        "blob": "cc3041bf8fba92d13702998c4a3a186a14ad92c9",
+        "candidate": "AVPR2A1",
+        "complete": null,
+        "direct_called": false,
+        "direct_seconds": 0,
+        "exit_code": null,
+        "failure_stage": "real_lean_mcp",
+        "full_source_evaluation": {
+          "accounted_declarations": 36,
+          "all_diagnostics": [
+            {
+              "column": 66,
+              "lean_tags": [
+                "unsolvedGoals"
+              ],
+              "line": 60,
+              "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+              "origin": "real_lean_mcp",
+              "severity": "error"
+            },
+            {
+              "column": 77,
+              "lean_tags": null,
+              "line": 62,
+              "message": "This simp argument is unused:\n  Equiv.refl_apply\n\nHint: Omit it from the simp argument list.\n  simp only [̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵p̵r̵o̵d̵C̵o̵n̵g̵r̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵]̵[̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲p̲r̲o̲d̲C̲o̲n̲g̲r̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+              "origin": "real_lean_mcp",
+              "severity": "warning"
+            },
+            {
+              "column": 61,
+              "lean_tags": null,
+              "line": 71,
+              "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+              "origin": "real_lean_mcp",
+              "severity": "warning"
+            }
+          ],
+          "complete": true,
+          "expected_declarations": 36,
+          "last_audit_line": 309,
+          "observed_scope": [
+            1,
+            309
+          ],
+          "origin": "real_lean_mcp",
+          "partial": false,
+          "proof_authority": false,
+          "rows": [
+            {
+              "audit_line": 274,
+              "axioms": [
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 45,
+              "diagnostics": [],
+              "end_line": 49,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_wordEquiv",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 275,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 50,
+              "diagnostics": [],
+              "end_line": 53,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transportMatrix",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 276,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 54,
+              "diagnostics": [],
+              "end_line": 58,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transportRows",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 277,
+              "axioms": [
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 59,
+              "diagnostics": [
+                {
+                  "column": 66,
+                  "lean_tags": [
+                    "unsolvedGoals"
+                  ],
+                  "line": 60,
+                  "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+                  "origin": "real_lean_mcp",
+                  "severity": "error"
+                },
+                {
+                  "column": 77,
+                  "lean_tags": null,
+                  "line": 62,
+                  "message": "This simp argument is unused:\n  Equiv.refl_apply\n\nHint: Omit it from the simp argument list.\n  simp only [̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵p̵r̵o̵d̵C̵o̵n̵g̵r̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵]̵[̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲p̲r̲o̲d̲C̲o̲n̲g̲r̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+                  "origin": "real_lean_mcp",
+                  "severity": "warning"
+                }
+              ],
+              "end_line": 63,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_word_append",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 278,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 64,
+              "diagnostics": [
+                {
+                  "column": 61,
+                  "lean_tags": null,
+                  "line": 71,
+                  "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+                  "origin": "real_lean_mcp",
+                  "severity": "warning"
+                }
+              ],
+              "end_line": 72,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_kron_transport",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 279,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 73,
+              "diagnostics": [],
+              "end_line": 76,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport_rep",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 280,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 77,
+              "diagnostics": [],
+              "end_line": 87,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport_channel",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 281,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 88,
+              "diagnostics": [],
+              "end_line": 93,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_mul",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 282,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 94,
+              "diagnostics": [],
+              "end_line": 99,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_project",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 283,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 100,
+              "diagnostics": [],
+              "end_line": 118,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_gram",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 284,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 119,
+              "diagnostics": [],
+              "end_line": 122,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_liftPair",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 285,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 123,
+              "diagnostics": [],
+              "end_line": 126,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_contextMatrix",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 286,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 127,
+              "diagnostics": [],
+              "end_line": 130,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_context_transport",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 287,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 131,
+              "diagnostics": [],
+              "end_line": 133,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_pair_channel",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 288,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 134,
+              "diagnostics": [],
+              "end_line": 138,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_sew_flat",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 289,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 139,
+              "diagnostics": [],
+              "end_line": 146,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_lift_input",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 290,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 147,
+              "diagnostics": [],
+              "end_line": 151,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_lift_total",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 291,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 152,
+              "diagnostics": [],
+              "end_line": 157,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_context_project",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 292,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 158,
+              "diagnostics": [],
+              "end_line": 160,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_sector_idem",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 293,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 161,
+              "diagnostics": [],
+              "end_line": 181,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_total_sector",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 294,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 182,
+              "diagnostics": [],
+              "end_line": 182,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_leftSynthesis",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 295,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 183,
+              "diagnostics": [],
+              "end_line": 186,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rightSynthesis",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 296,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 187,
+              "diagnostics": [],
+              "end_line": 190,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 297,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 191,
+              "diagnostics": [],
+              "end_line": 197,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_left_range",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 298,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 198,
+              "diagnostics": [],
+              "end_line": 204,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_range",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 299,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 205,
+              "diagnostics": [],
+              "end_line": 210,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_left_fixed",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 300,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 211,
+              "diagnostics": [],
+              "end_line": 216,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_fixed",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 301,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 217,
+              "diagnostics": [],
+              "end_line": 223,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_total_fixed",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 302,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 224,
+              "diagnostics": [],
+              "end_line": 230,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_quotient",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 303,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 231,
+              "diagnostics": [],
+              "end_line": 237,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_quotient_pair",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 304,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 238,
+              "diagnostics": [],
+              "end_line": 238,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_localCoordinateL",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 305,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 239,
+              "diagnostics": [],
+              "end_line": 243,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_localCoordinateR",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 306,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 244,
+              "diagnostics": [],
+              "end_line": 247,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_local_left_injective",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 307,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 248,
+              "diagnostics": [],
+              "end_line": 251,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_local_right_injective",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 308,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 252,
+              "diagnostics": [],
+              "end_line": 259,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_edge23_local",
+              "status": "AXIOM_OBSTRUCTION"
+            },
+            {
+              "audit_line": 309,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext",
+                "sorryAx"
+              ],
+              "declaration_line": 260,
+              "diagnostics": [],
+              "end_line": 273,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_edge23_global",
+              "status": "AXIOM_OBSTRUCTION"
+            }
+          ],
+          "source_lines": 309,
+          "source_sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+          "still_elaborating_lines": null,
+          "terminal": true
+        },
+        "gate_order": [
+          "real_lean_mcp"
+        ],
+        "group": "AVP",
+        "independent_ci_success": false,
+        "mcp_called": true,
+        "mcp_diagnostics": [
+          {
+            "column": 66,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 60,
+            "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 77,
+            "lean_tags": null,
+            "line": 62,
+            "message": "This simp argument is unused:\n  Equiv.refl_apply\n\nHint: Omit it from the simp argument list.\n  simp only [̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵p̵r̵o̵d̵C̵o̵n̵g̵r̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵]̵[̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲p̲r̲o̲d̲C̲o̲n̲g̲r̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 71,
+            "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          }
+        ],
+        "mcp_gate": "HOLD",
+        "mcp_observation": {
+          "errors": [
+            {
+              "column": 66,
+              "lean_tags": [
+                "unsolvedGoals"
+              ],
+              "line": 60,
+              "message": "unsolved goals\na b c d q : ℕ\ni : Word (a + b + c + d)\nz : Word q\n⊢ (Append (a + b + (c + d)) q) (Prod.map ⇑(As (a + b) c d) ⇑(Equiv.refl (Word q)) (i, z)) =\n    (Append (a + b + (c + d)) q) ((As (a + b) c d) i, z)",
+              "severity": "error"
+            }
+          ],
+          "partial": false,
+          "source_sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+          "success": false
+        },
+        "mcp_obstruction": "ValueError: MCP semantic obstruction",
+        "mcp_seconds": 51.294,
+        "memory_promoted": false,
+        "sha256": "fb653692a1b534f1dbed96c0734f6eef1a4565618c6bb3859bda5b9a36646b84",
+        "source_head": "071f2e1348b1e303f614633acc744dd74bfedd8e",
+        "source_promoted": false,
+        "status": "MCP_OBSTRUCTION"
+      },
+      {
+        "blob": "c6691be399f47a417f58d53cd604795d47305401",
+        "candidate": "AVPR2A2",
+        "complete": null,
+        "direct_called": false,
+        "direct_seconds": 0,
+        "exit_code": null,
+        "failure_stage": "real_lean_mcp",
+        "full_source_evaluation": {
+          "accounted_declarations": 36,
+          "all_diagnostics": [
+            {
+              "column": 61,
+              "lean_tags": null,
+              "line": 71,
+              "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+              "origin": "real_lean_mcp",
+              "severity": "warning"
+            }
+          ],
+          "complete": true,
+          "expected_declarations": 36,
+          "last_audit_line": 309,
+          "observed_scope": [
+            1,
+            309
+          ],
+          "origin": "real_lean_mcp",
+          "partial": false,
+          "proof_authority": false,
+          "rows": [
+            {
+              "audit_line": 274,
+              "axioms": [
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 45,
+              "diagnostics": [],
+              "end_line": 49,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_wordEquiv",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 275,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 50,
+              "diagnostics": [],
+              "end_line": 53,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transportMatrix",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 276,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 54,
+              "diagnostics": [],
+              "end_line": 58,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transportRows",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 277,
+              "axioms": [
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 59,
+              "diagnostics": [],
+              "end_line": 63,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_word_append",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 278,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 64,
+              "diagnostics": [
+                {
+                  "column": 61,
+                  "lean_tags": null,
+                  "line": 71,
+                  "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+                  "origin": "real_lean_mcp",
+                  "severity": "warning"
+                }
+              ],
+              "end_line": 72,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_kron_transport",
+              "status": "DIAGNOSTIC_PRESENT"
+            },
+            {
+              "audit_line": 279,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 73,
+              "diagnostics": [],
+              "end_line": 76,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport_rep",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 280,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 77,
+              "diagnostics": [],
+              "end_line": 87,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport_channel",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 281,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 88,
+              "diagnostics": [],
+              "end_line": 93,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_mul",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 282,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 94,
+              "diagnostics": [],
+              "end_line": 99,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_project",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 283,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 100,
+              "diagnostics": [],
+              "end_line": 118,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rows_gram",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 284,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 119,
+              "diagnostics": [],
+              "end_line": 122,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_liftPair",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 285,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 123,
+              "diagnostics": [],
+              "end_line": 126,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_contextMatrix",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 286,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 127,
+              "diagnostics": [],
+              "end_line": 130,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_context_transport",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 287,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 131,
+              "diagnostics": [],
+              "end_line": 133,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_pair_channel",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 288,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 134,
+              "diagnostics": [],
+              "end_line": 138,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_sew_flat",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 289,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 139,
+              "diagnostics": [],
+              "end_line": 146,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_lift_input",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 290,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 147,
+              "diagnostics": [],
+              "end_line": 151,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_lift_total",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 291,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 152,
+              "diagnostics": [],
+              "end_line": 157,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_context_project",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 292,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 158,
+              "diagnostics": [],
+              "end_line": 160,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_sector_idem",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 293,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 161,
+              "diagnostics": [],
+              "end_line": 181,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_total_sector",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 294,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 182,
+              "diagnostics": [],
+              "end_line": 182,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_leftSynthesis",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 295,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 183,
+              "diagnostics": [],
+              "end_line": 186,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_rightSynthesis",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 296,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 187,
+              "diagnostics": [],
+              "end_line": 190,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_transport",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 297,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 191,
+              "diagnostics": [],
+              "end_line": 197,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_left_range",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 298,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 198,
+              "diagnostics": [],
+              "end_line": 204,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_range",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 299,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 205,
+              "diagnostics": [],
+              "end_line": 210,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_left_fixed",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 300,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 211,
+              "diagnostics": [],
+              "end_line": 216,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_fixed",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 301,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 217,
+              "diagnostics": [],
+              "end_line": 223,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_right_total_fixed",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 302,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 224,
+              "diagnostics": [],
+              "end_line": 230,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_quotient",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 303,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 231,
+              "diagnostics": [],
+              "end_line": 237,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_quotient_pair",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 304,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 238,
+              "diagnostics": [],
+              "end_line": 238,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_localCoordinateL",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 305,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 239,
+              "diagnostics": [],
+              "end_line": 243,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_localCoordinateR",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 306,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 244,
+              "diagnostics": [],
+              "end_line": 247,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_local_left_injective",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 307,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 248,
+              "diagnostics": [],
+              "end_line": 251,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_local_right_injective",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 308,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 252,
+              "diagnostics": [],
+              "end_line": 259,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_edge23_local",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 309,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 260,
+              "diagnostics": [],
+              "end_line": 273,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_edge23_global",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            }
+          ],
+          "source_lines": 309,
+          "source_sha256": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+          "still_elaborating_lines": null,
+          "terminal": true
+        },
+        "gate_order": [
+          "real_lean_mcp"
+        ],
+        "group": "AVP",
+        "independent_ci_success": false,
+        "mcp_called": true,
+        "mcp_diagnostics": [
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 71,
+            "message": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          }
+        ],
+        "mcp_gate": "HOLD",
+        "mcp_observation": {
+          "errors": [],
+          "partial": false,
+          "source_sha256": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+          "success": true
+        },
+        "mcp_obstruction": "ValueError: Lean MCP diagnostic is not complete and clean",
+        "mcp_seconds": 19.956,
+        "memory_promoted": false,
+        "sha256": "4ef40f06410593c696cb27b42bce3ab6fd3d89deccc7c32c8f3a20a0e0c45154",
+        "source_head": "071f2e1348b1e303f614633acc744dd74bfedd8e",
+        "source_promoted": false,
+        "status": "MCP_OBSTRUCTION"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "source_reconstruction": {
+    "a1_blob": "cc3041bf8fba92d13702998c4a3a186a14ad92c9",
+    "a2_blob": "c6691be399f47a417f58d53cd604795d47305401",
+    "prior_native_emission_matches_a2": true
+  },
+  "repair_selection": {
+    "edits": {},
+    "unresolved": [
+      {
+        "line": 71,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVP_kron_transport",
+        "reason": "no admitted local trial"
+      }
+    ]
+  },
+  "expected_repair_blob": "ba2a1b7375ded99fcd15256798fbfb9a066b2346",
+  "expected_repair_sha256": "221d6c6c19856abdb113d04e09163aa888ce3ac377d4a10da781ad41a84bd30d",
+  "repair": "Retain R2A2 exact native-emitted bytes and all 36 statements; normalize only the observed unnecessarySeqFocus warning using Lean's suggested sequential tactic syntax. Re-evaluate only the new candidate. No weakening, no linter disable, no replay of A1 or A2."
+}
