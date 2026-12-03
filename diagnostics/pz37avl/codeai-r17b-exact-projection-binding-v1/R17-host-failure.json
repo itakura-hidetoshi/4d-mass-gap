@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "source_head": "ed45c0cf9cb61a529a8411e003d4298cf1c29f44",
+  "run_id": 47060532580,
+  "job_id": 144094684199,
+  "actual_log_lines": [
+    "2026-12-03T07:45:38.7631203Z \u001b[36;1mprint(\"R16B artifact bytes verified\")\u001b[0m",
+    "2026-12-03T07:45:39.8296903Z R16B artifact bytes verified",
+    "2026-12-03T07:45:40.4551821Z ValueError: explicit linear-map projection not observed"
+  ],
+  "root_cause": "incorrect count: one projection in emitted source; exact certified AVK range statements both use projection",
+  "direct_lean_executed": false,
+  "real_mcp_executed": false
+}
