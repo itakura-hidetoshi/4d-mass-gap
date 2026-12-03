@@ -1,0 +1,144 @@
+/- Local-context adapter for KuuOS R53 typed rule selection.
+The exact original HELPER is inserted before this adapter by the runner.
+Only proof terms produced by the Lean kernel become source candidates. -/
+open Lean Meta Elab Tactic
+namespace AVLNativeCodeAI
+set_option maxRecDepth 2000
+set_option maxHeartbeats 2000000
+
+structure Trace where
+  budget : IO.Ref Nat
+  events : IO.Ref (Array Json)
+
+def event (tr : Trace) (goal : Expr) (rule status : String) : MetaM Unit := do
+  let row := Json.mkObj [("goal", toJson (reprStr goal)),
+    ("rule", toJson rule), ("status", toJson status)]
+  liftIO <| tr.events.modify (fun a => a.push row)
+
+def spend (tr : Trace) : MetaM Bool := do
+  let n ← liftIO tr.budget.get
+  if n == 0 then return false
+  liftIO <| tr.budget.set (n-1)
+  return true
+
+/-- R53's closed-application search, extended by native local-context
+application and bounded AND-OR premise search. No non-Prop data is guessed. -/
+partial def solve (goal : MVarId) (rules facts : Array Name) (fuel : Nat)
+    (ancestors : Array Expr) (tr : Trace) : MetaM Bool := goal.withContext do
+  if ← goal.isAssigned then return true
+  let target ← instantiateMVars (← goal.getType)
+  if fuel == 0 || !(← spend tr) then
+    event tr target "" "HOLD_BUDGET"
+    return false
+  if ancestors.any (fun e => e.equal target) then
+    event tr target "" "HOLD_CYCLE"
+    return false
+  let initial ← Meta.saveState
+  if ← goal.assumptionCore then
+    event tr target "local_assumption" "MATCH"
+    return true
+  initial.restore
+  if KuuOSR53Search.closedExpr target then
+    for rule in rules do
+      if !(← spend tr) then return false
+      let saved ← Meta.saveState
+      let result ← KuuOSR53Search.safeTrial rule "direct" target facts
+      event tr target rule.toString result.status
+      if let some proof := result.proof then
+        if KuuOSR53Search.closedExpr proof && (← isDefEq (← inferType proof) target) then
+          goal.assign proof
+          return true
+      saved.restore
+  -- Lean's native application specializes the actual rule type and
+  -- synthesizes instances. Residual propositions are AND obligations.
+  for rule in rules do
+    if !(← spend tr) then return false
+    let saved ← Meta.saveState
+    let success ← try
+      let children ← goal.applyConst rule
+      let mut good := true
+      for child in children do
+        if !(← child.isAssigned) then
+          let prop ← child.withContext do
+            isProp (← instantiateMVars (← child.getType))
+          if prop then
+            unless ← solve child rules facts (fuel-1) (ancestors.push target) tr do
+              good := false
+              break
+      if good then
+        for child in children do
+          unless ← child.isAssigned do
+            good := false
+      if good then
+        let proof ← instantiateMVars (mkMVar goal)
+        if proof.hasMVar || proof.hasLevelMVar || proof.hasLooseBVars then
+          good := false
+        else
+          good ← isDefEq (← inferType proof) target
+      pure good
+    catch _ => pure false
+    if success then
+      event tr target rule.toString "MATCH_KERNEL_APPLICATION"
+      return true
+    saved.restore
+    event tr target rule.toString "HOLD_RESIDUAL_OR_TYPE"
+  let saved ← Meta.saveState
+  let introduced ← try
+    let tp ← whnf target
+    if tp.isForall then
+      let (_, child) ← goal.intro1P
+      solve child rules facts (fuel-1) (ancestors.push target) tr
+    else pure false
+  catch _ => pure false
+  if introduced then
+    event tr target "local_intro" "MATCH"
+    return true
+  saved.restore
+  event tr target "" "HOLD_NO_ROUTE"
+  return false
+
+def observedRules (pool : Array Name) : MetaM (Array Name) := do
+  let env ← getEnv
+  let mut result : Array Name := #[]
+  for n in pool do
+    if let some info := env.find? n then
+      if info.isTheorem then
+        let axs ← Lean.collectAxioms n
+        if axs.all (fun a => a == ``propext || a == ``Classical.choice || a == ``Quot.sound) then
+          result := result.push n
+  return result
+
+set_option pp.fullNames true in
+set_option pp.proofs true in
+elab "avl_codeai_route " label:str : tactic => do
+  let goal ← getMainGoal
+  let pool : Array Name := __CODEAI_NATIVE_RULE_POOL__
+  let rules ← goal.withContext (observedRules pool)
+  let facts ← goal.withContext do
+    let env ← getEnv
+    return rules.filter (fun n =>
+      match env.find? n with
+      | some ci => ci.levelParams.isEmpty && KuuOSR53Search.closedExpr ci.type
+      | none => false)
+  let tr : Trace := ⟨← IO.mkRef 96, ← IO.mkRef #[]⟩
+  let original ← goal.withContext (instantiateMVars (← goal.getType))
+  let matched ← solve goal rules facts 6 #[] tr
+  let events ← tr.events.get
+  if !matched then
+    let row := Json.mkObj [("slot",toJson label.getString),
+      ("status",toJson "HOLD_NO_ROUTE"),("goal",toJson (reprStr original)),
+      ("observations",toJson events)]
+    logInfo m!"CODEAI_NATIVE_ROUTE {row.compress}"
+    throwError "CodeAI: no complete route for {label.getString}"
+  let proof ← goal.withContext (instantiateMVars (mkMVar goal))
+  unless !proof.hasMVar && !proof.hasLevelMVar && !proof.hasLooseBVars do
+    throwError "CodeAI: incomplete generated proof"
+  let term ← goal.withContext do
+    return (← Meta.ppExpr proof).pretty
+  let row := Json.mkObj [("slot",toJson label.getString),
+    ("status",toJson "KERNEL_TERM_GENERATED"),("goal",toJson (reprStr original)),
+    ("proof_expr",toJson (reprStr proof)),("source_term",toJson term),
+    ("observations",toJson events)]
+  logInfo m!"CODEAI_NATIVE_ROUTE {row.compress}"
+  replaceMainGoal []
+end AVLNativeCodeAI
