@@ -1,0 +1,23 @@
+{
+  "context_range": "have hHL : H*L=L := by rw [← hp,Matrix.mul_assoc,hg,Matrix.mul_one]\nhave hSL : S*L=D*L := by\n  calc\n    S*L=S*(H*L) := congrArg (fun M : Matrix ρ ι ℝ => S*M) hHL.symm\n    _ = (S*H)*L := (Matrix.mul_assoc S H L).symm\n    _ = D*L := by rw [hs]\next y\nconstructor\n· rintro ⟨x,rfl⟩\n  exact ⟨L.mulVec x, by\n    change D.mulVec (L.mulVec x)=(S*L).mulVec x\n    rw [Matrix.mulVec_mulVec,← hSL]⟩\n· rintro ⟨x,rfl⟩\n  exact ⟨L.transpose.mulVec x, by\n    change (S*L).mulVec (L.transpose.mulVec x)=D.mulVec x\n    rw [Matrix.mulVec_mulVec,Matrix.mul_assoc,hp,hs]⟩",
+  "quot_fixed": "apply p4Q2PZ37AVL_quot_fixed_of_range W D _ x\nintro v hv\nrw [hr] at hv\nobtain ⟨y,rfl⟩ := hv\nchange D.mulVec (D.mulVec y)=D.mulVec y\nrw [Matrix.mulVec_mulVec,hd]",
+  "pair_channel": "unfold p4Q2PZ37AVB_fusionProject\nrw [Matrix.mul_assoc,p4Q2PZ37AUU_channel_idempotent]",
+  "sew_formula": "unfold p4Q2PZ37AVN_liftPair p4Q2PZ37AVE_sew\nrw [p4Q2PZ37AVE_rect_square]",
+  "sew_flat": "unfold p4Q2PZ37AVN_contextMatrix\nrw [p4Q2PZ37AVC_flat_mul,Matrix.transpose_one,Matrix.mul_one,\n  p4Q2PZ37AVN_sew_formula]",
+  "lift_input": "unfold p4Q2PZ37AVN_liftPair p4Q2PZ37AVE_tripleInput\n  p4Q2PZ37AVB_input p4Q2PZ37AVM_input\nrw [← p4Q2PZ37AVB_kron_mul,← p4Q2PZ37AVB_kron_mul,\n  p4Q2PZ37AVN_pair_channel,one_mul,one_mul]",
+  "lift_total": "unfold p4Q2PZ37AVE_totalProject p4Q2PZ37AVI_cut\nrw [← Matrix.mul_assoc,p4Q2PZ37AVN_lift_input]",
+  "context_project": "unfold p4Q2PZ37AVN_contextMatrix p4Q2PZ37AVH_project\n  p4Q2PZ37AVM_sectorProject\nrw [← Matrix.mul_assoc,← p4Q2PZ37AVB_kron_mul,one_mul,\n  p4Q2PZ37AVN_lift_total]",
+  "sector_idem": "rw [p4Q2PZ37AVM_sector_mul,if_pos rfl]",
+  "total_sector": "rw [← p4Q2PZ37AVM_sector_complete,Matrix.sum_mul]\nrw [Finset.sum_eq_single u]\n· rw [p4Q2PZ37AVM_sector_mul,if_pos rfl]\n· intro v _ hv\n  have hn : v.val≠u.val := fun h => hv (Fin.ext h)\n  rw [p4Q2PZ37AVM_sector_mul,if_neg hn]\n· intro hn\n  exact (hn (Finset.mem_univ u)).elim",
+  "transport": "unfold p4Q2PZ37AVN_leftSynthesis p4Q2PZ37AVN_rightSynthesis\nrw [Matrix.mul_assoc,p4Q2PZ37AVH_recoupling_reconstruct]",
+  "left_range": "exact p4Q2PZ37AVN_context_range (S u.val) (D u.val)\n  (J n q s (TQ p c d u.val l m s)) L0\n  (p4Q2PZ37AVH_left_project p c d q u.val l m s)\n  (p4Q2PZ37AVH_left_gram p c d q u.val l m s)\n  (p4Q2PZ37AVN_context_project a b c d q j k l m s u.val)",
+  "right_range": "exact p4Q2PZ37AVN_context_range (S u.val) (D u.val)\n  (J n q s (TQ p c d u.val l m s)) R0\n  (p4Q2PZ37AVH_right_project p c d q u.val l m s)\n  (p4Q2PZ37AVH_right_gram p c d q u.val l m s)\n  (p4Q2PZ37AVN_context_project a b c d q j k l m s u.val)",
+  "left_fixed": "exact p4Q2PZ37AVN_quot_fixed WL (D u.val)\n  (p4Q2PZ37AVN_left_range a b c d q j k l m s u)\n  (p4Q2PZ37AVN_sector_idem a b c d q j k l m s u.val) x",
+  "right_fixed": "exact p4Q2PZ37AVN_quot_fixed WR (D u.val)\n  (p4Q2PZ37AVN_right_range a b c d q j k l m s u)\n  (p4Q2PZ37AVN_sector_idem a b c d q j k l m s u.val) x",
+  "right_total_fixed": "have h := p4Q2PZ37AVN_right_fixed a b c d q j k l m s u x\ncalc\n  _ = Tot.mulVec ((D u.val).mulVec (QS WR x)) := congrArg (fun v => Tot.mulVec v) h.symm\n  _ = _ := by rw [Matrix.mulVec_mulVec,p4Q2PZ37AVN_total_sector a b c d q j k l m s u,h]",
+  "quotient_pair": "exact p4Q2PZ37AVK_quotRecoupling_pair WL WR F0\n  (p4Q2PZ37AVN_transport a b c d q j k l m s u)\n  (p4Q2PZ37AVH_recoupling_transpose_mul p c d q u.val l m s)\n  (p4Q2PZ37AVH_recoupling_mul_transpose p c d q u.val l m s) x y",
+  "local_left_injective": "exact p4Q2PZ37AVL_coordinate_injective_of_project WL (UF XL) (D u.val)\n  (p4Q2PZ37AVI_frame_project XL) (p4Q2PZ37AVN_left_fixed a b c d q j k l m s u)",
+  "local_right_injective": "exact p4Q2PZ37AVL_coordinate_injective_of_project WR (UF XR) (D u.val)\n  (p4Q2PZ37AVI_frame_project XR) (p4Q2PZ37AVN_right_fixed a b c d q j k l m s u)",
+  "edge12_local": "exact p4Q2PZ37AVL_coordinate_transport_of_project WL WR F0 (UF XL) (UF XR) (D u.val)\n  (p4Q2PZ37AVN_transport a b c d q j k l m s u)\n  (p4Q2PZ37AVH_recoupling_transpose_mul p c d q u.val l m s)\n  (p4Q2PZ37AVH_recoupling_mul_transpose p c d q u.val l m s)\n  (p4Q2PZ37AVI_frame_project XR) x (p4Q2PZ37AVN_right_fixed a b c d q j k l m s u x)",
+  "edge12_global": "exact p4Q2PZ37AVL_coordinate_transport_of_project WL WR F0 (UF X1) (UF X2) Tot\n  (p4Q2PZ37AVN_transport a b c d q j k l m s u)\n  (p4Q2PZ37AVH_recoupling_transpose_mul p c d q u.val l m s)\n  (p4Q2PZ37AVH_recoupling_mul_transpose p c d q u.val l m s)\n  (p4Q2PZ37AVI_frame_project X2) x (p4Q2PZ37AVN_right_total_fixed a b c d q j k l m s u x)"
+}
