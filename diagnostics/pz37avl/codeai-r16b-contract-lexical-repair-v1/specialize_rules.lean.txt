@@ -1,0 +1,99 @@
+/-- Specialize existing typed rule applications before matching the final goal.
+The actual local variables and certified declaration types determine every
+argument. Data definitions are separate from proof rules. No replacement
+declaration or assumed residual proposition is introduced. -/
+def avlName (short : String) : Name :=
+  Name.str (Name.str (Name.mkSimple "MGAP4D") "MathlibAnalytic") short
+
+def avlLocal (short : String) : MetaM Expr := do
+  let lctx ← getLCtx
+  match lctx.findFromUserName? (Name.mkSimple short) with
+  | some d => pure (mkFVar d.fvarId)
+  | none => throwError "CodeAI missing actual local parameter {short}"
+
+def avlData (short : String) (args : Array Expr) : MetaM Expr := do
+  let n := avlName short
+  let _ ← getConstInfo n
+  let e ← mkAppM n args
+  if e.hasSorry || e.hasMVar || e.hasLevelMVar || e.hasLooseBVars then
+    throwError "CodeAI incomplete data application {short}"
+  return e
+
+def avlRule (rules : Array Name) (short : String) (args : Array Expr) : MetaM Expr := do
+  let n := avlName short
+  unless rules.contains n do
+    throwError "CodeAI unadmitted proof rule {short}"
+  logInfo m!"CODEAI_DIRECTED_STEP BEGIN {short}"
+  let e ← avlData short args
+  logInfo m!"CODEAI_DIRECTED_STEP END {short}"
+  return e
+
+def avlEqRight (proof : Expr) : MetaM Expr := do
+  let ty ← inferType proof
+  unless ty.isAppOfArity (Name.mkSimple "Eq") 3 do
+    throwError "CodeAI expected an actual equality premise"
+  return ty.getAppArgs[2]!
+
+/-- Rule composition on an actual quotient element: use the observed local
+fixedness proof and the certified total-sector identity. -/
+def avlTotalProof (rules : Array Name) (base : Array Expr) (t : Expr)
+    (fixed : Expr) (x : Expr) : MetaM Expr := do
+  let h := mkApp fixed x
+  let v ← avlEqRight h
+  avlRule rules "p4Q2PZ37AVL_total_fixed" (((base.push t).push v).push h)
+
+def avlTotalFamily (rules : Array Name) (base : Array Expr) (t : Expr)
+    (fixed : Expr) : MetaM Expr := do
+  let ty ← inferType fixed
+  match ty with
+  | .forallE _ domain _ _ =>
+    withLocalDeclD (Name.mkSimple "avlX") domain fun x => do
+      let h ← avlTotalProof rules base t fixed x
+      mkLambdaFVars #[x] h
+  | _ => throwError "CodeAI expected a quotient-element premise family"
+
+def avlSpecialized (goal : MVarId) (rules : Array Name) (label : String) : MetaM Bool :=
+    goal.withContext do
+  logInfo m!"CODEAI_DIRECTED_STEP SLOT {label}"
+  let abc ← (#["a","b","c","d","q","j","k","l","m"] : Array String).mapM avlLocal
+  let s ← avlLocal "s"
+  let t ← avlLocal "t"
+  let tv ← mkAppM (Name.str (Name.mkSimple "Fin") "val") #[t]
+  let base := abc.push s
+  let localArgs := (abc.push tv).push s
+  let fixedArgs := base.push t
+  let right := label != "left_coordinate_injective"
+  let matrix := if right then "p4Q2PZ37AVL_localMatrixR" else "p4Q2PZ37AVL_localMatrixL"
+  let frame := if right then "p4Q2PZ37AVL_global5" else "p4Q2PZ37AVL_global1"
+  let fixedName := if right then "p4Q2PZ37AVL_right_fixed" else "p4Q2PZ37AVL_left_fixed"
+  let projectName := if right then "p4Q2PZ37AVL_global5_project" else "p4Q2PZ37AVL_global1_project"
+  let A ← avlData matrix localArgs
+  let U ← avlData frame base
+  let fixed ← avlRule rules fixedName fixedArgs
+  let hU ← avlRule rules projectName base
+  let D ← avlEqRight hU
+  let proof ← if label == "genuine_edge15" then do
+    let L ← avlData "p4Q2PZ37AVL_localMatrixL" localArgs
+    let V ← avlData "p4Q2PZ37AVL_global1" base
+    let F ← avlData "p4Q2PZ37AVL_localMatrixF" localArgs
+    let h ← avlRule rules "p4Q2PZ37AVK_genuine_transport" localArgs
+    let hL ← avlRule rules "p4Q2PZ37AVK_genuine_left_inverse" localArgs
+    let hR ← avlRule rules "p4Q2PZ37AVK_genuine_right_inverse" localArgs
+    let x ← avlLocal "x"
+    let hx ← avlTotalProof rules base t fixed x
+    avlRule rules "p4Q2PZ37AVL_coordinate_transport_of_project" #[L,A,F,V,U,D,h,hL,hR,hU,x,hx]
+  else do
+    let hx ← avlTotalFamily rules base t fixed
+    avlRule rules "p4Q2PZ37AVL_coordinate_injective_of_project" #[A,U,D,hU,hx]
+  let proof ← instantiateMVars proof
+  let actual ← inferType proof
+  let target ← instantiateMVars (← goal.getType)
+  unless !proof.hasSorry && !proof.hasMVar && !proof.hasLevelMVar && !proof.hasLooseBVars do
+    throwError "CodeAI incomplete specialized proof"
+  logInfo m!"CODEAI_DIRECTED_STEP MATCH_TARGET {label}"
+  unless actual.equal target || (← isDefEq actual target) do
+    throwError "CodeAI specialized proof type does not match actual target"
+  goal.assign proof
+  logInfo m!"CODEAI_DIRECTED_STEP ASSIGNED {label}"
+  return true
+
