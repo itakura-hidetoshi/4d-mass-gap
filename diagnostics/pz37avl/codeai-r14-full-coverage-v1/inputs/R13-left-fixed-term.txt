@@ -1,0 +1,5 @@
+p4Q2PZ37AVL_quot_fixed_of_support (p4Q2PZ37AVL_localMatrixL a b c d q j k l m (↑t) s)
+  (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)
+  (Submodule.map (↑(p4Q2PZ37AVC_flat (a + b + c + d) q))
+    (p4Q2PZ37AVG_supportedSpace (a + b + c + d) q s (Z a b c d j k l m (↑t) s)))
+  (p4Q2PZ37AVK_left_range a b c d q j k l m (↑t) s) (p4Q2PZ37AVL_supported_fixed a b c d q j k l m s ↑t) x
