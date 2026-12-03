@@ -1,0 +1,174 @@
+{
+  "schema": "avl-r10-exact-direct-failure-feedback-v1",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "source_head": "071ac4e76680d862b4d320abff06c7638f8fe577",
+  "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "baseline_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "run_id": 47006492274,
+  "job_id": 143912988478,
+  "artifact_id": 15672776535,
+  "artifact_digest": "sha256:af82a189d2e43082a5853cc3855cd2ea0fcb878baf885e4b7e06f721e190f1ef",
+  "artifact_bytes_reobserved": false,
+  "observation": {
+    "blob": "2ddeefcf471095d49973a2f647e627c3b69f8cde",
+    "candidate": "CoordinateR9_0",
+    "complete": true,
+    "direct_obstruction": "Lean exit status is not zero",
+    "direct_seconds": 38.069,
+    "exit_code": 1,
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_observation": {
+      "errors": [],
+      "partial": false,
+      "source_sha256": "464690aa8703b6e28de341f8e360f0c3452bedb48154300317fd3b98427b18eb",
+      "success": true
+    },
+    "mcp_seconds": 59.202,
+    "memory_promoted": false,
+    "sha256": "464690aa8703b6e28de341f8e360f0c3452bedb48154300317fd3b98427b18eb",
+    "source_head": "071ac4e76680d862b4d320abff06c7638f8fe577",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED",
+    "direct_diagnostics": [
+      {
+        "line": 440,
+        "column": 5,
+        "severity": "error",
+        "message": "declaration uses `sorry`",
+        "origin": "direct_lean"
+      },
+      {
+        "line": 442,
+        "column": 5,
+        "severity": "error",
+        "message": "declaration uses `sorry`",
+        "origin": "direct_lean"
+      }
+    ],
+    "direct_diagnostic_scope": "actual_job_log_root_lines_only",
+    "failure_stage": "direct_lean"
+  },
+  "previous_native_repair": {
+    "actual_mcp_error": {
+      "column": 3,
+      "lean_tags": null,
+      "line": 91,
+      "message": "Unknown identifier `liftIO`",
+      "severity": "error"
+    },
+    "authority_granted": false,
+    "candidate_id": "R9Helper1",
+    "candidate_selected": false,
+    "native_receipt_digest": "f24df35502a743515d675969da8e3825db396036dbcdf62c6b2535e25b3f2d06",
+    "native_status": "ready",
+    "new_helper_sha256": "363e7fb48e0fd0df575297752f31362031ff116ea2cf9fd474041c8c183d1fb3",
+    "prior_helper_sha256": "eaed047f78317df01e9f158e77141d66fc5753468a7925a780fc35faeed6eb42",
+    "prior_source_sha256": "6c2f7220eacbcfc6bcb9336bcde655a2031a18c79ad109741948b1307c600f05",
+    "stage": "coordinate"
+  },
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "coordinate_generation": null,
+    "elapsed_candidate_seconds": 98.073,
+    "head": "071ac4e76680d862b4d320abff06c7638f8fe577",
+    "independent_ci_success": false,
+    "internal_loop_obstruction": "HOLD: coordinate: ValueError: NO_DATA: complete actual MCP errors unavailable",
+    "internal_repair_count": 1,
+    "internal_repair_transitions": [
+      {
+        "actual_mcp_error": {
+          "column": 3,
+          "lean_tags": null,
+          "line": 91,
+          "message": "Unknown identifier `liftIO`",
+          "severity": "error"
+        },
+        "authority_granted": false,
+        "candidate_id": "R9Helper1",
+        "candidate_selected": false,
+        "native_receipt_digest": "f24df35502a743515d675969da8e3825db396036dbcdf62c6b2535e25b3f2d06",
+        "native_status": "ready",
+        "new_helper_sha256": "363e7fb48e0fd0df575297752f31362031ff116ea2cf9fd474041c8c183d1fb3",
+        "prior_helper_sha256": "eaed047f78317df01e9f158e77141d66fc5753468a7925a780fc35faeed6eb42",
+        "prior_source_sha256": "6c2f7220eacbcfc6bcb9336bcde655a2031a18c79ad109741948b1307c600f05",
+        "stage": "coordinate"
+      }
+    ],
+    "mcp_calls": 1,
+    "mcp_client_starts": 1,
+    "mcp_goal_selection": null,
+    "memory_promoted": false,
+    "native_generation": null,
+    "parent_type_observation": {
+      "direct_log_sha256": "36b4ce5fd1baf1fbecb18144927103ec0a96ca651efe421fffb32d8674c8408f",
+      "evidence_blob": "035775d92f3545664ca97ecf5cb4e91dd5fb1119",
+      "new_parent_probe_calls": 0,
+      "observations": [
+        {
+          "hover_sha256": "ab7d14c083ad97771b8fdee1234cf0c462e0e64ed61204cf501072626c18869f",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+          "type_sha256": "1f73392e251dfb696d54169ac0c22dacc7e7a9e2ea2edd71c8919ba6dec860da"
+        },
+        {
+          "hover_sha256": "92525b7519b066dd733a6f54a15a8158c631cbe01c1873076d68c858fa4de9fd",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+          "type_sha256": "2c227f3aea5c96c3f6ae77207599a8647ae8cbd0793513b8aa30dc3fcc70e2d0"
+        },
+        {
+          "hover_sha256": "bad3cecbd3e300326a9a245626b8abfd3b2058ca37f047b1264b2a2fd16be489",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+          "type_sha256": "5233b95f4ab7428abbb43957a6647b68121ecf7daf889a2798313deb30d91925"
+        },
+        {
+          "hover_sha256": "85181125b7f5eaea2c231fe1949783d4e99ef3629c04508089a5cb52ba660a9e",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+          "type_sha256": "d2ab9624f6a1aef02dbdd5926651bc55b457291bf8a90ad2240b957ffdfc2628"
+        },
+        {
+          "hover_sha256": "96da377c9f7fbe28400cb934be74389341a409e5adf4b9c1ed2cd8a068c812e6",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+          "type_sha256": "aa8c89b166898f52fb04216feab297fd88e1ec85a78e27d56072437bab10a358"
+        },
+        {
+          "hover_sha256": "502f9169c464e69277ace0b277fbfea06dd1982f4231686717706f68fac81e87",
+          "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair",
+          "type_sha256": "442e2416fe4af57e10d2b746c46d0e15e9e6f39f3845657c676d2613363df022"
+        }
+      ],
+      "parent_type_digest": "f48c8312833640723d86d4a78cf19da96faf56bb99216740f0c6fbd608370302",
+      "proof_authority": false,
+      "reused_declarations": 10,
+      "reused_from_run": 46995861804,
+      "reused_hover_observations": 6,
+      "rule_pool": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+      ],
+      "scope": "exact historical input to new native applications",
+      "source_sha256": "913f3820b1eb4426cfba1a6263ae0f191591d587f540d032d187b778711160f7",
+      "status": "PARENT_RULES_OBSERVED"
+    },
+    "records": [],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "emitted_helper_source_binding": {
+    "sha256": "363e7fb48e0fd0df575297752f31362031ff116ea2cf9fd474041c8c183d1fb3",
+    "prior_sha256": "eaed047f78317df01e9f158e77141d66fc5753468a7925a780fc35faeed6eb42"
+  },
+  "repair_basis": {
+    "pin": "v4.30.0-rc2",
+    "source": "https://github.com/leanprover/lean4/blob/v4.30.0-rc2/src/Lean/Elab/Term/TermElabM.lean",
+    "operation": "withoutErrToSorry; reject incomplete expressions before serialization",
+    "effect": "Expose real elaboration obstruction; not a mathematical proof or a verified correction"
+  },
+  "source_promoted": false,
+  "memory_promoted": false
+}
