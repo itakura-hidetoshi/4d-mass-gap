@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "run_id": 47446022359,
+  "job_id": 145435651093,
+  "artifact_id": 15899987709,
+  "artifact_size_bytes": 255160,
+  "artifact_sha256": "dc84ecc5f75833c4fb965a0feec99c67d3780e70ba5724d58b758cc3d6ceee4f",
+  "archive_summary_sha256": "a70b9362aad64e584cb27b205b5425c5d25dbb836a64f6bcec9d4c2fb6f85fef",
+  "archive_raw_mcp_sha256": "01e74fe99551aabc09c026bd602fbc871b4cc7e8312b366acdf3b89ae57d7df5",
+  "archive_evaluation_sha256": "1bfb76aa0446328b30fb7ed6a2abef37b21c60813b43a1018cf045126b35dd1d",
+  "archive_receipt_sha256": "3645905148c472557399075c7fb59dc62fae277750175b7e72142a71c84ceaaa",
+  "job_log_summary_sha256": "0bc76cb5d90b33a7ee1086faf68abe812fabb5c67d6fcc7d1f989df4d3a600ed",
+  "prior_r1_sha256": "9653308d9a886b9d39497c7a4d12876a30198e90974207bb2d919d54dcc0879e",
+  "prior_r1_summary_sha256": "29db0af2690a5349d7f02f2fa21e5d742220c45073642560a6e9fb2505917ef4",
+  "prior_r1_observation_sha256": "41275321a77955cbaeaceb6ca300fcf56aac770b9e47930e67c02d71dba3f82f",
+  "source_head": "0980f25a846bcfd9c8ad0801734ad6835967ae56",
+  "canonical_head": "7b6c1710bb66451e81d53ef44d18a60e84fd1520",
+  "source_blob": "53abecc41fcbc19282c667dda0a1fb1f05166a7b",
+  "source_sha256": "7ee218a438260b3dc641ad9629ce6e03524b2eb80f40e53aa159df53e8707fe6",
+  "all_terminal_diagnostics": [
+    {
+      "column": 26,
+      "lean_tags": null,
+      "line": 229,
+      "message": "This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵p̵4̵Q̵2̵P̵Z̵3̵7̵A̵W̵D̵_̵b̵l̵o̵c̵k̵,̵\n  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵p̵4̵Q̵2̵P̵Z̵3̵7̵A̵W̵D̵_̵m̵a̵s̵k̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵k̵,̵h̵n̵e̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲p̲4̲Q̲2̲P̲Z̲3̲7̲A̲W̲D̲_̲b̲l̲o̲c̲k̲,̲ ̲p̲4̲Q̲2̲P̲Z̲3̲7̲A̲W̲D̲_̲m̲a̲s̲k̲,̲ ̲h̲k̲,̲ ̲h̲n̲e̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 313,
+      "message": "Unknown identifier `Blk`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 319,
+      "message": "Type mismatch\n  p4Q2PZ37AWD_block_sum (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s)\n    (p4Q2PZ37AWC_localMatrix C L M R q s) (p4Q2PZ37AWD_genuine_off_block C L M R q s)\nhas type\n  ∑ e,\n      p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n        (p4Q2PZ37AWC_localMatrix C L M R q s) =\n    p4Q2PZ37AWC_localMatrix C L M R q s\nbut is expected to have type\n  ∑ e, p4Q2PZ37AWD_genuineBlock C L M R q s e = p4Q2PZ37AWC_localMatrix C L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 31,
+      "lean_tags": null,
+      "line": 322,
+      "message": "Unknown identifier `Mask`\n\nNote: It is not possible to treat `Mask` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 31,
+      "lean_tags": null,
+      "line": 328,
+      "message": "Unknown identifier `Mask`\n\nNote: It is not possible to treat `Mask` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 335,
+      "message": "Type mismatch\n  p4Q2PZ37AWD_block_cross_gram (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e e'\n    (p4Q2PZ37AWC_localMatrix C L M R q s) h\nhas type\n  (p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n          (p4Q2PZ37AWC_localMatrix C L M R q s)).transpose *\n      p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e'\n        (p4Q2PZ37AWC_localMatrix C L M R q s) =\n    0\nbut is expected to have type\n  (p4Q2PZ37AWD_genuineBlock C L M R q s e).transpose * p4Q2PZ37AWD_genuineBlock C L M R q s e' = 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 339,
+      "message": "Type mismatch\n  p4Q2PZ37AWD_block_cross_cogram (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e e'\n    (p4Q2PZ37AWC_localMatrix C L M R q s) h\nhas type\n  p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n        (p4Q2PZ37AWC_localMatrix C L M R q s) *\n      (p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e'\n          (p4Q2PZ37AWC_localMatrix C L M R q s)).transpose =\n    0\nbut is expected to have type\n  p4Q2PZ37AWD_genuineBlock C L M R q s e * (p4Q2PZ37AWD_genuineBlock C L M R q s e').transpose = 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 344,
+      "message": "Type mismatch\n  p4Q2PZ37AWD_block_reconstruct (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n    (p4Q2PZ37AWC_localMatrix C L M R q s) (UF (p4Q2PZ37AWC_leftChart C L M R q s))\n    (UF (p4Q2PZ37AWC_rightChart C L M R q s)) (p4Q2PZ37AWD_genuine_off_block C L M R q s)\n    (p4Q2PZ37AWC_local_reconstruct C L M R q s) w j\nhas type\n  (UF (p4Q2PZ37AWC_leftChart C L M R q s) *\n        p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n          (p4Q2PZ37AWC_localMatrix C L M R q s))\n      w j =\n    if p4Q2PZ37AWD_rightLabel C L M R q s j = e then UF (p4Q2PZ37AWC_rightChart C L M R q s) w j else 0\nbut is expected to have type\n  (UF (p4Q2PZ37AWC_leftChart C L M R q s) * p4Q2PZ37AWD_genuineBlock C L M R q s e) w j =\n    if p4Q2PZ37AWD_rightLabel C L M R q s j = e then UF (p4Q2PZ37AWC_rightChart C L M R q s) w j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuineBlock",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_global"
+  ],
+  "classification": {
+    "AXIOM_OBSERVED_STANDARD_ONLY": 20,
+    "DIAGNOSTIC_PRESENT": 1,
+    "AXIOM_OBSTRUCTION": 8,
+    "unobserved": [],
+    "diagnostic_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuineBlock",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_reconstruct"
+    ],
+    "dependency_only": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_global"
+    ]
+  },
+  "exact_edits": [
+    {
+      "old_text": "p4Q2PZ37AWD_mask,Matrix.diagonal_apply,hk,hne]",
+      "new_text": "p4Q2PZ37AWD_mask,hk,hne]",
+      "kind": "unused_simp_argument"
+    },
+    {
+      "old_text": "  Blk fl fr e F",
+      "new_text": "  p4Q2PZ37AWD_block fl fr e F",
+      "kind": "local_notation_expansion"
+    },
+    {
+      "old_text": "= Mask fr e := by",
+      "new_text": "= p4Q2PZ37AWD_mask fr e := by",
+      "kind": "local_notation_expansion"
+    },
+    {
+      "old_text": "= Mask fl e := by",
+      "new_text": "= p4Q2PZ37AWD_mask fl e := by",
+      "kind": "local_notation_expansion"
+    }
+  ],
+  "expected_repair_lines": 387,
+  "expected_repair_blob": "579a384e42ff236a28a6af34b0d136a84169de30",
+  "expected_repair_sha256": "4077e6712df6aa24549b837196fd77a2c77a5f3a608d47b2c93423402811e0b3"
+}
