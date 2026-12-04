@@ -1,0 +1,346 @@
+{
+  "run_id": 47327817223,
+  "job_id": 145023494262,
+  "artifact_id": 15838760558,
+  "artifact_size_bytes": 295202,
+  "artifact_sha256": "21c60c86b013603905316afe6288334bb9cd7ac66078b0011023aefb995ee0fc",
+  "source_head": "5a39231bfa0e3fb77ed59b7b61bcd3fd26919661",
+  "canonical_head": "529a1d499abb1c08da66e0f3f89addce9a080934",
+  "source_blob": "da3e2bb9be5e598800cedb60e1000888aa93690f",
+  "source_sha256": "69693b00c106c50e6b8f812ec27b3fe261eb9d6752b1dd0ccb2c254ef1813fdb",
+  "summary_sha256": "b906272a772be642196db02b5ccfe3e237f0c5786a1bf7fbd207119ce0badccd",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 26,
+  "all_terminal_diagnostics": [
+    {
+      "column": 65,
+      "lean_tags": null,
+      "line": 212,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 65,
+      "lean_tags": null,
+      "line": 219,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.220620`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.220620`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.228455`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.228455`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.232733`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.232733`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 251,
+      "message": "unknown free variable `_fvar.236926`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 251,
+      "message": "unknown free variable `_fvar.236926`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 129,
+      "lean_tags": null,
+      "line": 225,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "lean_tags": null,
+      "line": 253,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 272,
+      "message": "unknown free variable `_fvar.279686`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "lean_tags": null,
+      "line": 272,
+      "message": "unknown free variable `_fvar.279686`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 277,
+      "message": "unknown free variable `_fvar.307454`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 44,
+      "lean_tags": null,
+      "line": 277,
+      "message": "unknown free variable `_fvar.307454`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_left_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_right_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_reverse",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair"
+  ],
+  "classification": {
+    "clean": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftLinear",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightLinear",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_Context",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_depth",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_eval",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_eval_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_flatMap",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_flatMap_apply",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_resolution_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_resolution_idem",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_haar_column_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftSynthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightSynthesis"
+    ],
+    "direct_unbound_context": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_left_column_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_right_column_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_transport"
+    ],
+    "free_variable_obstruction": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_reverse",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair"
+    ],
+    "sorryAx_dependency": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot"
+    ],
+    "unobserved": [],
+    "causal_hypothesis": "Section context C captured by SL/SR local notation; later free variables may be dependent effects, not independently resolved."
+  },
+  "exact_source_edits": [
+    {
+      "line": 204,
+      "old_text": "variable (C : η → Ctx a q n p)",
+      "new_text": ""
+    },
+    {
+      "line": 206,
+      "old_text": "local notation \"SL\" => (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C)",
+      "new_text": ""
+    },
+    {
+      "line": 207,
+      "old_text": "local notation \"SR\" => (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C)",
+      "new_text": ""
+    },
+    {
+      "line": 210,
+      "old_text": "theorem p4Q2PZ37AVX_left_column_inter (i : _) (e : η) :",
+      "new_text": "theorem p4Q2PZ37AVX_left_column_inter (C : η → Ctx a q n p) (i : _) (e : η) :"
+    },
+    {
+      "line": 211,
+      "old_text": "    IT n p ((Flat n p).symm (fun w => SL w (i,e))) := by",
+      "new_text": "    IT n p ((Flat n p).symm (fun w => (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) w (i,e))) := by"
+    },
+    {
+      "line": 217,
+      "old_text": "theorem p4Q2PZ37AVX_right_column_inter (i : _) (e : η) :",
+      "new_text": "theorem p4Q2PZ37AVX_right_column_inter (C : η → Ctx a q n p) (i : _) (e : η) :"
+    },
+    {
+      "line": 218,
+      "old_text": "    IT n p ((Flat n p).symm (fun w => SR w (i,e))) := by",
+      "new_text": "    IT n p ((Flat n p).symm (fun w => (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) w (i,e))) := by"
+    },
+    {
+      "line": 224,
+      "old_text": "theorem p4Q2PZ37AVX_family_transport [Fintype η] [DecidableEq η] : SL * BF = SR := by",
+      "new_text": "theorem p4Q2PZ37AVX_family_transport (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] : (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) * BF = (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) := by"
+    },
+    {
+      "line": 228,
+      "old_text": "theorem p4Q2PZ37AVX_family_reverse [Fintype η] [DecidableEq η] : SR * Matrix.transpose BF = SL := by",
+      "new_text": "theorem p4Q2PZ37AVX_family_reverse (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] : (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) * Matrix.transpose BF = (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) := by"
+    },
+    {
+      "line": 229,
+      "old_text": "  exact p4Q2PZ37AVK_reverse_transport SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C) (by",
+      "new_text": "  exact p4Q2PZ37AVK_reverse_transport (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF (p4Q2PZ37AVX_family_transport L M R q s C) (by"
+    },
+    {
+      "line": 236,
+      "old_text": "theorem p4Q2PZ37AVX_family_kernel [Fintype η] [DecidableEq η] :",
+      "new_text": "theorem p4Q2PZ37AVX_family_kernel (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] :"
+    },
+    {
+      "line": 237,
+      "old_text": "    LinearMap.ker (SR).mulVecLin = (LinearMap.ker (SL).mulVecLin).comap (BF).mulVecLin := by",
+      "new_text": "    LinearMap.ker ((p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin = (LinearMap.ker ((p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin).comap (BF).mulVecLin := by"
+    },
+    {
+      "line": 238,
+      "old_text": "  exact p4Q2PZ37AVK_kernel_comap SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C)",
+      "new_text": "  exact p4Q2PZ37AVK_kernel_comap (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF (p4Q2PZ37AVX_family_transport L M R q s C)"
+    },
+    {
+      "line": 240,
+      "old_text": "theorem p4Q2PZ37AVX_family_range [Fintype η] [DecidableEq η] :",
+      "new_text": "theorem p4Q2PZ37AVX_family_range (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] :"
+    },
+    {
+      "line": 241,
+      "old_text": "    LinearMap.range (SR).mulVecLin = LinearMap.range (SL).mulVecLin := by",
+      "new_text": "    LinearMap.range ((p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin = LinearMap.range ((p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin := by"
+    },
+    {
+      "line": 242,
+      "old_text": "  exact p4Q2PZ37AVK_range_eq SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C) (by",
+      "new_text": "  exact p4Q2PZ37AVK_range_eq (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF (p4Q2PZ37AVX_family_transport L M R q s C) (by"
+    },
+    {
+      "line": 249,
+      "old_text": "theorem p4Q2PZ37AVX_family_gram [Fintype η] [DecidableEq η] :",
+      "new_text": "theorem p4Q2PZ37AVX_family_gram (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] :"
+    },
+    {
+      "line": 250,
+      "old_text": "    Matrix.transpose SR * SR = Matrix.transpose BF * (Matrix.transpose SL * SL) * BF := by",
+      "new_text": "    Matrix.transpose (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) * (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) = Matrix.transpose BF * (Matrix.transpose (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) * (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C)) * BF := by"
+    },
+    {
+      "line": 251,
+      "old_text": "  exact p4Q2PZ37AVK_gram_transport SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C)",
+      "new_text": "  exact p4Q2PZ37AVK_gram_transport (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF (p4Q2PZ37AVX_family_transport L M R q s C)"
+    },
+    {
+      "line": 253,
+      "old_text": "def p4Q2PZ37AVX_familyQuot [Fintype η] [DecidableEq η] :",
+      "new_text": "def p4Q2PZ37AVX_familyQuot (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] :"
+    },
+    {
+      "line": 254,
+      "old_text": "    ((IR × η → ℝ) ⧸ LinearMap.ker (SR).mulVecLin) ≃ₗ[ℝ] ((IL × η → ℝ) ⧸ LinearMap.ker (SL).mulVecLin) :=",
+      "new_text": "    ((IR × η → ℝ) ⧸ LinearMap.ker ((p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin) ≃ₗ[ℝ] ((IL × η → ℝ) ⧸ LinearMap.ker ((p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C)).mulVecLin) :="
+    },
+    {
+      "line": 255,
+      "old_text": "  p4Q2PZ37AVK_quotRecoupling SL SR BF",
+      "new_text": "  p4Q2PZ37AVK_quotRecoupling (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF"
+    },
+    {
+      "line": 270,
+      "old_text": "theorem p4Q2PZ37AVX_family_quot_synthesis [Fintype η] [DecidableEq η] (x : _) :",
+      "new_text": "theorem p4Q2PZ37AVX_family_quot_synthesis (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] (x : _) :"
+    },
+    {
+      "line": 271,
+      "old_text": "    QS SL (p4Q2PZ37AVX_familyQuot L M R q s C x)=QS SR x := by",
+      "new_text": "    QS (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_familyQuot L M R q s C x)=QS (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) x := by"
+    },
+    {
+      "line": 272,
+      "old_text": "  exact p4Q2PZ37AVK_quotRecoupling_synthesis SL SR BF _ _ _ x",
+      "new_text": "  exact p4Q2PZ37AVK_quotRecoupling_synthesis (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF _ _ _ x"
+    },
+    {
+      "line": 274,
+      "old_text": "theorem p4Q2PZ37AVX_family_quot_pair [Fintype η] [DecidableEq η] (x y : _) :",
+      "new_text": "theorem p4Q2PZ37AVX_family_quot_pair (C : η → Ctx a q n p) [Fintype η] [DecidableEq η] (x y : _) :"
+    },
+    {
+      "line": 275,
+      "old_text": "    p4Q2PZ37AVK_quotPair SL (p4Q2PZ37AVX_familyQuot L M R q s C x)",
+      "new_text": "    p4Q2PZ37AVK_quotPair (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_familyQuot L M R q s C x)"
+    },
+    {
+      "line": 276,
+      "old_text": "      (p4Q2PZ37AVX_familyQuot L M R q s C y) = p4Q2PZ37AVK_quotPair SR x y := by",
+      "new_text": "      (p4Q2PZ37AVX_familyQuot L M R q s C y) = p4Q2PZ37AVK_quotPair (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) x y := by"
+    },
+    {
+      "line": 277,
+      "old_text": "  exact p4Q2PZ37AVK_quotRecoupling_pair SL SR BF _ _ _ x y",
+      "new_text": "  exact p4Q2PZ37AVK_quotRecoupling_pair (p4Q2PZ37AVX_leftSynthesis L M R q s (n := n) (p := p) (η := η) C) (p4Q2PZ37AVX_rightSynthesis L M R q s (n := n) (p := p) (η := η) C) BF _ _ _ x y"
+    }
+  ],
+  "expected_repair_blob": "357ffa90abbd17280889cb5c0a684f0412f4306d",
+  "expected_repair_sha256": "71e1db0360ba801b5f32c57561dcc691ff175345554293970791c17f7ca9ffbb"
+}
