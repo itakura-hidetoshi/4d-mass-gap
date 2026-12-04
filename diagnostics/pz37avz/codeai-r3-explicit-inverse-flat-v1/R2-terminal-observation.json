@@ -1,0 +1,97 @@
+{
+  "run_id": 47364098270,
+  "job_id": 145149213295,
+  "artifact_id": 15854074925,
+  "artifact_size_bytes": 242955,
+  "artifact_sha256": "329fa9d99e0f0498e71b139b1537e35c7062c51f55da90ce5b03b01b79ce9ffd",
+  "source_head": "e2fbb0a030e396090fc786d56026a421d8ab0bd5",
+  "canonical_head": "346c0f96396fe875d1be881769970169228a270e",
+  "source_blob": "a2fd6cdc776942e4a602d3b919f0a38334cdc551",
+  "source_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99",
+  "summary_sha256": "6eaf2b3bfb9693b98739c821fe7873effc8a41b53a4dacf8eea6cbf9b66c39cd",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 26,
+  "raw_mcp_sha256": "623abf6675ebb2ad14aa1ac5ebb9331a7cd5c4a6a8ab0cf507f4e6694c75c89b",
+  "all_terminal_diagnostics": [
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 157,
+      "message": "Type mismatch: After simplification, term\n  rfl\n has type\n  True\nbut is expected to have type\n  U ((S a q) (x, ((S q r).symm k).1)) i * V ((S b r) (y, ((S q r).symm k).2)) j * B k t =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) (x, y)\n        ((S q r).symm k) *\n      B k t",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sew_column"
+  ],
+  "classification": {
+    "clean": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftEdge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightEdge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pairFrame",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_apply",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_mul",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sewLinear",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_flat_append",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_context_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_quotient_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_LeftIndex",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_RightIndex",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_synthesis_square"
+    ],
+    "direct": [
+      "sew_column"
+    ],
+    "dependency": [],
+    "unobserved": [],
+    "local_trials": {
+      "line": 157,
+      "snippets": [
+        "assumption",
+        "simp",
+        "aesop",
+        "rfl",
+        "simpa"
+      ],
+      "all_failed": true,
+      "goal_sha256": "20ac851ff582dbc3412a35b6442a1325232bbbd2a668f0d26e04b363adae96e7",
+      "trials_sha256": "f5b92be8b1bd0fa114a5a7698d16d4c696395aa0259d33d82728836934d491aa",
+      "selection_sha256": "ff57f56831dc600436a3880a0b1d429c7d6b3b72af1475e5c441aebd4b3b7fb0",
+      "note": "Single-line replacement retained multiline using term; no clean admitted trial."
+    }
+  },
+  "prior_startup_failure": {
+    "run_id": 47363643013,
+    "job_id": 145147636921,
+    "head": "3698037cc8219656a6c21fe9b284a16b3d38f3aa",
+    "stage": "Bind pack and source pins",
+    "cause": "pack-r1.json instead of pack-r2.json",
+    "lean_called": false,
+    "fix_head": "e2fbb0a030e396090fc786d56026a421d8ab0bd5"
+  },
+  "exact_proof_edit": {
+    "start_line": 157,
+    "end_line": 161,
+    "old_text": "  simpa only [Equiv.symm_apply_apply,Matrix.kronecker_apply] using\n    (rfl : (U (S a q (x,((S q r).symm k).1)) i *\n      V (S b r (y,((S q r).symm k).2)) j) * B k t =\n      (U (S a q (x,((S q r).symm k).1)) i *\n      V (S b r (y,((S q r).symm k).2)) j) * B k t)\n",
+    "new_text": "  have hU : (Flat a q).symm (fun w => U w i) x ((S q r).symm k).1 =\n      U (S a q (x,((S q r).symm k).1)) i := by\n    calc\n      _ = Flat a q ((Flat a q).symm (fun w => U w i))\n          (S a q (x,((S q r).symm k).1)) :=\n        (p4Q2PZ37AVZ_flat_append a q _ x ((S q r).symm k).1).symm\n      _ = _ := by rw [LinearEquiv.apply_symm_apply]\n  have hV : (Flat b r).symm (fun w => V w j) y ((S q r).symm k).2 =\n      V (S b r (y,((S q r).symm k).2)) j := by\n    calc\n      _ = Flat b r ((Flat b r).symm (fun w => V w j))\n          (S b r (y,((S q r).symm k).2)) :=\n        (p4Q2PZ37AVZ_flat_append b r _ y ((S q r).symm k).2).symm\n      _ = _ := by rw [LinearEquiv.apply_symm_apply]\n  rw [Equiv.symm_apply_apply,Matrix.kroneckerMap_apply]\n  rw [hU,hV]\n"
+  },
+  "expected_repair_blob": "7be3b58c69713ebf227a6122dfa364ebe40c05a6",
+  "expected_repair_sha256": "6956369aec24a20c6fc6e5e1a7f91cd553fc202d9644abfc160f6ffb2dc785b3"
+}
