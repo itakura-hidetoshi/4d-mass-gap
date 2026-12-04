@@ -1,0 +1,1742 @@
+{
+  "baseline_commit": "1e12afc2e42699087d2e50f956381f7c70baee12",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 54.599,
+  "head": "bfa4148544af20aa077b663e9a8c6340fd4a6537",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avu-r2-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 1,
+  "internal_repair_transitions": [
+    {
+      "actual_error": {
+        "column": 7,
+        "lean_tags": null,
+        "line": 93,
+        "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "all_observed_errors": [
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 93,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 204,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 211,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 235,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 242,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 266,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 273,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 297,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 304,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 328,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 335,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 223,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right12 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left12 a b c d q j k l m s) fun t => (p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 254,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right23 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left23 a b c d q j k l m s) fun t => (p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 285,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right34 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left34 a b c d q j k l m s) fun t => (p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 316,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right45 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left45 a b c d q j k l m s) fun t => (p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 347,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s)) (x t) =\n    ∑ t,\n      (QS (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s))\n        ((p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right15 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left15 a b c d q j k l m s) fun t => (p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "authority_granted": false,
+      "candidate_id": "AVUR2Structural",
+      "candidate_selected": false,
+      "covered_slots": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap_bijective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left12",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right12",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12_componentwise",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left23",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right23",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23_componentwise",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left34",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right34",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34_componentwise",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left45",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right45",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45_componentwise",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15_componentwise"
+      ],
+      "input_kind": "exact_sector_instance_structural_repair",
+      "native_receipt_digest": "bd0705bed92623de312ab088760e4aa4f22b06401ad26a3aaccb731667218bf6",
+      "native_status": "ready",
+      "new_helper_sha256": "ca4718b4218d410b6f05a991f50764639cfac6c369fa6f06352defdea0acda9b",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+      "prior_source_sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+      "stage": "exact_sector_instance_structural_repair"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "bb239d326e455a5b3944d365fcaa824ed25bf159",
+      "candidate": "AVUR2A1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 35,
+        "all_diagnostics": [
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 208,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 208,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 205,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 219,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 219,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 216,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 247,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 247,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 244,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 258,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 258,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 255,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 286,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 286,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 283,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 297,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 297,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 294,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 325,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 325,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 322,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 336,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 336,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 333,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 364,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 364,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 361,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 375,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 375,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 372,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 35,
+        "last_audit_line": 434,
+        "observed_scope": [
+          1,
+          434
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 400,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 29,
+            "diagnostics": [],
+            "end_line": 36,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_mulVec",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 401,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 37,
+            "diagnostics": [],
+            "end_line": 51,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_fin_orth",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 402,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 52,
+            "diagnostics": [],
+            "end_line": 55,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_family",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 403,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 56,
+            "diagnostics": [],
+            "end_line": 65,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sumSynthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 404,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 66,
+            "diagnostics": [],
+            "end_line": 84,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sector_action",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 405,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 85,
+            "diagnostics": [],
+            "end_line": 96,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_injective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 406,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 97,
+            "diagnostics": [],
+            "end_line": 106,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_total_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 407,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 107,
+            "diagnostics": [],
+            "end_line": 121,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 408,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 122,
+            "diagnostics": [],
+            "end_line": 128,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 409,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 129,
+            "diagnostics": [],
+            "end_line": 156,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap_bijective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 410,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 157,
+            "diagnostics": [],
+            "end_line": 168,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalEquiv",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 411,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 169,
+            "diagnostics": [],
+            "end_line": 171,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_changePresentation",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 412,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 172,
+            "diagnostics": [],
+            "end_line": 183,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_presentation_image",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 413,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 184,
+            "diagnostics": [],
+            "end_line": 191,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 414,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 192,
+            "diagnostics": [],
+            "end_line": 199,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 415,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 200,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 208,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 208,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 205,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 210,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 416,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 211,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 219,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 219,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 216,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 221,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 417,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 222,
+            "diagnostics": [],
+            "end_line": 224,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 418,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 225,
+            "diagnostics": [],
+            "end_line": 238,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 419,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 239,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 247,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 247,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 244,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 249,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 420,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 250,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 258,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 258,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 255,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 260,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 421,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 261,
+            "diagnostics": [],
+            "end_line": 263,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 422,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 264,
+            "diagnostics": [],
+            "end_line": 277,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 423,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 278,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 286,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 286,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 283,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 288,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 424,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 289,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 297,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 297,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 294,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 299,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 425,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 300,
+            "diagnostics": [],
+            "end_line": 302,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 426,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 303,
+            "diagnostics": [],
+            "end_line": 316,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 427,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 317,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 325,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 325,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 322,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 327,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 428,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 328,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 336,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 336,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 333,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 338,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 429,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 339,
+            "diagnostics": [],
+            "end_line": 341,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 430,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 342,
+            "diagnostics": [],
+            "end_line": 355,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 431,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 356,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 364,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 364,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 361,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 366,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 432,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 367,
+            "diagnostics": [
+              {
+                "column": 62,
+                "lean_tags": null,
+                "line": 375,
+                "message": "unexpected token ':='; expected ')', ',' or ':'",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 61,
+                "lean_tags": null,
+                "line": 375,
+                "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 6,
+                "lean_tags": [
+                  "unsolvedGoals"
+                ],
+                "line": 372,
+                "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 377,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 433,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 378,
+            "diagnostics": [],
+            "end_line": 380,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 434,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 381,
+            "diagnostics": [],
+            "end_line": 399,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 434,
+        "source_sha256": "ca4718b4218d410b6f05a991f50764639cfac6c369fa6f06352defdea0acda9b",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVU",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 208,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 208,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 205,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 219,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 219,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 216,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 247,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 247,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 244,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 258,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 258,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 255,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 286,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 286,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 283,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 297,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 297,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 294,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 325,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 325,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 322,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 336,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 336,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 333,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 364,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 364,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 361,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 62,
+          "lean_tags": null,
+          "line": 375,
+          "message": "unexpected token ':='; expected ')', ',' or ':'",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 61,
+          "lean_tags": null,
+          "line": 375,
+          "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 6,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 372,
+          "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 208,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 208,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 205,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 219,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 219,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 216,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 247,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 247,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 244,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 258,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 258,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 255,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 286,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 286,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 283,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 297,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 297,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 294,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 325,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 325,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 322,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 336,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 336,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 333,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 364,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 364,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 361,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          },
+          {
+            "column": 62,
+            "lean_tags": null,
+            "line": 375,
+            "message": "unexpected token ':='; expected ')', ',' or ':'",
+            "severity": "error"
+          },
+          {
+            "column": 61,
+            "lean_tags": null,
+            "line": 375,
+            "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+            "severity": "error"
+          },
+          {
+            "column": 6,
+            "lean_tags": [
+              "unsolvedGoals"
+            ],
+            "line": 372,
+            "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "ca4718b4218d410b6f05a991f50764639cfac6c369fa6f06352defdea0acda9b",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 54.555,
+      "memory_promoted": false,
+      "sha256": "ca4718b4218d410b6f05a991f50764639cfac6c369fa6f06352defdea0acda9b",
+      "source_head": "bfa4148544af20aa077b663e9a8c6340fd4a6537",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}
