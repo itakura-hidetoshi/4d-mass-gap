@@ -1,0 +1,646 @@
+{
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftLinear",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightLinear",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_eval",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_eval_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_flatMap",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_flatMap_apply",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_haar_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_left",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_right",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_left_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_right_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_reverse",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair"
+  ],
+  "all_terminal_diagnostics": [
+    {
+      "column": 51,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 38,
+      "message": "unsolved goals\nn p f g v : ℕ\nD : AvxMat f g\nB : AvxMat (p + g) v\nA A' : AvxMat n p\n⊢ (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A D + Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A' D).submatrix\n        ⇑(p4Q2PZ37AVB_append n f).symm ⇑(p4Q2PZ37AVB_append p g).symm *\n      B =\n    ((Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A D).submatrix ⇑(p4Q2PZ37AVB_append n f).symm\n          ⇑(p4Q2PZ37AVB_append p g).symm +\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A' D).submatrix ⇑(p4Q2PZ37AVB_append n f).symm\n          ⇑(p4Q2PZ37AVB_append p g).symm) *\n      B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 46,
+      "message": "unsolved goals\nn p f g v : ℕ\nD : AvxMat f g\nB : AvxMat (p + g) v\nr : ℝ\nA : AvxMat n p\n⊢ (r • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A D).submatrix ⇑(p4Q2PZ37AVB_append n f).symm\n        ⇑(p4Q2PZ37AVB_append p g).symm *\n      B =\n    r •\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A D).submatrix ⇑(p4Q2PZ37AVB_append n f).symm\n          ⇑(p4Q2PZ37AVB_append p g).symm *\n      B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 51,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 58,
+      "message": "unsolved goals\nn p f g v : ℕ\nD : AvxMat f g\nB : AvxMat (g + p) v\nA A' : AvxMat n p\n⊢ (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A + Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A').submatrix\n        ⇑(p4Q2PZ37AVB_append f n).symm ⇑(p4Q2PZ37AVB_append g p).symm *\n      B =\n    ((Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A).submatrix ⇑(p4Q2PZ37AVB_append f n).symm\n          ⇑(p4Q2PZ37AVB_append g p).symm +\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A').submatrix ⇑(p4Q2PZ37AVB_append f n).symm\n          ⇑(p4Q2PZ37AVB_append g p).symm) *\n      B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 66,
+      "message": "unsolved goals\nn p f g v : ℕ\nD : AvxMat f g\nB : AvxMat (g + p) v\nr : ℝ\nA : AvxMat n p\n⊢ (r • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A).submatrix ⇑(p4Q2PZ37AVB_append f n).symm\n        ⇑(p4Q2PZ37AVB_append g p).symm *\n      B =\n    r •\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) D A).submatrix ⇑(p4Q2PZ37AVB_append f n).symm\n          ⇑(p4Q2PZ37AVB_append g p).symm *\n      B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 141,
+      "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a * U = U\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (n + q) ι (JH n q s A)\nbut is expected to have type\n  Res (n + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\nn : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nA : AvxMat n n\nX : Res n ι A\nq s : ℕ\ni : (k : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F k)\nU : Matrix (Word (n + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH n q s A\nhg : U.transpose * U = 1\n⊢ JH n q s A * U = U",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 79,
+      "lean_tags": null,
+      "line": 163,
+      "message": "failed to synthesize instance of type class\n  OfNat\n    (Matrix\n      (((i : p4Q2PZ37AVW_Index L × (p4Q2PZ37AVW_Index M × p4Q2PZ37AVW_Index R) × Fin (Deg M + Deg R + 1)) ×\n          p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_rightHaar L M R q s).F i)) ×\n        η)\n      (((i : p4Q2PZ37AVW_Index L × (p4Q2PZ37AVW_Index M × p4Q2PZ37AVW_Index R) × Fin (Deg M + Deg R + 1)) ×\n          p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_rightHaar L M R q s).F i)) ×\n        η)\n      ℝ)\n    1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  Matrix\n    (((i : p4Q2PZ37AVW_Index L × (p4Q2PZ37AVW_Index M × p4Q2PZ37AVW_Index R) × Fin (Deg M + Deg R + 1)) ×\n        p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_rightHaar L M R q s).F i)) ×\n      η)\n    (((i : p4Q2PZ37AVW_Index L × (p4Q2PZ37AVW_Index M × p4Q2PZ37AVW_Index R) × Fin (Deg M + Deg R + 1)) ×\n        p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_rightHaar L M R q s).F i)) ×\n      η)\n    ℝ\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 79,
+      "lean_tags": null,
+      "line": 167,
+      "message": "failed to synthesize instance of type class\n  OfNat\n    (Matrix\n      (((i : ((p4Q2PZ37AVW_Index L × p4Q2PZ37AVW_Index M) × Fin (Deg L + Deg M + 1)) × p4Q2PZ37AVW_Index R) ×\n          p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_leftHaar L M R q s).F i)) ×\n        η)\n      (((i : ((p4Q2PZ37AVW_Index L × p4Q2PZ37AVW_Index M) × Fin (Deg L + Deg M + 1)) × p4Q2PZ37AVW_Index R) ×\n          p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_leftHaar L M R q s).F i)) ×\n        η)\n      ℝ)\n    1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  Matrix\n    (((i : ((p4Q2PZ37AVW_Index L × p4Q2PZ37AVW_Index M) × Fin (Deg L + Deg M + 1)) × p4Q2PZ37AVW_Index R) ×\n        p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_leftHaar L M R q s).F i)) ×\n      η)\n    (((i : ((p4Q2PZ37AVW_Index L × p4Q2PZ37AVW_Index M) × Fin (Deg L + Deg M + 1)) × p4Q2PZ37AVW_Index R) ×\n        p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_leftHaar L M R q s).F i)) ×\n      η)\n    ℝ\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "lean_tags": null,
+      "line": 172,
+      "message": "Failed to infer type of definition `p4Q2PZ37AVX_leftSynthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "lean_tags": null,
+      "line": 175,
+      "message": "Failed to infer type of definition `p4Q2PZ37AVX_rightSynthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 25,
+      "lean_tags": null,
+      "line": 178,
+      "message": "Unknown identifier `p4Q2PZ37AVX_leftSynthesis` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 25,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `p4Q2PZ37AVX_rightSynthesis` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 183,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 184,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 184,
+      "message": "unknown free variable `_fvar.219304`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 184,
+      "message": "unknown free variable `_fvar.219306`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 184,
+      "message": "unknown free variable `_fvar.219308`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 184,
+      "message": "unknown free variable `_fvar.219310`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 184,
+      "message": "unknown free variable `_fvar.219312`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 190,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 191,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 191,
+      "message": "unknown free variable `_fvar.222193`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 191,
+      "message": "unknown free variable `_fvar.222195`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 191,
+      "message": "unknown free variable `_fvar.222197`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 191,
+      "message": "unknown free variable `_fvar.222199`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 71,
+      "lean_tags": null,
+      "line": 191,
+      "message": "unknown free variable `_fvar.222201`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 68,
+      "lean_tags": null,
+      "line": 196,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "lean_tags": null,
+      "line": 200,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 201,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 20,
+      "lean_tags": null,
+      "line": 204,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 52,
+      "lean_tags": null,
+      "line": 204,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 205,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 208,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "lean_tags": null,
+      "line": 208,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 209,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 212,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 27,
+      "lean_tags": null,
+      "line": 212,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 213,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 216,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 8,
+      "lean_tags": null,
+      "line": 222,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 53,
+      "lean_tags": null,
+      "line": 222,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 223,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "lean_tags": null,
+      "line": 226,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 69,
+      "lean_tags": null,
+      "line": 227,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSR` has not been implemented\n  SR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 228,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR1.AVXR1.Candidate.0.MGAP4D.MathlibAnalytic.termSL` has not been implemented\n  SL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 248,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftSynthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 249,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightSynthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 254,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 255,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 257,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 258,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 259,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 69,
+      "lean_tags": null,
+      "line": 197,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 75,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225082`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 75,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225084`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 75,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225086`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 75,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225088`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 75,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225090`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225082`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225084`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225086`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225088`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 197,
+      "message": "unknown free variable `_fvar.225090`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 198,
+      "message": "Unknown identifier `L`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 35,
+      "lean_tags": null,
+      "line": 198,
+      "message": "Unknown identifier `M`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 198,
+      "message": "Unknown identifier `R`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 198,
+      "message": "Unknown identifier `q`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 198,
+      "message": "Unknown identifier `s`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "artifact_bytes": 246855,
+  "artifact_bytes_verified": true,
+  "artifact_id": 15830984902,
+  "artifact_sha256": "4cb589ae2668256970a03c835db68eba6aed30aac845b78d79bff1297a55b638",
+  "canonical_head": "529a1d499abb1c08da66e0f3f89addce9a080934",
+  "classification": [
+    "four rectangular Kronecker submatrix distribution residual goals",
+    "dependent rewrite motive at Haar frame support",
+    "two block identity decidable equality failures",
+    "two underconstrained familyMatrix degree/type inference failures",
+    "dependent downstream missing declarations and sorryAx"
+  ],
+  "exact_source_edits": [
+    {
+      "line": 40,
+      "new_text": "        rw [Matrix.add_kronecker]\n        rfl",
+      "old_text": "        rw [Matrix.add_kronecker]"
+    },
+    {
+      "line": 48,
+      "new_text": "        rw [Matrix.smul_kronecker]\n        rfl",
+      "old_text": "        rw [Matrix.smul_kronecker]"
+    },
+    {
+      "line": 60,
+      "new_text": "        rw [Matrix.kronecker_add]\n        rfl",
+      "old_text": "        rw [Matrix.kronecker_add]"
+    },
+    {
+      "line": 68,
+      "new_text": "        rw [Matrix.kronecker_smul]\n        rfl",
+      "old_text": "        rw [Matrix.kronecker_smul]"
+    },
+    {
+      "line": 141,
+      "new_text": "  have hf : JH n q s A * U=U := by\n    calc\n      _ = (U*U.transpose)*U :=\n        congrArg (fun P : AvxMat (n+q) (n+q) => P*U) hp.symm\n      _ = _ := by rw [Matrix.mul_assoc,hg,Matrix.mul_one]",
+      "old_text": "  have hf : JH n q s A * U=U := by rw [← hp,Matrix.mul_assoc,hg,Matrix.mul_one]"
+    },
+    {
+      "line": 152,
+      "new_text": "section Rotation\nattribute [local instance 10] Classical.decEq",
+      "old_text": "section Rotation"
+    },
+    {
+      "line": 173,
+      "new_text": "  p4Q2PZ37AVK_familyMatrix (n := a+q) (N := n+p) (fun e : η => p4Q2PZ37AVX_flatMap (C e)) FL",
+      "old_text": "  p4Q2PZ37AVK_familyMatrix (fun e => p4Q2PZ37AVX_flatMap (C e)) FL"
+    },
+    {
+      "line": 176,
+      "new_text": "  p4Q2PZ37AVK_familyMatrix (n := a+q) (N := n+p) (fun e : η => p4Q2PZ37AVX_flatMap (C e)) FR",
+      "old_text": "  p4Q2PZ37AVK_familyMatrix (fun e => p4Q2PZ37AVX_flatMap (C e)) FR"
+    },
+    {
+      "line": 197,
+      "new_text": "  exact p4Q2PZ37AVK_family_transport (n := a+q) (N := n+p) (fun e : η => p4Q2PZ37AVX_flatMap (C e)) FL FR",
+      "old_text": "  exact p4Q2PZ37AVK_family_transport (fun e => p4Q2PZ37AVX_flatMap (C e)) FL FR"
+    }
+  ],
+  "expected_repair_blob": "2230e47c57292281289ee40d79f0767b69309add",
+  "expected_repair_sha256": "580aafa7c4ee4194b849bd64704bc6f5f9be508fe5186976375b7288edca8327",
+  "job_id": 144990400656,
+  "old_source_replayed": false,
+  "raw_mcp_audit_count": 19,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_blob": "8f45f17351ff48245138e6d9f79b11d8d91ef68c",
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_sha256": "8f76a830e9a8a90a6f367b75d56a242a18cf438bcc8478964251a7a904977450",
+  "run_id": 47318125920,
+  "source_blob": "f1e6936d2d2820aa753b84748bd9055ce72e469d",
+  "source_head": "2f1a480e169afe18652b75fabc9bc0caa2644a48",
+  "source_sha256": "e7d136b22ad68e4fca4d249f102ca7ee118addf82fe8726ef37d9537140f6246",
+  "summary_blob": "cef76e0e511e60dabcbb75c4d4ac86795bbb079c",
+  "summary_matches_job_log": true,
+  "summary_sha256": "1f4a63f65138f7c1b734518a42e90078a554c5dda5663be9df3bec054f2047a9"
+}
