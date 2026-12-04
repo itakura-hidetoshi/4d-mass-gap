@@ -74,7 +74,7 @@ jobs:
           persist-credentials: false
       - name: Select exact AVZ R2 pack
         id: pack
-        run: echo "pack=diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/pack-r1.json" >> "$GITHUB_OUTPUT"
+        run: echo "pack=diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/pack-r2.json" >> "$GITHUB_OUTPUT"
   verify:
     needs: select
     uses: ./.github/workflows/lean-warm-sandbox-reusable-avz-codeai-r2-nested-word-sewing-v1.yml
