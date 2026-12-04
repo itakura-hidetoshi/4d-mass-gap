@@ -1,0 +1,141 @@
+{
+  "run_id": 47334607977,
+  "job_id": 145046780009,
+  "artifact_id": 15840404665,
+  "artifact_size_bytes": 226259,
+  "artifact_sha256": "36e7cc9b4908f456cb2abbf8c9af5e633a43adc01ad98bea67dde481c0389859",
+  "source_head": "f02f22c850b14ed6fcebbb54c6c25bf5c7914439",
+  "canonical_head": "1b42a031e4dc92e1013d42e17ea73a5e41a1f5b2",
+  "source_blob": "51e7561dabcf1376d5da03c1bafa068597a0c854",
+  "source_sha256": "8d62aa07505cf794284c8c89e6313c35be0b2216d9a2b0feaa481ba94005186a",
+  "summary_sha256": "1bcef6ddf6018218b6a53735491c16be67dbe1f7ce130a8d5e1de3e63d7b6443",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 23,
+  "all_terminal_diagnostics": [
+    {
+      "column": 11,
+      "lean_tags": null,
+      "line": 112,
+      "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B\n\ncase node.refine_2\nL R : FT\nihL : ∀ (q s : ℕ), Gen L q s ≤ Sp (Deg L) q s (Inp L)\nihR : ∀ (q s : ℕ), Gen R q s ≤ Sp (Deg R) q s (Inp R)\nq s j k : ℕ\nD : AvyMat (Deg L) (Deg L)\nH : AvyMat (Deg R) (Deg R)\nB : AvyMat (Deg L + Deg R) q\nhD : D ∈ Gen L (Deg L) j\nhH : H ∈ Gen R (Deg R) k\nhB : B ∈ Br (Deg L) (Deg R) q j k s\nhDL : Inp L * D = D\nleft✝² : D * P (Deg L) j = D\nhDI : IT (Deg L) (Deg L) D\nhHL : Inp R * H = H\nleft✝¹ : H * P (Deg R) k = H\nhHI : IT (Deg R) (Deg R) H\nhBI : IT (Deg L + Deg R) q B\nleft✝ : E (Deg L) (Deg R) j k * B = B\nhBP : B * P q s = B\n⊢ K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 52,
+      "lean_tags": null,
+      "line": 136,
+      "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 155,
+      "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.60\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 162,
+      "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.94\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 141,
+      "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.73\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "lean_tags": null,
+      "line": 141,
+      "message": "invalid 'calc' step, left-hand side is\n  true : Bool\nbut previous right-hand side is\n  (∑ j ∈ Finset.range (Deg L + 1), ∑ k ∈ Finset.range (Deg R + 1), K (Deg L) (Deg R) (Cut L j) (Cut R k)) *\n    X : Matrix (Word (Deg L + Deg R)) (Word q) ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated_le",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_sum_sewn",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_supported_le",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated_eq_supported",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_haar_fixed_iff",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_range_iff"
+  ],
+  "classification": {
+    "clean": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_input_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_input_idem",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_inter",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_idem",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_supported",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_complete",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_sew_mem",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_branch_piece",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_piece_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_space_iff",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_project"
+    ],
+    "direct": [
+      "generated_le",
+      "sum_sewn",
+      "supported_le"
+    ],
+    "dependency": [
+      "generated_eq_supported",
+      "haar_fixed_iff",
+      "frame_range_iff"
+    ],
+    "unobserved": []
+  },
+  "exact_source_edits": [
+    {
+      "line": 112,
+      "old_text": "    · rw [Matrix.mul_assoc,hBP]",
+      "new_text": "    · change (K (Deg L) (Deg R) D H * B) * P q s = K (Deg L) (Deg R) D H * B\n      rw [Matrix.mul_assoc,hBP]"
+    },
+    {
+      "line": 136,
+      "old_text": "      K (Deg L) (Deg R) (Cut L j) (Cut R k) * X) = Inp (.node L R) * X := by",
+      "new_text": "      K (Deg L) (Deg R) (Cut L j) (Cut R k) * X) = K (Deg L) (Deg R) (Inp L) (Inp R) * X := by"
+    },
+    {
+      "line": 141,
+      "old_text": "    _ = Inp (.node L R)*X := by",
+      "new_text": "    _ = K (Deg L) (Deg R) (Inp L) (Inp R)*X := by"
+    },
+    {
+      "line": 144,
+      "old_text": "      simp only [p4Q2PZ37AVY_cut_complete,p4Q2PZ37AVW_input]",
+      "new_text": "      simp only [p4Q2PZ37AVY_cut_complete]"
+    },
+    {
+      "line": 152,
+      "old_text": "    intro q s X hX",
+      "new_text": "    intro q s\n    change Sp (Deg L+Deg R) q s (K (Deg L) (Deg R) (Inp L) (Inp R)) ≤\n      (Gen (.node L R) q s : Submodule ℝ (AvyMat (Deg L+Deg R) q))\n    intro X hX"
+    },
+    {
+      "line": 153,
+      "old_text": "    obtain ⟨hL,hR,hI⟩ := (p4Q2PZ37AVG_supported_mem _ _ _ _ _).mp hX",
+      "new_text": "    obtain ⟨hL,hR,hI⟩ := (p4Q2PZ37AVG_supported_mem (Deg L+Deg R) q s\n      (K (Deg L) (Deg R) (Inp L) (Inp R)) X).mp hX"
+    }
+  ],
+  "expected_repair_blob": "718e854317e0a5a925ec0108e92736832f5b4bfa",
+  "expected_repair_sha256": "9f377ab7c4a0dac7d252b7b6b1c325b1e986223e5252a76b9a5b63ffe8bfe507"
+}
