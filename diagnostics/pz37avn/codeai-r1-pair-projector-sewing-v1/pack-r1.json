@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "baseline_commit": "a12efef22e016c32e71d4afe09b0f99a97495e12",
+  "baseline_mgap4d_tree": "9a0960375a9275da0f6e1d94c89f6f0856de2275",
+  "baseline_blobs": {
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSharedPairBlockIdentificationV5_PZ37AVM.lean": "b83039b80e29aa2de2778605c77416ea7028c767",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSharedChannelLocalEdgeIdentificationV5_PZ37AVL.lean": "55b2a13b05d42078d929807760a35e28b4763200",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineQuotientRecouplingV5_PZ37AVK.lean": "ef4ca3a9166ad015657485ad3ec8d8ef630f9672",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthogonalRecouplingV5_PZ37AVH.lean": "7986696979a5f434623897ff1a381e0155273e21",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFusionProjectorRankV5_PZ37AVB.lean": "842ff3116fdd22b96291963160c8325e6bd86d8d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTrivalentIntertwinerSpaceV5_PZ37AVC.lean": "b421e3609806d2be85b6024cf177edd04393e68c",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineBinaryFusionTreeSewingV5_PZ37AVE.lean": "ca5131de1f59b8c849dc98d3fd54fdd1cbb5288e"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineSharedPairBlockIdentificationV5_PZ37AVM",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AVN",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_context_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_quot_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_liftPair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_contextMatrix",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_pair_channel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_sew_formula",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_sew_flat",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_lift_input",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_lift_total",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_context_project",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_sector_idem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_total_sector",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_leftSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_rightSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_left_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_right_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_right_total_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_quotient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_quotient_pair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_localCoordinateL",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_localCoordinateR",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_local_left_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_local_right_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_edge12_local",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVN_edge12_global"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37avn/codeai-r1-pair-projector-sewing-v1/target.lean.txt",
+          "blob": "7315d1408f1fcff1dc9cad3a170a2009659cf876"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37avn/codeai-r1-pair-projector-sewing-v1/target.lean.txt",
+    "candidate_blob": "7315d1408f1fcff1dc9cad3a170a2009659cf876",
+    "recipe_path": "diagnostics/pz37avn/codeai-r1-pair-projector-sewing-v1/proof-recipes.json",
+    "recipe_blob": "555af31ea42f8893c91c244503513538bf167433",
+    "slots": [
+      "context_range",
+      "quot_fixed",
+      "pair_channel",
+      "sew_formula",
+      "sew_flat",
+      "lift_input",
+      "lift_total",
+      "context_project",
+      "sector_idem",
+      "total_sector",
+      "transport",
+      "left_range",
+      "right_range",
+      "left_fixed",
+      "right_fixed",
+      "right_total_fixed",
+      "quotient_pair",
+      "local_left_injective",
+      "local_right_injective",
+      "edge12_local",
+      "edge12_global"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "6daff8d9d6b5acf209e7b0c4c3566ab5c9f7ba3d",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47082005317,
+      "head_sha": "a12efef22e016c32e71d4afe09b0f99a97495e12",
+      "conclusion": "success",
+      "job_id": 144168076603,
+      "artifact_id": 15708025685,
+      "artifact_digest": "sha256:a6c6a1d5607535b61d9a8b9af37f8ce140abc319874ce8ca2b112287fa6fe4eb",
+      "certified_source_head": "280410d05bec2c65ebf77c88339d2fd5e8b51b13",
+      "test_merge": "8539ec75735f9d96aa3bdb92e80f1f1ee7efa2f9",
+      "cache_publication_run": 47088253379,
+      "cache_status_at_submission": "in_progress",
+      "cache_requires_runtime_success": true
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSharedPairProjectorSewnQuotientV5_PZ37AVN.lean"
+  }
+}
