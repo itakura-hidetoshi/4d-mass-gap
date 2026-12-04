@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "run_id": 47444335010,
+  "job_id": 145429890715,
+  "artifact_id": 15900015829,
+  "artifact_size_bytes": 239109,
+  "artifact_sha256": "7ea268b33a5d093a3c253d5c3a56aace7aa3773244b3774c0d4eb471a5f69d44",
+  "archive_summary_sha256": "b5b8a0e22db92a24275d733c2784f2a944f788a6ed3ec9daaa0e1905e25034a5",
+  "archive_raw_mcp_sha256": "954d7181dbfdbdccb3e199a7fa080f8d8a3aeaad96194d28ec89c22c7cf61e4c",
+  "archive_evaluation_sha256": "590ba3b463a7586ebffa52e55fb95c3fef19ba2fdd61c9122a289fa5a5806285",
+  "job_log_summary_sha256": "29db0af2690a5349d7f02f2fa21e5d742220c45073642560a6e9fb2505917ef4",
+  "source_head": "823c20ecd7b2923fbe88ff6f2e37b44671a3992f",
+  "canonical_head": "7b6c1710bb66451e81d53ef44d18a60e84fd1520",
+  "source_blob": "fda53a80f82b6d1c8c20cfb949895802d7e85fb9",
+  "source_sha256": "9653308d9a886b9d39497c7a4d12876a30198e90974207bb2d919d54dcc0879e",
+  "all_terminal_diagnostics": [
+    {
+      "column": 13,
+      "lean_tags": null,
+      "line": 46,
+      "message": "unused variable `Z`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 12,
+      "lean_tags": null,
+      "line": 48,
+      "message": "unused variable `Z`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 14,
+      "lean_tags": null,
+      "line": 175,
+      "message": "unexpected token 'λ'; expected '}'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 177,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 25,
+      "lean_tags": null,
+      "line": 181,
+      "message": "Unknown identifier `p4Q2PZ37AWD_block` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 183,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "lean_tags": null,
+      "line": 186,
+      "message": "Unknown identifier `p4Q2PZ37AWD_mask` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "lean_tags": null,
+      "line": 188,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 194,
+      "message": "unexpected token ']'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 209,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 234,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 60,
+      "lean_tags": null,
+      "line": 243,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 255,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 268,
+      "message": "unexpected token ')'; expected '[', '{', '|', '⦃' or term",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 313,
+      "message": "Unknown identifier `Blk`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 317,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 31,
+      "lean_tags": null,
+      "line": 322,
+      "message": "Unknown identifier `Mask`\n\nNote: It is not possible to treat `Mask` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 32,
+      "lean_tags": null,
+      "line": 323,
+      "message": "Application type mismatch: The argument\n  p4Q2PZ37AWD_leftLabel C L M R q s\nhas type\n  FI (p4Q2PZ37AWC_leftChart C L M R q s) → CI C (p4Q2PZ37AWC_leftTree L M R) Unit\nbut is expected to have type\n  ?m.11 → nomatch\nin the application\n  p4Q2PZ37AWD_block_gram (p4Q2PZ37AWD_leftLabel C L M R q s)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 31,
+      "lean_tags": null,
+      "line": 328,
+      "message": "Unknown identifier `Mask`\n\nNote: It is not possible to treat `Mask` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 329,
+      "message": "Application type mismatch: The argument\n  p4Q2PZ37AWD_leftLabel C L M R q s\nhas type\n  FI (p4Q2PZ37AWC_leftChart C L M R q s) → CI C (p4Q2PZ37AWC_leftTree L M R) Unit\nbut is expected to have type\n  ?m.11 → nomatch\nin the application\n  p4Q2PZ37AWD_block_cogram (p4Q2PZ37AWD_leftLabel C L M R q s)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 38,
+      "lean_tags": null,
+      "line": 335,
+      "message": "Application type mismatch: The argument\n  p4Q2PZ37AWD_leftLabel C L M R q s\nhas type\n  FI (p4Q2PZ37AWC_leftChart C L M R q s) → CI C (p4Q2PZ37AWC_leftTree L M R) Unit\nbut is expected to have type\n  ?m.13 → nomatch\nin the application\n  p4Q2PZ37AWD_block_cross_gram (p4Q2PZ37AWD_leftLabel C L M R q s)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 339,
+      "message": "Application type mismatch: The argument\n  p4Q2PZ37AWD_leftLabel C L M R q s\nhas type\n  FI (p4Q2PZ37AWC_leftChart C L M R q s) → CI C (p4Q2PZ37AWC_leftTree L M R) Unit\nbut is expected to have type\n  ?m.13 → nomatch\nin the application\n  p4Q2PZ37AWD_block_cross_cogram (p4Q2PZ37AWD_leftLabel C L M R q s)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 344,
+      "message": "Application type mismatch: The argument\n  p4Q2PZ37AWD_leftLabel C L M R q s\nhas type\n  FI (p4Q2PZ37AWC_leftChart C L M R q s) → CI C (p4Q2PZ37AWC_leftTree L M R) Unit\nbut is expected to have type\n  ?m.32 → nomatch\nin the application\n  p4Q2PZ37AWD_block_reconstruct (p4Q2PZ37AWD_leftLabel C L M R q s)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 368,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 369,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_mask`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_label",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_chart_overlap_zero",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_mask",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_transpose",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cross_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cross_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuineBlock",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_cogram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_global"
+  ],
+  "classification": {
+    "DIAGNOSTIC_PRESENT": 9,
+    "AXIOM_OBSERVED_STANDARD_ONLY": 10,
+    "DIAGNOSTIC_PRESENT_NO_AXIOM_PRINT": 2,
+    "AXIOM_OBSTRUCTION": 8,
+    "unobserved": [],
+    "diagnostic_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_label",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_chart_overlap_zero",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_mask",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_transpose",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cross_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_cross_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_block_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuineBlock",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_cross_cogram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_reconstruct"
+    ],
+    "dependency_only": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWD_genuine_global"
+    ]
+  },
+  "unused_binder_edits": [
+    {
+      "old_text": "  | .left C Z => fun i =>",
+      "new_text": "  | .left C _Z => fun i =>"
+    },
+    {
+      "old_text": "  | .right Z C => fun i =>",
+      "new_text": "  | .right _Z C => fun i =>"
+    }
+  ],
+  "reserved_binder": {
+    "old": "λ",
+    "new": "χ",
+    "count": 29
+  },
+  "expected_repair_lines": 387,
+  "expected_repair_blob": "53abecc41fcbc19282c667dda0a1fb1f05166a7b",
+  "expected_repair_sha256": "7ee218a438260b3dc641ad9629ce6e03524b2eb80f40e53aa159df53e8707fe6"
+}
