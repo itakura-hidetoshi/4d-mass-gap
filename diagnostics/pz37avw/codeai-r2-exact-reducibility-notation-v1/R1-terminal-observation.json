@@ -1,0 +1,206 @@
+{
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotationQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_reconstruct"
+  ],
+  "all_terminal_diagnostics": [
+    {
+      "column": 1,
+      "lean_tags": null,
+      "line": 45,
+      "message": "Definition `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 18,
+      "lean_tags": null,
+      "line": 57,
+      "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 18,
+      "lean_tags": null,
+      "line": 57,
+      "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 99,
+      "message": "Unknown identifier `«FL».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 57,
+      "lean_tags": null,
+      "line": 99,
+      "message": "Unknown identifier `«FR».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 104,
+      "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 50,
+      "lean_tags": null,
+      "line": 107,
+      "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 77,
+      "lean_tags": null,
+      "line": 110,
+      "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 38,
+      "lean_tags": null,
+      "line": 133,
+      "message": "Unknown identifier `«UL».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 54,
+      "lean_tags": null,
+      "line": 133,
+      "message": "Unknown identifier `«VL».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 38,
+      "lean_tags": null,
+      "line": 135,
+      "message": "Unknown identifier `«UR».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 54,
+      "lean_tags": null,
+      "line": 135,
+      "message": "Unknown identifier `«VR».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 138,
+      "message": "Unknown identifier `p4Q2PZ37AVW_liftL_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 140,
+      "message": "Unknown identifier `p4Q2PZ37AVW_liftR_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 163,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 174,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 175,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "artifact_bytes": 222390,
+  "artifact_bytes_verified": true,
+  "artifact_id": 15827434770,
+  "artifact_sha256": "5f05d9d040666c1dbc0f7093cb0868217c2d7bb47ce24f2ff041db59385cc9ff",
+  "canonical_head": "4d4da5d6671bc22e2d7ccaadde3085613370d669",
+  "classification": [
+    "class-valued definitions and local instances require reducibility annotation",
+    "six capture-prone dot notations in three theorem headers",
+    "dependent unknown identifiers and sorryAx are downstream of these failed headers"
+  ],
+  "exact_source_edits": [
+    {
+      "line": 45,
+      "new_text": "@[reducible]\ndef p4Q2PZ37AVW_finite : (t : FT) → Fintype (Ix t)",
+      "old_text": "def p4Q2PZ37AVW_finite : (t : FT) → Fintype (Ix t)"
+    },
+    {
+      "line": 51,
+      "new_text": "@[reducible]\ndef p4Q2PZ37AVW_dec : (t : FT) → DecidableEq (Ix t)",
+      "old_text": "def p4Q2PZ37AVW_dec : (t : FT) → DecidableEq (Ix t)"
+    },
+    {
+      "line": 99,
+      "new_text": "theorem p4Q2PZ37AVW_rotation_image : FL*Matrix.transpose FL=FR*Matrix.transpose FR := by",
+      "old_text": "theorem p4Q2PZ37AVW_rotation_image : FL*FL.transpose=FR*FR.transpose := by"
+    },
+    {
+      "line": 133,
+      "new_text": "theorem p4Q2PZ37AVW_liftL_image : UL*Matrix.transpose UL=VL*Matrix.transpose VL := by",
+      "old_text": "theorem p4Q2PZ37AVW_liftL_image : UL*UL.transpose=VL*VL.transpose := by"
+    },
+    {
+      "line": 135,
+      "new_text": "theorem p4Q2PZ37AVW_liftR_image : UR*Matrix.transpose UR=VR*Matrix.transpose VR := by",
+      "old_text": "theorem p4Q2PZ37AVW_liftR_image : UR*UR.transpose=VR*VR.transpose := by"
+    }
+  ],
+  "expected_repair_blob": "460d458f17a108280cb1e1b9d1f022ec020341c1",
+  "expected_repair_sha256": "83357434ae96726ac9da80d88bcf821ebf9c2bbc9719c542669ab4515a12068d",
+  "job_id": 144966579923,
+  "old_source_replayed": false,
+  "raw_mcp_audit_count": 30,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_blob": "4549e667d992b6892103ef2d375c9a6f1c618b77",
+  "raw_mcp_sha256": "b93eaae02ee8214edba26f8ae4fdf97a34b89e98fb1db7072621db10f7afe64e",
+  "run_id": 47311139223,
+  "source_blob": "6f9089dc938adbe37172cb1051fc133c047f22df",
+  "source_head": "43b3d4390b700c8d8ca78c6e3dcf3c782c0bfae7",
+  "source_sha256": "42729b81fd5fe74a0ac982cf38ff63c46dba4b1c197622031d3d27ef8afc3ca2",
+  "summary_blob": "835bf5038100bc5e6bd5ac39643264e12ae610ad",
+  "summary_matches_job_log": true,
+  "summary_sha256": "8f26cb2ea954d9200cfc45c84c3cddd6c864aee0a4144d08ea96d23137ed4e21"
+}
