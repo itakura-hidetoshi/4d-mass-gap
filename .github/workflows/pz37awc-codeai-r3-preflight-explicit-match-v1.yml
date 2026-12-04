@@ -1,0 +1,145 @@
+name: PZ37AWC CodeAI preflight explicit match R3
+on:
+  pull_request:
+    paths:
+      - "diagnostics/pz37awc/codeai-r3-preflight-explicit-match-v1/**"
+      - ".github/workflows/pz37awc-codeai-r3-preflight-explicit-match-v1.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pz37awc-codeai-r3-preflight-explicit-match-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+    steps:
+      - name: Require published exact AWB canonical cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_BASE: 3cf75c0a52fac6ef825bc5881be884873dd66b5d
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          root = os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          def read(path):
+              req = urllib.request.Request(root + path, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+          for _ in range(90):
+              runs = read("/actions/runs?head_sha=" + os.environ["EXPECTED_BASE"] + "&event=push&per_page=100")["workflow_runs"]
+              exact = [x for x in runs if x["name"] == "PR Lean Fast Check" and x["head_sha"] == os.environ["EXPECTED_BASE"] and x["event"] == "push"]
+              if not exact:
+                  time.sleep(10)
+                  continue
+              run = read("/actions/runs/" + str(max(exact, key=lambda x: x["id"])["id"]))
+              assert run["head_sha"] == os.environ["EXPECTED_BASE"]
+              if run["status"] == "completed":
+                  assert run["conclusion"] == "success", "AWB canonical verification did not succeed"
+                  jobs = read("/actions/runs/" + str(run["id"]) + "/jobs")["jobs"]
+                  def passed(job, name):
+                      return (job["status"] == "completed" and
+                              job["conclusion"] == "success" and
+                              any(x["name"] == name and x["status"] == "completed" and
+                                  x["conclusion"] == "success" for x in (job.get("steps") or [])))
+                  relay = next(j for j in jobs if j["name"] == "Relay independently certified Lean leaf outputs")
+                  if all(passed(relay, name) for name in (
+                      "Bind exact successful independent PR and verified leaf delta",
+                      "Verify delta and no-build imports without re-elaboration",
+                      "Publish exact merged full cache without a second Lean build",
+                      "Confirm exact merged cache is visible")):
+                      print("Exact AWB canonical cache published by no-build relay")
+                      break
+                  rebuild = next(j for j in jobs if j["name"] == "Changed Lean fast check")
+                  if all(passed(rebuild, name) for name in (
+                      "Restore the exact checkout's pinned manifest",
+                      "Run changed Lean fast check",
+                      "Save MGAP4D project olean cache from trusted branches")):
+                      print("Exact AWB canonical cache published after successful full fallback verification")
+                      break
+                  raise RuntimeError("Infrastructure HOLD: neither certified cache publication path succeeded")
+              time.sleep(10)
+          else:
+              raise RuntimeError("Infrastructure HOLD: AWB cache publication not confirmed")
+          PY
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Reverify immutable R2 GREEN ZIP and retained R1 history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, io, json, os, re, urllib.request, urllib.error, urllib.parse, zipfile
+          from pathlib import Path
+          root=Path("diagnostics/pz37awc/codeai-r3-preflight-explicit-match-v1")
+          ev=json.loads((root/"R2-preflight-observation.json").read_text())
+          url=os.environ["GITHUB_API_URL"]+"/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(ev["artifact_id"])+"/zip"
+          req=urllib.request.Request(url,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect)
+          try:
+              with opener.open(req,timeout=60) as response:
+                  raw=response.read()
+          except urllib.error.HTTPError as exc:
+              if exc.code not in (301,302,303,307,308):
+                  raise
+              signed=exc.headers.get("Location")
+              assert signed and urllib.parse.urlsplit(signed).scheme=="https"
+              assert not urllib.parse.urlsplit(signed).username and not urllib.parse.urlsplit(signed).password
+              with urllib.request.urlopen(urllib.request.Request(signed),timeout=60) as response:
+                  raw=response.read()
+          digest=lambda b:hashlib.sha256(b).hexdigest()
+          assert len(raw)==ev["artifact_size_bytes"] and digest(raw)==ev["artifact_sha256"]
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              assert z.testzip() is None
+              p="AWC/AWCR2A1/"
+              for name,key in (("summary.json","archive_summary_sha256"),("GREEN/receipt.json","green_receipt_sha256"),(p+"mcp-observation-1.json","raw_mcp_sha256"),(p+"direct.log","direct_log_sha256"),(p+"full-source-evaluation.json","mcp_evaluation_sha256"),(p+"direct-full-source-evaluation.json","direct_evaluation_sha256")):
+                  assert digest(z.read(name))==ev[key],key
+              source=(root/"R2-Candidate.lean.txt").read_bytes()
+              assert digest(source)==ev["r2_source_sha256"]
+              assert source==z.read("GREEN/AWC.lean")==z.read(p+"Candidate.lean")==z.read("internal-repair/R0/GeneratedHelper.lean.txt")
+              summary=json.loads(z.read("summary.json"))
+              assert summary==json.loads((root/"R2-job-log-summary.json").read_text())
+              receipt=json.loads(z.read("GREEN/receipt.json"))
+              assert summary["records"]==[receipt] and receipt["gate_order"]==["real_lean_mcp","direct_lean","output"]
+              mcp=json.loads(json.loads(z.read(p+"mcp-observation-1.json"))["result"]["content"][0]["text"])
+              assert mcp["success"] and not mcp["partial"] and not mcp["timed_out"]
+              assert not [x for x in mcp["items"] if x["severity"] in ("error","warning")]
+              def audit(text):
+                  result={}
+                  for m in re.finditer(r"'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",text):
+                      assert m[1] not in result
+                      result[m[1]]=sorted(v.strip() for v in m[2].split(",")) if m[2] else []
+                  return result
+              a=audit("\n".join(x["message"] for x in mcp["items"] if x["severity"]=="info"))
+              assert len(a)==52 and a==audit(z.read(p+"direct.log").decode())==receipt["mcp_audit"]["axioms"]==receipt["direct_audit"]["axioms"]
+              for name in ("full-source-evaluation.json","direct-full-source-evaluation.json"):
+                  cov=json.loads(z.read(p+name))
+                  assert cov["complete"] and cov["terminal"] and cov["observed_scope"]==[1,463] and cov["accounted_declarations"]==52 and not cov["all_diagnostics"]
+                  assert a=={x["name"]:sorted(x["axioms"]) for x in cov["rows"]}
+              assert {"Classical.choice","Quot.sound","propext"} >= {v for vals in a.values() for v in vals}
+              prior=json.loads(z.read("R1-complete-history/terminal-observation.json"))
+              assert digest(z.read("R1-complete-history/Candidate.lean"))==prior["source_sha256"]=="1f86576a35449eb65ccd6e07aceb38b5f366f3eaf909aad0657ee617c5e3835b"
+              assert len(prior["all_terminal_diagnostics"])==24
+          print("AWC R2 GREEN archive, all 52 raw audits and retained R1 history verified; no old Lean replay")
+          PY
+      - name: Select exact AWC R3 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37awc/codeai-r3-preflight-explicit-match-v1/pack-r3.json" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-awc-codeai-r3-preflight-explicit-match-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: 3cf75c0a52fac6ef825bc5881be884873dd66b5d
