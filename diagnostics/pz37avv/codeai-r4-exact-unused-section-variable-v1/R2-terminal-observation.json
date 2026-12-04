@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "run_id": 47299417970,
+  "job_id": 144927004732,
+  "artifact_id": 15823716550,
+  "artifact_sha256": "65cd053143066648ce73d0ecf80ac04fd4003aeef1d6672ead492f709b478e30",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "summary_blob": "48a68633d8bd4b2e28c15d35eab478037a2265d6",
+  "summary_sha256": "d37f34e89d39a1eb9bdbad65157a73e9da181cae6ef5bc686cc80976bf78434d",
+  "native_result_blob": "8f81300a6c1f71ac5ca07c59882a4fb09c16b061",
+  "native_result_sha256": "59dd6083be4850e39352e12c12b53ae2696564e547a1bb4ca2dc25df05a943cf",
+  "repair_context_artifact_sha256": "6a22ca03c6ab4cb7c8088607eb829eaa84b5dbaefc7ba60b31bdc53003df0803",
+  "prior_intent_context_bytes": 648366,
+  "canonical_head": "52bc7810d65dd679f6a47a519fed53f8db4fc8db",
+  "source_head": "341a3338f9bf7343706b807ea2ae4ecac38163c7",
+  "source_blob": "a2cc010af00eb77fb6fe329e37c18c9e7f112f97",
+  "source_sha256": "8ff4a7f1ae358866187016441246dc43e43e79f9d311db3dde809d21070093a1",
+  "source_lines": 494,
+  "accounted_declarations": 72,
+  "diagnostic_count": 771,
+  "standard_only": 23,
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_frame_idempotent",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_range_fixed",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge23",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge34",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge45",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge15",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge54",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge43",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge23_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge34_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge45_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge15_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge54_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge43_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge23_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge34_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge45_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge15_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_pentagon_image",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord1",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord1_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord1_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord2",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord2_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord2_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord3",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord3_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord3_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord4",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord4_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord4_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord5",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord5_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coord5_surjective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge12_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge23_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge34_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge45_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge15_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge54_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_edge43_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_pentagon_coordinates",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_genuine_pentagon",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_genuine_pentagon_equiv"
+  ],
+  "exact_source_edits": [
+    {
+      "line": 23,
+      "old_text": "variable {ρ κ λ : Type} [Fintype ρ] [Fintype κ] [Fintype λ]",
+      "new_text": "variable {ρ κ τIdx : Type} [Fintype ρ] [Fintype κ] [Fintype τIdx]"
+    },
+    {
+      "line": 87,
+      "old_text": "theorem p4Q2PZ37AVV_coordinate_transport [DecidableEq λ]",
+      "new_text": "theorem p4Q2PZ37AVV_coordinate_transport [DecidableEq τIdx]"
+    },
+    {
+      "line": 88,
+      "old_text": "    (P : Matrix ρ ρ ℝ) (U : Matrix ρ κ ℝ) (B : Matrix ρ λ ℝ)",
+      "new_text": "    (P : Matrix ρ ρ ℝ) (U : Matrix ρ κ ℝ) (B : Matrix ρ τIdx ℝ)"
+    },
+    {
+      "line": 193,
+      "old_text": "  A23.trans B2",
+      "new_text": "  LinearEquiv.trans A23 B2"
+    },
+    {
+      "line": 197,
+      "old_text": "  A34.trans B3",
+      "new_text": "  LinearEquiv.trans A34 B3"
+    },
+    {
+      "line": 201,
+      "old_text": "  A45.trans B4",
+      "new_text": "  LinearEquiv.trans A45 B4"
+    },
+    {
+      "line": 205,
+      "old_text": "  B5.trans (A15.trans B1)",
+      "new_text": "  LinearEquiv.trans B5 (LinearEquiv.trans A15 B1)"
+    },
+    {
+      "line": 209,
+      "old_text": "  F45.symm",
+      "new_text": "  LinearEquiv.symm F45"
+    },
+    {
+      "line": 213,
+      "old_text": "  F34.symm",
+      "new_text": "  LinearEquiv.symm F34"
+    },
+    {
+      "line": 242,
+      "old_text": "  have h := p4Q2PZ37AVV_edge45_image a b c d q j k l m s (F45.symm x)",
+      "new_text": "  have h := p4Q2PZ37AVV_edge45_image a b c d q j k l m s ((LinearEquiv.symm F45) x)"
+    },
+    {
+      "line": 247,
+      "old_text": "  have h := p4Q2PZ37AVV_edge34_image a b c d q j k l m s (F34.symm x)",
+      "new_text": "  have h := p4Q2PZ37AVV_edge34_image a b c d q j k l m s ((LinearEquiv.symm F34) x)"
+    },
+    {
+      "line": 276,
+      "old_text": "  apply E1.injective",
+      "new_text": "  apply (E1).injective"
+    },
+    {
+      "line": 413,
+      "old_text": "    F23.trans F12 = (F43.trans F54).trans F15 := by",
+      "new_text": "    LinearEquiv.trans F23 F12 = LinearEquiv.trans (LinearEquiv.trans F43 F54) F15 := by"
+    }
+  ],
+  "expected_repair_blob": "99ef76c903711f7199e29cbabfd2d34b7f255854",
+  "expected_repair_sha256": "689124b62866ef171928f972ac954fc8820144f1e008a536a9cb04f1c5452ba3",
+  "classification": {
+    "reserved_type_token": [
+      23,
+      87,
+      88
+    ],
+    "local_notation_dot_resolution": [
+      193,
+      197,
+      201,
+      205,
+      209,
+      213,
+      242,
+      247,
+      276,
+      413
+    ],
+    "remaining": "All 771 diagnostics retained verbatim in exact summary; remaining diagnoses may be cascades, not assumed solved. Full new source evaluation required."
+  },
+  "old_source_replayed": false
+}

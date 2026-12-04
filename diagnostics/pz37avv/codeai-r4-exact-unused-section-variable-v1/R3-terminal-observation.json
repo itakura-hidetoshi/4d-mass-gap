@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "run_id": 47301054750,
+  "job_id": 144932502117,
+  "artifact_id": 15825440581,
+  "artifact_sha256": "54266185bfc026b7ea0d41ce33844757060a49dffcd7bd0e97e83ddec839f1b7",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "summary_blob": "0c66b46b40f93b51cb4cde2b36996d6e3468c617",
+  "summary_sha256": "cb45e456528a41115e11777a681e16ab4f2baed5d5458c8008eb066301305923",
+  "raw_mcp_sha256": "144dac318de332051c8fa851935936c11729f45612fdd1afc98c740cb9d0120a",
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_audit_count": 72,
+  "full_source_evaluation_sha256": "dd4f07f8266bcc9235e58af13a900085573dabbefb0fe7c21787a29cd937960a",
+  "repair_native_result_sha256": "bd44137949a7b3edb9b32262bacac7aaf34a013992987c68390f8c5793cd18ba",
+  "repair_trials_sha256": "3ca9860d4825d6401c2990bbae2f92b5b210eb398ab0f12a32198118dfe68538",
+  "repair_selection_blob": "5741eab62713dfa35cc37f6b4bc9385422d58224",
+  "repair_selection_sha256": "adc20d3a67b6bccc7dab9a43b1d7f3a54316c7ef56f7d91d9e3bca22acfebeed",
+  "canonical_head": "52bc7810d65dd679f6a47a519fed53f8db4fc8db",
+  "source_head": "b0168be5bfdf0288b56a081790b4a8477e17e3f6",
+  "source_blob": "99ef76c903711f7199e29cbabfd2d34b7f255854",
+  "source_sha256": "689124b62866ef171928f972ac954fc8820144f1e008a536a9cb04f1c5452ba3",
+  "source_lines": 494,
+  "accounted_declarations": 72,
+  "error_count": 0,
+  "warning_count": 1,
+  "all_terminal_diagnostics": [
+    {
+      "column": 1,
+      "lean_tags": null,
+      "line": 87,
+      "message": "automatically included section variable(s) unused in theorem `MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_transport`:\n  [Fintype κ]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype κ] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVV_coordinate_transport"
+  ],
+  "source_edit": {
+    "insert_before_line": 87,
+    "old_text": "theorem p4Q2PZ37AVV_coordinate_transport [DecidableEq τIdx]",
+    "insert_text": "omit [Fintype κ] in"
+  },
+  "expected_repair_blob": "3568045c99667861038170ff796fb639177dc23d",
+  "expected_repair_sha256": "b0c0c108a792b85e2df1b662a55d7ad0c1f6c9c30b291c9f78e517120c1cf7c6",
+  "classification": "Only unusedSectionVars warning, explicitly omit automatically included unused Fintype κ from coordinate_transport; all written hypotheses and proof body unchanged. Previous proof tactic search did not admit a candidate; do not replay.",
+  "old_source_replayed": false
+}
