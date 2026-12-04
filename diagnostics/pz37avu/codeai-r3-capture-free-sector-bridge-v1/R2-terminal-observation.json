@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "run_id": 47283103173,
+  "job_id": 144873283192,
+  "artifact_id": 15816506355,
+  "artifact_digest": "sha256:5928c187f9606df312ba421518490b210a353ad85647dfff7f3777e8e67b3029",
+  "artifact_bytes_verified": true,
+  "summary_log_artifact_equality": true,
+  "summary_blob": "0e7aa7f25b4431b63a6f0092eb1fc89ffe1ca13e",
+  "summary_sha256": "286c02c873a6a368525c79c17fbd0f44ac27c0cb02e26710c96559179e0d1ebf",
+  "canonical_head": "1e12afc2e42699087d2e50f956381f7c70baee12",
+  "source_head": "bfa4148544af20aa077b663e9a8c6340fd4a6537",
+  "source_blob": "bb239d326e455a5b3944d365fcaa824ed25bf159",
+  "source_sha256": "ca4718b4218d410b6f05a991f50764639cfac6c369fa6f06352defdea0acda9b",
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left12",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right12",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left23",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right23",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left34",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right34",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left45",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right45",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45_componentwise",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15_componentwise"
+  ],
+  "all_terminal_diagnostics": [
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 208,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 208,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 205,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 219,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 216,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVM_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 247,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 247,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 244,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 258,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 258,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 255,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (c + d + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVO_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 286,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 286,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 283,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 297,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 297,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.66 ?m.66 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 294,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + (c + d) + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 325,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 325,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 322,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 336,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 336,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.58 ?m.58 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 333,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVS_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 364,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 364,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 361,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "lean_tags": null,
+      "line": 375,
+      "message": "unexpected token ':='; expected ')', ',' or ':'",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 61,
+      "lean_tags": null,
+      "line": 375,
+      "message": "Type mismatch\n  a + b + c + d\nhas type\n  ℕ\nbut is expected to have type\n  ℕ → Matrix ?m.67 ?m.67 ℝ",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 372,
+      "message": "unsolved goals\ncase neg\na b c d q j✝ k l m s : ℕ\ni j : Fin (a + b + c + 1)\nhij : ¬i = j\n⊢ (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) i *\n      (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j =\n    if i = j then (fun t => p4Q2PZ37AVL_sectorProject a b c d q j✝ k l m s ↑t) j else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "exact_source_edits": [
+    {
+      "line": 205,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := a+b+1) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := a+b+1) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 216,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := a+b+1) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := a+b+1) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 244,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := c+d+1) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := c+d+1) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 255,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := c+d+1) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := c+d+1) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 283,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := b+(c+d)+1) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := b+(c+d)+1) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 294,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := b+(c+d)+1) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := b+(c+d)+1) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 322,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := b+c+1) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := b+c+1) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 333,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := b+c+1) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := b+c+1) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 361,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := a+b+c+1) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := a+b+c+1) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    },
+    {
+      "line": 372,
+      "old_text": "    (by\n      intro i j\n      by_cases hij : i = j\n      · simpa only [if_pos hij] using p4Q2PZ37AVU_fin_orth (n := a+b+c+1) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) i j\n      · simpa only [if_neg hij] using p4Q2PZ37AVU_fin_orth (n := a+b+c+1) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) i j)",
+      "new_text": "    (by\n      intro avuI avuJ\n      have hfin := p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s) avuI avuJ\n      by_cases heq : avuI = avuJ\n      · simpa only [if_pos heq] using hfin\n      · simpa only [if_neg heq] using hfin)"
+    }
+  ],
+  "expected_repair_sha256": "3462756253fde8e080d217f250c86c1059c13821afef4b8e32b67b23992df57e",
+  "expected_repair_blob": "855dc503d77288d8cee317083309c478d05683c9",
+  "classification": {
+    "notation_collision": "local notation n expands named argument n",
+    "binder_capture": "intro i j shadows original fusion channel j",
+    "sites": [
+      205,
+      216,
+      244,
+      255,
+      283,
+      294,
+      322,
+      333,
+      361,
+      372
+    ],
+    "note": "Infer Fin bound from fresh typed arguments; preserve the original j. Eliminate both collisions at all ten sites. Re-evaluate all declarations."
+  },
+  "old_source_replayed": false
+}
