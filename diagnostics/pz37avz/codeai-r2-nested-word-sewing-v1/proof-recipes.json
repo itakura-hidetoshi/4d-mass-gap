@@ -1,0 +1,21 @@
+{
+  "interchange": "unfold p4Q2PZ37AVZ_leftEdge p4Q2PZ37AVZ_rightEdge\nsimp only [← Matrix.mul_kronecker_mul,Matrix.mul_one,Matrix.one_mul]",
+  "product_isometry": "rw [← Matrix.kroneckerMap_transpose,← Matrix.mul_kronecker_mul,hF,hG,Matrix.one_kronecker_one]",
+  "product_coisometry": "rw [← Matrix.kroneckerMap_transpose,← Matrix.mul_kronecker_mul,hF,hG,Matrix.one_kronecker_one]",
+  "right_isometry": "exact p4Q2PZ37AVZ_product_isometry (1 : Matrix ι ι ℝ) G\n  (by rw [Matrix.transpose_one,Matrix.one_mul]) hG",
+  "right_coisometry": "exact p4Q2PZ37AVZ_product_coisometry (1 : Matrix ι ι ℝ) G\n  (by rw [Matrix.transpose_one,Matrix.one_mul]) hG",
+  "pair_apply": "change (U ⊗ₖ V) ((S a b).symm (S a b (x,y))) (i,j) = _\nrw [Equiv.symm_apply_apply,Matrix.kronecker_apply]",
+  "pair_mul": "ext w z\nchange ((U ⊗ₖ V)*(F ⊗ₖ G)) ((S a b).symm w) z =\n  ((U*F) ⊗ₖ (V*G)) ((S a b).symm w) z\nrw [Matrix.mul_kronecker_mul]",
+  "pair_left": "unfold p4Q2PZ37AVZ_leftEdge\nrw [p4Q2PZ37AVZ_pair_mul,Matrix.mul_one]",
+  "pair_right": "unfold p4Q2PZ37AVZ_rightEdge\nrw [p4Q2PZ37AVZ_pair_mul,Matrix.mul_one]",
+  "sew_add": "intro x y\nfunext w\nsimp only [Pi.add_apply,add_mul,Finset.sum_add_distrib]",
+  "sew_smul": "intro c x\nfunext w\nsimp only [Pi.smul_apply,smul_eq_mul,RingHom.id_apply,Finset.mul_sum,mul_assoc]",
+  "flat_append": "change A ((S a q).symm (S a q (i,j))).1 ((S a q).symm (S a q (i,j))).2 = A i j\nrw [Equiv.symm_apply_apply]",
+  "sew_column": "funext w\nobtain ⟨⟨z,t⟩,rfl⟩ := (S (a+b) v).surjective w\nobtain ⟨⟨x,y⟩,rfl⟩ := (S a b).surjective z\nrw [p4Q2PZ37AVZ_flat_append]\nchange (∑ k : Word (q+r),\n  PF (a+q) (b+r) U V\n    (S (a+q) (b+r) (S a q (((S a b).symm (S a b (x,y))).1,((S q r).symm k).1),\n      S b r (((S a b).symm (S a b (x,y))).2,((S q r).symm k).2))) (i,j) *\n    B k ((S (a+b) v).symm (S (a+b) v (S a b (x,y),t))).2) = _\nsimp only [Equiv.symm_apply_apply]\nrw [Matrix.mul_apply]\napply Finset.sum_congr rfl\nintro k _\nrw [p4Q2PZ37AVZ_pair_apply]\nchange _ = (((Flat a q).symm (fun w => U w i)) ⊗ₖ\n  ((Flat b r).symm (fun w => V w j)))\n    ((S a b).symm (S a b (x,y))) ((S q r).symm k) * B k t\nsimp only [Equiv.symm_apply_apply,Matrix.kronecker_apply]\nrfl",
+  "context_transport": "ext w j\nhave hc : (fun x => V x j) = ∑ i : ι, F i j • (fun x => U x i) := by\n  funext x\n  have he := congrArg (fun A : Matrix (Word n) κ ℝ => A x j) h\n  simpa only [Matrix.mul_apply,Finset.sum_apply,Pi.smul_apply,smul_eq_mul,mul_comm] using he.symm\nchange (∑ i : ι,T (fun x => U x i) w * F i j) = T (fun x => V x j) w\nrw [hc,map_sum,Finset.sum_apply]\nsimp only [map_smul,Pi.smul_apply,smul_eq_mul,mul_comm]",
+  "synthesis_left": "exact p4Q2PZ37AVZ_context_transport T _ _ _\n  (p4Q2PZ37AVZ_pair_left a b U V F)",
+  "synthesis_right": "exact p4Q2PZ37AVZ_context_transport T _ _ _\n  (p4Q2PZ37AVZ_pair_right a b U V G)",
+  "quotient_interchange": "apply p4Q2PZ37AVK_quotSynthesis_injective (Syn a b N T U V)\nunfold p4Q2PZ37AVZ_leftQuot p4Q2PZ37AVZ_rightQuot\nsimp only [p4Q2PZ37AVK_quotRecoupling_synthesis]",
+  "genuine_interchange": "exact p4Q2PZ37AVZ_interchange (Rot L M R q s) (Rot A B C r t)",
+  "genuine_synthesis_square": "dsimp only\nconstructor\n· rw [p4Q2PZ37AVZ_synthesis_left,p4Q2PZ37AVW_rotation_reconstruct,\n      p4Q2PZ37AVZ_synthesis_right,p4Q2PZ37AVW_rotation_reconstruct]\n· rw [p4Q2PZ37AVZ_synthesis_right,p4Q2PZ37AVW_rotation_reconstruct,\n      p4Q2PZ37AVZ_synthesis_left,p4Q2PZ37AVW_rotation_reconstruct]"
+}

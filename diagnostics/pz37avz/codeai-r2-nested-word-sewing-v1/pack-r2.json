@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "baseline_commit": "346c0f96396fe875d1be881769970169228a270e",
+  "baseline_mgap4d_tree": "601cd5b48e13094ab9653ed50299eb35755aca5a",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineBinaryFusionTreeSewingV5_PZ37AVE.lean": "ca5131de1f59b8c849dc98d3fd54fdd1cbb5288e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFusionProjectorRankV5_PZ37AVB.lean": "842ff3116fdd22b96291963160c8325e6bd86d8d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineGlobalSectorExhaustionV5_PZ37AVY.lean": "718e854317e0a5a925ec0108e92736832f5b4bfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLocalToGlobalRecouplingV5_PZ37AVJ.lean": "500844ac0d47d528f6a7c9c11ac4ad473afc80f1",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthogonalRecouplingV5_PZ37AVH.lean": "7986696979a5f434623897ff1a381e0155273e21",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthonormalTrivalentIntertwinerFrameV5_PZ37AVD.lean": "0fc4492eeb77c745edaf21e340cadd74d4e92eb5",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePentagonCoherenceV5_PZ37AVI.lean": "fa37910828423982fa9505c095400f23614b58d7",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineQuotientRecouplingV5_PZ37AVK.lean": "ef4ca3a9166ad015657485ad3ec8d8ef630f9672",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRecursiveContextTransportV5_PZ37AVX.lean": "357ffa90abbd17280889cb5c0a684f0412f4306d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRecursiveFusionTreeV5_PZ37AVW.lean": "460d458f17a108280cb1e1b9d1f022ec020341c1",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTrivalentIntertwinerSpaceV5_PZ37AVC.lean": "b421e3609806d2be85b6024cf177edd04393e68c",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineGlobalSectorExhaustionV5_PZ37AVY",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AVZ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftEdge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightEdge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_interchange",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_isometry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_coisometry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_isometry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_coisometry",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pairFrame",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_apply",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sewLinear",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_flat_append",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sew_column",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_context_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftQuot",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightQuot",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_quotient_interchange",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_LeftIndex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_RightIndex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_interchange",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_synthesis_square"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/target.lean.txt",
+          "blob": "66968862fa25057d826c39a2f75f788db8400dc2"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/target.lean.txt",
+    "candidate_blob": "66968862fa25057d826c39a2f75f788db8400dc2",
+    "recipe_path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/proof-recipes.json",
+    "recipe_blob": "6eb0ef6f86c41ac3c40d23aa3b6c90ef7e2acc7b",
+    "slots": [
+      "interchange",
+      "product_isometry",
+      "product_coisometry",
+      "right_isometry",
+      "right_coisometry",
+      "pair_apply",
+      "pair_mul",
+      "pair_left",
+      "pair_right",
+      "sew_add",
+      "sew_smul",
+      "flat_append",
+      "sew_column",
+      "context_transport",
+      "synthesis_left",
+      "synthesis_right",
+      "quotient_interchange",
+      "genuine_interchange",
+      "genuine_synthesis_square"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "2053c0822785ac3018f609688af21f421e92278f",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47338043340,
+      "head_sha": "346c0f96396fe875d1be881769970169228a270e",
+      "conclusion": "success",
+      "job_id": 145058365029,
+      "artifact_id": 15843630472,
+      "artifact_digest": "sha256:f60b303225e8368cba6badbdb4cc0d3f9e042aaf202bb72c13cdcd2a05d09781",
+      "certified_source_head": "0775e60e074900e35135967ce572ec77ea69d675",
+      "test_merge": "ff9a24a08cffd134f71d0ed52428f4aa9435a563",
+      "cache_publication_run": 47360200575,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 15,
+      "exact_bytes": 196348
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineDisjointRecouplingInterchangeV5_PZ37AVZ.lean",
+    "r1_source_path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/R1-Candidate.lean.txt",
+    "r1_source_blob": "6ea52e0367fb17cb2b637ac9f844247657c200ea",
+    "r1_summary_path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/R1-terminal-summary.json",
+    "r1_summary_blob": "720ee6d28b473778224b790eaaa857101e588e08",
+    "r1_observation_path": "diagnostics/pz37avz/codeai-r2-nested-word-sewing-v1/R1-terminal-observation.json",
+    "r1_observation_blob": "38e5e492a514192c3f4cb965b11084251f9d26fb",
+    "expected_r2_blob": "a2fd6cdc776942e4a602d3b919f0a38334cdc551",
+    "expected_r2_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99"
+  }
+}
