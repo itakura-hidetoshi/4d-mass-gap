@@ -1,0 +1,310 @@
+{
+  "schema": 1,
+  "run_id": 47436271294,
+  "job_id": 145402220903,
+  "artifact_id": 15894968266,
+  "artifact_size_bytes": 238699,
+  "artifact_sha256": "385877c8c0a394a8ae30a117fcc0650f2d763e3b502c31917e4c053d4d9c5479",
+  "archive_summary_sha256": "dbc274de657334d7f73ba18906240a77c5b53120e4f6fc69035b75d6c47ee205",
+  "archive_raw_mcp_sha256": "d972e26aafbdb1335cd8bff2d8d20b4e58293a0f5504fab5d4c896df7ad40a17",
+  "archive_evaluation_sha256": "e2924b9509d47973988031351161abfec0e92c1e7e3dd115dcb228915f9ec216",
+  "source_head": "1eb0924d4663f8e42d3cf3b64ef022cb7fe71f00",
+  "canonical_head": "3cf75c0a52fac6ef825bc5881be884873dd66b5d",
+  "source_blob": "9a851f2b02791c3020bd1a3ab3624d0fd91aba95",
+  "source_sha256": "1f86576a35449eb65ccd6e07aceb38b5f366f3eaf909aad0657ee617c5e3835b",
+  "job_log_summary_sha256": "1163292971b056eced6d4cf57fe5f2164e51479c302ecab777e5864acab2e84d",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 52,
+  "all_terminal_diagnostics": [
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 122,
+      "message": "no macro or `[quot_precheck]` instance for syntax kind `Lean.Parser.Term.dotIdent` found\n  .root\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 8,
+      "lean_tags": null,
+      "line": 136,
+      "message": "Unknown identifier `«UL».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 8,
+      "lean_tags": null,
+      "line": 140,
+      "message": "Unknown identifier `«UR».transpose`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 145,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 152,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 160,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 172,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 174,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 182,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 44,
+      "lean_tags": null,
+      "line": 183,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "lean_tags": null,
+      "line": 185,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 186,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 187,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 189,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 197,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 229,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 208,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "lean_tags": null,
+      "line": 210,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 211,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 212,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 217,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "lean_tags": null,
+      "line": 220,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 221,
+      "message": "elaboration function for `_private.codeai_candidates.AWCNativeR1.AWCR1.Candidate.0.MGAP4D.MathlibAnalytic.termE` has not been implemented\n  E",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 317,
+      "message": "unsolved goals\ncase backward\nq s : ℕ\nC : HC\nL M R : FT\n⊢ sorry.transpose = (SM (Embed C (p4Q2PZ37AWB_Step.root L M R)) q s).transpose",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_rightTree",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_left_project",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_right_project",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_targetGauge",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_forwardMatrix",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_forward_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_routeMatrix",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_route_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_step_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_localPathMatrix",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_independent",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_family_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_pathQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_independent"
+  ],
+  "classification": {
+    "standard_only": 23,
+    "sorryAx": 28,
+    "diagnostic_present": 1,
+    "unobserved": [],
+    "diagnostic_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_rightTree",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_left_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_right_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_local_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_targetGauge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_source_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_target_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_forward_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_route_eq"
+    ],
+    "dependency_only": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_forwardMatrix",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_routeMatrix",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_step_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_localPathMatrix",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_independent",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_path_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_family_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_pathQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWC_quot_independent"
+    ]
+  },
+  "syntax_edits": [
+    {
+      "old_text": "local notation \"E\" => (Embed C (.root L M R))",
+      "new_text": "local notation \"E\" => (Embed C (p4Q2PZ37AWB_Step.root L M R))"
+    },
+    {
+      "old_text": "UL*UL.transpose",
+      "new_text": "UL * Matrix.transpose UL"
+    },
+    {
+      "old_text": "UR*UR.transpose",
+      "new_text": "UR * Matrix.transpose UR"
+    }
+  ],
+  "exact_proof_edits": [
+    {
+      "old_text": "    rw [p4Q2PZ37AWC_forward_eq C L M R q s,\n      p4Q2PZ37AWC_reverse_matrix (Embed C (.root L M R)) q s]",
+      "new_text": "    exact (congrArg (fun F : Matrix (HI (Fill C (LT L M R)) q s)\n        (HI (Fill C (RT L M R)) q s) ℝ => F.transpose)\n      (p4Q2PZ37AWC_forward_eq C L M R q s)).trans\n      (p4Q2PZ37AWC_reverse_matrix (Embed C (.root L M R)) q s).symm"
+    }
+  ],
+  "expected_repair_lines": 463,
+  "expected_repair_blob": "385e9a32f7635ef9b09c8991dd1ed91e07ed5f68",
+  "expected_repair_sha256": "f3b1ea97c9919938a5b49079e259a35f88c7bd432903d3f20fed5409796089fd"
+}
