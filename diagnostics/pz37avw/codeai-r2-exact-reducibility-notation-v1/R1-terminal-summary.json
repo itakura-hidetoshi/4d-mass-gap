@@ -1,0 +1,1020 @@
+{
+  "baseline_commit": "4d4da5d6671bc22e2d7ccaadde3085613370d669",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 51.001,
+  "head": "43b3d4390b700c8d8ca78c6e3dcf3c782c0bfae7",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avw-r1-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [
+    {
+      "actual_error": null,
+      "all_observed_errors": [],
+      "authority_granted": false,
+      "candidate_id": "AVWInitial",
+      "candidate_selected": false,
+      "covered_slots": [
+        "complete",
+        "orthogonal",
+        "haar_gram",
+        "haar_project",
+        "rotation_leaves",
+        "rotation_image",
+        "rotation_reconstruct",
+        "rotation_isometry",
+        "rotation_coisometry",
+        "rotation_quot_synthesis",
+        "liftL_image",
+        "liftR_image",
+        "liftL_reconstruct",
+        "liftR_reconstruct"
+      ],
+      "input_kind": "initial",
+      "native_receipt_digest": "5e73ed30ced2dd27425e9322c1b1c3d8ff6415fae998f8bfe8e5536e15863938",
+      "native_status": "ready",
+      "new_helper_sha256": "42729b81fd5fe74a0ac982cf38ff63c46dba4b1c197622031d3d27ef8afc3ca2",
+      "observation_origin": "authored_recipe",
+      "prior_helper_sha256": "91f63ee04f40fd9b114dee7e485cc71beed8561011dfd1ba05b55bb5bbb349b1",
+      "prior_source_sha256": "91f63ee04f40fd9b114dee7e485cc71beed8561011dfd1ba05b55bb5bbb349b1",
+      "stage": "initial"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "6f9089dc938adbe37172cb1051fc133c047f22df",
+      "candidate": "AVWR1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 33,
+        "all_diagnostics": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 45,
+            "message": "Definition `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          },
+          {
+            "column": 18,
+            "lean_tags": null,
+            "line": 57,
+            "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          },
+          {
+            "column": 18,
+            "lean_tags": null,
+            "line": 57,
+            "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+            "origin": "real_lean_mcp",
+            "severity": "warning"
+          },
+          {
+            "column": 41,
+            "lean_tags": null,
+            "line": 99,
+            "message": "Unknown identifier `«FL».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 57,
+            "lean_tags": null,
+            "line": 99,
+            "message": "Unknown identifier `«FR».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 104,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 50,
+            "lean_tags": null,
+            "line": 107,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 77,
+            "lean_tags": null,
+            "line": 110,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 38,
+            "lean_tags": null,
+            "line": 133,
+            "message": "Unknown identifier `«UL».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 54,
+            "lean_tags": null,
+            "line": 133,
+            "message": "Unknown identifier `«VL».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 38,
+            "lean_tags": null,
+            "line": 135,
+            "message": "Unknown identifier `«UR».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 54,
+            "lean_tags": null,
+            "line": 135,
+            "message": "Unknown identifier `«VR».transpose`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 138,
+            "message": "Unknown identifier `p4Q2PZ37AVW_liftL_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 140,
+            "message": "Unknown identifier `p4Q2PZ37AVW_liftR_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 163,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 174,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 175,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image`",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 33,
+        "last_audit_line": 177,
+        "observed_scope": [
+          1,
+          177
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 145,
+            "axioms": [],
+            "declaration_line": 26,
+            "diagnostics": [],
+            "end_line": 29,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_Tree",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 146,
+            "axioms": [],
+            "declaration_line": 30,
+            "diagnostics": [],
+            "end_line": 33,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_degree",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 147,
+            "axioms": [],
+            "declaration_line": 34,
+            "diagnostics": [],
+            "end_line": 36,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_leaves",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 148,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 37,
+            "diagnostics": [],
+            "end_line": 40,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_input",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 149,
+            "axioms": [],
+            "declaration_line": 41,
+            "diagnostics": [],
+            "end_line": 44,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_Index",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 150,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 45,
+            "diagnostics": [
+              {
+                "column": 1,
+                "lean_tags": null,
+                "line": 45,
+                "message": "Definition `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`",
+                "origin": "real_lean_mcp",
+                "severity": "warning"
+              }
+            ],
+            "end_line": 50,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 151,
+            "axioms": [],
+            "declaration_line": 51,
+            "diagnostics": [
+              {
+                "column": 18,
+                "lean_tags": null,
+                "line": 57,
+                "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+                "origin": "real_lean_mcp",
+                "severity": "warning"
+              },
+              {
+                "column": 18,
+                "lean_tags": null,
+                "line": 57,
+                "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+                "origin": "real_lean_mcp",
+                "severity": "warning"
+              }
+            ],
+            "end_line": 57,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 152,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 58,
+            "diagnostics": [],
+            "end_line": 61,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_resolution",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 153,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 62,
+            "diagnostics": [],
+            "end_line": 64,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_complete",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 154,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 65,
+            "diagnostics": [],
+            "end_line": 67,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_orthogonal",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 155,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 68,
+            "diagnostics": [],
+            "end_line": 69,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_haar",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 156,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 70,
+            "diagnostics": [],
+            "end_line": 72,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_haar_gram",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 157,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 73,
+            "diagnostics": [],
+            "end_line": 84,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_haar_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 158,
+            "axioms": [
+              "propext"
+            ],
+            "declaration_line": 85,
+            "diagnostics": [],
+            "end_line": 88,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_leaves",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 159,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 89,
+            "diagnostics": [],
+            "end_line": 89,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_leftBase",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 160,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 90,
+            "diagnostics": [],
+            "end_line": 93,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rightBase",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 161,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 94,
+            "diagnostics": [],
+            "end_line": 94,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_leftHaar",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 162,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 95,
+            "diagnostics": [],
+            "end_line": 98,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rightHaar",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 163,
+            "axioms": null,
+            "declaration_line": 99,
+            "diagnostics": [
+              {
+                "column": 41,
+                "lean_tags": null,
+                "line": 99,
+                "message": "Unknown identifier `«FL».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 57,
+                "lean_tags": null,
+                "line": 99,
+                "message": "Unknown identifier `«FR».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 15,
+                "lean_tags": null,
+                "line": 163,
+                "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 100,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image",
+            "status": "DIAGNOSTIC_PRESENT_NO_AXIOM_PRINT"
+          },
+          {
+            "audit_line": 164,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 101,
+            "diagnostics": [],
+            "end_line": 101,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 165,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 102,
+            "diagnostics": [
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 104,
+                "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 104,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_reconstruct",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 166,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 105,
+            "diagnostics": [
+              {
+                "column": 50,
+                "lean_tags": null,
+                "line": 107,
+                "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 107,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_isometry",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 167,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 108,
+            "diagnostics": [
+              {
+                "column": 77,
+                "lean_tags": null,
+                "line": 110,
+                "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 110,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_coisometry",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 168,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 111,
+            "diagnostics": [],
+            "end_line": 115,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotationQuot",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 169,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 116,
+            "diagnostics": [],
+            "end_line": 123,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_quot_synthesis",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 170,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 124,
+            "diagnostics": [],
+            "end_line": 124,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftLSource",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 171,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 125,
+            "diagnostics": [],
+            "end_line": 125,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftLTarget",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 172,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 126,
+            "diagnostics": [],
+            "end_line": 126,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftRSource",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 173,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 127,
+            "diagnostics": [],
+            "end_line": 132,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftRTarget",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 174,
+            "axioms": null,
+            "declaration_line": 133,
+            "diagnostics": [
+              {
+                "column": 38,
+                "lean_tags": null,
+                "line": 133,
+                "message": "Unknown identifier `«UL».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 54,
+                "lean_tags": null,
+                "line": 133,
+                "message": "Unknown identifier `«VL».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 15,
+                "lean_tags": null,
+                "line": 174,
+                "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 134,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image",
+            "status": "DIAGNOSTIC_PRESENT_NO_AXIOM_PRINT"
+          },
+          {
+            "audit_line": 175,
+            "axioms": null,
+            "declaration_line": 135,
+            "diagnostics": [
+              {
+                "column": 38,
+                "lean_tags": null,
+                "line": 135,
+                "message": "Unknown identifier `«UR».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 54,
+                "lean_tags": null,
+                "line": 135,
+                "message": "Unknown identifier `«VR».transpose`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 15,
+                "lean_tags": null,
+                "line": 175,
+                "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 136,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image",
+            "status": "DIAGNOSTIC_PRESENT_NO_AXIOM_PRINT"
+          },
+          {
+            "audit_line": 176,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 137,
+            "diagnostics": [
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 138,
+                "message": "Unknown identifier `p4Q2PZ37AVW_liftL_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 138,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_reconstruct",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 177,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 139,
+            "diagnostics": [
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 140,
+                "message": "Unknown identifier `p4Q2PZ37AVW_liftR_image`",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 144,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_reconstruct",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 177,
+        "source_sha256": "42729b81fd5fe74a0ac982cf38ff63c46dba4b1c197622031d3d27ef8afc3ca2",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVW",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 45,
+          "message": "Definition `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        },
+        {
+          "column": 18,
+          "lean_tags": null,
+          "line": 57,
+          "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_finite` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        },
+        {
+          "column": 18,
+          "lean_tags": null,
+          "line": 57,
+          "message": "instance `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_dec` must be marked with `@[reducible]` or `@[implicit_reducible]`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        },
+        {
+          "column": 41,
+          "lean_tags": null,
+          "line": 99,
+          "message": "Unknown identifier `«FL».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 57,
+          "lean_tags": null,
+          "line": 99,
+          "message": "Unknown identifier `«FR».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 104,
+          "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 50,
+          "lean_tags": null,
+          "line": 107,
+          "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 77,
+          "lean_tags": null,
+          "line": 110,
+          "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 38,
+          "lean_tags": null,
+          "line": 133,
+          "message": "Unknown identifier `«UL».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 133,
+          "message": "Unknown identifier `«VL».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 38,
+          "lean_tags": null,
+          "line": 135,
+          "message": "Unknown identifier `«UR».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 135,
+          "message": "Unknown identifier `«VR».transpose`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 138,
+          "message": "Unknown identifier `p4Q2PZ37AVW_liftL_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 140,
+          "message": "Unknown identifier `p4Q2PZ37AVW_liftR_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 163,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 174,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 175,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 41,
+            "lean_tags": null,
+            "line": 99,
+            "message": "Unknown identifier `«FL».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 57,
+            "lean_tags": null,
+            "line": 99,
+            "message": "Unknown identifier `«FR».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 104,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "severity": "error"
+          },
+          {
+            "column": 50,
+            "lean_tags": null,
+            "line": 107,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "severity": "error"
+          },
+          {
+            "column": 77,
+            "lean_tags": null,
+            "line": 110,
+            "message": "Unknown identifier `p4Q2PZ37AVW_rotation_image`",
+            "severity": "error"
+          },
+          {
+            "column": 38,
+            "lean_tags": null,
+            "line": 133,
+            "message": "Unknown identifier `«UL».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 54,
+            "lean_tags": null,
+            "line": 133,
+            "message": "Unknown identifier `«VL».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 38,
+            "lean_tags": null,
+            "line": 135,
+            "message": "Unknown identifier `«UR».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 54,
+            "lean_tags": null,
+            "line": 135,
+            "message": "Unknown identifier `«VR».transpose`",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 138,
+            "message": "Unknown identifier `p4Q2PZ37AVW_liftL_image`",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 140,
+            "message": "Unknown identifier `p4Q2PZ37AVW_liftR_image`",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 163,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_rotation_image`",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 174,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftL_image`",
+            "severity": "error"
+          },
+          {
+            "column": 15,
+            "lean_tags": null,
+            "line": 175,
+            "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVW_liftR_image`",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "42729b81fd5fe74a0ac982cf38ff63c46dba4b1c197622031d3d27ef8afc3ca2",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 50.973,
+      "memory_promoted": false,
+      "sha256": "42729b81fd5fe74a0ac982cf38ff63c46dba4b1c197622031d3d27ef8afc3ca2",
+      "source_head": "43b3d4390b700c8d8ca78c6e3dcf3c782c0bfae7",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}

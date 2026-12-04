@@ -1,0 +1,16 @@
+{
+  "complete": "exact (Rsl t).complete",
+  "orthogonal": "exact (Rsl t).mul i j",
+  "haar_gram": "exact p4Q2PZ37AVI_frame_gram _",
+  "haar_project": "exact p4Q2PZ37AVI_frame_project _",
+  "rotation_leaves": "simp only [p4Q2PZ37AVW_leaves,List.append_assoc]",
+  "rotation_image": "rw [p4Q2PZ37AVI_frame_project,p4Q2PZ37AVI_frame_project]",
+  "rotation_reconstruct": "exact p4Q2PZ37AVH_overlap_reconstruct FL FR (p4Q2PZ37AVW_rotation_image L M R q s) (p4Q2PZ37AVI_frame_gram _)",
+  "rotation_isometry": "exact p4Q2PZ37AVH_overlap_transpose_mul FL FR (p4Q2PZ37AVW_rotation_image L M R q s) (p4Q2PZ37AVI_frame_gram _)",
+  "rotation_coisometry": "exact p4Q2PZ37AVH_overlap_mul_transpose FL FR (p4Q2PZ37AVI_frame_gram _) (p4Q2PZ37AVW_rotation_image L M R q s)",
+  "rotation_quot_synthesis": "exact p4Q2PZ37AVK_quotRecoupling_synthesis FL FR (p4Q2PZ37AVW_rotation L M R q s) _ _ _ x",
+  "liftL_image": "rw [p4Q2PZ37AVI_frame_project,p4Q2PZ37AVI_frame_project]",
+  "liftR_image": "rw [p4Q2PZ37AVI_frame_project,p4Q2PZ37AVI_frame_project]",
+  "liftL_reconstruct": "exact p4Q2PZ37AVH_overlap_reconstruct UL VL (p4Q2PZ37AVW_liftL_image L M R Z q s) (p4Q2PZ37AVI_frame_gram _)",
+  "liftR_reconstruct": "exact p4Q2PZ37AVH_overlap_reconstruct UR VR (p4Q2PZ37AVW_liftR_image L M R Z q s) (p4Q2PZ37AVI_frame_gram _)"
+}
