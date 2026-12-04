@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "52bc7810d65dd679f6a47a519fed53f8db4fc8db",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 0.003,
+  "head": "e6eff900c97c40d8b857c6366b75958acea039e6",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('repository_snapshot_budget_exceeded',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [],
+  "mcp_calls": 0,
+  "mcp_client_starts": 0,
+  "memory_promoted": false,
+  "records": [],
+  "source_promoted": false,
+  "winners": {}
+}
