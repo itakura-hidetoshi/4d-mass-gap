@@ -1,0 +1,22 @@
+{
+  "contract_comm": "by_cases h : e=d\n· subst d\n  rfl\n· funext x\n  simp only [p4Q2PZ37AWF_contract,Finset.mul_sum]\n  rw [Finset.sum_comm]\n  apply Finset.sum_congr rfl\n  intro j _\n  apply Finset.sum_congr rfl\n  intro i _\n  rw [Function.update_comm h i j x]\n  ring",
+  "contract_update_same": "simp only [p4Q2PZ37AWF_contract,Function.update_idem]",
+  "contract_preserves": "unfold p4Q2PZ37AWF_contract\napply Finset.sum_congr rfl\nintro i _\nrw [Function.update_comm (Ne.symm h) v i x,hf]",
+  "eval_append": "induction l with\n| nil => rfl\n| cons e l ih => simp only [List.cons_append,p4Q2PZ37AWF_eval,ih]",
+  "eval_perm": "induction h with\n| nil => rfl\n| cons e _ ih => simp only [p4Q2PZ37AWF_eval,ih]\n| swap e d l =>\n  simp only [p4Q2PZ37AWF_eval]\n  apply p4Q2PZ37AWF_contract_comm\n| trans _ _ ih ih' => exact ih.trans ih'",
+  "eval_congr": "have he : K=H := funext (fun e => funext (h e))\nrw [he]",
+  "eval_update_mem": "induction l with\n| nil => exact False.elim (List.not_mem_nil hd)\n| cons e l ih =>\n  intro x v\n  simp only [p4Q2PZ37AWF_eval]\n  by_cases he : e=d\n  · subst e\n    exact p4Q2PZ37AWF_contract_update_same d (K d) (Eval K l f) x v\n  · have hm : d∈l := (List.mem_cons.mp hd).resolve_left (Ne.symm he)\n    exact p4Q2PZ37AWF_contract_preserves e d he (K e) (Eval K l f) (ih hm) x v",
+  "eval_full_constant": "have aux : ∀ (t : Finset E) (a b : ∀ d, I d),\n    (∀ d, d∉t → a d=b d) → Eval K l f a=Eval K l f b := by\n  intro t\n  induction t using Finset.induction_on with\n  | empty =>\n    intro a b hab\n    have he : a=b := funext (fun d => hab d (Finset.not_mem_empty d))\n    rw [he]\n  | @insert e t he ih =>\n    intro a b hab\n    let a' := Function.update a e (b e)\n    have hh : ∀ d, d∉t → a' d=b d := by\n      intro d hd\n      by_cases hde : d=e\n      · subst d\n        exact Function.update_self e (b e) a\n      · have hn : d∉insert e t := fun hm =>\n          (Finset.mem_insert.mp hm).elim hde hd\n        exact (Function.update_of_ne hde (b e) a).trans (hab d hn)\n    exact (p4Q2PZ37AWF_eval_update_mem K l f e (h e) a (b e)).symm.trans\n      (ih a' b hh)\nexact aux Finset.univ x y (fun d hd => False.elim (hd (Finset.mem_univ d)))",
+  "contract_channel_sum": "unfold p4Q2PZ37AWF_contract\nrw [Finset.sum_comm]\nsimp only [Finset.sum_mul]",
+  "resolved_eq_eval": "induction l with\n| nil => rfl\n| cons e l ih =>\n  funext x\n  simp only [p4Q2PZ37AWF_resolved,p4Q2PZ37AWF_eval,ih]\n  exact p4Q2PZ37AWF_contract_channel_sum e (K e) _ x",
+  "resolved_perm": "rw [p4Q2PZ37AWF_resolved_eq_eval,p4Q2PZ37AWF_resolved_eq_eval]\nexact p4Q2PZ37AWF_eval_perm _ h f",
+  "resolved_congr": "have he : K=J := funext (fun e => funext (fun a => funext (h e a)))\nrw [he]",
+  "weight_eq": "exact congrArg (fun M : Matrix (Word (Deg (Tree d)+d.q))\n  (Word (Deg (Tree d)+d.q)) ℝ => M i.1 i.2)\n  (p4Q2PZ37AWE_genuine_kernel_eq d.context d.left d.middle d.right d.q d.s a)",
+  "left_weight_sum": "have h := congrArg (fun M : Matrix (Word (Deg (Tree d)+d.q))\n  (Word (Deg (Tree d)+d.q)) ℝ => M i.1 i.2)\n  (p4Q2PZ37AWE_genuine_kernel_sum d.context d.left d.middle d.right d.q d.s)\nsimpa only [Matrix.sum_apply,p4Q2PZ37AWF_leftWeight,p4Q2PZ37AWF_haarWeight] using h",
+  "right_weight_sum": "simp only [← p4Q2PZ37AWF_weight_eq]\nexact p4Q2PZ37AWF_left_weight_sum d i",
+  "fixed_rebracket": "unfold p4Q2PZ37AWF_fixedChannels\ncalc\n  _ = p4Q2PZ37AWF_eval (fun e => WL (D e) (a e)) r f :=\n    p4Q2PZ37AWF_eval_perm _ h f\n  _ = _ := p4Q2PZ37AWF_eval_congr _ _\n    (fun e i => p4Q2PZ37AWF_weight_eq (D e) (a e) i) r f",
+  "left_resolved_haar": "rw [p4Q2PZ37AWF_resolved_eq_eval]\nexact p4Q2PZ37AWF_eval_congr _ _\n  (fun e i => p4Q2PZ37AWF_left_weight_sum (D e) i) l f",
+  "right_resolved_haar": "rw [p4Q2PZ37AWF_resolved_eq_eval]\nexact p4Q2PZ37AWF_eval_congr _ _\n  (fun e i => p4Q2PZ37AWF_right_weight_sum (D e) i) l f",
+  "genuine_order_rebracket": "rw [p4Q2PZ37AWF_left_resolved_haar D,p4Q2PZ37AWF_right_resolved_haar D]\nexact p4Q2PZ37AWF_eval_perm _ h f",
+  "genuine_closed": "rw [p4Q2PZ37AWF_left_resolved_haar D,p4Q2PZ37AWF_right_resolved_haar D]\ncalc\n  _ = p4Q2PZ37AWF_eval (fun e => WH (D e)) l\n      (p4Q2PZ37AWF_environment D sites weight boundary) y :=\n    p4Q2PZ37AWF_eval_full_constant _ l _ hc x y\n  _ = _ := congrFun (p4Q2PZ37AWF_eval_perm _ hp _) y"
+}
