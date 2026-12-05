@@ -1,0 +1,139 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL
+import Mathlib.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+import Mathlib.Analysis.Normed.Group.InfiniteSum
+import Mathlib.Tactic
+
+/-! Absolute summability of each genuine multiplicity profile, rather than
+merely the degree-grouped coefficients. Keep the original mixed Haar/Dirac
+moments and physical edge parity. The exact finite-volume sum is reindexed
+by the actual total multiplicity. No volume-uniform estimate is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "eta" => normalizedCompactHaar G
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "chi" => p4Q2PZ35C_originalOneLinkCharacter
+local notation "Hol" => periodicHypercubicPlaquetteHolonomy
+local notation "Mu" => p4Q2PZ37AWH_measure
+local notation "Mult" => p4Q2PZ37AWK_multiplicity
+local notation "Profiles" => p4Q2PZ37AWK_profiles
+local notation "FC" => p4Q2PZ37AWK_fiberCount
+local notation "MM" => p4Q2PZ37AWK_moment
+local notation "MBad" => p4Q2PZ37AWK_bad
+local notation "WC" => p4Q2PZ37AWL_coefficient
+local notation "Bound" => p4Q2PZ37AWJ_majorant
+local notation "Action" => p4Q2PZ37AWJ_action
+
+local instance : IsTopologicalGroup G := specialUnitaryGroupIsTopologicalGroup 2
+local instance : CompactSpace G := specialUnitaryGroupCompactSpace 2
+local instance : SecondCountableTopology G := specialUnitaryGroupSecondCountableTopology 2
+local instance : MeasurableSpace G := specialUnitaryGroupMeasurableSpace 2
+local instance : BorelSpace G := specialUnitaryGroupBorelSpace 2
+local instance : IsProbabilityMeasure eta := normalizedCompactHaar_isProbabilityMeasure G
+attribute [local instance] p4Q2PZ37AWH_link_probability p4Q2PZ37AWH_measure_probability
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWM_mass [NeZero n] (m : Plaquette n → ℕ) : ℕ :=
+  ∑ p : Plaquette n, m p
+
+local notation "Mass" => p4Q2PZ37AWM_mass
+
+def p4Q2PZ37AWM_term [NeZero n] (beta : ℝ) (m : Plaquette n → ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  (beta ^ Mass m / ∏ p : Plaquette n, (Nat.factorial (m p) : ℝ)) * MM m S A
+
+local notation "Term" => p4Q2PZ37AWM_term
+
+abbrev p4Q2PZ37AWM_Stratum (n : ℕ) [NeZero n] (k : ℕ) :=
+  {m : Plaquette n → ℕ // m ∈ Profiles n k}
+
+local notation "Stratum" => p4Q2PZ37AWM_Stratum
+
+abbrev p4Q2PZ37AWM_Index (n : ℕ) [NeZero n] :=
+  Σ k : ℕ, Stratum n k
+
+local notation "Index" => p4Q2PZ37AWM_Index
+
+def p4Q2PZ37AWM_indexEquiv (n : ℕ) [NeZero n] :
+    Index n ≃ (Plaquette n → ℕ) := by
+  __SLOT_indexEquiv__
+
+theorem p4Q2PZ37AWM_product_bound [NeZero n] (m : Plaquette n → ℕ)
+    (U : Edge n → G) :
+    ‖∏ p : Plaquette n, chi (Hol U p) ^ m p‖ ≤ 1 := by
+  __SLOT_product_bound__
+
+theorem p4Q2PZ37AWM_moment_bound [NeZero n] (m : Plaquette n → ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) : ‖MM m S A‖ ≤ 1 := by
+  __SLOT_moment_bound__
+
+theorem p4Q2PZ37AWM_bad_zero [NeZero n] (beta : ℝ) (m : Plaquette n → ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) (hb : MBad S m) :
+    Term beta m S A = 0 := by
+  __SLOT_bad_zero__
+
+theorem p4Q2PZ37AWM_fiber_count_sum [NeZero n] (k : ℕ) :
+    (∑ m ∈ Profiles n k, (FC k m : ℝ)) = (Fintype.card (Plaquette n) : ℝ) ^ k := by
+  __SLOT_fiber_count_sum__
+
+theorem p4Q2PZ37AWM_term_bound [NeZero n] (beta : ℝ) (k : ℕ)
+    (m : Plaquette n → ℕ) (hm : m ∈ Profiles n k)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    ‖Term beta m S A‖ ≤ (|beta| ^ k / (Nat.factorial k : ℝ)) * (FC k m : ℝ) := by
+  __SLOT_term_bound__
+
+theorem p4Q2PZ37AWM_stratum_bound [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑' m : Stratum n k, ‖Term beta m.1 S A‖) ≤ Bound n beta k := by
+  __SLOT_stratum_bound__
+
+theorem p4Q2PZ37AWM_stratum_eq [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑' m : Stratum n k, Term beta m.1 S A) = WC beta k S A := by
+  __SLOT_stratum_eq__
+
+theorem p4Q2PZ37AWM_sigma_absolute [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun x : Index n => ‖Term beta x.2.1 S A‖) := by
+  __SLOT_sigma_absolute__
+
+theorem p4Q2PZ37AWM_absolute_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : Plaquette n → ℕ => ‖Term beta m S A‖) := by
+  __SLOT_absolute_series__
+
+theorem p4Q2PZ37AWM_partition_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∫ U : Edge n → G, Real.exp (-beta * Action U) ∂Mu S A) =
+      Real.exp (-beta * (Fintype.card (Plaquette n) : ℝ)) *
+        ∑' m : Plaquette n → ℕ, Term beta m S A := by
+  __SLOT_partition_series__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_mass
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_term
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_Stratum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_Index
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_indexEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_product_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_moment_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_bad_zero
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_fiber_count_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_term_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_stratum_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_stratum_eq
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_sigma_absolute
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_absolute_series
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_partition_series
