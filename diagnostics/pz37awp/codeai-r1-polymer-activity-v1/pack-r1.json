@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "baseline_commit": "d549ee1d53fa213e5a06c4d83ad1cfa127a282ea",
+  "baseline_mgap4d_tree": "f1c442635a065de01f4dc0b8478f5e51c3c6e423",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWP",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_point_factorial",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_factorial_decomposition",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_power_decomposition",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_weight_factorization",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_activity_factorization",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_zero_components",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWP_zero_activity"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37awp/codeai-r1-polymer-activity-v1/target.lean.txt",
+          "blob": "64921fd57f1af54d5694d512744a88a8407468a1"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awp/codeai-r1-polymer-activity-v1/target.lean.txt",
+    "candidate_blob": "64921fd57f1af54d5694d512744a88a8407468a1",
+    "recipe_path": "diagnostics/pz37awp/codeai-r1-polymer-activity-v1/proof-recipes.json",
+    "recipe_blob": "34ab6ec15a3a89719632503344654ac784bfe294",
+    "slots": [
+      "point_factorial",
+      "factorial_decomposition",
+      "power_decomposition",
+      "weight_factorization",
+      "activity_factorization",
+      "zero_components",
+      "zero_activity"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "bc3e0c16af833bfbca96ef98ea3a4e07b6fb8202",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47535469358,
+      "head_sha": "d549ee1d53fa213e5a06c4d83ad1cfa127a282ea",
+      "conclusion": "success",
+      "job_id": 145721784844,
+      "artifact_id": 15938944151,
+      "artifact_digest": "sha256:dd9ea62540fedefb070b715d34c55c0d8692da9caa51ceec258bf3fe13fcf157",
+      "certified_source_head": "8c18a58e952e19924d33d3bbdba773502f8d6225",
+      "test_merge": "36e86b89898530a3ac11bb4e2edc3340d9f07230",
+      "independent_run": 47534430473,
+      "independent_artifact": 15938412814,
+      "cache_publication_run": 47535469358,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 14,
+      "exact_bytes": 122656
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean",
+    "expected_candidate_blob": "95dc5cd394920c448a97e3ece8f70628eec5fdfa"
+  }
+}
