@@ -1,0 +1,476 @@
+{
+  "baseline_commit": "346c0f96396fe875d1be881769970169228a270e",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 81.758,
+  "head": "e2fbb0a030e396090fc786d56026a421d8ab0bd5",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avz-r2-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 1,
+  "internal_repair_transitions": [
+    {
+      "actual_error": {
+        "column": 3,
+        "lean_tags": null,
+        "line": 143,
+        "message": "'change' tactic failed, pattern\n  ∑ k,\n      PF (a + q) (b + r) U V\n          ((S (a + q) (b + r))\n            ((S a q) (((S a b).symm ((S a b) (x, y))).1, ((S q r).symm k).1),\n              (S b r) (((S a b).symm ((S a b) (x, y))).2, ((S q r).symm k).2)))\n          (i, j) *\n        B k ((S (a + b) v).symm ((S (a + b) v) ((S a b) (x, y), t))).2 =\n    ?m.230\nis not definitionally equal to target\n  (p4Q2PZ37AVZ_sewLinear a b q r v B) (fun w => PF (a + q) (b + r) U V w (i, j)) ((S (a + b) v) ((S a b) (x, y), t)) =\n    (RK a q b r ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) * B) ((S a b) (x, y)) t",
+        "origin": "real_lean_mcp",
+        "severity": "error"
+      },
+      "all_observed_errors": [
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 143,
+          "message": "'change' tactic failed, pattern\n  ∑ k,\n      PF (a + q) (b + r) U V\n          ((S (a + q) (b + r))\n            ((S a q) (((S a b).symm ((S a b) (x, y))).1, ((S q r).symm k).1),\n              (S b r) (((S a b).symm ((S a b) (x, y))).2, ((S q r).symm k).2)))\n          (i, j) *\n        B k ((S (a + b) v).symm ((S (a + b) v) ((S a b) (x, y), t))).2 =\n    ?m.230\nis not definitionally equal to target\n  (p4Q2PZ37AVZ_sewLinear a b q r v B) (fun w => PF (a + q) (b + r) U V w (i, j)) ((S (a + b) v) ((S a b) (x, y), t)) =\n    (RK a q b r ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) * B) ((S a b) (x, y)) t",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "authority_granted": false,
+      "candidate_id": "AVZR2NestedWordSewing",
+      "candidate_selected": false,
+      "covered_slots": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sew_column"
+      ],
+      "input_kind": "nested_word_sewing",
+      "native_receipt_digest": "074a2ec001f07e92a3332d7a3bf9a87dda360ec87e0f53dc995e3f2e6e9ec4d5",
+      "native_status": "ready",
+      "new_helper_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99",
+      "observation_origin": "real_lean_mcp",
+      "prior_helper_sha256": "a9a381eed6241dead3fca97ea1cf58571114b1aeede22e8c00648f079b3f2ab4",
+      "prior_source_sha256": "a9a381eed6241dead3fca97ea1cf58571114b1aeede22e8c00648f079b3f2ab4",
+      "stage": "nested_word_sewing"
+    }
+  ],
+  "mcp_calls": 3,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "a2fd6cdc776942e4a602d3b919f0a38334cdc551",
+      "candidate": "AVZR2A1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 26,
+        "all_diagnostics": [
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 157,
+            "message": "Type mismatch: After simplification, term\n  rfl\n has type\n  True\nbut is expected to have type\n  U ((S a q) (x, ((S q r).symm k).1)) i * V ((S b r) (y, ((S q r).symm k).2)) j * B k t =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) (x, y)\n        ((S q r).symm k) *\n      B k t",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 26,
+        "last_audit_line": 299,
+        "observed_scope": [
+          1,
+          299
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 274,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 34,
+            "diagnostics": [],
+            "end_line": 37,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftEdge",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 275,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 38,
+            "diagnostics": [],
+            "end_line": 44,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightEdge",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 276,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 45,
+            "diagnostics": [],
+            "end_line": 51,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_interchange",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 277,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 52,
+            "diagnostics": [],
+            "end_line": 57,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_isometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 278,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 58,
+            "diagnostics": [],
+            "end_line": 63,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_coisometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 279,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 64,
+            "diagnostics": [],
+            "end_line": 69,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_isometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 280,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 70,
+            "diagnostics": [],
+            "end_line": 75,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_coisometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 281,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 76,
+            "diagnostics": [],
+            "end_line": 82,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pairFrame",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 282,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 83,
+            "diagnostics": [],
+            "end_line": 89,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_apply",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 283,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 90,
+            "diagnostics": [],
+            "end_line": 98,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 284,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 99,
+            "diagnostics": [],
+            "end_line": 104,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_left",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 285,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 105,
+            "diagnostics": [],
+            "end_line": 110,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_right",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 286,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 111,
+            "diagnostics": [],
+            "end_line": 127,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sewLinear",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 287,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 128,
+            "diagnostics": [],
+            "end_line": 132,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_flat_append",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 288,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 133,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 157,
+                "message": "Type mismatch: After simplification, term\n  rfl\n has type\n  True\nbut is expected to have type\n  U ((S a q) (x, ((S q r).symm k).1)) i * V ((S b r) (y, ((S q r).symm k).2)) j * B k t =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) (x, y)\n        ((S q r).symm k) *\n      B k t",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 162,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sew_column",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 289,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 163,
+            "diagnostics": [],
+            "end_line": 176,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_context_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 290,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 177,
+            "diagnostics": [],
+            "end_line": 184,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 291,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 185,
+            "diagnostics": [],
+            "end_line": 191,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_left",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 292,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 192,
+            "diagnostics": [],
+            "end_line": 198,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_right",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 293,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 199,
+            "diagnostics": [],
+            "end_line": 207,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftQuot",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 294,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 208,
+            "diagnostics": [],
+            "end_line": 216,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightQuot",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 295,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 217,
+            "diagnostics": [],
+            "end_line": 233,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_quotient_interchange",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 296,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 234,
+            "diagnostics": [],
+            "end_line": 237,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_LeftIndex",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 297,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 238,
+            "diagnostics": [],
+            "end_line": 244,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_RightIndex",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 298,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 245,
+            "diagnostics": [],
+            "end_line": 249,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_interchange",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 299,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 250,
+            "diagnostics": [],
+            "end_line": 273,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_synthesis_square",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          }
+        ],
+        "source_lines": 299,
+        "source_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVZ",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 157,
+          "message": "Type mismatch: After simplification, term\n  rfl\n has type\n  True\nbut is expected to have type\n  U ((S a q) (x, ((S q r).symm k).1)) i * V ((S b r) (y, ((S q r).symm k).2)) j * B k t =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) (x, y)\n        ((S q r).symm k) *\n      B k t",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 157,
+            "message": "Type mismatch: After simplification, term\n  rfl\n has type\n  True\nbut is expected to have type\n  U ((S a q) (x, ((S q r).symm k).1)) i * V ((S b r) (y, ((S q r).symm k).2)) j * B k t =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) (x, y)\n        ((S q r).symm k) *\n      B k t",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 47.379,
+      "memory_promoted": false,
+      "sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99",
+      "source_head": "e2fbb0a030e396090fc786d56026a421d8ab0bd5",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}
