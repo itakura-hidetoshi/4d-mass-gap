@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "run_id": 47451557911,
+  "job_id": 145454426831,
+  "artifact_id": 15903475145,
+  "artifact_size_bytes": 242534,
+  "artifact_sha256": "32af628855e12fc6cb1ce6eba59dee8b984f6b383383fdf570c18b48780cc7c7",
+  "archive_summary_sha256": "b3b721c21719f557f9eacbe06370f1d9eff4ecf4761cbe8246bd9dedd1c03fea",
+  "archive_raw_mcp_sha256": "4b494bae461e33b83a5c31528678deeed9532e1083b05a443f614ab6ceed7740",
+  "archive_evaluation_sha256": "e8692a9b53e5e9984ae4fae9ade7e20f5f25c67df027a21f2741cd5c1d5bd14a",
+  "archive_receipt_sha256": "6410b57d61845c825b76bbcb494ba87c4e8dcfeb25e0f1b13e81dd74fecb4cfa",
+  "job_log_summary_sha256": "549ce3371807b0d1f905c78d3314b43e2a66f49cd36c11d6439a828a9eb7b821",
+  "source_head": "74b9ab8f89ec9bf1becabfcc788becef582a6894",
+  "canonical_head": "4998200d6694e20ce7f83afa452c05a73d48ccc9",
+  "source_blob": "5729acc32de48c35c415c44f48dd428bfd344594",
+  "source_sha256": "0a4a419813942764d35d5754250e936e0905d8d784740d53275f9371640e1268",
+  "all_terminal_diagnostics": [
+    {
+      "column": 5,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 70,
+      "message": "unsolved goals\ncase pos\nι χ : Type\ninst✝² : Fintype ι\ninst✝¹ : DecidableEq ι\ninst✝ : DecidableEq χ\nf : ι → χ\ne : χ\nj : ι\nh : ¬f j = e\n⊢ 0 = if True then 0 else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 57,
+      "lean_tags": null,
+      "line": 71,
+      "message": "This simp argument is unused:\n  if_pos rfl\n\nHint: Omit it from the simp argument list.\n  simp only [p4Q2PZ37AWD_mask, ̲Matrix.diagonal_apply,i̵f̵_̵p̵o̵s̵ r̵f̵l̵,̵if_neg h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 5,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 84,
+      "message": "unsolved goals\ncase pos.h₀\nι χ : Type\ninst✝² : DecidableEq ι\ninst✝¹ : Fintype χ\ninst✝ : DecidableEq χ\nf : ι → χ\ni : ι\ne : χ\na✝ : e ∈ Finset.univ\nhe : e ≠ f i\n⊢ (if True then 0 else 0) = 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "lean_tags": null,
+      "line": 81,
+      "message": "This simp argument is unused:\n  if_pos rfl\n\nHint: Omit it from the simp argument list.\n  simp only [̵p̵4̵Q̵2̵P̵Z̵3̵7̵A̵W̵D̵_̵m̵a̵s̵k̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲p̲4̲Q̲2̲P̲Z̲3̲7̲A̲W̲D̲_̲m̲a̲s̲k̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 55,
+      "lean_tags": null,
+      "line": 42,
+      "message": "This simp argument is unused:\n  if_pos rfl\n\nHint: Omit it from the simp argument list.\n  simp only [̵p̵4̵Q̵2̵P̵Z̵3̵7̵A̵W̵D̵_̵m̵a̵s̵k̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲p̲4̲Q̲2̲P̲Z̲3̲7̲A̲W̲D̲_̲m̲a̲s̲k̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 28,
+      "lean_tags": null,
+      "line": 47,
+      "message": "This simp argument is unused:\n  Matrix.diagonal_apply\n\nHint: Omit it from the simp argument list.\n  simp [̵p̵4̵Q̵2̵P̵Z̵3̵7̵A̵W̵D̵_̵m̵a̵s̵k̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵i̵]̵[̲p̲4̲Q̲2̲P̲Z̲3̲7̲A̲W̲D̲_̲m̲a̲s̲k̲,̲ ̲h̲i̲]̲\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 278,
+      "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  p4Q2PZ37AWE_network sites weight fun z =>\n    A z * UF (p4Q2PZ37AWC_leftChart C L M R q s) *\n        p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n          (p4Q2PZ37AWC_localMatrix C L M R q s) *\n      ((p4Q2PZ37AWD_block (p4Q2PZ37AWD_leftLabel C L M R q s) (p4Q2PZ37AWD_rightLabel C L M R q s) e\n            (p4Q2PZ37AWC_localMatrix C L M R q s)).transpose *\n        ((UF (p4Q2PZ37AWC_leftChart C L M R q s)).transpose * B z))\nin the target expression\n  (p4Q2PZ37AWE_network sites weight fun z =>\n      A z * UF (p4Q2PZ37AWC_leftChart C L M R q s) * p4Q2PZ37AWD_genuineBlock C L M R q s e *\n        ((p4Q2PZ37AWD_genuineBlock C L M R q s e).transpose *\n          ((UF (p4Q2PZ37AWC_leftChart C L M R q s)).transpose * B z))) =\n    p4Q2PZ37AWE_insert sites weight A (p4Q2PZ37AWE_rightKernel C L M R q s e) B\n\nC : HC\nL M R : FT\nq s : ℕ\nσ V ρ τ : Type\ninst✝ : Fintype σ\nsites : Finset V\nweight : V → σ → ℝ\nA : σ → Matrix ρ (Word (Deg (Fill C (p4Q2PZ37AWC_leftTree L M R)) + q)) ℝ\nB : σ → Matrix (Word (Deg (Fill C (p4Q2PZ37AWC_leftTree L M R)) + q)) τ ℝ\ne : CI C (p4Q2PZ37AWC_leftTree L M R) Unit\n⊢ (p4Q2PZ37AWE_network sites weight fun z =>\n      A z * UF (p4Q2PZ37AWC_leftChart C L M R q s) * p4Q2PZ37AWD_genuineBlock C L M R q s e *\n        ((p4Q2PZ37AWD_genuineBlock C L M R q s e).transpose *\n          ((UF (p4Q2PZ37AWC_leftChart C L M R q s)).transpose * B z))) =\n    p4Q2PZ37AWE_insert sites weight A (p4Q2PZ37AWE_rightKernel C L M R q s e) B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_right_apply",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_idem",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_channel_projector_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_eq",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_right_kernel_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_channel",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_factor"
+  ],
+  "classification": {
+    "DIAGNOSTIC_PRESENT": 1,
+    "AXIOM_OBSERVED_STANDARD_ONLY": 14,
+    "AXIOM_OBSTRUCTION": 9,
+    "unobserved": [],
+    "diagnostic_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_right_apply",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_idem",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_factor"
+    ],
+    "dependency_only": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_channel_projector_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_eq",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_right_kernel_sum",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_channel",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_sum"
+    ]
+  },
+  "mcp_calls": 7,
+  "local_trial_files": {
+    "internal-repair/R1/all-proof-repair-observations.json": "cccfbd3ba8b7b7ec45408d226b6b8f596db567f39815f371874244012a1462e9",
+    "internal-repair/R1/repair-selection.json": "dfc2341d12fa3f603c420db5bedb1c61a96e83a803b6238d72f05a6fea9213cf",
+    "internal-repair/R1/slot-1-71/trials.json": "906bb8df5aeaa4c9db04d61fedd8468a8be50c8ac3b18121b880e9a7f7944440",
+    "internal-repair/R1/slot-1-71/goal.json": "1fc310cf240ccea80d694870767b0cc0d9c4ec976da8937fd454d05588f02833",
+    "internal-repair/R1/slot-2-85/goal.json": "01fe989ae235cce282fe536220584a8b832ca95a4d747bdadfe81273777a70c2",
+    "internal-repair/R1/slot-2-85/trials.json": "7a4bbac3e88cf5ac1ee091feb3e6719f1dfa76d702836eafbbdce5176db9636a",
+    "internal-repair/R1/slot-3-278/goal.json": "f4b072ddedabe7ce7933dfbbd81ac1cc09dea64528380bb3ed7ab82ddeec7720",
+    "internal-repair/R1/slot-3-278/trials.json": "6324cf9cb3f54023c7af5822ab662310b5ba80a92304c5d9cd88d5add4599d59"
+  },
+  "exact_edits": [
+    {
+      "old_text": "  · simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply,if_pos rfl]\n    by_cases h : f j=e",
+      "new_text": "  · simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply]\n    by_cases h : f j=e",
+      "kind": "unused_simp_argument"
+    },
+    {
+      "old_text": "    simp [p4Q2PZ37AWD_mask,Matrix.diagonal_apply,hi]",
+      "new_text": "    simp [p4Q2PZ37AWD_mask,hi]",
+      "kind": "unused_simp_argument"
+    },
+    {
+      "old_text": "      simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply,if_pos rfl,if_neg h]",
+      "new_text": "      simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply,if_neg h,if_true]",
+      "kind": "explicit_true_branch"
+    },
+    {
+      "old_text": "    simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply,if_pos rfl]\n    rw [Finset.sum_eq_single (f i)]",
+      "new_text": "    simp only [p4Q2PZ37AWD_mask,Matrix.diagonal_apply]\n    rw [Finset.sum_eq_single (f i)]",
+      "kind": "unused_simp_argument"
+    },
+    {
+      "old_text": "      rw [if_neg (Ne.symm he)]",
+      "new_text": "      simp only [if_neg (Ne.symm he),if_true]",
+      "kind": "explicit_true_branch"
+    },
+    {
+      "old_text": "  rw [p4Q2PZ37AWE_network_block_contract sites weight\n    (fun z => A z * UL) (fun z => Matrix.transpose UL * B z) fl fr\n    (p4Q2PZ37AWC_localMatrix C L M R q s) e\n    (p4Q2PZ37AWD_genuine_off_block C L M R q s)\n    (p4Q2PZ37AWC_local_coisometry C L M R q s)]\n  rw [← p4Q2PZ37AWE_genuine_network_channel C L M R q s sites weight A B e]\n  unfold p4Q2PZ37AWE_insert p4Q2PZ37AWE_leftKernel\n  congr 1\n  funext z\n  simp only [Matrix.mul_assoc]",
+      "new_text": "  rw [← p4Q2PZ37AWE_genuine_network_channel C L M R q s sites weight A B e]\n  unfold p4Q2PZ37AWE_insert p4Q2PZ37AWE_leftKernel\n  congr 1\n  funext z\n  calc\n    _ = A z * (UL * (GB e * (GB e).transpose) * Matrix.transpose UL) * B z := by\n      simp only [Matrix.mul_assoc]\n    _ = _ := by rw [p4Q2PZ37AWD_genuine_cogram C L M R q s e]",
+      "kind": "typed_genuine_cogram_contraction"
+    }
+  ],
+  "expected_repair_lines": 314,
+  "expected_repair_blob": "6270b4c94c4b39043689fa957a9b6c9492696731",
+  "expected_repair_sha256": "03f0d404565ca963c4b783111cc096585ee9d57b32df60fcd8ac49ff0863094c"
+}
