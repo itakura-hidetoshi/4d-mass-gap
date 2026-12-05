@@ -1,0 +1,200 @@
+{
+  "run_id": 47456705204,
+  "job_id": 145471920432,
+  "artifact_id": 15905290985,
+  "artifact_size_bytes": 232981,
+  "artifact_sha256": "a89080a67f076415178bac871d0913ae97537d59f5336b7ac8ee429f787f53aa",
+  "archive_summary_sha256": "c89d8995795edcf51bca6fefde3c31a63c71a5e3660161269e988f0a5a8b3b65",
+  "archive_raw_mcp_sha256": "117b6f24d3cb01ff234830b7558d932b71ba340546aeb7e7b2dd04ca15960515",
+  "archive_evaluation_sha256": "25be55ef90f727e88369572dd6fed05e995af356bb52176e79bcd03f8288e78a",
+  "archive_receipt_sha256": "d723dac49dcdd3b6cec37fdc39f33b0bb1499ece920418639525d77bb66af435",
+  "archive_structural_sha256": "95ab2a86165af2c2417756ff45c53289651ff11cec86857f3d8d4e52065e34a5",
+  "job_log_summary_sha256": "307d8243f218eef0aebfdc6db0e8dbf78610b676c9be68603ac9f3ab8ba73b7c",
+  "source_head": "374d0f9d031182e08e872a766bcfa4c6c7876384",
+  "canonical_head": "0b1dfd064c41be0341f7ae1a40dc9366dffa1c81",
+  "source_sha256": "1cfe29c91591040e8ae71e158a38f595553f4a815d07b112f00ac04b344b5d6c",
+  "source_blob": "311c20a2017803886694d00e85384e186589799a",
+  "mcp_calls": 1,
+  "all_terminal_diagnostics": [
+    {
+      "column": 48,
+      "lean_tags": null,
+      "line": 116,
+      "message": "Unknown constant `Finset.not_mem_empty`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 1,
+      "lean_tags": null,
+      "line": 245,
+      "message": "no macro or `[quot_precheck]` instance for syntax kind `Lean.Parser.Term.forall` found\n  ∀ (e : E), Pair (D e)\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 19,
+      "lean_tags": null,
+      "line": 250,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "lean_tags": null,
+      "line": 250,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 10,
+      "lean_tags": null,
+      "line": 251,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 10,
+      "lean_tags": null,
+      "line": 255,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 28,
+      "lean_tags": null,
+      "line": 255,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 259,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 58,
+      "lean_tags": null,
+      "line": 269,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 59,
+      "lean_tags": null,
+      "line": 276,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 10,
+      "lean_tags": null,
+      "line": 284,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 38,
+      "lean_tags": null,
+      "line": 291,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "lean_tags": null,
+      "line": 291,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 59,
+      "lean_tags": null,
+      "line": 292,
+      "message": "elaboration function for `_private.codeai_candidates.AWFNativeR1.AWFR1.Candidate.0.MGAP4D.MathlibAnalytic.termAssignment` has not been implemented\n  Assignment",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 333,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_environment`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 339,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_genuine_closed`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_eval_full_constant",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_right_weight_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_environment",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_fixedChannels",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_fixed_rebracket",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_left_resolved_haar",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_right_resolved_haar",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_genuine_order_rebracket",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWF_genuine_closed"
+  ],
+  "classification": {
+    "standard_only": 23,
+    "diagnostic_standard_only": 2,
+    "sorryAx_dependent": 5,
+    "missing_axiom_print": 2,
+    "unobserved": 0,
+    "root_obstructions": [
+      {
+        "line": 116,
+        "kind": "unknown_Finset_constant"
+      },
+      {
+        "line": 245,
+        "kind": "dependent_notation_quot_precheck"
+      }
+    ],
+    "remaining_obstructions": "UNCONFIRMED"
+  },
+  "expected_repair_lines": 338,
+  "expected_repair_sha256": "661423b75028524ca5ffe0ca89ee24aeae3bfad336f13efa079db1b7716bd031",
+  "expected_repair_blob": "6274831810c737b2416fcd729a955433e2867ec7",
+  "exact_edits": [
+    {
+      "kind": "empty_finset_simp",
+      "old_text": "Finset.not_mem_empty d",
+      "new_text": "by simp",
+      "count": 1
+    },
+    {
+      "kind": "remove_failed_notation",
+      "old_text": "local notation \"Assignment\" => (∀ e : E, Pair (D e))\n",
+      "new_text": "",
+      "count": 1
+    },
+    {
+      "kind": "expand_dependent_type",
+      "old_text": "Assignment",
+      "new_text": "((e : E) → Pair (D e))",
+      "count": 12
+    }
+  ]
+}
