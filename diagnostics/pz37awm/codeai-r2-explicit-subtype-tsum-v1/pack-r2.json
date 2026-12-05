@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "baseline_commit": "40955a72d0d175d862f4d9702431ed56234189ba",
+  "baseline_mgap4d_tree": "0e89a7a4e6daec972d8a9123aab42749a836695a",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Topology.Algebra.InfiniteSum.Constructions",
+    "Mathlib.Analysis.Normed.Group.InfiniteSum",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWM",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_mass",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_Stratum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_Index",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_indexEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_product_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_moment_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_bad_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_fiber_count_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_term_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_stratum_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_stratum_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_sigma_absolute",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_absolute_series",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWM_partition_series"
+      ],
+      "candidates": [
+        {
+          "id": "R1Observed",
+          "path": "diagnostics/pz37awm/codeai-r2-explicit-subtype-tsum-v1/r1-candidate.lean.txt",
+          "blob": "bca4f0bc0b9af341fcedcc5ab566068486075693"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awm/codeai-r2-explicit-subtype-tsum-v1/r1-candidate.lean.txt",
+    "candidate_blob": "bca4f0bc0b9af341fcedcc5ab566068486075693",
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "866a7e8921d1d7816a5e747e8cc67624b36ac699",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47516629285,
+      "head_sha": "40955a72d0d175d862f4d9702431ed56234189ba",
+      "conclusion": "success",
+      "job_id": 145663587564,
+      "artifact_id": 15931516558,
+      "artifact_digest": "sha256:598588c6e75b0ce56d5b59f2f738fd94f76bb7639ec4bcb680824062964de88b",
+      "certified_source_head": "c14fd185d86f714ed74c0aabcbd963e5e861fc36",
+      "test_merge": "5c6a5e4e0bd3b37866a4ba3de77577be6a526a24",
+      "independent_run": 47515843290,
+      "independent_artifact": 15931436081,
+      "cache_publication_run": 47516629285,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 11,
+      "exact_bytes": 91670
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean",
+    "expected_candidate_blob": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "expected_r2_sha256": "ccb419933a64cccf318806ac75924545ccde9014814c24bf193b9f61493c949f",
+    "r1_evidence": {
+      "run_id": 47517831161,
+      "job_id": 145667266127,
+      "artifact_id": 15932031045,
+      "source_head": "8ac3049a12f44f1586a79d3e9c276ac232333744",
+      "zip_bytes": 231716,
+      "zip_sha256": "5fce1b1c24cbbd9ff8d316e00e13d2312b090029416545549a31bfb829bc916d",
+      "members": {
+        "AWM/AWMR1/Candidate.lean": "82066aac337e33029b4c136a1c6697a12f62dc1fe5144e26c5359d9cf237bb02",
+        "AWM/AWMR1/mcp-observation-1.json": "7782e319c2b410790ee87406d45136ea8ecc1c4dd877e6b3a624edd4d6c989e6",
+        "AWM/AWMR1/full-source-evaluation.json": "e3020ce4cbf82c09d96cf38b31926c8ca991618f445863428ae5e7c8f31ce05d",
+        "AWM/AWMR1/receipt.json": "0b640affb4a1cb15eb8b7d903e15201ca790f6e32fae3636e7746cccf17f1820",
+        "initial-synthesis/GeneratedHelper.lean.txt": "82066aac337e33029b4c136a1c6697a12f62dc1fe5144e26c5359d9cf237bb02",
+        "initial-synthesis/repair-transition.json": "c89713b776b017a8ea9f50dd8c85012b5fa957087704b560644e003acbcc55a7",
+        "internal-repair/R1/all-proof-repair-observations.json": "25a56fab7419774c33d2bb289e31de097dac739bf9133146b24a05ce8ac4a1a1",
+        "internal-repair/R1/repair-selection.json": "6a00a61282b1b63a51b805218aee3a66333cbda43701d44c18f983a7527b34f4",
+        "internal-repair/R1/slot-1-138/goal.json": "660aba23cae618b988e92cf6adc58585e1cfbcdc0a07a1b82195e963e914a2b4",
+        "internal-repair/R1/slot-1-138/trials.json": "4ba8661ff86ef5821b7eea92af5d1bc8dd1ee13310852887debafbc0ffbb0e2c",
+        "internal-repair/R1/slot-2-154/goal.json": "ba1224f04e9c78d3c1cf09a22643e677f2eb9137056f21b882db977f63068214",
+        "internal-repair/R1/slot-2-154/trials.json": "bf743bd4a924c223844057a94ab8f0dbf22f28dfb888521425bd224c3c34012c",
+        "summary.json": "728cd7e11d063ea89cba027bd13117ca0ccf3a39f4f667c111c3a652245d682c"
+      }
+    }
+  }
+}
