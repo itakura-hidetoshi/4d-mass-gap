@@ -1,0 +1,90 @@
+{
+  "run_id": 47370340538,
+  "job_id": 145171337367,
+  "artifact_id": 15860265092,
+  "artifact_size_bytes": 230268,
+  "artifact_sha256": "8d7eaf4d8af53b195f8318a4f2b53cc3419107f1e0605d0a239bdbd024e19b1d",
+  "source_head": "8410b433c85beb0c75ca23a03e418421c00058bc",
+  "canonical_head": "8d466b392526555b0893d51c138247c77832b671",
+  "source_blob": "966f051b3504c0a7410fd2b786c825f9cafc727c",
+  "source_sha256": "ccc431a8cc6438851c3c0ecda38e2c8074bb75f82d0021112dd4516438e56290",
+  "summary_sha256": "fc51e8776a3a490c1ce13a0730acc201ef3286a96bd5c33375b7fd09a7331f0f",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 37,
+  "raw_mcp_sha256": "1772c13e3d230d6e1bd68ef0785d41ebde91de7c27d865e10b4d8a58dc6b09fc",
+  "all_terminal_diagnostics": [
+    {
+      "column": 14,
+      "lean_tags": null,
+      "line": 223,
+      "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a.mulVec (U.mulVec c) = U.mulVec c\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (Deg t + q) ι (JH (Deg t) q s (Cut t s))\nbut is expected to have type\n  Res (Deg t + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\ncase mpr\nt : FT\nq s : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nX : Res (Deg t) ι (Cut t s)\nB : AwaMat (Deg t) q\nU : Matrix (Word (Deg t + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH (Deg t) q s (Cut t s)\nhg : U.transpose * U = 1\nc : (i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i) → ℝ\nhc : U.mulVec c = (Flat (Deg t) q) B\n⊢ Matrix.mulVec (JH (Deg t) q s (Cut t s)) (U.mulVec c) = U.mulVec c",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex_exhaustion",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex1_exhaustion",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex2_exhaustion",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex3_exhaustion",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex4_exhaustion",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex5_exhaustion"
+  ],
+  "classification": {
+    "clean": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_leftTree",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_pair",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tripleL",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tripleR",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree1",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree2",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree3",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree4",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree5",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_total",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex1",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex2",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex3",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex4",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex5",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_total_eq_cut",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_comp",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_pentagon",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_familyQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_quot_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_quot_pair",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_pentagon",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_pentagon_equiv",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_pentagon",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_edge12_root",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_context_pentagon"
+    ],
+    "direct": [
+      "vertex_exhaustion"
+    ],
+    "dependency": [
+      "vertex1_exhaustion",
+      "vertex2_exhaustion",
+      "vertex3_exhaustion",
+      "vertex4_exhaustion",
+      "vertex5_exhaustion"
+    ],
+    "unobserved": []
+  },
+  "exact_proof_edit": {
+    "start_line": 223,
+    "end_line": 223,
+    "old_text": "    rw [← hc,← hp,Matrix.mulVec_mulVec,Matrix.mul_assoc,hg,Matrix.mul_one]\n",
+    "new_text": "    rw [← hc]\n    calc\n      (JH (Deg t) q s (Cut t s)).mulVec (U.mulVec c) =\n          (U*U.transpose).mulVec (U.mulVec c) :=\n        congrArg (fun M : AwaMat (Deg t+q) (Deg t+q) =>\n          M.mulVec (U.mulVec c)) hp.symm\n      _ = U.mulVec c := by\n        rw [Matrix.mulVec_mulVec,Matrix.mul_assoc,hg,Matrix.mul_one]\n"
+  },
+  "expected_repair_blob": "9915c88f0fe42fe30f006b72bc6bdbb358fc4e17",
+  "expected_repair_sha256": "7e778ff00dbcfac1e638cc2198a0d4f971aef34264aa9d0627bc5005b21cb695"
+}
