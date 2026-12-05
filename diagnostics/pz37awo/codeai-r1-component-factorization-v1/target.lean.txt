@@ -1,0 +1,146 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN
+import Mathlib.Probability.Independence.Integration
+import Mathlib.Data.Finset.Union
+import Mathlib.Tactic
+
+/-! Exact mixed Haar/Dirac moment factorization for the genuine connected
+components of AWN. Each factor depends only on its actual physical edge
+support. Independence is derived from the original product measure. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory ProbabilityTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "eta" => normalizedCompactHaar G
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "chi" => p4Q2PZ35C_originalOneLinkCharacter
+local notation "Hol" => periodicHypercubicPlaquetteHolonomy
+local notation "Step" => periodicHypercubicBoundaryStep
+local notation "BM" => p4Q2PZ37AWK_boundaryMultiplicity
+local notation "Mu" => p4Q2PZ37AWH_measure
+local notation "LinkMu" => p4Q2PZ37AWH_linkMeasure
+local notation "MM" => p4Q2PZ37AWK_moment
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Comps" => p4Q2PZ37AWN_components
+local notation "Restr" => p4Q2PZ37AWN_restrict
+local notation "Edges" => p4Q2PZ37AWN_edgeSupport
+
+local instance : IsTopologicalGroup G := specialUnitaryGroupIsTopologicalGroup 2
+local instance : CompactSpace G := specialUnitaryGroupCompactSpace 2
+local instance : SecondCountableTopology G := specialUnitaryGroupSecondCountableTopology 2
+local instance : MeasurableSpace G := specialUnitaryGroupMeasurableSpace 2
+local instance : BorelSpace G := specialUnitaryGroupBorelSpace 2
+local instance : IsProbabilityMeasure eta := normalizedCompactHaar_isProbabilityMeasure G
+attribute [local instance] p4Q2PZ37AWH_link_probability p4Q2PZ37AWH_measure_probability
+
+variable {n : ℕ} [NeZero n]
+
+def p4Q2PZ37AWO_integrand (m : Plaquette n → ℕ) (U : Edge n → G) : ℝ :=
+  ∏ p : Plaquette n, chi (Hol U p) ^ m p
+
+local notation "F" => p4Q2PZ37AWO_integrand
+
+def p4Q2PZ37AWO_depends (E : Finset (Edge n)) (f : (Edge n → G) → ℝ) : Prop :=
+  ∀ U V : Edge n → G, (∀ e ∈ E, U e = V e) → f U = f V
+
+local notation "Depends" => p4Q2PZ37AWO_depends
+
+def p4Q2PZ37AWO_extend (E : Finset (Edge n)) (x : E → G) : Edge n → G :=
+  fun e => if h : e ∈ E then x ⟨e,h⟩ else 1
+
+local notation "Extend" => p4Q2PZ37AWO_extend
+
+theorem p4Q2PZ37AWO_slot_positive (p : Plaquette n) (j : Fin 4) :
+    0 < BM p (Step n p j).edge := by
+  __SLOT_slot_positive__
+
+theorem p4Q2PZ37AWO_holonomy_congr (p : Plaquette n) (U V : Edge n → G)
+    (h : ∀ e : Edge n, 0 < BM p e → U e = V e) : Hol U p = Hol V p := by
+  __SLOT_holonomy_congr__
+
+theorem p4Q2PZ37AWO_integrand_cont (m : Plaquette n → ℕ) :
+    Continuous (F m) := by
+  __SLOT_integrand_cont__
+
+theorem p4Q2PZ37AWO_component_depends (m : Plaquette n → ℕ)
+    (c : Finset (Plaquette n)) : Depends (Edges c) (F (Restr m c)) := by
+  __SLOT_component_depends__
+
+theorem p4Q2PZ37AWO_extend_cont (E : Finset (Edge n)) :
+    Continuous (Extend E) := by
+  __SLOT_extend_cont__
+
+theorem p4Q2PZ37AWO_factor_through (E : Finset (Edge n))
+    (f : (Edge n → G) → ℝ) (hf : Depends E f) :
+    f = fun U => f (Extend E (fun e : E => U e)) := by
+  __SLOT_factor_through__
+
+theorem p4Q2PZ37AWO_coordinate_indep (S : Finset (Edge n)) (A : Edge n → G) :
+    iIndepFun (fun e (U : Edge n → G) => U e) (Mu S A) := by
+  __SLOT_coordinate_indep__
+
+theorem p4Q2PZ37AWO_indep_of_disjoint (S : Finset (Edge n)) (A : Edge n → G)
+    (E T : Finset (Edge n)) (hET : Disjoint E T)
+    (f g : (Edge n → G) → ℝ) (hf : Continuous f) (hg : Continuous g)
+    (hfd : Depends E f) (hgd : Depends T g) : IndepFun f g (Mu S A) := by
+  __SLOT_indep_of_disjoint__
+
+theorem p4Q2PZ37AWO_integral_disjoint (S : Finset (Edge n)) (A : Edge n → G)
+    (E T : Finset (Edge n)) (hET : Disjoint E T)
+    (f g : (Edge n → G) → ℝ) (hf : Continuous f) (hg : Continuous g)
+    (hfd : Depends E f) (hgd : Depends T g) :
+    (∫ U, f U * g U ∂Mu S A) = (∫ U, f U ∂Mu S A) * (∫ U, g U ∂Mu S A) := by
+  __SLOT_integral_disjoint__
+
+theorem p4Q2PZ37AWO_product_depends (m : Plaquette n → ℕ)
+    (C : Finset (Finset (Plaquette n))) :
+    Depends (C.biUnion Edges) (fun U => ∏ c ∈ C, F (Restr m c) U) := by
+  __SLOT_product_depends__
+
+theorem p4Q2PZ37AWO_product_cont (m : Plaquette n → ℕ)
+    (C : Finset (Finset (Plaquette n))) :
+    Continuous (fun U => ∏ c ∈ C, F (Restr m c) U) := by
+  __SLOT_product_cont__
+
+theorem p4Q2PZ37AWO_component_integrals (m : Plaquette n → ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) (C : Finset (Finset (Plaquette n)))
+    (hC : C ⊆ Comps m) :
+    (∫ U, (∏ c ∈ C, F (Restr m c) U) ∂Mu S A) =
+      ∏ c ∈ C, MM (Restr m c) S A := by
+  __SLOT_component_integrals__
+
+theorem p4Q2PZ37AWO_integrand_decomposition (m : Plaquette n → ℕ) (U : Edge n → G) :
+    F m U = ∏ c ∈ Comps m, F (Restr m c) U := by
+  __SLOT_integrand_decomposition__
+
+theorem p4Q2PZ37AWO_moment_factorization (m : Plaquette n → ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    MM m S A = ∏ c ∈ Comps m, MM (Restr m c) S A := by
+  __SLOT_moment_factorization__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_depends
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_extend
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_slot_positive
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_holonomy_congr
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_component_depends
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_extend_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_factor_through
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_coordinate_indep
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_indep_of_disjoint
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integral_disjoint
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_product_depends
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_product_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_component_integrals
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand_decomposition
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_moment_factorization

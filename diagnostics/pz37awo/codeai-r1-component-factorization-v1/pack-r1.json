@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "baseline_commit": "2c4a01b300db51383dd070451b7a3d4076202f5d",
+  "baseline_mgap4d_tree": "d827f5c678f0151eab670b3ae50807b2dd9c4373",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN",
+    "Mathlib.Probability.Independence.Integration",
+    "Mathlib.Data.Finset.Union",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWO",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_depends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_extend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_slot_positive",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_holonomy_congr",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_component_depends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_extend_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_factor_through",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_coordinate_indep",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_indep_of_disjoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integral_disjoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_product_depends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_product_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_component_integrals",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_integrand_decomposition",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWO_moment_factorization"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37awo/codeai-r1-component-factorization-v1/target.lean.txt",
+          "blob": "f7e90355ddf5014f84367a9e65c5d621a3000372"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awo/codeai-r1-component-factorization-v1/target.lean.txt",
+    "candidate_blob": "f7e90355ddf5014f84367a9e65c5d621a3000372",
+    "recipe_path": "diagnostics/pz37awo/codeai-r1-component-factorization-v1/proof-recipes.json",
+    "recipe_blob": "4489bc4b86639376d27b0ad6f27fe12080ba9d57",
+    "slots": [
+      "slot_positive",
+      "holonomy_congr",
+      "integrand_cont",
+      "component_depends",
+      "extend_cont",
+      "factor_through",
+      "coordinate_indep",
+      "indep_of_disjoint",
+      "integral_disjoint",
+      "product_depends",
+      "product_cont",
+      "component_integrals",
+      "integrand_decomposition",
+      "moment_factorization"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "be129fcb9f563a2f9e76c3bdef491bd9bfeb44ca",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47523450326,
+      "head_sha": "2c4a01b300db51383dd070451b7a3d4076202f5d",
+      "conclusion": "success",
+      "job_id": 145684626665,
+      "artifact_id": 15934705949,
+      "artifact_digest": "sha256:4866eec1282515d63b1b87cc9184f9efa8b3d9d8209c0dabc35d37bd884f187f",
+      "certified_source_head": "6a9dbc80a7ad48d856bad5d450a7af19955c5915",
+      "test_merge": "ab2c0910e16e1eb5a5c289364c4605727dd9cc60",
+      "independent_run": 47522722207,
+      "independent_artifact": 15934020478,
+      "cache_publication_run": 47523450326,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 13,
+      "exact_bytes": 111925
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean",
+    "expected_candidate_blob": "0c81d8b40baf7168bb9e123e4b4ae7db441813ca"
+  }
+}
