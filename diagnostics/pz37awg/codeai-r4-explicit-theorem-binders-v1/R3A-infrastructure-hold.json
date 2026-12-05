@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "classification": "INFRASTRUCTURE_HOLD_BEFORE_LEAN",
+  "source_head": "fa96a62a3dc212a29ff79e5dd76e03f52a3f9db4",
+  "source_tree": "4fbfb0121d0a801e1446f1a6cf5a586384b1c281",
+  "run_id": 47469454615,
+  "job_id": 145514226091,
+  "pr_number": 7418,
+  "step": "Reverify immutable R1 failure ZIP before any candidate run",
+  "observed_error": "FileNotFoundError: [Errno 2] No such file or directory: 'diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/R1-terminal-observation.json'",
+  "old_workflow_blob": "264ebb5c7bc1ffba068400be237f5a0ef7d1f227",
+  "repair": {
+    "old_text": "root=Path(\"diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1\")",
+    "new_text": "root=Path(\"diagnostics/pz37awg/codeai-r3-explicit-section-contract-v1\")",
+    "count": 2
+  },
+  "candidate_blob": "6bbc3e9de113352828054440ae3a2f4850bbea86",
+  "candidate_sha256": "c496d77ae36afd23f5beabf99495dd6debe76235fb4dcf5d6094523012808ed6",
+  "mcp_called": false,
+  "direct_called": false,
+  "old_pr_retained": true
+}
