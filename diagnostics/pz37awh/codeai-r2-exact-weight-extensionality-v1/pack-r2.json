@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "baseline_commit": "c841a8d3b7a13454733afa46dbc58e4841f95c68",
+  "baseline_mgap4d_tree": "419f67d2f4ae0a14254a2155bfe0b112f3943894",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidenceCompleteness.lean": "761765f064afaee6bdb90222d2626eed5404855c",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalAllDegreeHaarCharacterV5_PZ37AUS.lean": "0dea99c8c73bd5fa29c9b0e60827a023aa63d50a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineDependentLegContractionV5_PZ37AWF.lean": "6274831810c737b2416fcd729a955433e2867ec7",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFusionProjectorRankV5_PZ37AVB.lean": "842ff3116fdd22b96291963160c8325e6bd86d8d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineGlobalSectorExhaustionV5_PZ37AVY.lean": "718e854317e0a5a925ec0108e92736832f5b4bfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLocalChartTransportV5_PZ37AWC.lean": "8a72c20cc43987550dfc89c99a67857f6ec45325",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthogonalRecouplingV5_PZ37AVH.lean": "7986696979a5f434623897ff1a381e0155273e21",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRecursiveFusionTreeV5_PZ37AVW.lean": "460d458f17a108280cb1e1b9d1f022ec020341c1",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSignedIncidenceNetworkV5_PZ37AWG.lean": "baf4a08016b7dcfccd3f6d6e622fdfc123a58e40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalTensorHaarInvariantProjectorV5_PZ37AUJ.lean": "a8f427ccac9085bbcca7a0dfceec1aa24f527c25",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineSignedIncidenceNetworkV5_PZ37AWG",
+    "Mathlib.MeasureTheory.Integral.Pi",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWH",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_support",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_coefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_coefficient_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_integral_coefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_odd_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_linkMeasure",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_link_probability",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_measure",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_measure_probability",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_measure_boundary_congr",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_measure_univ",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_link_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_integrand",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_term_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_integral_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_all_haar",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_mixed_onepass",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_left_haar",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_right_haar",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_internal_odd_zero"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/target.lean.txt",
+          "blob": "8ea7dc9da3c1cf19810d57b162a9ed3878637ceb"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/target.lean.txt",
+    "candidate_blob": "8ea7dc9da3c1cf19810d57b162a9ed3878637ceb",
+    "recipe_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/proof-recipes.json",
+    "recipe_blob": "d1b2b9052b39c52fbf1b4b35b7fe3c553636061a",
+    "slots": [
+      "coefficient_cont",
+      "integral_coefficient",
+      "odd_weight",
+      "link_probability",
+      "measure_probability",
+      "measure_boundary_congr",
+      "measure_univ",
+      "link_integral",
+      "term_cont",
+      "integral_global",
+      "all_haar",
+      "mixed_onepass",
+      "left_haar",
+      "right_haar",
+      "internal_odd_zero"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "d3dd537e3063b7122aba12616b51412a172db1ea",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47471869005,
+      "head_sha": "c841a8d3b7a13454733afa46dbc58e4841f95c68",
+      "conclusion": "success",
+      "job_id": 145522097129,
+      "artifact_id": 15911543480,
+      "artifact_digest": "sha256:f8cef34773b41d18263b1b5ceebe1cae1e3d926787ee76f891b528eda08896cf",
+      "certified_source_head": "3095800223031dd3b13f7988dffc07ce537be8fc",
+      "test_merge": "d18c8ff79cbb4d8c5d8dc21af5a46ab4440ea276",
+      "cache_publication_run": 47472416017,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 15,
+      "exact_bytes": 176755
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean",
+    "r1_source_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/R1-Candidate.lean.txt",
+    "r1_source_blob": "321e49282ebb534ed5bbd205b69cbfd48bc0235d",
+    "r1_summary_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/R1-job-log-summary.json",
+    "r1_summary_blob": "76728fe148d42428a861f34b58dab7bc279851ca",
+    "r1_observation_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/R1-terminal-observation.json",
+    "r1_observation_blob": "b2511019297f08d4bea2ce087474b35b0ec7c587",
+    "r2_source_path": "diagnostics/pz37awh/codeai-r2-exact-weight-extensionality-v1/R2-Candidate.lean.txt",
+    "expected_r2_blob": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "expected_r2_sha256": "c1901116daf0d551a87b8047f32c1ae80e4b32e02ef645fe8418fb3d66752f3d"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "run_id": 47472718986,
+  "job_id": 145525469227,
+  "artifact_id": 15913066249,
+  "artifact_size_bytes": 229924,
+  "artifact_sha256": "67466f85cec97aaee0c1436476dd2afebdf1cd417d0bd149a670ca05291928b5",
+  "archive_summary_sha256": "b4dbca22b850b27e16c6dfbd5ec6de89ad410d0a54ac102210851bb954f023a8",
+  "job_log_summary_sha256": "290b537e028e22f12b1410808ee7aa600838b4371f9587e86962738366740897",
+  "source_head": "f4d157a64496e4cc841f01226eea9c2833f68ba5",
+  "canonical_head": "c841a8d3b7a13454733afa46dbc58e4841f95c68",
+  "source_sha256": "b6c5eaad48ce1afaab808240252c79ed76143e5778804d36b70974cc5b855629",
+  "source_blob": "321e49282ebb534ed5bbd205b69cbfd48bc0235d",
+  "mcp_calls": 3,
+  "all_terminal_diagnostics": [
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 202,
+      "message": "Type mismatch: After simplification, term\n  h\n has type\n  (∫ (U : Edge n → ↥G), Integrand D ps W B U ∂Measure.pi fun x => normalizedCompactHaar ↥G) =\n    Global (Weight D Finset.univ fun x => 1) ps W B\nbut is expected to have type\n  (∫ (U : Edge n → ↥G), Integrand D ps W B U ∂Measure.pi fun x => normalizedCompactHaar ↥G) =\n    Global (fun e => WH (D e)) ps W B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_all_haar",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_left_haar",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWH_right_haar"
+  ],
+  "classification": {
+    "standard_only": 18,
+    "direct_obstruction": 1,
+    "dependency_only": 2,
+    "unobserved": 0
+  },
+  "archive_files": {
+    "AWH/AWHR1/full-source-evaluation.json": "03a88c97d2a87fbd084eda405578e27ef266c343679a90c4661f9789dbe6440f",
+    "AWH/AWHR1/mcp-observation-1.json": "ef26fb08234d2e4a4b62260c8aafecfa545f83a6cf3e7e744e85ad6314aba55c",
+    "AWH/AWHR1/receipt.json": "a297c6fbc5d569844c0f76e2ad9c2fa5c354ac4f6415e7ef248bccab3d58485d",
+    "internal-repair/R1/repair-selection.json": "9ce8b7c0903a97928d3e938151a1c579cfef8e2fda8e968ef0e702b9c6b9ad20",
+    "internal-repair/R1/slot-1-202/goal.json": "7295ee22c88e82fd09d4be8adeb37774ef804e797855d5c5337433b131cf6adc",
+    "internal-repair/R1/slot-1-202/trials.json": "de00aa56a987e55cf936f778653bd9aaa749f6e606ae70835e76d87e43994ff5",
+    "internal-repair/R1/structural-obstruction-classification.json": "3e35974c429b3d5973fb10a64603e93b44b1ad8f557151fbd52dcac6598e262a",
+    "internal-repair/R1/all-proof-repair-observations.json": "13881f0f896db7d37afea9b1fc93ceb8a70a32104cb711e117d27568f6fb9300"
+  },
+  "exact_edit": {
+    "old_text": "  simpa only [p4Q2PZ37AWH_weight,Finset.mem_univ,if_true] using h",
+    "new_text": "  have hw : Weight D Finset.univ (fun _ => (1:G)) = (fun e => WH (D e)) := by\n    funext e i\n    simp only [p4Q2PZ37AWH_weight,Finset.mem_univ,if_true]\n  rw [hw] at h\n  exact h"
+  },
+  "expected_repair_lines": 287,
+  "expected_repair_blob": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+  "expected_repair_sha256": "c1901116daf0d551a87b8047f32c1ae80e4b32e02ef645fe8418fb3d66752f3d",
+  "reason": "The observed higher-order weight is partially applied inside Global. Prove dependent function equality by funext e i before rewriting the actual hypothesis. Preserve the theorem and the original integral."
+}
