@@ -1,0 +1,204 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK
+import Mathlib.Data.Fintype.Perm
+import Mathlib.Data.Fintype.EquivFin
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.Basic
+import Mathlib.Tactic
+
+/-! Exact labelled-occurrence counting for the original Wilson multiplicity
+fibers. Labels retain every plaquette occurrence. A global bijection is
+equivalent to a multiplicity profile together with independent bijections
+of its actual fibers. No orbit-count formula is assumed. The resulting
+factorial weights are for finite-volume degree-grouped coefficients. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "eta" => normalizedCompactHaar G
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Mu" => p4Q2PZ37AWH_measure
+local notation "Mult" => p4Q2PZ37AWK_multiplicity
+local notation "Profiles" => p4Q2PZ37AWK_profiles
+local notation "FC" => p4Q2PZ37AWK_fiberCount
+local notation "MM" => p4Q2PZ37AWK_moment
+local notation "MBad" => p4Q2PZ37AWK_bad
+local notation "MC" => p4Q2PZ37AWK_coefficient
+local notation "Action" => p4Q2PZ37AWJ_action
+
+local instance : IsTopologicalGroup G := specialUnitaryGroupIsTopologicalGroup 2
+local instance : CompactSpace G := specialUnitaryGroupCompactSpace 2
+local instance : SecondCountableTopology G := specialUnitaryGroupSecondCountableTopology 2
+local instance : MeasurableSpace G := specialUnitaryGroupMeasurableSpace 2
+local instance : BorelSpace G := specialUnitaryGroupBorelSpace 2
+local instance : IsProbabilityMeasure eta := normalizedCompactHaar_isProbabilityMeasure G
+attribute [local instance] p4Q2PZ37AWH_link_probability p4Q2PZ37AWH_measure_probability
+
+variable {n k : ℕ}
+
+abbrev p4Q2PZ37AWL_Labels (m : Plaquette n → ℕ) :=
+  Σ p : Plaquette n, Fin (m p)
+
+local notation "Labels" => p4Q2PZ37AWL_Labels
+
+abbrev p4Q2PZ37AWL_Profile (k : ℕ) (m : Plaquette n → ℕ) :=
+  {C : Fin k → Plaquette n // Mult C = m}
+
+local notation "Profile" => p4Q2PZ37AWL_Profile
+
+abbrev p4Q2PZ37AWL_Decoration (m : Plaquette n → ℕ) (C : Profile k m) :=
+  ∀ p : Plaquette n, {i : Fin k // C.1 i = p} ≃ {z : Labels m // z.1 = p}
+
+local notation "Decoration" => p4Q2PZ37AWL_Decoration
+
+abbrev p4Q2PZ37AWL_Decorated (k : ℕ) (m : Plaquette n → ℕ) :=
+  Σ C : Profile k m, Decoration m C
+
+local notation "Decorated" => p4Q2PZ37AWL_Decorated
+
+def p4Q2PZ37AWL_labelFiberEquiv (m : Plaquette n → ℕ) (p : Plaquette n) :
+    {z : Labels m // z.1 = p} ≃ Fin (m p) where
+  toFun z := z.2 ▸ z.1.2
+  invFun j := ⟨⟨p,j⟩,rfl⟩
+  left_inv := by
+    rintro ⟨⟨a,j⟩,h⟩
+    cases h
+    rfl
+  right_inv := by
+    intro j
+    rfl
+
+theorem p4Q2PZ37AWL_label_card [NeZero n] (m : Plaquette n → ℕ) :
+    Fintype.card (Labels m) = ∑ p : Plaquette n, m p := by
+  __SLOT_label_card__
+
+def p4Q2PZ37AWL_labelEquiv [NeZero n] (m : Plaquette n → ℕ)
+    (h : (∑ p : Plaquette n, m p) = k) : Fin k ≃ Labels m :=
+  Fintype.equivOfCardEq (by rw [Fintype.card_fin, p4Q2PZ37AWL_label_card, h])
+
+def p4Q2PZ37AWL_profileOf (m : Plaquette n → ℕ)
+    (e : Fin k ≃ Labels m) : Profile k m :=
+  ⟨fun i => (e i).1, by
+    funext p
+    unfold p4Q2PZ37AWK_multiplicity
+    simpa using Fintype.card_congr
+      ((e.subtypeEquivOfSubtype (p := fun z : Labels m => z.1 = p)).trans
+        (p4Q2PZ37AWL_labelFiberEquiv m p))⟩
+
+def p4Q2PZ37AWL_extract (m : Plaquette n → ℕ)
+    (e : Fin k ≃ Labels m) : Decorated k m :=
+  ⟨p4Q2PZ37AWL_profileOf m e, fun p =>
+    e.subtypeEquivOfSubtype (p := fun z : Labels m => z.1 = p)⟩
+
+def p4Q2PZ37AWL_pack (m : Plaquette n → ℕ) (d : Decorated k m) :
+    Fin k ≃ Labels m :=
+  Equiv.ofFiberEquiv (f := d.1.1) (g := fun z : Labels m => z.1) d.2
+
+theorem p4Q2PZ37AWL_pack_map (m : Plaquette n → ℕ) (d : Decorated k m) (i : Fin k) :
+    (p4Q2PZ37AWL_pack m d i).1 = d.1.1 i := by
+  __SLOT_pack_map__
+
+theorem p4Q2PZ37AWL_pack_extract (m : Plaquette n → ℕ) (e : Fin k ≃ Labels m) :
+    p4Q2PZ37AWL_pack m (p4Q2PZ37AWL_extract m e) = e := by
+  __SLOT_pack_extract__
+
+theorem p4Q2PZ37AWL_pack_injective (m : Plaquette n → ℕ) :
+    Function.Injective (p4Q2PZ37AWL_pack (k := k) m) := by
+  __SLOT_pack_injective__
+
+def p4Q2PZ37AWL_decoratedEquiv (k : ℕ) (m : Plaquette n → ℕ) :
+    Decorated k m ≃ (Fin k ≃ Labels m) :=
+  Equiv.ofBijective (p4Q2PZ37AWL_pack m)
+    ⟨p4Q2PZ37AWL_pack_injective m, fun e =>
+      ⟨p4Q2PZ37AWL_extract m e, p4Q2PZ37AWL_pack_extract m e⟩⟩
+
+theorem p4Q2PZ37AWL_profiles_iff [NeZero n] (m : Plaquette n → ℕ) :
+    m ∈ Profiles n k ↔ (∑ p : Plaquette n, m p) = k := by
+  __SLOT_profiles_iff__
+
+theorem p4Q2PZ37AWL_profile_card [NeZero n] (k : ℕ) (m : Plaquette n → ℕ) :
+    Fintype.card (Profile k m) = FC k m := by
+  __SLOT_profile_card__
+
+theorem p4Q2PZ37AWL_decoration_card [NeZero n] (m : Plaquette n → ℕ) (C : Profile k m) :
+    Fintype.card (Decoration m C) = ∏ p : Plaquette n, Nat.factorial (m p) := by
+  __SLOT_decoration_card__
+
+theorem p4Q2PZ37AWL_decorated_card [NeZero n] (k : ℕ) (m : Plaquette n → ℕ) :
+    Fintype.card (Decorated k m) =
+      FC k m * ∏ p : Plaquette n, Nat.factorial (m p) := by
+  __SLOT_decorated_card__
+
+theorem p4Q2PZ37AWL_factorial_count [NeZero n] (m : Plaquette n → ℕ)
+    (h : (∑ p : Plaquette n, m p) = k) :
+    FC k m * (∏ p : Plaquette n, Nat.factorial (m p)) = Nat.factorial k := by
+  __SLOT_factorial_count__
+
+theorem p4Q2PZ37AWL_multinomial_count [NeZero n] (m : Plaquette n → ℕ)
+    (h : (∑ p : Plaquette n, m p) = k) :
+    FC k m = Nat.multinomial Finset.univ m := by
+  __SLOT_multinomial_count__
+
+theorem p4Q2PZ37AWL_factorial_weight [NeZero n] (beta : ℝ) (m : Plaquette n → ℕ)
+    (hm : m ∈ Profiles n k) :
+    (beta^k / (Nat.factorial k : ℝ)) * (FC k m : ℝ) =
+      beta^k / ∏ p : Plaquette n, (Nat.factorial (m p) : ℝ) := by
+  __SLOT_factorial_weight__
+
+def p4Q2PZ37AWL_coefficient [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  ∑ m ∈ (Profiles n k).filter (fun m => ¬ MBad S m),
+    (beta^k / ∏ p : Plaquette n, (Nat.factorial (m p) : ℝ)) * MM m S A
+
+local notation "WC" => p4Q2PZ37AWL_coefficient
+
+theorem p4Q2PZ37AWL_coefficient_eq [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) : WC beta k S A = MC beta k S A := by
+  __SLOT_coefficient_eq__
+
+theorem p4Q2PZ37AWL_absolute_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun k => ‖WC beta k S A‖) := by
+  __SLOT_absolute_series__
+
+theorem p4Q2PZ37AWL_partition_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∫ U : Edge n → G, Real.exp (-beta * Action U) ∂Mu S A) =
+      Real.exp (-beta * (Fintype.card (Plaquette n) : ℝ)) *
+        ∑' k : ℕ, WC beta k S A := by
+  __SLOT_partition_series__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_Labels
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_Profile
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_Decoration
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_Decorated
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_labelFiberEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_label_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_labelEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_profileOf
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_extract
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_pack
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_pack_map
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_pack_extract
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_pack_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_decoratedEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_profiles_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_profile_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_decoration_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_decorated_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_factorial_count
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_multinomial_count
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_factorial_weight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_coefficient
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_coefficient_eq
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_absolute_series
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWL_partition_series
