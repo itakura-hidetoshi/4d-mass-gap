@@ -1,0 +1,13 @@
+{
+  "char_four": "calc\n  _ = M (g 0 * g 1 * g 2 * g 3) 0 0 :=\n    (p4Q2PZ37AUJ_coeff_diag _ 0).symm\n  _ = ∑ c : Fin 4, (∑ b : Fin 4, (∑ a : Fin 4,\n      M (g 0) 0 a * M (g 1) a b) * M (g 2) b c) * M (g 3) c 0 := by\n    simp_rw [p4Q2PZ37AUJ_coeff_mul]\n  _ = _ := by\n    simp_rw [Fintype.sum_prod_type,Fin.prod_univ_four,\n      p4Q2PZ37AWI_row,p4Q2PZ37AWI_col,Finset.sum_mul]",
+  "signed_coeff": "unfold periodicHypercubicStepValue p4Q2PZ37AWI_signedRow p4Q2PZ37AWI_signedCol\ncases (Step n p k).orientation\n· rfl\n· exact p4Q2PZ37AUJ_coeff_inv _ _ _",
+  "plaquette_char": "unfold periodicHypercubicPlaquetteHolonomy\ncalc\n  _ = ∑ x : Chain, ∏ k : Fin 4,\n      M (periodicHypercubicStepValue U (Step n p k)) (Row x k) (Col x k) :=\n    p4Q2PZ37AWI_char_four (fun k => periodicHypercubicStepValue U (Step n p k))\n  _ = _ := by\n    simp_rw [p4Q2PZ37AWI_signed_coeff]",
+  "product_char": "simp_rw [p4Q2PZ37AWI_plaquette_char]\nrw [Fintype.prod_sum]\napply Finset.sum_congr rfl\nintro x _\nsimp only [p4Q2PZ37AWI_monomial,Fintype.prod_prod_type,p4Q2PZ37AWI_edgeOf]",
+  "tensor_fiber": "unfold p4Q2PZ37AUJ_tensor\nexact Fintype.prod_equiv (Enum C e) _ _ (fun _ => rfl)",
+  "factor_tensor": "unfold p4Q2PZ37AWI_monomial\nrw [← Fintype.prod_fiberwise (EdgeOf C)]\napply Finset.prod_congr rfl\nintro e _\nrw [p4Q2PZ37AWI_tensor_fiber]\napply Finset.prod_congr rfl\nintro o _\nrw [o.property]",
+  "monomial_cont": "unfold p4Q2PZ37AWI_monomial\nexact continuous_finset_prod _ (fun o _ =>\n  (p4Q2PZ37AUJ_coeff_cont _ _).comp (continuous_apply (EdgeOf C o)))",
+  "link_integral": "by_cases he : e ∈ S\n· simp only [p4Q2PZ37AWH_linkMeasure,p4Q2PZ37AWI_weight,if_pos he,p4Q2PZ37AUJ_project]\n· simp only [p4Q2PZ37AWH_linkMeasure,p4Q2PZ37AWI_weight,if_neg he]\n  exact integral_dirac _ _",
+  "monomial_integral": "simp_rw [p4Q2PZ37AWI_factor_tensor]\nunfold p4Q2PZ37AWH_measure\nrw [integral_fintype_prod_eq_prod]\nsimp only [p4Q2PZ37AWI_link_integral]",
+  "character_moment": "simp_rw [p4Q2PZ37AWI_product_char]\nrw [integral_finset_sum _ (fun x _ =>\n  (p4Q2PZ37AWI_monomial_cont C x).integrable_of_hasCompactSupport\n    (HasCompactSupport.of_compactSpace _))]\napply Finset.sum_congr rfl\nintro x _\nexact p4Q2PZ37AWI_monomial_integral C x S A",
+  "odd_internal_zero": "rw [p4Q2PZ37AWI_character_moment]\napply Finset.sum_eq_zero\nintro x _\napply Finset.prod_eq_zero (Finset.mem_univ e)\nsimp only [p4Q2PZ37AWI_weight,if_pos he,p4Q2PZ37AUJ_project_odd _ ho,Matrix.zero_apply]"
+}
