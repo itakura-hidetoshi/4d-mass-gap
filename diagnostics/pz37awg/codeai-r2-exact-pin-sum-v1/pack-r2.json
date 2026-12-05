@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "baseline_commit": "8600a6d1ac9c077ca7daf0fb05014ce223effdc3",
+  "baseline_mgap4d_tree": "f3c857555149c5942d3269bbdf67cb24f4190ece",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteBoundaryClassification.lean": "70c367e9296f41c755b5def1935dc0ce8cd2ece2",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidence.lean": "55940c06d1c4615602c7c0ec9c4ac8547521fcaa",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidenceCompleteness.lean": "761765f064afaee6bdb90222d2626eed5404855c",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidenceExact.lean": "927f405147c7dd7afcfdc2fbc11c6e0392a3ef40",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidenceSupport.lean": "bbdf56072d9073fbce6e637fa960bce9dea75c4d",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineDependentLegContractionV5_PZ37AWF.lean": "6274831810c737b2416fcd729a955433e2867ec7",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFiniteChannelContractionV5_PZ37AWE.lean": "6270b4c94c4b39043689fa957a9b6c9492696731",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLocalChartTransportV5_PZ37AWC.lean": "8a72c20cc43987550dfc89c99a67857f6ec45325",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthogonalRecouplingV5_PZ37AVH.lean": "7986696979a5f434623897ff1a381e0155273e21",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRecursiveFusionTreeV5_PZ37AVW.lean": "460d458f17a108280cb1e1b9d1f022ec020341c1",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalTensorHaarInvariantProjectorV5_PZ37AUJ.lean": "a8f427ccac9085bbcca7a0dfceec1aa24f527c25",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineDependentLegContractionV5_PZ37AWF",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicPlaquetteIncidenceCompleteness",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWG",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_pin",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_contract_pin",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_eval_pin",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_pin_univ",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_eval_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_expand",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_eval_full_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_localInput",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_restrict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_restrict_update_of_not_touches",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_factor_update_of_not_incident",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_affected",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_affected_card_le_six",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_spectator_product_update",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_network",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_network_onepass",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_left_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_right_global",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_genuine_closed"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/target.lean.txt",
+          "blob": "4bc9dc26697075170cfc199735a1d08c3538a700"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/target.lean.txt",
+    "candidate_blob": "4bc9dc26697075170cfc199735a1d08c3538a700",
+    "recipe_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/proof-recipes.json",
+    "recipe_blob": "35f03854b0d0402dfac6aaa94f2691b0965d1ad7",
+    "slots": [
+      "contract_pin",
+      "eval_pin",
+      "pin_univ",
+      "eval_sum",
+      "expand",
+      "eval_full_sum",
+      "restrict_update_of_not_touches",
+      "factor_update_of_not_incident",
+      "affected_card_le_six",
+      "spectator_product_update",
+      "network_onepass",
+      "left_global",
+      "right_global",
+      "genuine_closed"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "4daa203ce7059869a878d6087759ddf6d67f5d37",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47465147597,
+      "head_sha": "8600a6d1ac9c077ca7daf0fb05014ce223effdc3",
+      "conclusion": "success",
+      "job_id": 145499975223,
+      "artifact_id": 15909330695,
+      "artifact_digest": "sha256:edfa7a8bb2bd44f204bc217248607589bed38fe2a454a92461c3ba4ad083d12f",
+      "certified_source_head": "25eef72c89bc3e7906fdc83a2c325e5f5ba897ef",
+      "test_merge": "8afd3d4a90c8a58c523e211959f5dd5e0ead2898",
+      "cache_publication_run": 47466352170,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 16,
+      "exact_bytes": 136687
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSignedIncidenceNetworkV5_PZ37AWG.lean",
+    "r1_source_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/R1-Candidate.lean.txt",
+    "r1_source_blob": "9405c787421962c548f13959201b470d4fcc9a8e",
+    "r1_summary_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/R1-job-log-summary.json",
+    "r1_summary_blob": "e2e08a2dcdce4a3bdf71e2188037a5fc4e45e5e1",
+    "r1_observation_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/R1-terminal-observation.json",
+    "r1_observation_blob": "b98958ba7e6a83c85633676acf7337ccc7b1e099",
+    "r2_source_path": "diagnostics/pz37awg/codeai-r2-exact-pin-sum-v1/R2-Candidate.lean.txt",
+    "expected_r2_blob": "b0bf206100b880b4e970b4da74bc4d972247bbb1",
+    "expected_r2_sha256": "efb3d7638816a66be587caa7c6fa4d07225c643cb10749629d6c6ccca868eb1f"
+  }
+}

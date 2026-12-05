@@ -1,0 +1,105 @@
+{
+  "run_id": 47467115333,
+  "job_id": 145506592574,
+  "artifact_id": 15909023129,
+  "artifact_size_bytes": 233647,
+  "artifact_sha256": "d7a47b9056db01535c8b27b0efde1a3f5c954afc6d1cc79991a19c26fa5de8ed",
+  "archive_summary_sha256": "1f3381b8d80a0e5713499ff3ef8e1e77bc6830ff9d89c5ca7f2c8e83e2258839",
+  "archive_raw_mcp_sha256": "a4746523881ee3007e7d73212d518d6cbf4a89fd15d612029497ef95276577ce",
+  "archive_evaluation_sha256": "936e13f5f4656ceac58ce8b38500dbff69e55e5abf33436a3b92ddcf81fc9733",
+  "archive_receipt_sha256": "4fef9a262d271af90933aaa6c3c4f4db68809e904d469136bc08799d9bf38bc6",
+  "archive_structural_sha256": "b4305695cd586a6b2a18e99bc6e0320ed02640d0fa414cf3647971123f8fddce",
+  "job_log_summary_sha256": "2a0774cf0dcc92a1df5c1f56e1b4370f9548d2d3bd98a32f3e87ca7f7a3d6110",
+  "source_head": "6f867f90b321c011106be32a1a939a4e897e1220",
+  "canonical_head": "8600a6d1ac9c077ca7daf0fb05014ce223effdc3",
+  "source_sha256": "84f22c135b17f1dbf7cae231dac8b1733bc16b639eedc4cb3e5ccc536ac236c2",
+  "source_blob": "9405c787421962c548f13959201b470d4fcc9a8e",
+  "mcp_calls": 1,
+  "all_terminal_diagnostics": [
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 95,
+      "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => (if _a then c else 0) = if x = y then c else 0\nError: Application type mismatch: The argument\n  Finset.decidableDforallFinset\nhas type\n  Decidable (∀ a ∈ Finset.univ, x a = y a)\nbut is expected to have type\n  Decidable _a\nin the application\n  @ite ℝ _a Finset.decidableDforallFinset\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\nE : Type\ninst✝² : DecidableEq E\nI : E → Type\ninst✝¹ : (e : E) → Fintype (I e)\ninst✝ : Fintype E\ny x : (e : E) → I e\nc : ℝ\nhp : (∀ e ∈ Finset.univ, x e = y e) ↔ x = y\n⊢ (if ∀ e ∈ Finset.univ, x e = y e then c else 0) = if x = y then c else 0",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "lean_tags": null,
+      "line": 56,
+      "message": "`simp` made no progress",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 13,
+      "lean_tags": null,
+      "line": 81,
+      "message": "This simp argument is unused:\n  or_assoc\n\nHint: Omit it from the simp argument list.\n  simp [or_a̵s̵s̵o̵c̵,̵ ̵o̵r̵_̵left_comm, or_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 23,
+      "lean_tags": null,
+      "line": 81,
+      "message": "This simp argument is unused:\n  or_left_comm\n\nHint: Omit it from the simp argument list.\n  simp [or_assoc, o̵r̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵or_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_contract_pin",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_eval_pin",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_pin_univ",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_expand",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_eval_full_sum",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_network_onepass",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_left_global",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_right_global",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_genuine_closed"
+  ],
+  "classification": {
+    "standard_only": 11,
+    "sorryAx_dependent": 9,
+    "directly_diagnostic": 3,
+    "dependency_only": 6,
+    "unobserved": 0,
+    "root_obstructions": [
+      {
+        "line": 56,
+        "kind": "conditional_simp_no_progress"
+      },
+      {
+        "line": 81,
+        "kind": "two_unused_simp_arguments"
+      },
+      {
+        "line": 95,
+        "kind": "dependent_if_rewrite_motive"
+      }
+    ],
+    "remaining_obstructions": "UNCONFIRMED"
+  },
+  "expected_repair_lines": 300,
+  "expected_repair_sha256": "efb3d7638816a66be587caa7c6fa4d07225c643cb10749629d6c6ccca868eb1f",
+  "expected_repair_blob": "b0bf206100b880b4e970b4da74bc4d972247bbb1",
+  "exact_edits": [
+    {
+      "kind": "explicit_pin_branch",
+      "old_text": "  simp only [hp]\n  by_cases h : ∀ d ∈ s, x d = y d\n  · simp only [h, and_true, if_true]\n    rw [Finset.sum_eq_single (y e)]\n    · simp\n    · intro i _ hi\n      simp [hi]\n    · simp\n  · simp [h]",
+      "new_text": "  by_cases h : ∀ d ∈ s, x d = y d\n  · rw [if_pos h]\n    rw [Finset.sum_eq_single (y e)]\n    · rw [if_pos ((hp (y e)).2 ⟨rfl,h⟩)]\n    · intro i _ hi\n      rw [if_neg (fun hh => hi ((hp i).1 hh).1), mul_zero]\n    · simp\n  · rw [if_neg h]\n    apply Finset.sum_eq_zero\n    intro i _\n    rw [if_neg (fun hh => h ((hp i).1 hh).2), mul_zero]"
+    },
+    {
+      "kind": "unused_simp_arguments",
+      "old_text": "simp [or_assoc, or_left_comm, or_comm]",
+      "new_text": "simp [or_comm]"
+    },
+    {
+      "kind": "dependent_if_simp",
+      "old_text": "  unfold p4Q2PZ37AWG_pin\n  rw [hp]",
+      "new_text": "  unfold p4Q2PZ37AWG_pin\n  simp only [hp]"
+    }
+  ]
+}
