@@ -1,0 +1,230 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineExteriorChannelBlocksV5_PZ37AWD
+import Mathlib.Tactic
+
+/-! Channel-resolved contraction of a shared internal leg in a finite weighted
+tensor network. Spectator assignments and vertex weights are arbitrary finite
+data; the distinguished leg is the actual AWC/AWD Haar frame. The channel
+kernel is also computed directly as a sum of the genuine resolution
+projectors, not merely as an abstract matrix isometry. This is a local
+contraction rule with arbitrary finite environment, not yet a construction
+of the full lattice Wilson integral or its continuum limit. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Topology Classical BigOperators Kronecker InnerProductSpace
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "Word" => p4Q2PZ37AUJ_Word
+local notation "FT" => p4Q2PZ37AVW_Tree
+local notation "Deg" => p4Q2PZ37AVW_degree
+local notation "Res" => p4Q2PZ37AVI_Resolution
+local notation "UF" => p4Q2PZ37AVI_frame
+local notation "U" => p4Q2PZ37AVD_frame
+local notation "Idx" => p4Q2PZ37AVD_Index
+local notation "FI" => p4Q2PZ37AWD_frameIndex
+local notation "Mask" => p4Q2PZ37AWD_mask
+local notation "HC" => p4Q2PZ37AWC_Context
+local notation "Fill" => p4Q2PZ37AWC_fill
+local notation "CI" => p4Q2PZ37AWC_chartIndex
+local notation "JH" => p4Q2PZ37AVH_project
+local notation "Cut" => p4Q2PZ37AVY_cut
+attribute [local instance] p4Q2PZ37AVW_finite p4Q2PZ37AVW_dec
+attribute [local instance] p4Q2PZ37AWC_finite p4Q2PZ37AWC_dec
+private abbrev AweMat (n : ℕ) := Matrix (Word n) (Word n) ℝ
+
+theorem p4Q2PZ37AWE_mask_right_apply {ρ ι χ : Type}
+    [Fintype ι] [DecidableEq ι] [DecidableEq χ]
+    (f : ι → χ) (e : χ) (A : Matrix ρ ι ℝ) (w : ρ) (j : ι) :
+    (A * Mask f e) w j = if f j=e then A w j else 0 := by
+  __SLOT_mask_right_apply__
+
+theorem p4Q2PZ37AWE_mask_symm {ι χ : Type} [DecidableEq ι] [DecidableEq χ]
+    (f : ι → χ) (e : χ) :
+    (Mask f e).transpose = Mask f e := by
+  __SLOT_mask_symm__
+
+theorem p4Q2PZ37AWE_mask_idem {ι χ : Type}
+    [Fintype ι] [DecidableEq ι] [DecidableEq χ] (f : ι → χ) (e : χ) :
+    Mask f e * Mask f e = Mask f e := by
+  __SLOT_mask_idem__
+
+theorem p4Q2PZ37AWE_mask_sum {ι χ : Type} [DecidableEq ι]
+    [Fintype χ] [DecidableEq χ] (f : ι → χ) :
+    (∑ e : χ, Mask f e) = 1 := by
+  __SLOT_mask_sum__
+
+def p4Q2PZ37AWE_channelProjector {n : ℕ} {ι χ : Type}
+    [Fintype ι] [DecidableEq ι] [DecidableEq χ]
+    {A : AweMat n} (X : Res n ι A) (f : ι → χ) (e : χ) : AweMat n :=
+  ∑ i : ι, if f i=e then X.F i else 0
+
+local notation "CP" => p4Q2PZ37AWE_channelProjector
+
+theorem p4Q2PZ37AWE_channel_frame_project {n : ℕ} {ι χ : Type}
+    [Fintype ι] [DecidableEq ι] [DecidableEq χ]
+    {A : AweMat n} (X : Res n ι A) (f : ι → χ) (e : χ) :
+    UF X * Mask (fun i : FI X => f i.1) e * (UF X).transpose = CP X f e := by
+  __SLOT_channel_frame_project__
+
+theorem p4Q2PZ37AWE_channel_projector_sum {n : ℕ} {ι χ : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype χ] [DecidableEq χ]
+    {A : AweMat n} (X : Res n ι A) (f : ι → χ) :
+    (∑ e : χ, CP X f e) = A := by
+  __SLOT_channel_projector_sum__
+
+section FiniteEnvironment
+
+def p4Q2PZ37AWE_network {σ V ρ τ : Type} [Fintype σ]
+    (sites : Finset V) (weight : V → σ → ℝ) (M : σ → Matrix ρ τ ℝ) : Matrix ρ τ ℝ :=
+  fun i j => ∑ z : σ, (∏ v ∈ sites, weight v z) * M z i j
+
+local notation "Net" => p4Q2PZ37AWE_network
+
+theorem p4Q2PZ37AWE_network_sum {σ V ρ τ χ : Type} [Fintype σ] [Fintype χ]
+    (sites : Finset V) (weight : V → σ → ℝ) (M : χ → σ → Matrix ρ τ ℝ) :
+    (∑ e : χ, Net sites weight (M e)) = Net sites weight (fun z => ∑ e : χ, M e z) := by
+  __SLOT_network_sum__
+
+def p4Q2PZ37AWE_insert {σ V ρ ι κ τ : Type} [Fintype σ] [Fintype ι] [Fintype κ]
+    (sites : Finset V) (weight : V → σ → ℝ)
+    (A : σ → Matrix ρ ι ℝ) (K : Matrix ι κ ℝ) (B : σ → Matrix κ τ ℝ) :
+    Matrix ρ τ ℝ :=
+  Net sites weight (fun z => A z * K * B z)
+
+local notation "Ins" => p4Q2PZ37AWE_insert
+
+theorem p4Q2PZ37AWE_insert_sum {σ V ρ ι κ τ χ : Type}
+    [Fintype σ] [Fintype ι] [Fintype κ] [Fintype χ]
+    (sites : Finset V) (weight : V → σ → ℝ)
+    (A : σ → Matrix ρ ι ℝ) (K : χ → Matrix ι κ ℝ) (B : σ → Matrix κ τ ℝ) :
+    (∑ e : χ, Ins sites weight A (K e) B) =
+      Ins sites weight A (∑ e : χ, K e) B := by
+  __SLOT_insert_sum__
+
+theorem p4Q2PZ37AWE_insert_factor {σ V ρ ι κ τ : Type}
+    [Fintype σ] [Fintype ι] [Fintype κ]
+    (sites : Finset V) (weight : V → σ → ℝ) (A : σ → Matrix ρ ι ℝ)
+    (F : Matrix ι κ ℝ) (B : σ → Matrix ι τ ℝ) :
+    Net sites weight (fun z => (A z * F) * (F.transpose * B z)) =
+      Ins sites weight A (F * F.transpose) B := by
+  __SLOT_insert_factor__
+
+theorem p4Q2PZ37AWE_network_block_contract {σ V ρ ι κ τ χ : Type}
+    [Fintype σ] [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq χ]
+    (sites : Finset V) (weight : V → σ → ℝ) (A : σ → Matrix ρ ι ℝ)
+    (B : σ → Matrix ι τ ℝ) (f : ι → χ) (g : κ → χ)
+    (F : Matrix ι κ ℝ) (e : χ)
+    (hz : ∀ i j, f i≠g j → F i j=0) (hF : F*F.transpose=1) :
+    Net sites weight (fun z =>
+      (A z * p4Q2PZ37AWD_block f g e F) *
+      ((p4Q2PZ37AWD_block f g e F).transpose * B z)) =
+      Ins sites weight A (Mask f e) B := by
+  __SLOT_network_block_contract__
+
+end FiniteEnvironment
+
+section Genuine
+variable (C : HC) (L M R : FT) (q s : ℕ)
+local notation "T" => (p4Q2PZ37AWC_leftTree L M R)
+local notation "n" => (Deg (Fill C T)+q)
+local notation "XL" => (p4Q2PZ37AWC_leftChart C L M R q s)
+local notation "XR" => (p4Q2PZ37AWC_rightChart C L M R q s)
+local notation "UL" => (UF XL)
+local notation "UR" => (UF XR)
+local notation "LabTy" => (CI C T Unit)
+local notation "fl" => (p4Q2PZ37AWD_leftLabel C L M R q s)
+local notation "fr" => (p4Q2PZ37AWD_rightLabel C L M R q s)
+local notation "GB" => (p4Q2PZ37AWD_genuineBlock C L M R q s)
+
+def p4Q2PZ37AWE_leftKernel (e : LabTy) : AweMat n :=
+  UL * Mask fl e * Matrix.transpose UL
+
+def p4Q2PZ37AWE_rightKernel (e : LabTy) : AweMat n :=
+  UR * Mask fr e * Matrix.transpose UR
+
+local notation "KL" => (p4Q2PZ37AWE_leftKernel C L M R q s)
+local notation "KR" => (p4Q2PZ37AWE_rightKernel C L M R q s)
+
+theorem p4Q2PZ37AWE_genuine_mask_reconstruct (e : LabTy) :
+    UL * GB e = UR * Mask fr e := by
+  __SLOT_genuine_mask_reconstruct__
+
+theorem p4Q2PZ37AWE_genuine_kernel_eq (e : LabTy) :
+    KL e = KR e := by
+  __SLOT_genuine_kernel_eq__
+
+theorem p4Q2PZ37AWE_left_kernel_projectors (e : LabTy) :
+    KL e = CP XL
+      (fun i => p4Q2PZ37AWD_label T
+        (((p4Q2PZ37AVW_Index L × p4Q2PZ37AVW_Index M) × Fin (Deg L+Deg M+1)) × p4Q2PZ37AVW_Index R) C i) e := by
+  __SLOT_left_kernel_projectors__
+
+theorem p4Q2PZ37AWE_right_kernel_projectors (e : LabTy) :
+    KR e = CP XR
+      (fun i => p4Q2PZ37AWD_label T
+        (p4Q2PZ37AVW_Index L × ((p4Q2PZ37AVW_Index M × p4Q2PZ37AVW_Index R) × Fin (Deg M+Deg R+1))) C i) e := by
+  __SLOT_right_kernel_projectors__
+
+theorem p4Q2PZ37AWE_genuine_kernel_sum :
+    (∑ e : LabTy, KL e) = JH (Deg (Fill C T)) q s (Cut (Fill C T) s) := by
+  __SLOT_genuine_kernel_sum__
+
+theorem p4Q2PZ37AWE_genuine_right_kernel_sum :
+    (∑ e : LabTy, KR e) = JH (Deg (Fill C T)) q s (Cut (Fill C T) s) := by
+  __SLOT_genuine_right_kernel_sum__
+
+theorem p4Q2PZ37AWE_genuine_network_channel {σ V ρ τ : Type} [Fintype σ]
+    (sites : Finset V) (weight : V → σ → ℝ)
+    (A : σ → Matrix ρ (Word n) ℝ) (B : σ → Matrix (Word n) τ ℝ)
+    (e : LabTy) :
+    p4Q2PZ37AWE_insert sites weight A (KL e) B =
+      p4Q2PZ37AWE_insert sites weight A (KR e) B := by
+  __SLOT_genuine_network_channel__
+
+theorem p4Q2PZ37AWE_genuine_network_sum {σ V ρ τ : Type} [Fintype σ]
+    (sites : Finset V) (weight : V → σ → ℝ)
+    (A : σ → Matrix ρ (Word n) ℝ) (B : σ → Matrix (Word n) τ ℝ) :
+    (∑ e : LabTy, p4Q2PZ37AWE_insert sites weight A (KL e) B) =
+      p4Q2PZ37AWE_insert sites weight A
+        (JH (Deg (Fill C T)) q s (Cut (Fill C T) s)) B := by
+  __SLOT_genuine_network_sum__
+
+theorem p4Q2PZ37AWE_genuine_network_factor {σ V ρ τ : Type} [Fintype σ]
+    (sites : Finset V) (weight : V → σ → ℝ)
+    (A : σ → Matrix ρ (Word n) ℝ) (B : σ → Matrix (Word n) τ ℝ)
+    (e : LabTy) :
+    p4Q2PZ37AWE_network sites weight (fun z =>
+      ((A z * UL) * GB e) * ((GB e).transpose * (Matrix.transpose UL * B z))) =
+      p4Q2PZ37AWE_insert sites weight A (KR e) B := by
+  __SLOT_genuine_network_factor__
+
+end Genuine
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_right_apply
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_symm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_idem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_mask_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_channelProjector
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_channel_frame_project
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_channel_projector_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_network
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_network_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_insert
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_insert_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_insert_factor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_network_block_contract
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_leftKernel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_rightKernel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_mask_reconstruct
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_eq
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_left_kernel_projectors
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_right_kernel_projectors
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_kernel_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_right_kernel_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_channel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWE_genuine_network_factor
