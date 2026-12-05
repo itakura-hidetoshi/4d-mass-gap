@@ -1,0 +1,87 @@
+{
+  "run_id": 47361720842,
+  "job_id": 145140869501,
+  "artifact_id": 15855536722,
+  "artifact_size_bytes": 229913,
+  "artifact_sha256": "4aee0a822acd14f9ea3e9ecae24623b226ec3abc9f812037e12cd89d2a8181e4",
+  "source_head": "385342a743eda1c84b7edbc5f43eaa4f9fe1138a",
+  "canonical_head": "346c0f96396fe875d1be881769970169228a270e",
+  "source_blob": "6ea52e0367fb17cb2b637ac9f844247657c200ea",
+  "source_sha256": "a9a381eed6241dead3fca97ea1cf58571114b1aeede22e8c00648f079b3f2ab4",
+  "summary_sha256": "3cc0e057d320dc1c652d3129e3afadeb91071209528dbc74952581a341b14c25",
+  "artifact_bytes_verified": true,
+  "summary_matches_job_log": true,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_audit_count": 26,
+  "raw_mcp_sha256": "4de5f00fd045fbc7a0cbbe8cd3cd3fb1cfcc6e7a3ee0d63dbc39b35f94cbce0c",
+  "all_terminal_diagnostics": [
+    {
+      "column": 3,
+      "lean_tags": null,
+      "line": 143,
+      "message": "'change' tactic failed, pattern\n  ∑ k,\n      PF (a + q) (b + r) U V\n          ((S (a + q) (b + r))\n            ((S a q) (((S a b).symm ((S a b) (x, y))).1, ((S q r).symm k).1),\n              (S b r) (((S a b).symm ((S a b) (x, y))).2, ((S q r).symm k).2)))\n          (i, j) *\n        B k ((S (a + b) v).symm ((S (a + b) v) ((S a b) (x, y), t))).2 =\n    ?m.230\nis not definitionally equal to target\n  (p4Q2PZ37AVZ_sewLinear a b q r v B) (fun w => PF (a + q) (b + r) U V w (i, j)) ((S (a + b) v) ((S a b) (x, y), t)) =\n    (RK a q b r ((Flat a q).symm fun w => U w i) ((Flat b r).symm fun w => V w j) * B) ((S a b) (x, y)) t",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sew_column"
+  ],
+  "classification": {
+    "clean": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftEdge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightEdge",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_product_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_right_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pairFrame",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_apply",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_mul",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_pair_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_sewLinear",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_flat_append",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_context_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_left",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_synthesis_right",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_leftQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_rightQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_quotient_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_LeftIndex",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_RightIndex",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_interchange",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVZ_genuine_synthesis_square"
+    ],
+    "direct": [
+      "sew_column"
+    ],
+    "dependency": [],
+    "unobserved": [],
+    "local_trials": {
+      "line": 142,
+      "snippets": [
+        "assumption",
+        "simp",
+        "aesop",
+        "rfl",
+        "simpa"
+      ],
+      "all_failed": true,
+      "goal_sha256": "3dd49097e768ff0d3162919db03f2411cfa1d0de8d591ffb6b5b84767e4c9187",
+      "trials_sha256": "98957961ac96bf37f6a73547fc01be1169e765cc5398ab14d84bbb7537a91705",
+      "selection_sha256": "cfd3094eea925d7cbf1a70abe9d9c70b3ab4bdc02478f699d425b4bf782bccae"
+    }
+  },
+  "exact_proof_edit": {
+    "start_line": 143,
+    "end_line": 157,
+    "old_text": "  change (∑ k : Word (q+r),\n    PF (a+q) (b+r) U V\n      (S (a+q) (b+r) (S a q (((S a b).symm (S a b (x,y))).1,((S q r).symm k).1),\n        S b r (((S a b).symm (S a b (x,y))).2,((S q r).symm k).2))) (i,j) *\n      B k ((S (a+b) v).symm (S (a+b) v (S a b (x,y),t))).2) = _\n  simp only [Equiv.symm_apply_apply]\n  rw [Matrix.mul_apply]\n  apply Finset.sum_congr rfl\n  intro k _\n  rw [p4Q2PZ37AVZ_pair_apply]\n  change _ = (((Flat a q).symm (fun w => U w i)) ⊗ₖ\n    ((Flat b r).symm (fun w => V w j)))\n      ((S a b).symm (S a b (x,y))) ((S q r).symm k) * B k t\n  simp only [Equiv.symm_apply_apply,Matrix.kronecker_apply]\n  rfl\n",
+    "new_text": "  change (let ij := (S (a+b) v).symm (S (a+b) v (S a b (x,y),t))\n          let uv := (S a b).symm ij.1\n          ∑ k : Word (q+r),\n            let kl := (S q r).symm k\n            PF (a+q) (b+r) U V\n              (S (a+q) (b+r) (S a q (uv.1,kl.1), S b r (uv.2,kl.2))) (i,j) * B k ij.2) = _\n  simp only [Equiv.symm_apply_apply]\n  rw [Matrix.mul_apply]\n  apply Finset.sum_congr rfl\n  intro k _\n  rw [p4Q2PZ37AVZ_pair_apply]\n  change _ = (((Flat a q).symm (fun w => U w i)) ⊗ₖ\n    ((Flat b r).symm (fun w => V w j)))\n      ((S a b).symm (S a b (x,y))) ((S q r).symm k) * B k t\n  simpa only [Equiv.symm_apply_apply,Matrix.kronecker_apply] using\n    (rfl : (U (S a q (x,((S q r).symm k).1)) i *\n      V (S b r (y,((S q r).symm k).2)) j) * B k t =\n      (U (S a q (x,((S q r).symm k).1)) i *\n      V (S b r (y,((S q r).symm k).2)) j) * B k t)\n"
+  },
+  "expected_repair_blob": "a2fd6cdc776942e4a602d3b919f0a38334cdc551",
+  "expected_repair_sha256": "012d8cec9cdcf0bd15b6a979ffaba14ccc2dbaac9fda651556b32980ca2b0e99"
+}
