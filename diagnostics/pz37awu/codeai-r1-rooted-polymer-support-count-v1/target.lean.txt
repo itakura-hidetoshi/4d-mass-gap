@@ -1,0 +1,120 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT
+import Mathlib.Tactic
+
+/-! Rooted support counting for actual AWQ polymers. A visited support is
+recovered from a finite walk. Add an unvisited neighbor by a two-step
+detour at a visited vertex. Each step has at most twenty choices by AWT.
+The walk image covers the genuine rooted support family, not an assumed
+abstract set of bounded degree. No cluster convergence is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Adj" => p4Q2PZ37AWN_adjacent
+local notation "Neighbors" => p4Q2PZ37AWT_neighbors
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWU_visited (p : Plaquette n) (xs : List (Plaquette n)) :
+    Finset (Plaquette n) :=
+  insert p xs.toFinset
+
+local notation "Visited" => p4Q2PZ37AWU_visited
+
+def p4Q2PZ37AWU_valid [NeZero n] (p : Plaquette n) : List (Plaquette n) → Prop
+  | [] => True
+  | q :: xs => q ∈ Neighbors p ∧ p4Q2PZ37AWU_valid q xs
+
+local notation "Valid" => p4Q2PZ37AWU_valid
+
+def p4Q2PZ37AWU_walks [NeZero n] : ℕ → Plaquette n → Finset (List (Plaquette n))
+  | 0, _ => {[]}
+  | k + 1, p => (Neighbors p).biUnion
+      (fun q => (p4Q2PZ37AWU_walks k q).image (List.cons q))
+
+local notation "Walks" => p4Q2PZ37AWU_walks
+
+def p4Q2PZ37AWU_rootedSupports [NeZero n] (p : Plaquette n) (k : ℕ) :
+    Finset (Finset (Plaquette n)) :=
+  (Finset.univ : Finset (Plaquette n)).powerset.filter
+    (fun c => p ∈ c ∧ c.card = k ∧ ∃ m : Plaquette n → ℕ, Poly m ∧ Supp m = c)
+
+local notation "Rooted" => p4Q2PZ37AWU_rootedSupports
+
+theorem p4Q2PZ37AWU_neighbor_symm [NeZero n] (p q : Plaquette n)
+    (h : q ∈ Neighbors p) : p ∈ Neighbors q := by
+  __SLOT_neighbor_symm__
+
+theorem p4Q2PZ37AWU_root_mem (p : Plaquette n) (xs : List (Plaquette n)) :
+    p ∈ Visited p xs := by
+  __SLOT_root_mem__
+
+theorem p4Q2PZ37AWU_detour [NeZero n] (p : Plaquette n) (xs : List (Plaquette n))
+    (hw : Valid p xs) (v q : Plaquette n) (hv : v ∈ Visited p xs)
+    (hq : q ∈ Neighbors v) (hback : v ∈ Neighbors q) :
+    ∃ ys : List (Plaquette n), Valid p ys ∧ Visited p ys = insert q (Visited p xs) ∧
+      ys.length = xs.length + 2 := by
+  __SLOT_detour__
+
+theorem p4Q2PZ37AWU_frontier [NeZero n] (m : Plaquette n → ℕ) (hm : Poly m)
+    (p : Plaquette n) (hp : p ∈ Supp m) (c : Finset (Plaquette n))
+    (hc : p ∈ c) (hs : c ⊆ Supp m) (hne : c ≠ Supp m) :
+    ∃ v ∈ c, ∃ q ∈ Supp m, q ∉ c ∧ q ∈ Neighbors v := by
+  __SLOT_frontier__
+
+theorem p4Q2PZ37AWU_extend_cover [NeZero n] (m : Plaquette n → ℕ) (hm : Poly m)
+    (p : Plaquette n) (hp : p ∈ Supp m) (xs : List (Plaquette n))
+    (hw : Valid p xs) (hs : Visited p xs ⊆ Supp m)
+    (hl : xs.length = 2 * ((Visited p xs).card - 1)) :
+    ∃ ys : List (Plaquette n), Valid p ys ∧ Visited p ys = Supp m ∧
+      ys.length = 2 * ((Supp m).card - 1) := by
+  __SLOT_extend_cover__
+
+theorem p4Q2PZ37AWU_cover [NeZero n] (m : Plaquette n → ℕ) (hm : Poly m)
+    (p : Plaquette n) (hp : p ∈ Supp m) :
+    ∃ xs : List (Plaquette n), Valid p xs ∧ Visited p xs = Supp m ∧
+      xs.length = 2 * ((Supp m).card - 1) := by
+  __SLOT_cover__
+
+theorem p4Q2PZ37AWU_valid_mem [NeZero n] (p : Plaquette n) (xs : List (Plaquette n))
+    (hw : Valid p xs) : xs ∈ Walks xs.length p := by
+  __SLOT_valid_mem__
+
+theorem p4Q2PZ37AWU_walk_count [NeZero n] (k : ℕ) (p : Plaquette n) :
+    (Walks k p).card ≤ 20 ^ k := by
+  __SLOT_walk_count__
+
+theorem p4Q2PZ37AWU_rooted_mem [NeZero n] (p : Plaquette n) (k : ℕ)
+    (c : Finset (Plaquette n)) :
+    c ∈ Rooted p k ↔ p ∈ c ∧ c.card = k ∧
+      ∃ m : Plaquette n → ℕ, Poly m ∧ Supp m = c := by
+  __SLOT_rooted_mem__
+
+theorem p4Q2PZ37AWU_rooted_count [NeZero n] (p : Plaquette n) (k : ℕ) :
+    (Rooted p k).card ≤ 400 ^ (k - 1) := by
+  __SLOT_rooted_count__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_visited
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_valid
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_walks
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rootedSupports
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_neighbor_symm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_root_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_detour
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_frontier
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_extend_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_valid_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_walk_count
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rooted_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rooted_count
