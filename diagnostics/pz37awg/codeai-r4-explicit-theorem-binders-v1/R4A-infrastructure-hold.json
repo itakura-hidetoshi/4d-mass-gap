@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "classification": "INFRASTRUCTURE_HOLD_BEFORE_LEAN",
+  "source_head": "2fddc8aff5b11e8461dd2bc272d7a1d87b91d215",
+  "source_tree": "fc7af2043d3be340a77c0159b478a2445abcce69",
+  "run_id": 47470901473,
+  "job_id": 145518932818,
+  "pr_number": 7420,
+  "step": "Reverify both immutable R3 candidate failures before any candidate run",
+  "observed_error": "KeyError: 'internal-repair/R3/repair-selection.json'",
+  "old_workflow_blob": "7e43ba4d47020c1d28af2d6ab998af91da7565d8",
+  "repair": {
+    "old_text": "assert not json.loads(files[\"internal-repair/R3/repair-selection.json\"])[\"edits\"]",
+    "new_text": "assert not json.loads(files[\"internal-repair/R2/repair-selection.json\"])[\"edits\"]",
+    "count": 1
+  },
+  "archive_reverification": {
+    "artifact_id": 15911975162,
+    "sha256": "57fc4c377bbfb54e0cde946c338c0bdb5ace34d20c0232c116c3a43867ad0880",
+    "crc": "PASS",
+    "observed_member": "internal-repair/R2/repair-selection.json",
+    "member_sha256": "b0199303c97b9d82f3b19e7a5067df5b6256e7d0fe941b4fe8d09ba2749de782",
+    "edits": {},
+    "all_40_raw_axiom_outputs_verified": true,
+    "post_failure_assertions_verified": true
+  },
+  "candidate_blob": "baf4a08016b7dcfccd3f6d6e622fdfc123a58e40",
+  "candidate_sha256": "d17d9868f3dae9680c237bca43fc6a5fca39e8d31ce4f590475a99025859ec42",
+  "mcp_called": false,
+  "direct_called": false,
+  "old_pr_retained": true
+}
