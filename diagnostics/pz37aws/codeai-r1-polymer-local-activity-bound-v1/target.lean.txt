@@ -1,0 +1,107 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR
+import Mathlib.Tactic
+
+/-! Local absolute bounds for the original signed multiplicity activity.
+The exact support fiber is bounded by a finite rectangular majorant with
+one exponential-series factor per occupied plaquette and unit factors
+elsewhere. No truncation of the actual infinite index is assumed.
+All bounds hold for the original mixed Haar/Dirac measure, including
+boundary data, without positivity of the signed activity. The result
+is local in support size, not yet a bound on the number of connected supports. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Term" => p4Q2PZ37AWM_term
+local notation "Mass" => p4Q2PZ37AWM_mass
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWS_pointWeight (beta : ℝ) (k : ℕ) : ℝ :=
+  |beta| ^ k / (Nat.factorial k : ℝ)
+
+local notation "PointWeight" => p4Q2PZ37AWS_pointWeight
+
+theorem p4Q2PZ37AWS_point_zero (beta : ℝ) : PointWeight beta 0 = 1 := by
+  __SLOT_point_zero__
+
+theorem p4Q2PZ37AWS_point_nonneg (beta : ℝ) (k : ℕ) :
+    0 ≤ PointWeight beta k := by
+  __SLOT_point_nonneg__
+
+theorem p4Q2PZ37AWS_positive_sum_bound (beta : ℝ) (t : Finset ℕ)
+    (ht : 0 ∉ t) :
+    (∑ k ∈ t, PointWeight beta k) ≤ Real.exp |beta| - 1 := by
+  __SLOT_positive_sum_bound__
+
+theorem p4Q2PZ37AWS_profile_bound [NeZero n] (beta : ℝ)
+    (m : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    ‖Term beta m S A‖ ≤ ∏ p : Plaquette n, PointWeight beta (m p) := by
+  __SLOT_profile_bound__
+
+theorem p4Q2PZ37AWS_profile_support_bound [NeZero n] (beta : ℝ)
+    (m : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    ‖Term beta m S A‖ ≤ (Real.exp |beta| - 1) ^ (Supp m).card := by
+  __SLOT_profile_support_bound__
+
+theorem p4Q2PZ37AWS_finite_support_bound [NeZero n] (beta : ℝ)
+    (c : Finset (Plaquette n)) (u : Finset (Plaquette n → ℕ))
+    (hc : ∀ m ∈ u, Supp m = c) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, ‖Term beta m S A‖) ≤ (Real.exp |beta| - 1) ^ c.card := by
+  __SLOT_finite_support_bound__
+
+theorem p4Q2PZ37AWS_subfamily_finite_bound [NeZero n] (beta : ℝ)
+    (c : Finset (Plaquette n)) (P : (Plaquette n → ℕ) → Prop)
+    (hP : ∀ m, P m → Supp m = c)
+    (u : Finset {m : Plaquette n → ℕ // P m})
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, ‖Term beta m.1 S A‖) ≤ (Real.exp |beta| - 1) ^ c.card := by
+  __SLOT_subfamily_finite_bound__
+
+theorem p4Q2PZ37AWS_subfamily_absolute_bound [NeZero n] (beta : ℝ)
+    (c : Finset (Plaquette n)) (P : (Plaquette n → ℕ) → Prop)
+    (hP : ∀ m, P m → Supp m = c) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // P m} => ‖Term beta m.1 S A‖) ∧
+      (∑' m : {m : Plaquette n → ℕ // P m}, ‖Term beta m.1 S A‖) ≤
+        (Real.exp |beta| - 1) ^ c.card := by
+  __SLOT_subfamily_absolute_bound__
+
+theorem p4Q2PZ37AWS_support_fiber_absolute_bound [NeZero n] (beta : ℝ)
+    (c : Finset (Plaquette n)) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Supp m = c} => ‖Term beta m.1 S A‖) ∧
+      (∑' m : {m : Plaquette n → ℕ // Supp m = c}, ‖Term beta m.1 S A‖) ≤
+        (Real.exp |beta| - 1) ^ c.card := by
+  __SLOT_support_fiber_absolute_bound__
+
+theorem p4Q2PZ37AWS_polymer_fiber_absolute_bound [NeZero n] (beta : ℝ)
+    (c : Finset (Plaquette n)) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Supp m = c} =>
+      ‖Term beta m.1 S A‖) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Supp m = c}, ‖Term beta m.1 S A‖) ≤
+        (Real.exp |beta| - 1) ^ c.card := by
+  __SLOT_polymer_fiber_absolute_bound__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_pointWeight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_point_zero
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_point_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_positive_sum_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_profile_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_profile_support_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_finite_support_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_subfamily_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_subfamily_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_support_fiber_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWS_polymer_fiber_absolute_bound
