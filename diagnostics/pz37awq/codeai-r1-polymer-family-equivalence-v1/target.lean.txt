@@ -1,0 +1,152 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP
+import Mathlib.Logic.Relation
+import Mathlib.Tactic
+
+/-! Exact finite-volume correspondence between multiplicity profiles and
+finite compatible families of nonempty genuinely connected profiles.
+Compatibility means disjoint physical-edge support, not merely disjoint
+plaquettes. No cluster expansion or volume-uniform estimate is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "BM" => p4Q2PZ37AWK_boundaryMultiplicity
+local notation "Step" => periodicHypercubicBoundaryStep
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Adj" => p4Q2PZ37AWN_adjacent
+local notation "Conn" => p4Q2PZ37AWN_connected
+local notation "Comp" => p4Q2PZ37AWN_component
+local notation "Comps" => p4Q2PZ37AWN_components
+local notation "Restr" => p4Q2PZ37AWN_restrict
+local notation "Edges" => p4Q2PZ37AWN_edgeSupport
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWQ_isPolymer [NeZero n] (r : Plaquette n → ℕ) : Prop :=
+  (Supp r).Nonempty ∧ ∀ p ∈ Supp r, ∀ q ∈ Supp r, Conn r p q
+
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+
+def p4Q2PZ37AWQ_compatible [NeZero n] (C : Finset (Plaquette n → ℕ)) : Prop :=
+  (∀ r ∈ C, Poly r) ∧
+    ∀ r ∈ C, ∀ s ∈ C, r ≠ s → Disjoint (Edges (Supp r)) (Edges (Supp s))
+
+local notation "Compat" => p4Q2PZ37AWQ_compatible
+
+def p4Q2PZ37AWQ_family [NeZero n] (m : Plaquette n → ℕ) :
+    Finset (Plaquette n → ℕ) :=
+  (Comps m).image (Restr m)
+
+local notation "Family" => p4Q2PZ37AWQ_family
+
+def p4Q2PZ37AWQ_join (C : Finset (Plaquette n → ℕ)) : Plaquette n → ℕ :=
+  ∑ r ∈ C, r
+
+local notation "Join" => p4Q2PZ37AWQ_join
+
+theorem p4Q2PZ37AWQ_adj_symm [NeZero n] (m : Plaquette n → ℕ)
+    (p q : Plaquette n) (h : Adj m p q) : Adj m q p := by
+  __SLOT_adj_symm__
+
+theorem p4Q2PZ37AWQ_closed_transfer [NeZero n] (m k : Plaquette n → ℕ)
+    (c : Finset (Plaquette n))
+    (step : ∀ x y, x ∈ c → Adj m x y → y ∈ c ∧ Adj k x y)
+    (p q : Plaquette n) (h : Conn m p q) :
+    (p ∈ c → q ∈ c ∧ Conn k p q) ∧
+      (q ∈ c → p ∈ c ∧ Conn k p q) := by
+  __SLOT_closed_transfer__
+
+theorem p4Q2PZ37AWQ_restrict_polymer [NeZero n] (m : Plaquette n → ℕ)
+    (c : Finset (Plaquette n)) (hc : c ∈ Comps m) : Poly (Restr m c) := by
+  __SLOT_restrict_polymer__
+
+theorem p4Q2PZ37AWQ_restrict_injective [NeZero n] (m : Plaquette n → ℕ) :
+    Set.InjOn (Restr m) (↑(Comps m) : Set (Finset (Plaquette n))) := by
+  __SLOT_restrict_injective__
+
+theorem p4Q2PZ37AWQ_family_compatible [NeZero n] (m : Plaquette n → ℕ) :
+    Compat (Family m) := by
+  __SLOT_family_compatible__
+
+theorem p4Q2PZ37AWQ_join_family [NeZero n] (m : Plaquette n → ℕ) :
+    Join (Family m) = m := by
+  __SLOT_join_family__
+
+theorem p4Q2PZ37AWQ_face_support_disjoint [NeZero n]
+    (C : Finset (Plaquette n → ℕ)) (hC : Compat C)
+    (r s : Plaquette n → ℕ) (hr : r ∈ C) (hs : s ∈ C) (hne : r ≠ s) :
+    Disjoint (Supp r) (Supp s) := by
+  __SLOT_face_support_disjoint__
+
+theorem p4Q2PZ37AWQ_join_apply (C : Finset (Plaquette n → ℕ)) (p : Plaquette n) :
+    Join C p = ∑ r ∈ C, r p := by
+  __SLOT_join_apply__
+
+theorem p4Q2PZ37AWQ_join_agrees [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (r : Plaquette n → ℕ) (hr : r ∈ C)
+    (p : Plaquette n) (hp : p ∈ Supp r) : Join C p = r p := by
+  __SLOT_join_agrees__
+
+theorem p4Q2PZ37AWQ_join_support [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (p : Plaquette n) :
+    p ∈ Supp (Join C) ↔ ∃ r ∈ C, p ∈ Supp r := by
+  __SLOT_join_support__
+
+theorem p4Q2PZ37AWQ_join_closed [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (r : Plaquette n → ℕ) (hr : r ∈ C)
+    (x y : Plaquette n) (hx : x ∈ Supp r) (hxy : Adj (Join C) x y) :
+    y ∈ Supp r := by
+  __SLOT_join_closed__
+
+theorem p4Q2PZ37AWQ_join_adj [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (r : Plaquette n → ℕ) (hr : r ∈ C)
+    (x y : Plaquette n) (hxy : Adj r x y) : Adj (Join C) x y := by
+  __SLOT_join_adj__
+
+theorem p4Q2PZ37AWQ_join_component [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (r : Plaquette n → ℕ) (hr : r ∈ C)
+    (p : Plaquette n) (hp : p ∈ Supp r) : Comp (Join C) p = Supp r := by
+  __SLOT_join_component__
+
+theorem p4Q2PZ37AWQ_restrict_join [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) (r : Plaquette n → ℕ) (hr : r ∈ C) :
+    Restr (Join C) (Supp r) = r := by
+  __SLOT_restrict_join__
+
+theorem p4Q2PZ37AWQ_family_join [NeZero n] (C : Finset (Plaquette n → ℕ))
+    (hC : Compat C) : Family (Join C) = C := by
+  __SLOT_family_join__
+
+def p4Q2PZ37AWQ_equiv (n : ℕ) [NeZero n] :
+    (Plaquette n → ℕ) ≃ {C : Finset (Plaquette n → ℕ) // Compat C} := by
+  __SLOT_equiv__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_isPolymer
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_compatible
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_family
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_adj_symm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_closed_transfer
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_restrict_polymer
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_restrict_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_family_compatible
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_family
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_face_support_disjoint
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_apply
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_agrees
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_support
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_closed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_join_component
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_restrict_join
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_family_join
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWQ_equiv
