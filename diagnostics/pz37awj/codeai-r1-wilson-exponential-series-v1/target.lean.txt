@@ -1,0 +1,236 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI
+import MGAP4D.MathlibAnalytic.PeriodicHypercubicSpecialUnitaryWilsonSystem
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.Tactic
+
+/-! The genuine finite-volume Wilson exponential expansion in ordered
+plaquette occurrences. Every coefficient uses the unrestricted AWI
+tensor moment with the actual mixed Haar/Dirac product measure.
+Terms with an odd number of occurrences at any integrated physical link
+vanish. The degree-by-degree series is absolutely convergent for every
+finite lattice and real coupling. This does not claim volume-uniform
+cluster estimates, a continuum limit, or a mass gap. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "eta" => normalizedCompactHaar G
+local notation "chi" => p4Q2PZ35C_originalOneLinkCharacter
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Hol" => periodicHypercubicPlaquetteHolonomy
+local notation "Step" => periodicHypercubicBoundaryStep
+local notation "Mu" => p4Q2PZ37AWH_measure
+local notation "Chain" => p4Q2PZ37AWI_Chain
+local notation "Deg" => p4Q2PZ37AWI_degree
+local notation "Weight" => p4Q2PZ37AWI_weight
+
+local instance : IsTopologicalGroup G := specialUnitaryGroupIsTopologicalGroup 2
+local instance : CompactSpace G := specialUnitaryGroupCompactSpace 2
+local instance : SecondCountableTopology G := specialUnitaryGroupSecondCountableTopology 2
+local instance : MeasurableSpace G := specialUnitaryGroupMeasurableSpace 2
+local instance : BorelSpace G := specialUnitaryGroupBorelSpace 2
+local instance : IsProbabilityMeasure eta := normalizedCompactHaar_isProbabilityMeasure G
+attribute [local instance] p4Q2PZ37AWH_link_probability p4Q2PZ37AWH_measure_probability
+
+theorem p4Q2PZ37AWJ_char_abs (g : G) : |chi g| ≤ 1 := by
+  __SLOT_char_abs__
+
+theorem p4Q2PZ37AWJ_char_cont : Continuous chi := by
+  __SLOT_char_cont__
+
+variable {n : ℕ}
+
+theorem p4Q2PZ37AWJ_hol_cont (p : Plaquette n) :
+    Continuous (fun U : Edge n → G => Hol U p) := by
+  __SLOT_hol_cont__
+
+theorem p4Q2PZ37AWJ_face_cont (p : Plaquette n) :
+    Continuous (fun U : Edge n → G => chi (Hol U p)) := by
+  __SLOT_face_cont__
+
+def p4Q2PZ37AWJ_total [NeZero n] (U : Edge n → G) : ℝ :=
+  ∑ p : Plaquette n, chi (Hol U p)
+
+local notation "Total" => p4Q2PZ37AWJ_total
+
+theorem p4Q2PZ37AWJ_total_abs [NeZero n] (U : Edge n → G) :
+    |Total U| ≤ (Fintype.card (Plaquette n) : ℝ) := by
+  __SLOT_total_abs__
+
+theorem p4Q2PZ37AWJ_total_cont [NeZero n] :
+    Continuous (fun U : Edge n → G => Total U) := by
+  __SLOT_total_cont__
+
+def p4Q2PZ37AWJ_term [NeZero n] (beta : ℝ) (k : ℕ) (U : Edge n → G) : ℝ :=
+  (beta * Total U)^k / (Nat.factorial k : ℝ)
+
+local notation "Term" => p4Q2PZ37AWJ_term
+
+def p4Q2PZ37AWJ_majorant (n : ℕ) [NeZero n] (beta : ℝ) (k : ℕ) : ℝ :=
+  (|beta| * (Fintype.card (Plaquette n) : ℝ))^k / (Nat.factorial k : ℝ)
+
+local notation "Bound" => p4Q2PZ37AWJ_majorant
+
+theorem p4Q2PZ37AWJ_term_cont [NeZero n] (beta : ℝ) (k : ℕ) :
+    Continuous (fun U : Edge n → G => Term beta k U) := by
+  __SLOT_term_cont__
+
+theorem p4Q2PZ37AWJ_term_bound [NeZero n] (beta : ℝ) (k : ℕ)
+    (U : Edge n → G) : ‖Term beta k U‖ ≤ Bound n beta k := by
+  __SLOT_term_bound__
+
+theorem p4Q2PZ37AWJ_majorant_summable (n : ℕ) [NeZero n] (beta : ℝ) :
+    Summable (Bound n beta) := by
+  __SLOT_majorant_summable__
+
+/-- An ordered list of k plaquette occurrences is a map from Fin k.
+The factorial is retained globally rather than dividing by orbit sizes. -/
+def p4Q2PZ37AWJ_tensorMoment {k : ℕ} [NeZero n]
+    (C : Fin k → Plaquette n) (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  ∑ x : Fin k → Chain, ∏ e : Edge n, Weight C x S A e
+
+local notation "TM" => p4Q2PZ37AWJ_tensorMoment
+
+def p4Q2PZ37AWJ_bad {k : ℕ} (S : Finset (Edge n))
+    (C : Fin k → Plaquette n) : Prop :=
+  ∃ e ∈ S, Odd (Deg C e)
+
+local notation "Bad" => p4Q2PZ37AWJ_bad
+
+theorem p4Q2PZ37AWJ_moment_cont {k : ℕ} (C : Fin k → Plaquette n) :
+    Continuous (fun U : Edge n → G => ∏ t : Fin k, chi (Hol U (C t))) := by
+  __SLOT_moment_cont__
+
+theorem p4Q2PZ37AWJ_tensorMoment_eq_integral {k : ℕ} [NeZero n]
+    (C : Fin k → Plaquette n) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∫ U : Edge n → G, (∏ t : Fin k, chi (Hol U (C t))) ∂Mu S A) =
+      TM C S A := by
+  __SLOT_tensorMoment_eq_integral__
+
+theorem p4Q2PZ37AWJ_bad_zero {k : ℕ} [NeZero n]
+    (C : Fin k → Plaquette n) (S : Finset (Edge n)) (A : Edge n → G)
+    (hb : Bad S C) : TM C S A = 0 := by
+  __SLOT_bad_zero__
+
+theorem p4Q2PZ37AWJ_parity_sum [NeZero n] (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ C : Fin k → Plaquette n, TM C S A) =
+      ∑ C ∈ (Finset.univ : Finset (Fin k → Plaquette n)).filter
+        (fun C => ¬ Bad S C), TM C S A := by
+  __SLOT_parity_sum__
+
+def p4Q2PZ37AWJ_orderCoefficient [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  (beta^k / (Nat.factorial k : ℝ)) *
+    ∑ C ∈ (Finset.univ : Finset (Fin k → Plaquette n)).filter
+      (fun C => ¬ Bad S C), TM C S A
+
+local notation "OC" => p4Q2PZ37AWJ_orderCoefficient
+
+theorem p4Q2PZ37AWJ_term_expansion [NeZero n] (beta : ℝ) (k : ℕ)
+    (U : Edge n → G) :
+    Term beta k U = (beta^k / (Nat.factorial k : ℝ)) *
+      ∑ C : Fin k → Plaquette n, ∏ t : Fin k, chi (Hol U (C t)) := by
+  __SLOT_term_expansion__
+
+theorem p4Q2PZ37AWJ_integral_term [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∫ U : Edge n → G, Term beta k U ∂Mu S A) = OC beta k S A := by
+  __SLOT_integral_term__
+
+theorem p4Q2PZ37AWJ_coefficient_bound [NeZero n] (beta : ℝ) (k : ℕ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    ‖OC beta k S A‖ ≤ Bound n beta k := by
+  __SLOT_coefficient_bound__
+
+theorem p4Q2PZ37AWJ_absolute_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun k => ‖OC beta k S A‖) := by
+  __SLOT_absolute_series__
+
+theorem p4Q2PZ37AWJ_hasSum_integral [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    HasSum (fun k => ∫ U : Edge n → G, Term beta k U ∂Mu S A)
+      (∫ U : Edge n → G, Real.exp (beta * Total U) ∂Mu S A) := by
+  __SLOT_hasSum_integral__
+
+theorem p4Q2PZ37AWJ_hasSum_coefficients [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    HasSum (fun k => OC beta k S A)
+      (∫ U : Edge n → G, Real.exp (beta * Total U) ∂Mu S A) := by
+  __SLOT_hasSum_coefficients__
+
+def p4Q2PZ37AWJ_action [NeZero n] (U : Edge n → G) : ℝ :=
+  ∑ p : Plaquette n, specialUnitaryWilsonPlaquetteEnergy 2 (Hol U p)
+
+local notation "Action" => p4Q2PZ37AWJ_action
+
+theorem p4Q2PZ37AWJ_action_eq [NeZero n] (U : Edge n → G) :
+    Action U = (Fintype.card (Plaquette n) : ℝ) - Total U := by
+  __SLOT_action_eq__
+
+theorem p4Q2PZ37AWJ_boltzmann_factor [NeZero n] (beta : ℝ) (U : Edge n → G) :
+    Real.exp (-beta * Action U) =
+      Real.exp (-beta * (Fintype.card (Plaquette n) : ℝ)) *
+        Real.exp (beta * Total U) := by
+  __SLOT_boltzmann_factor__
+
+theorem p4Q2PZ37AWJ_partition_series [NeZero n] (beta : ℝ)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∫ U : Edge n → G, Real.exp (-beta * Action U) ∂Mu S A) =
+      Real.exp (-beta * (Fintype.card (Plaquette n) : ℝ)) *
+        ∑' k : ℕ, OC beta k S A := by
+  __SLOT_partition_series__
+
+/-- Specialization to the exact canonical signed periodic SU(2) Wilson
+action with the original product Haar measure. -/
+theorem p4Q2PZ37AWJ_original_partition [NeZero n] [Nontrivial G]
+    (beta : ℝ) (hb : 0 ≤ beta) :
+    (∫ U : Edge n → G, Real.exp (-beta *
+      (periodicHypercubicSpecialUnitaryWilsonSystem n 2 (by omega) beta hb).base.wilsonAction U)
+      ∂Measure.pi (fun _ : Edge n => eta)) =
+      Real.exp (-beta * (Fintype.card (Plaquette n) : ℝ)) *
+        ∑' k : ℕ, OC beta k Finset.univ (fun _ => (1:G)) := by
+  __SLOT_original_partition__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_char_abs
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_char_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hol_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_face_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total_abs
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_majorant
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_majorant_summable
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_tensorMoment
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_bad
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_moment_cont
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_tensorMoment_eq_integral
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_bad_zero
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_parity_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_orderCoefficient
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_expansion
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_integral_term
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_coefficient_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_absolute_series
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hasSum_integral
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hasSum_coefficients
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_action
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_action_eq
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_boltzmann_factor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_partition_series
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_original_partition
