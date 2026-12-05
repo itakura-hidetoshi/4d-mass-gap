@@ -1,0 +1,17 @@
+{
+  "total_multiplicity": "calc\n  _ = ∑ p : Plaquette n, ∑ _i : {i : Fin k // C i = p}, (1 : ℕ) := by\n    simp [p4Q2PZ37AWK_multiplicity]\n  _ = ∑ _i : Fin k, (1 : ℕ) := Fintype.sum_fiberwise' C (fun _ => (1 : ℕ))\n  _ = k := by simp",
+  "product_descends": "calc\n  _ = ∏ p : Plaquette n, ∏ _i : {i : Fin k // C i = p}, chi (Hol U p) :=\n    (Fintype.prod_fiberwise' C (fun p => chi (Hol U p))).symm\n  _ = _ := by simp [p4Q2PZ37AWK_multiplicity]",
+  "degree_by_occurrence": "unfold p4Q2PZ37AWI_degree\ncalc\n  _ = Fintype.card (Σ i : Fin k, {j : Fin 4 // (Step n (C i) j).edge = e}) :=\n    Fintype.card_congr (p4Q2PZ37AWK_degreeEquiv C e)\n  _ = _ := by simp [p4Q2PZ37AWK_boundaryMultiplicity]",
+  "degree_descends": "rw [p4Q2PZ37AWK_degree_by_occurrence]\ncalc\n  _ = ∑ p : Plaquette n, ∑ _i : {i : Fin k // C i = p}, BM p e :=\n    (Fintype.sum_fiberwise' C (fun p => BM p e)).symm\n  _ = _ := by simp [p4Q2PZ37AWK_degree, p4Q2PZ37AWK_multiplicity, nsmul_eq_mul]",
+  "bad_descends": "unfold p4Q2PZ37AWJ_bad p4Q2PZ37AWK_bad\nsimp only [p4Q2PZ37AWK_degree_descends]",
+  "moment_descends": "rw [← p4Q2PZ37AWJ_tensorMoment_eq_integral C S A]\nunfold p4Q2PZ37AWK_moment\nexact integral_congr_ae (Filter.Eventually.of_forall (p4Q2PZ37AWK_product_descends C))",
+  "moment_invariant": "rw [p4Q2PZ37AWK_moment_descends, p4Q2PZ37AWK_moment_descends, h]",
+  "profile_mass": "unfold p4Q2PZ37AWK_profiles at hm\nobtain ⟨C, _, rfl⟩ := Finset.mem_image.mp hm\nexact p4Q2PZ37AWK_total_multiplicity C",
+  "profile_bad_zero": "unfold p4Q2PZ37AWK_profiles at hm\nobtain ⟨C, _, rfl⟩ := Finset.mem_image.mp hm\nrw [← p4Q2PZ37AWK_moment_descends C S A]\nexact p4Q2PZ37AWJ_bad_zero C S A ((p4Q2PZ37AWK_bad_descends C S).mpr hb)",
+  "sum_grouped": "calc\n  _ = ∑ C : Fin k → Plaquette n, MM (Mult C) S A :=\n    Finset.sum_congr rfl (fun C _ => p4Q2PZ37AWK_moment_descends C S A)\n  _ = ∑ m ∈ Profiles n k,\n        ∑ C ∈ (Finset.univ : Finset (Fin k → Plaquette n)) with Mult C = m, MM m S A := by\n    symm\n    apply Finset.sum_fiberwise_of_maps_to'\n    intro C hC\n    exact Finset.mem_image.mpr ⟨C,hC,rfl⟩\n  _ = _ := by simp [p4Q2PZ37AWK_fiberCount, nsmul_eq_mul]",
+  "sum_grouped_parity": "rw [p4Q2PZ37AWK_sum_grouped, Finset.sum_filter]\napply Finset.sum_congr rfl\nintro m hm\nby_cases hb : MBad S m\n· simp [hb, p4Q2PZ37AWK_profile_bad_zero m hm S A hb]\n· simp [hb]",
+  "coefficient_eq": "unfold p4Q2PZ37AWK_coefficient p4Q2PZ37AWJ_orderCoefficient\nrw [← p4Q2PZ37AWJ_parity_sum, p4Q2PZ37AWK_sum_grouped_parity]",
+  "absolute_series": "simpa only [p4Q2PZ37AWK_coefficient_eq] using\n  p4Q2PZ37AWJ_absolute_series beta S A",
+  "hasSum_coefficients": "simpa only [p4Q2PZ37AWK_coefficient_eq] using\n  p4Q2PZ37AWJ_hasSum_coefficients beta S A",
+  "partition_series": "simpa only [p4Q2PZ37AWK_coefficient_eq] using\n  p4Q2PZ37AWJ_partition_series beta S A"
+}
