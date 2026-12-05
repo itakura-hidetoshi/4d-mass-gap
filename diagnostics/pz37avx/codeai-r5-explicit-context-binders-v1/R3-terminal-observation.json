@@ -1,0 +1,1413 @@
+{
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_haar_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_left",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_right",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_leftSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_rightSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_left_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_right_column_inter",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_reverse",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair"
+  ],
+  "all_terminal_diagnostics": [
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 169,
+      "message": "no macro or `[quot_precheck]` instance for syntax kind `Lean.Parser.Term.proj` found\n  (p4Q2PZ37AVW_leftHaar L M R q s).F\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 171,
+      "message": "no macro or `[quot_precheck]` instance for syntax kind `Lean.Parser.Term.proj` found\n  (p4Q2PZ37AVW_rightHaar L M R q s).F\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 60,
+      "lean_tags": null,
+      "line": 173,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIL` has not been implemented\n  IL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 69,
+      "lean_tags": null,
+      "line": 173,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIR` has not been implemented\n  IR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 67,
+      "lean_tags": null,
+      "line": 177,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 25,
+      "lean_tags": null,
+      "line": 178,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIR` has not been implemented\n  IR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 24,
+      "lean_tags": null,
+      "line": 177,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 179,
+      "message": "unknown free variable `_fvar.184916`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 179,
+      "message": "unknown free variable `_fvar.184918`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 179,
+      "message": "unknown free variable `_fvar.184920`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 179,
+      "message": "unknown free variable `_fvar.184922`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 179,
+      "message": "unknown free variable `_fvar.184924`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `L`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `M`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 82,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `R`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 84,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `q`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 86,
+      "lean_tags": null,
+      "line": 179,
+      "message": "Unknown identifier `s`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 23,
+      "lean_tags": null,
+      "line": 187,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 25,
+      "lean_tags": null,
+      "line": 188,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIL` has not been implemented\n  IL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 187,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 189,
+      "message": "unknown free variable `_fvar.254201`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 189,
+      "message": "unknown free variable `_fvar.254203`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 189,
+      "message": "unknown free variable `_fvar.254205`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 189,
+      "message": "unknown free variable `_fvar.254207`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "lean_tags": null,
+      "line": 189,
+      "message": "unknown free variable `_fvar.254209`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 81,
+      "lean_tags": null,
+      "line": 189,
+      "message": "Unknown identifier `L`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 83,
+      "lean_tags": null,
+      "line": 189,
+      "message": "Unknown identifier `M`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 85,
+      "lean_tags": null,
+      "line": 189,
+      "message": "Unknown identifier `R`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 87,
+      "lean_tags": null,
+      "line": 189,
+      "message": "Unknown identifier `q`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 89,
+      "lean_tags": null,
+      "line": 189,
+      "message": "Unknown identifier `s`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 76,
+      "lean_tags": null,
+      "line": 198,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIL` has not been implemented\n  IL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 199,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIL` has not been implemented\n  IL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 77,
+      "lean_tags": null,
+      "line": 201,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIR` has not been implemented\n  IR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "lean_tags": null,
+      "line": 202,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIR` has not been implemented\n  IR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 211,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319845`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319847`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319849`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 58,
+      "lean_tags": null,
+      "line": 212,
+      "message": "Unknown identifier `q`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 65,
+      "lean_tags": null,
+      "line": 212,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319845`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319847`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319849`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319851`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 212,
+      "message": "unknown free variable `_fvar.319853`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 218,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336018`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336020`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336022`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 58,
+      "lean_tags": null,
+      "line": 219,
+      "message": "Unknown identifier `q`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 65,
+      "lean_tags": null,
+      "line": 219,
+      "message": "Unknown identifier `C`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336018`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336020`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336022`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336024`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 80,
+      "lean_tags": null,
+      "line": 219,
+      "message": "unknown free variable `_fvar.336026`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 68,
+      "lean_tags": null,
+      "line": 224,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 73,
+      "lean_tags": null,
+      "line": 224,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 78,
+      "lean_tags": null,
+      "line": 224,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 1,
+      "lean_tags": null,
+      "line": 224,
+      "message": "stuck at solving universe constraint\n  max (?u.352291+1) (?u.352292+1) =?= max (?u.369767+1) (?u.369768+1)\nwhile trying to unify\n  CoeT.{max (?u.369767 + 1) (?u.369768 + 1), max (?u.352291 + 1) (?u.352292 + 1)}\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ)\n    x\n    (sorryAx.{(max ?u.352292 ?u.352291) + 2} (Unit → Type (max ?u.352292 ?u.352291)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.198.75.198.81.75.81._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.808765072._hygCtx._hyg.76) →\n      ℝ) : Type (max 0 ?u.352291 ?u.352292)\nwith\n  CoeT.{max (?u.369767 + 1) (?u.369768 + 1), max (?u.369767 + 1) (?u.369768 + 1)}\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ)\n    x\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ) : Type (max 0 ?u.369767 ?u.369768)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 1,
+      "lean_tags": null,
+      "line": 224,
+      "message": "stuck at solving universe constraint\n  max ?u.352291 ?u.352292 =?= max ?u.369767 ?u.369768\nwhile trying to unify\n  CoeT.{max (?u.369767 + 1) (?u.369768 + 1), max (?u.352291 + 1) (?u.352292 + 1)}\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ)\n    x\n    (sorryAx.{(max ?u.352292 ?u.352291) + 2} (Unit → Type (max ?u.352292 ?u.352291)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.198.75.198.81.75.81._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.808765072._hygCtx._hyg.76) →\n      ℝ) : Type (max 0 ?u.352291 ?u.352292)\nwith\n  CoeT.{max (?u.369767 + 1) (?u.369768 + 1), max (?u.369767 + 1) (?u.369768 + 1)}\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ)\n    x\n    (sorryAx.{(max ?u.369768 ?u.369767) + 2} (Unit → Type (max ?u.369768 ?u.369767)) true\n        (Function.const Lean.Name ()\n          `codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.201.76.201.82.76.82._sorry._@.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.470515285._hygCtx._hyg.76) →\n      ℝ) : Type (max 0 ?u.369767 ?u.369768)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "lean_tags": null,
+      "line": 228,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 88,
+      "lean_tags": null,
+      "line": 228,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 93,
+      "lean_tags": null,
+      "line": 228,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369948`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369950`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369952`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369954`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369958`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369960`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369956`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.370030`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369948`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369950`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369952`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369954`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369958`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369960`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369956`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.370030`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369948`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369950`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "lean_tags": null,
+      "line": 229,
+      "message": "unknown free variable `_fvar.369952`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "lean_tags": null,
+      "line": 229,
+      "message": "Unknown identifier `p4Q2PZ37AVX_family_transport`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 230,
+      "message": "Unknown identifier `p4Q2PZ37AVX_block_right`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 231,
+      "message": "No goals to be solved",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 20,
+      "lean_tags": null,
+      "line": 237,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 52,
+      "lean_tags": null,
+      "line": 237,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 74,
+      "lean_tags": null,
+      "line": 237,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389525`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389527`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389529`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389531`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389535`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389537`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389533`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 34,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389607`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389525`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389527`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389529`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389531`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389535`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389537`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389533`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389607`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389525`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389527`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 238,
+      "message": "unknown free variable `_fvar.389529`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 44,
+      "lean_tags": null,
+      "line": 238,
+      "message": "Unknown identifier `p4Q2PZ37AVX_family_transport`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 241,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "lean_tags": null,
+      "line": 241,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518632`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518634`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518636`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518638`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518642`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518644`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518640`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518714`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518632`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518634`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518636`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518638`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518642`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518644`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518640`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518714`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518632`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518634`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 242,
+      "message": "unknown free variable `_fvar.518636`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 242,
+      "message": "Unknown identifier `p4Q2PZ37AVX_family_transport`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 243,
+      "message": "Unknown identifier `p4Q2PZ37AVX_block_right`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 244,
+      "message": "No goals to be solved",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 27,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 72,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 77,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 83,
+      "lean_tags": null,
+      "line": 250,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 254,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIR` has not been implemented\n  IR",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 254,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 59,
+      "lean_tags": null,
+      "line": 254,
+      "message": "elaboration function for `_private.codeai_candidates.AVXNativeR3.AVXR3A1.Candidate.0.MGAP4D.MathlibAnalytic.termIL` has not been implemented\n  IL",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 88,
+      "lean_tags": null,
+      "line": 254,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 255,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 255,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 255,
+      "message": "Application type mismatch: The argument\n  L\nhas type\n  FT\nof sort `Type` but is expected to have type\n  Type\nof sort `Type 1` in the application\n  @p4Q2PZ37AVX_block L",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 6,
+      "lean_tags": null,
+      "line": 256,
+      "message": "Unknown identifier `p4Q2PZ37AVX_family_transport`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 258,
+      "message": "Unknown identifier `p4Q2PZ37AVX_block_left`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 259,
+      "message": "No goals to be solved",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 264,
+      "message": "Unknown identifier `p4Q2PZ37AVX_block_right`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 265,
+      "message": "No goals to be solved",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 8,
+      "lean_tags": null,
+      "line": 271,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 12,
+      "lean_tags": null,
+      "line": 271,
+      "message": "Unknown identifier `p4Q2PZ37AVX_familyQuot`\n\nNote: It is not possible to treat `p4Q2PZ37AVX_familyQuot` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 53,
+      "lean_tags": null,
+      "line": 271,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": null,
+      "line": 271,
+      "message": "Application type mismatch: The argument\n  x\nhas type\n  ?m.9\nbut is expected to have type\n  (?m.18 → ℝ) ⧸ (Matrix.mulVecLin ?m.22).ker\nin the application\n  (QS ?m.22) x",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "lean_tags": null,
+      "line": 275,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_leftSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 30,
+      "lean_tags": null,
+      "line": 275,
+      "message": "Unknown identifier `p4Q2PZ37AVX_familyQuot`\n\nNote: It is not possible to treat `p4Q2PZ37AVX_familyQuot` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 8,
+      "lean_tags": null,
+      "line": 276,
+      "message": "Unknown identifier `p4Q2PZ37AVX_familyQuot`\n\nNote: It is not possible to treat `p4Q2PZ37AVX_familyQuot` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 69,
+      "lean_tags": null,
+      "line": 276,
+      "message": "Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  η → Ctx (Deg L + Deg M + Deg R) q n p\nin the application\n  p4Q2PZ37AVX_rightSynthesis L M R q s",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 74,
+      "lean_tags": null,
+      "line": 276,
+      "message": "Application type mismatch: The argument\n  y\nhas type\n  ?m.10\nbut is expected to have type\n  (?m.19 → ℝ) ⧸ (Matrix.mulVecLin ?m.24).ker\nin the application\n  p4Q2PZ37AVK_quotPair ?m.24 ?m.25 y",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 295,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_left`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 296,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_block_right`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 301,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_transport`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 303,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_kernel`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 304,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_range`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 305,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_gram`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 306,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_familyQuot`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 307,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_synthesis`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 308,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVX_family_quot_pair`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "artifact_bytes": 301988,
+  "artifact_bytes_verified": true,
+  "artifact_id": 15836469134,
+  "artifact_sha256": "bfe89dc13537e9d56947298bf95ea2cfbfae8959fd14bd68e9233f32b807ce79",
+  "canonical_head": "529a1d499abb1c08da66e0f3f89addce9a080934",
+  "classification": [
+    "two notation precheck failures at local dependent index projections",
+    "downstream IL/IR missing elaboration, dropped parameters, universe constraints and missing declarations",
+    "10 clean rows plus Haar-column proof standard-only with two adjacent notation diagnostics attributed by interval; no claim of new certification"
+  ],
+  "exact_source_edits": [
+    {
+      "line": 169,
+      "new_text": "  p4Q2PZ37AVD_Index (p4Q2PZ37AVI_Resolution.F (p4Q2PZ37AVW_leftHaar L M R q s) i)))",
+      "old_text": "  p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_leftHaar L M R q s).F i)))"
+    },
+    {
+      "line": 171,
+      "new_text": "  p4Q2PZ37AVD_Index (p4Q2PZ37AVI_Resolution.F (p4Q2PZ37AVW_rightHaar L M R q s) i)))",
+      "old_text": "  p4Q2PZ37AVD_Index ((p4Q2PZ37AVW_rightHaar L M R q s).F i)))"
+    }
+  ],
+  "expected_repair_blob": "da3e2bb9be5e598800cedb60e1000888aa93690f",
+  "expected_repair_lines": 308,
+  "expected_repair_sha256": "69693b00c106c50e6b8f812ec27b3fe261eb9d6752b1dd0ccb2c254ef1813fdb",
+  "job_id": 145018294519,
+  "old_source_replayed": false,
+  "raw_mcp_audit_count": 17,
+  "raw_mcp_audit_matches_rows": true,
+  "raw_mcp_blob": "6ba930dede4517211d157de7219ea69e9f67b171",
+  "raw_mcp_diagnostics_match_rows": true,
+  "raw_mcp_sha256": "4bb5fc2eb0a87fbd6b63807e5af6cd038f45af7ace8e1e0280b741eefe52a5e9",
+  "run_id": 47326301278,
+  "source_blob": "144e9c47d61d903a77f81fc526074697cec682df",
+  "source_head": "2dcc5e94585eb59f2d32420c156108b7f45da4b7",
+  "source_sha256": "b48716876ab61990fd4cb5f2c1285d1ca650e2649dd24d4969d0fe7321f1763c",
+  "summary_blob": "af566a2ac4855e86aca985b7f3da53bc99d20f17",
+  "summary_matches_job_log": true,
+  "summary_sha256": "b67ecd4049923ed1246b23f9e1f2a58d955d7fe03f4d80e8f99dfbd5aa939e02"
+}
