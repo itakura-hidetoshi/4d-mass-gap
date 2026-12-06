@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "baseline_commit": "d4cec910e9d20977303c6b68b6fede7d165a8280",
+  "baseline_mgap4d_tree": "d26a8992a6c23581fee01666685c3e6075d1a416",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalDoubleGaugeNormalizationV5_PZ37ASX",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASY",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_target_white",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_gauge_mul",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_gauge_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_gauge_undo",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_anchor_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normalGauge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normalGauge_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normal_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_fixed_normal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normal_idempotent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normalGauge_cancel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normal_gauge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_normal_orbit_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_freeSet",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_free_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_anchor_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_restrict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_extend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_extend_fixed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_restrict_extend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_extend_restrict",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_fixedEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_coords",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_extend_coords",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_coords_extend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_coords_gauge",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_coords_orbit_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_coords_surjective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_invariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_invariant_factor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_invariantEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_halfWeight_factor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_blackPart",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_whitePart",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_blackPart_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_whitePart_supported",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_split_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASY_full_invariant_iff"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37asy/full-v1/ASY_R1A.lean.txt",
+          "blob": "078128bad7915b44a045bed6f17d017401c2b1b1"
+        }
+      ]
+    }
+  ]
+}
