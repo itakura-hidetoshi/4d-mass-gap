@@ -1,0 +1,22 @@
+{
+  "left_add": "intro A A'\nchange RK n p f g (A+A') D * B = RK n p f g A D * B + RK n p f g A' D * B\ncalc\n  _ = (RK n p f g A D + RK n p f g A' D)*B := by\n    unfold p4Q2PZ37AVE_rectKron\n    rw [Matrix.add_kronecker]\n  _ = _ := Matrix.add_mul _ _ _",
+  "left_smul": "intro r A\nchange RK n p f g (r • A) D * B = r • (RK n p f g A D * B)\ncalc\n  _ = (r • RK n p f g A D)*B := by\n    unfold p4Q2PZ37AVE_rectKron\n    rw [Matrix.smul_kronecker]\n  _ = _ := Matrix.smul_mul _ _ _",
+  "right_add": "intro A A'\nchange RK f g n p D (A+A') * B = RK f g n p D A * B + RK f g n p D A' * B\ncalc\n  _ = (RK f g n p D A + RK f g n p D A')*B := by\n    unfold p4Q2PZ37AVE_rectKron\n    rw [Matrix.kronecker_add]\n  _ = _ := Matrix.add_mul _ _ _",
+  "right_smul": "intro r A\nchange RK f g n p D (r • A) * B = r • (RK f g n p D A * B)\ncalc\n  _ = (r • RK f g n p D A)*B := by\n    unfold p4Q2PZ37AVE_rectKron\n    rw [Matrix.kronecker_smul]\n  _ = _ := Matrix.smul_mul _ _ _",
+  "eval_inter": "induction C with\n| hole => exact hA\n| @left n p C f g v j k s D B hD hB ih =>\n  change IT (n+f) v (RK n p f g (p4Q2PZ37AVX_eval C A) D * B)\n  exact p4Q2PZ37AUM_inter_comp _ _ _ _ _\n    (p4Q2PZ37AVE_rect_inter _ _ _ _ _ _ ih hD)\n    ((p4Q2PZ37AVC_branch_mem_iff p g v j k s B).mp hB).2\n| @right n p C f g v j k s D B hD hB ih =>\n  change IT (f+n) v (RK f g n p D (p4Q2PZ37AVX_eval C A) * B)\n  exact p4Q2PZ37AUM_inter_comp _ _ _ _ _\n    (p4Q2PZ37AVE_rect_inter _ _ _ _ _ _ hD ih)\n    ((p4Q2PZ37AVC_branch_mem_iff g p v j k s B).mp hB).2",
+  "flatMap_apply": "change (Flat n p).symm ((Flat n p) (p4Q2PZ37AVX_eval C ((Flat a b).symm x))) = _\nexact LinearEquiv.symm_apply_apply _ _",
+  "resolution_inter": "intro g\nrw [← X.complete,Matrix.sum_mul,Matrix.mul_sum]\nexact Finset.sum_congr rfl (fun i _ => X.inter i g)",
+  "resolution_idem": "exact p4Q2PZ37AVV_frame_idempotent A (UF X) (p4Q2PZ37AVI_frame_project X) (p4Q2PZ37AVI_frame_gram X)",
+  "haar_column_inter": "let U := UF (Haar X q s)\nhave hp : U*U.transpose=JH n q s A := p4Q2PZ37AVI_frame_project _\nhave hg : U.transpose*U=1 := p4Q2PZ37AVI_frame_gram _\nhave hf : JH n q s A * U=U := by rw [← hp,Matrix.mul_assoc,hg,Matrix.mul_one]\nhave hv : (JH n q s A).mulVec (fun w => U w i) = (fun w => U w i) := by\n  funext w\n  exact congrArg (fun B => B w i) hf\nhave h0 := ((p4Q2PZ37AVH_project_fixed_iff n q s A\n  (p4Q2PZ37AVX_resolution_inter X) (p4Q2PZ37AVX_resolution_idem X) _).mp hv).2\nrw [p4Q2PZ37AUS_channel_zero] at h0\napply (p4Q2PZ37AVC_flat_fixed_iff n q _).mp\nrw [LinearEquiv.apply_symm_apply]\nexact (p4Q2PZ37AUJ_project_fixed_iff _ _).mp h0",
+  "block_left": "exact p4Q2PZ37AVK_lift_left_inverse η F (p4Q2PZ37AVW_rotation_isometry L M R q s)",
+  "block_right": "exact p4Q2PZ37AVK_lift_right_inverse η F (p4Q2PZ37AVW_rotation_coisometry L M R q s)",
+  "left_column_inter": "change IT n p ((Flat n p).symm (p4Q2PZ37AVX_flatMap (C e) (fun w => FL w i)))\nrw [p4Q2PZ37AVX_flatMap_apply]\nexact p4Q2PZ37AVX_eval_inter (C e) _\n  (p4Q2PZ37AVX_haar_column_inter (p4Q2PZ37AVI_fixedCut (p4Q2PZ37AVW_leftBase L M R) s) q s i)",
+  "right_column_inter": "change IT n p ((Flat n p).symm (p4Q2PZ37AVX_flatMap (C e) (fun w => FR w i)))\nrw [p4Q2PZ37AVX_flatMap_apply]\nexact p4Q2PZ37AVX_eval_inter (C e) _\n  (p4Q2PZ37AVX_haar_column_inter (p4Q2PZ37AVI_fixedCut (p4Q2PZ37AVW_rightBase L M R) s) q s i)",
+  "family_transport": "exact p4Q2PZ37AVK_family_transport (fun e => p4Q2PZ37AVX_flatMap (C e)) FL FR\n  (p4Q2PZ37AVW_rotation_image L M R q s) (p4Q2PZ37AVI_frame_gram _)",
+  "family_reverse": "exact p4Q2PZ37AVK_reverse_transport SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C) (p4Q2PZ37AVX_block_right L M R q s η)",
+  "family_kernel": "exact p4Q2PZ37AVK_kernel_comap SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C)",
+  "family_range": "exact p4Q2PZ37AVK_range_eq SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C) (p4Q2PZ37AVX_block_right L M R q s η)",
+  "family_gram": "exact p4Q2PZ37AVK_gram_transport SL SR BF (p4Q2PZ37AVX_family_transport L M R q s C)",
+  "family_quot_synthesis": "exact p4Q2PZ37AVK_quotRecoupling_synthesis SL SR BF _ _ _ x",
+  "family_quot_pair": "exact p4Q2PZ37AVK_quotRecoupling_pair SL SR BF _ _ _ x y"
+}
