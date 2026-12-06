@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "stage": "ASW",
+  "status": "TEST_REQUIRED",
+  "baseline_commit": "a27820470743d257cc3a80931accb2c92284944f",
+  "failed_candidate": {
+    "id": "R1B",
+    "head": "7a46ac72e668e31b6cd0cf0eb3b7a0b4f3a8ef5e",
+    "blob": "bde029690a372e1114a63873292c5cdf091e3638",
+    "sha256": "4b59c7178577f89bb5aed2e91fddf00ae55f62f4eac0ca07dfd8ad45e6ede818",
+    "run_id": 46238499296,
+    "job_id": 141269825893,
+    "artifact_id": 15300936970,
+    "direct_seconds": 43.253,
+    "exit_code": 1,
+    "mcp_called": false,
+    "diagnostics": [
+      "146:29: error: Application type mismatch: The argument",
+      "299:4: error: unsolved goals"
+    ],
+    "audited_declarations": 43,
+    "standard_axioms_only_declarations": 31
+  },
+  "observed_root_causes": [
+    "Subtype.val inferred from the target safe subtype rather than the source even subtype in congrArg; the embedding equality must first be projected explicitly from the even subtype.",
+    "rw [dif_pos hs] leaves a definitional equality of lifted constant spectator and zero normal index; preflight removal of rfl was incorrect."
+  ],
+  "repair": [
+    "Explicit even-subtype projection and intermediate equality; reuse definitional equality to safe subtype.",
+    "Restore rfl only in the observed open constant-spectator branch."
+  ],
+  "next": {
+    "id": "R2A",
+    "blob": "21c417ddb3d9183ecba9adf68cb6de5089849033"
+  },
+  "policy": "Append-only. Do not rerun R1B. R1A remains untested. No theorem statement, assumption, pin or linter change."
+}
