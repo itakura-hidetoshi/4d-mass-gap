@@ -55,7 +55,7 @@ with zipfile.ZipFile(io.BytesIO(data)) as z:
     dependency={r["name"].split("p4Q2PZ37AXI_")[1] for r in rows if r["status"]=="AXIOM_OBSTRUCTION" and not r["diagnostics"]}
     require(len(good)==f["good"] and direct==set(f["direct"]) and dependency==set(f["dependency"]),"R1 classification differs")
     require(all(set(v)<={"Classical.choice","Quot.sound","propext"} for v in good.values()),"R1 axiom inventory")
-    require([(d["line"],d["severity"]) for d in cov["all_diagnostics"]]==[(245,"error"),(255,"error"),(304,"error"),(311,"error"),(332,"error")],"R1 terminal diagnostic inventory")
+    require([(d["line"],d["severity"]) for d in cov["all_diagnostics"]]==[(255,"error"),(245,"error"),(332,"error"),(304,"error"),(311,"error")],"R1 terminal diagnostic inventory")
 out=Path(os.environ["RUNNER_TEMP"])/"warm-evidence"
 out.mkdir(parents=True,exist_ok=True)
 (out/"prior-r1-candidate.lean.txt").write_bytes(src)

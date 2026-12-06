@@ -1,0 +1,41 @@
+{
+  "classification": "INFRASTRUCTURE_HOLD_BEFORE_LEAN",
+  "revision": "R2B",
+  "prior_head": "a461e29fad23aceaf76b3c7d1f46917ec92f5a3b",
+  "prior_tree": "79e5c59530017a770498e980bc3bbeb5eb7a62b4",
+  "prior_run": 47655569613,
+  "prior_job": 146101130556,
+  "prior_log_lines": 598,
+  "traceback": [
+    "2026-12-06T13:32:56.5024199Z Traceback (most recent call last):",
+    "2026-12-06T13:32:56.5025633Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/diagnostics/pz37axi/codeai-r2-rooted-forest-normalization-v1/verify_r1.py\", line 58, in <module>",
+    "2026-12-06T13:32:56.5027313Z     require([(d[\"line\"],d[\"severity\"]) for d in cov[\"all_diagnostics\"]]==[(245,\"error\"),(255,\"error\"),(304,\"error\"),(311,\"error\"),(332,\"error\")],\"R1 terminal diagnostic inventory\")",
+    "2026-12-06T13:32:56.5029005Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/diagnostics/pz37axi/codeai-r2-rooted-forest-normalization-v1/verify_r1.py\", line 7, in require",
+    "2026-12-06T13:32:56.5035163Z     raise RuntimeError(reason)",
+    "2026-12-06T13:32:56.5045266Z RuntimeError: R1 terminal diagnostic inventory",
+    "2026-12-06T13:32:56.5139161Z ##[error]Process completed with exit code 1.",
+    "2026-12-06T13:32:56.5279227Z ##[group]Run actions/upload-artifact@v6",
+    "2026-12-06T13:32:56.5279537Z with:"
+  ],
+  "prior_verifier_blob": "1fda40a51f829ebbf94bb981a7176226432b164a",
+  "candidate_blob": "69daaa8d01e4bb3959cc7d890bfeca96fb388994",
+  "candidate_lean_evaluated": false,
+  "source_artifact": 15988541159,
+  "source_archive_sha256": "7af2aefbb2adbf42c75d4037d0de04a0fa52a0b3c16644b121206b0993dd3e15",
+  "terminal_coverage_sha256": "ba201cbdca9333c3084dd564e5a18eb0ca06d5c41f141bc9f770cbf6da0290f9",
+  "prior_expected_order": [
+    245,
+    255,
+    304,
+    311,
+    332
+  ],
+  "observed_exact_order": [
+    255,
+    245,
+    332,
+    304,
+    311
+  ],
+  "correction": "Bind exact observed diagnostic order; retain all original verification requirements and candidate bytes. No prior Lean evaluation is repeated."
+}
