@@ -1,0 +1,8 @@
+{
+  "family_activity_factorization": "unfold p4Q2PZ37AWR_familyActivity p4Q2PZ37AWQ_family\nrw [Finset.prod_image (p4Q2PZ37AWQ_restrict_injective m)]\nexact p4Q2PZ37AWP_activity_factorization beta m S A",
+  "join_activity": "rw [p4Q2PZ37AWR_family_activity_factorization beta (Join C) S A,\n  p4Q2PZ37AWQ_family_join C hC]",
+  "family_absolute_series": "apply (p4Q2PZ37AWQ_equiv n).summable_iff.mp\nchange Summable (fun m : Plaquette n → ℕ => ‖FamilyActivity beta (Family m) S A‖)\nsimpa only [← p4Q2PZ37AWR_family_activity_factorization] using\n  p4Q2PZ37AWM_absolute_series beta S A",
+  "family_series_eq": "calc\n  _ = ∑' m : Plaquette n → ℕ, FamilyActivity beta (Family m) S A :=\n    tsum_congr (fun m => p4Q2PZ37AWR_family_activity_factorization beta m S A)\n  _ = _ := (p4Q2PZ37AWQ_equiv n).tsum_eq\n    (fun C : {C : Finset (Plaquette n → ℕ) // Compat C} => FamilyActivity beta C.1 S A)",
+  "empty_activity": "simp [p4Q2PZ37AWR_familyActivity]",
+  "partition_function": "rw [p4Q2PZ37AWM_partition_series, p4Q2PZ37AWR_family_series_eq]"
+}
