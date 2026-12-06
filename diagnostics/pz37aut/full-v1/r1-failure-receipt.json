@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "baseline_commit": "080f16ee36929034c4e017392afb863e56b27d99",
+  "source_head": "54d884f4fd594f488ee884b6b52f15101db756ef",
+  "source_blob": "cb8a74446d6195131bd137c63822da617dea236a",
+  "source_sha256": "aa7886fac82cd59e5be992e3347b33ccf687f97f201250501adf758f1a8bd002",
+  "run_id": 46746830435,
+  "job_id": 142998913978,
+  "artifact_id": 15540174493,
+  "artifact_digest": "sha256:dda82646fcfae6828b3bfa865279792e44e4b8361f86ea4aa326f87429d99a50",
+  "direct_seconds": 33.247,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "obstructions": [
+    {
+      "line": 230,
+      "kind": "rewrite_under_beta_redex",
+      "repair": "explicit change before hp/hq rewriting"
+    },
+    {
+      "line": 274,
+      "kind": "rewrite_under_beta_redex",
+      "repair": "explicit change before integral_const_mul rewriting"
+    }
+  ],
+  "preservation": "Keep R1A source and pack unchanged; append R2A and new pack only."
+}
