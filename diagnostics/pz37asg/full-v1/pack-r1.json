@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "baseline_commit": "c443b8b1870ef20530f0f84fc7f94b9fb9933466",
+  "baseline_mgap4d_tree": "412ec3dc273288a8dbf81a558b3e42c0e65ecfc2",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalParityImbalanceV5_PZ37ASF",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ASG",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_local_ge_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_local_ge_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_local_ge_eight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_survivors_ge_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_survivors_ge_cycles",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_survivors_ge_numeric",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_survivors_ge_eight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_exponential_obstruction",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_no_exponential_schedule",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_error_gate_no_exponential",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ASG_count_scaled"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37asg/full-v1/ASG_R1A.lean.txt",
+          "blob": "12c3a3aedc3d8c2068fe03f7e8b5eabbbc56e983"
+        }
+      ]
+    }
+  ]
+}
