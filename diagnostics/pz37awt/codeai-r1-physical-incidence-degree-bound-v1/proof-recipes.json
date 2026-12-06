@@ -1,0 +1,12 @@
+{
+  "slot_direction": "fin_cases j <;> rfl",
+  "decode_slot": "apply Prod.ext\n· fin_cases j <;>\n    simp [p4Q2PZ37AWT_decode, periodicHypercubicShift,\n      periodicHypercubicPlaquetteFirstAxis, periodicHypercubicPlaquetteSecondAxis]\n· rfl",
+  "slot_count": "fin_cases mu <;> decide",
+  "incident_mem": "simp [p4Q2PZ37AWT_incident]",
+  "positive_slot": "unfold p4Q2PZ37AWK_boundaryMultiplicity at h\nobtain ⟨a⟩ := Fintype.card_pos_iff.mp h\nexact ⟨a.1, a.2⟩",
+  "incident_bound": "have hs : Inc e ⊆ (Slots e.2).image (Decode e) := by\n  intro p hp\n  obtain ⟨j, hj⟩ := p4Q2PZ37AWT_positive_slot p e\n    ((p4Q2PZ37AWT_incident_mem e p).1 hp)\n  refine Finset.mem_image.mpr ⟨(p.2, j), ?_, ?_⟩\n  · apply Finset.mem_filter.mpr\n    exact ⟨Finset.mem_univ _, (p4Q2PZ37AWT_slot_direction p j).symm.trans\n      (congrArg Prod.snd hj)⟩\n  · rw [← hj]\n    exact p4Q2PZ37AWT_decode_slot p j\ncalc\n  _ ≤ ((Slots e.2).image (Decode e)).card := Finset.card_le_card hs\n  _ ≤ (Slots e.2).card := Finset.card_image_le\n  _ = 6 := p4Q2PZ37AWT_slot_count e.2",
+  "slot_other_bound": "have hp : p ∈ Inc (Step n p j).edge :=\n  (p4Q2PZ37AWT_incident_mem _ _).2 (p4Q2PZ37AWO_slot_positive p j)\nhave hb := p4Q2PZ37AWT_incident_bound (Step n p j).edge\nrw [Finset.card_erase_of_mem hp]\nomega",
+  "neighbor_mem": "unfold p4Q2PZ37AWT_neighbors\nconstructor\n· intro h\n  obtain ⟨j, _, hj⟩ := Finset.mem_biUnion.mp h\n  obtain ⟨hne, hq⟩ := Finset.mem_erase.mp hj\n  exact ⟨hne, (Step n p j).edge, p4Q2PZ37AWO_slot_positive p j,\n    (p4Q2PZ37AWT_incident_mem _ _).1 hq⟩\n· rintro ⟨hne, e, hpe, hqe⟩\n  obtain ⟨j, hj⟩ := p4Q2PZ37AWT_positive_slot p e hpe\n  refine Finset.mem_biUnion.mpr ⟨j, Finset.mem_univ j, Finset.mem_erase.mpr ⟨hne, ?_⟩⟩\n  exact (p4Q2PZ37AWT_incident_mem _ _).2 (by rw [hj]; exact hqe)",
+  "neighbor_bound": "unfold p4Q2PZ37AWT_neighbors\ncalc\n  _ ≤ ∑ j : Fin 4, ((Inc (Step n p j).edge).erase p).card := by\n    apply Finset.card_biUnion_le\n  _ ≤ ∑ _j : Fin 4, 5 := Finset.sum_le_sum\n    (fun j _ => p4Q2PZ37AWT_slot_other_bound p j)\n  _ = 20 := by decide",
+  "adjacent_neighbor": "exact (p4Q2PZ37AWT_neighbor_mem p q).2 ⟨hne, h.2.2⟩"
+}
