@@ -1,0 +1,145 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV
+import Mathlib.Tactic
+
+/-! Exponentially weighted absolute activity of actual AWQ polymers.
+The incompatibility relation is exactly non-disjoint physical-edge support.
+The closed plaquette neighborhood has at most 21 choices per occupied
+plaquette, and it covers the support of every incompatible polymer at a
+root. Retain arbitrary mixed Haar/Dirac boundary data. The last estimate
+is a numerical input for a cluster criterion, not a cluster theorem. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Term" => p4Q2PZ37AWM_term
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Edges" => p4Q2PZ37AWN_edgeSupport
+local notation "BM" => p4Q2PZ37AWK_boundaryMultiplicity
+local notation "Neighbors" => p4Q2PZ37AWT_neighbors
+local notation "Scale" => p4Q2PZ37AWV_scale
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWW_scale (beta alpha : ℝ) : ℝ :=
+  Scale beta * Real.exp alpha
+
+local notation "BScale" => p4Q2PZ37AWW_scale
+
+def p4Q2PZ37AWW_weight [NeZero n] (beta alpha : ℝ)
+    (m : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  ‖Term beta m S A‖ * Real.exp alpha ^ (Supp m).card
+
+local notation "Weight" => p4Q2PZ37AWW_weight
+
+def p4Q2PZ37AWW_closed [NeZero n] (c : Finset (Plaquette n)) :
+    Finset (Plaquette n) :=
+  c.biUnion (fun p => insert p (Neighbors p))
+
+local notation "Closed" => p4Q2PZ37AWW_closed
+
+def p4Q2PZ37AWW_incompatible [NeZero n] (r s : Plaquette n → ℕ) : Prop :=
+  ¬ Disjoint (Edges (Supp r)) (Edges (Supp s))
+
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+
+theorem p4Q2PZ37AWW_scale_nonneg (beta alpha : ℝ) : 0 ≤ BScale beta alpha := by
+  __SLOT_scale_nonneg__
+
+theorem p4Q2PZ37AWW_weight_nonneg [NeZero n] (beta alpha : ℝ)
+    (m : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    0 ≤ Weight beta alpha m S A := by
+  __SLOT_weight_nonneg__
+
+theorem p4Q2PZ37AWW_weight_exp [NeZero n] (beta alpha : ℝ)
+    (m : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    Weight beta alpha m S A = ‖Term beta m S A‖ * Real.exp ((Supp m).card * alpha) := by
+  __SLOT_weight_exp__
+
+theorem p4Q2PZ37AWW_finite_fiber_bound [NeZero n] (beta alpha : ℝ)
+    (c : Finset (Plaquette n)) (u : Finset (Plaquette n → ℕ))
+    (hc : ∀ m ∈ u, Supp m = c) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, Weight beta alpha m S A) ≤ BScale beta alpha ^ c.card := by
+  __SLOT_finite_fiber_bound__
+
+theorem p4Q2PZ37AWW_rooted_finite_bound [NeZero n] (beta alpha : ℝ)
+    (p : Plaquette n) (h : 400 * BScale beta alpha < 1)
+    (u : Finset (Plaquette n → ℕ)) (hu : ∀ m ∈ u, Poly m ∧ p ∈ Supp m)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, Weight beta alpha m S A) ≤ BScale beta alpha / (1 - 400 * BScale beta alpha) := by
+  __SLOT_rooted_finite_bound__
+
+theorem p4Q2PZ37AWW_closed_bound [NeZero n] (c : Finset (Plaquette n)) :
+    (Closed c).card ≤ 21 * c.card := by
+  __SLOT_closed_bound__
+
+theorem p4Q2PZ37AWW_incompatible_iff [NeZero n] (r s : Plaquette n → ℕ) :
+    Incompat r s ↔ ∃ q ∈ Closed (Supp r), q ∈ Supp s := by
+  __SLOT_incompatible_iff__
+
+theorem p4Q2PZ37AWW_incompatible_finite_bound [NeZero n] (beta alpha : ℝ)
+    (r : Plaquette n → ℕ) (h : 400 * BScale beta alpha < 1)
+    (u : Finset (Plaquette n → ℕ)) (hu : ∀ m ∈ u, Poly m ∧ Incompat r m)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, Weight beta alpha m S A) ≤
+      21 * ((Supp r).card : ℝ) * (BScale beta alpha / (1 - 400 * BScale beta alpha)) := by
+  __SLOT_incompatible_finite_bound__
+
+theorem p4Q2PZ37AWW_subfamily_absolute_bound [NeZero n] (beta alpha : ℝ)
+    (P : (Plaquette n → ℕ) → Prop) (c : ℝ) (S : Finset (Edge n)) (A : Edge n → G)
+    (hb : ∀ u : Finset (Plaquette n → ℕ), (∀ m ∈ u, P m) →
+      (∑ m ∈ u, Weight beta alpha m S A) ≤ c) :
+    Summable (fun m : {m : Plaquette n → ℕ // P m} => Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // P m}, Weight beta alpha m.1 S A) ≤ c := by
+  __SLOT_subfamily_absolute_bound__
+
+theorem p4Q2PZ37AWW_rooted_absolute_bound [NeZero n] (beta alpha : ℝ)
+    (p : Plaquette n) (h : 400 * BScale beta alpha < 1) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m} => Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m}, Weight beta alpha m.1 S A) ≤
+        BScale beta alpha / (1 - 400 * BScale beta alpha) := by
+  __SLOT_rooted_absolute_bound__
+
+theorem p4Q2PZ37AWW_incompatible_absolute_bound [NeZero n] (beta alpha : ℝ)
+    (r : Plaquette n → ℕ) (h : 400 * BScale beta alpha < 1) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m} => Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m}, Weight beta alpha m.1 S A) ≤
+        21 * ((Supp r).card : ℝ) * (BScale beta alpha / (1 - 400 * BScale beta alpha)) := by
+  __SLOT_incompatible_absolute_bound__
+
+theorem p4Q2PZ37AWW_criterion_bound [NeZero n] (beta alpha : ℝ)
+    (r : Plaquette n → ℕ) (h : 400 * BScale beta alpha < 1)
+    (hc : 21 * (BScale beta alpha / (1 - 400 * BScale beta alpha)) ≤ alpha)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m} => Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m}, Weight beta alpha m.1 S A) ≤
+        alpha * ((Supp r).card : ℝ) := by
+  __SLOT_criterion_bound__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_scale
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_closed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_scale_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight_exp
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_finite_fiber_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_rooted_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_closed_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_subfamily_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_rooted_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_criterion_bound
