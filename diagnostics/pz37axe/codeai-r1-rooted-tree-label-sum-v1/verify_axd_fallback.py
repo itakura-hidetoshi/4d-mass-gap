@@ -99,7 +99,7 @@ def prior_failure_audit():
         payload = {k:z.read("AXE/AXER1/"+p) for k,p in paths.items()}
         require(all(digest(b) == q[k] for k,b in payload.items()), "prior evidence digest differs")
     src = payload["source_sha256"]
-    require(hashlib.sha1(b"blob "+str(len(src)).encode()+b"\\0"+src).hexdigest() == q["source_blob"] and len(src.decode().splitlines()) == q["source_lines"], "prior source binding")
+    require(hashlib.sha1(b"blob "+str(len(src)).encode()+bytes([0])+src).hexdigest() == q["source_blob"] and len(src.decode().splitlines()) == q["source_lines"], "prior source binding")
     cov = json.loads(payload["coverage_sha256"])
     rec = json.loads(payload["receipt_sha256"])
     m = json.loads(payload["mcp_response_sha256"])["result"]
@@ -115,7 +115,7 @@ def prior_failure_audit():
     require(all(set(v) <= ALLOWED for v in good.values()), "prior good axiom set invalid")
     raw_audit = {}
     for x in body["items"]:
-        m = re.fullmatch(r"'([^']+)' (?:depends on axioms: \\[([^\\]]*)\\]|does not depend on any axioms)", x["message"])
+        m = re.fullmatch(r"'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", x["message"])
         if m and x["severity"] == "info":
             raw_audit[m[1]] = sorted(a.strip() for a in (m[2] or "").split(",") if a.strip())
     require(len(raw_audit) == q["expected_declarations"] and raw_audit == {x["name"]:sorted(x["axioms"]) for x in cov["rows"]}, "prior raw axiom inventory differs")
