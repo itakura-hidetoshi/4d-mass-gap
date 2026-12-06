@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "baseline_commit": "ff2e1a91315be537fabe1d7f1662bfb4c60d8d8f",
+  "baseline_mgap4d_tree": "5fa7df1743f875e38ba4d355af2a4fdebac46d5b",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalUniformAnchorDefectV5_PZ37ATH",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalProjectedPairTransferMomentV5_PZ37ARD",
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2ThreeModeKrylovAdjacentPairHaarOriginalRightFiberVarianceFubiniTransport",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferWilsonGroundStateJointOneLinkSplitDirectFiberBridge",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicEvenSpecialUnitaryOneSlabRightTargetKernelHarnack",
+    "Mathlib.MeasureTheory.Measure.OpenPos",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "ATI",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_physicalFull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_physicalLift",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_physical_pull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_physical_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_vacuum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_vacuum_pull",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_vacuum_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_vacuum_descend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_vacuum_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_centered",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_centered_descend",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_centered_normSq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_three_term_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_centered_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_centered_inner",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_excitation_opNorm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_excitation_normSq_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_finite_quadratic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_quadratic_tsum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_projected_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_moment_zero_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_norm_le_of_budget",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37ATI_uniform_gap_of_budget"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37ati/full-v1/ATI_R2A.lean.txt",
+          "blob": "c3e278c8ff4a80bc6316ce4f9bee3ce875bf5ff9"
+        }
+      ]
+    }
+  ]
+}
