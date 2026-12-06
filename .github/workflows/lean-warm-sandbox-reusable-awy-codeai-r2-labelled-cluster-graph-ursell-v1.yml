@@ -1,0 +1,156 @@
+name: Diagnostic AWY CodeAI genuine labelled cluster graph and Ursell coefficient R2
+on:
+  workflow_call:
+    inputs:
+      pack:
+        type: string
+        required: true
+      source_head:
+        type: string
+        required: true
+      baseline_commit:
+        type: string
+        required: true
+      cache_receipt:
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  EXACT_HEAD: ${{ inputs.source_head }}
+  PACK: ${{ inputs.pack }}
+  BASELINE_COMMIT: ${{ inputs.baseline_commit }}
+  AWY_CACHE_RECEIPT: ${{ inputs.cache_receipt }}
+jobs:
+  warm-sandbox:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.source_head }}
+          persist-credentials: false
+          show-progress: false
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/KuuOS
+          ref: 3c3d4a9127256fff732749fdfddd3118b30e86ab
+          path: _codeai_pinned
+          persist-credentials: false
+          show-progress: false
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/4d-mass-gap
+          ref: 235056b6c2451b6d3a13851c7fe080e6499a6efd
+          path: _r14_snapshot
+          sparse-checkout: diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          persist-credentials: false
+          show-progress: false
+      - name: Restore immutable diagnostic inputs without replay
+        run: |
+          set -euo pipefail
+          test ! -e diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          mkdir -p diagnostics/pz37avl
+          cp -a "_r14_snapshot/diagnostics/pz37avl/codeai-r14-full-evaluation-v1" "diagnostics/pz37avl/codeai-r14-full-evaluation-v1"
+          test -f "diagnostics/pz37avl/codeai-r14-full-evaluation-v1/pack-r14.json"
+      - name: Bind pack and source pins
+        id: meta
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          root = Path.cwd().resolve()
+          path = (root / os.environ["PACK"]).resolve()
+          assert path.is_relative_to(root / "diagnostics")
+          p = json.loads(path.read_text())
+          base = p["baseline_commit"]
+          assert re.fullmatch(r"[0-9a-f]{40}", base)
+          assert base == os.environ["BASELINE_COMMIT"]
+          assert re.fullmatch(r"[0-9a-f]{40}", os.environ["EXACT_HEAD"])
+          assert p["imports"] and all(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.]*", x) for x in p["imports"])
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write("base=" + base + "\n")
+          PY
+          python3 scripts/lean_warm_sandbox_v1.py --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence" --preflight
+          python3 _codeai_pinned/tests/test_kuuos_lean_mcp_repair_loop_v1.py
+          python3 diagnostics/pz37awy/codeai-r2-labelled-cluster-graph-ursell-v1/run_codeai.py --host-regression
+      - name: Restore Lean once
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore mathlib once
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact certified full project
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.meta.outputs.base }}
+      - name: Verify exact full cache and warm requested imports
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          if [[ "$ELAN_HIT" != true || "$DEPS_HIT" != true || "$PROJECT_HIT" != true ]]; then
+            echo "::error::Infrastructure HOLD: exact baseline cache unavailable; proof untested."
+            exit 2
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          mkdir -p "$RUNNER_TEMP/warm-evidence"
+          lean --version
+          lake --version
+          echo "FULL_HIT=$PROJECT_HIT"
+          python3 - <<'PY'
+          import json, os, subprocess, time
+          from pathlib import Path
+          imports = json.loads(Path(os.environ["PACK"]).read_text())["imports"]
+          start = time.monotonic()
+          log = Path(os.environ["RUNNER_TEMP"]) / "warm-evidence/imports.log"
+          try:
+              with log.open("w") as out:
+                  subprocess.run(["lake", "build", *imports], stdout=out, stderr=subprocess.STDOUT, check=True, timeout=900)
+          finally:
+              print("WARM_IMPORT_SECONDS", round(time.monotonic() - start, 3), flush=True)
+              print("\n".join(log.read_text().splitlines()[-100:]), flush=True)
+          PY
+      - name: Retrieve exact preserved R1 failure ZIP without Lean replay
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15963796825/zip" \
+            -o "$RUNNER_TEMP/awy-r1-failure.zip"
+          echo "a562ff2d818783a9523c03dba91326d0d5cf774590c21e1aa48a228852f7dcbe  $RUNNER_TEMP/awy-r1-failure.zip" | sha256sum -c -
+      - name: Repair exact preserved full-source diagnostics; MCP first and direct Lean second
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check uv
+          python3 diagnostics/pz37awy/codeai-r2-labelled-cluster-graph-ursell-v1/run_codeai.py --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence"
+      - name: Inventory restored cache after candidate testing
+        if: always() && steps.project.outputs.cache-hit == 'true' && steps.deps.outputs.cache-hit == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/warm-evidence"
+          python3 scripts/lean_cache_inventory_v1.py "$RUNNER_TEMP/warm-evidence/cache-inventory.json"
+      - name: Preserve all candidate and cache evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: warm-lean-reusable-evidence
+          path: ${{ runner.temp }}/warm-evidence
+          if-no-files-found: warn
+          retention-days: 30
