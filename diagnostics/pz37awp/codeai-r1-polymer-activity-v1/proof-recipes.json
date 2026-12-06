@@ -1,0 +1,9 @@
+{
+  "point_factorial": "by_cases hp : p ∈ Supp m\n· have hc := p4Q2PZ37AWN_component_mem m p hp\n  have hs := p4Q2PZ37AWN_self_mem m p hp\n  calc\n    _ = (Nat.factorial (Restr m (Comp m p) p) : ℝ) := by\n      apply Finset.prod_eq_single (Comp m p)\n      · intro c hcm hne\n        have hnp : p ∉ c := fun hpc =>\n          hne (p4Q2PZ37AWN_component_member_eq m c hcm p hpc)\n        simp [p4Q2PZ37AWN_restrict, hnp]\n      · intro hn\n        exact (hn hc).elim\n    _ = _ := by simp [p4Q2PZ37AWN_restrict, hs]\n· have hz : m p = 0 := Nat.eq_zero_of_not_pos\n    (fun hm => hp ((p4Q2PZ37AWN_mem_support m p).2 hm))\n  simp [p4Q2PZ37AWN_restrict, hz]",
+  "factorial_decomposition": "calc\n  _ = ∏ p : Plaquette n, ∏ c ∈ Comps m, (Nat.factorial (Restr m c p) : ℝ) := by\n    apply Finset.prod_congr rfl\n    intro p _\n    exact (p4Q2PZ37AWP_point_factorial m p).symm\n  _ = _ := Finset.prod_comm",
+  "power_decomposition": "rw [p4Q2PZ37AWN_mass_decomposition]\nexact (Finset.prod_pow_eq_pow_sum (Comps m) (fun c => Mass (Restr m c)) beta).symm",
+  "weight_factorization": "rw [p4Q2PZ37AWP_power_decomposition beta m, p4Q2PZ37AWP_factorial_decomposition m,\n  Finset.prod_div_distrib]",
+  "activity_factorization": "unfold p4Q2PZ37AWM_term\nrw [p4Q2PZ37AWP_weight_factorization beta m,\n  p4Q2PZ37AWO_moment_factorization m S A, Finset.prod_mul_distrib]",
+  "zero_components": "simp [p4Q2PZ37AWN_components, p4Q2PZ37AWN_support]",
+  "zero_activity": "rw [p4Q2PZ37AWP_activity_factorization, p4Q2PZ37AWP_zero_components]\nsimp"
+}
