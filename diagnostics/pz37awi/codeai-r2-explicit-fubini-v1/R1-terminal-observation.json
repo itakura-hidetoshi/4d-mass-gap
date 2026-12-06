@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "run_id": 47476478435,
+  "job_id": 145537747583,
+  "artifact_id": 15914184803,
+  "artifact_size_bytes": 230322,
+  "artifact_sha256": "09dbb09276f9411c126f06c3b36bce53ae08f056b6983ce7c6e614c9fab74d42",
+  "archive_summary_sha256": "4d004e09079e371130df13d9feee1e545dd06ecc004b98f6db0a9120a9b002d8",
+  "job_log_summary_sha256": "eac27acd28b86980725c64d13aa70bf6a4e39b9ed4118a953435a7ab5e34c0e0",
+  "source_head": "cf12c4ebfac1e308c542fe2777f4c3c59cdae03f",
+  "canonical_head": "5ec1a57fe09ee8de0cb92bf7d058c1527450c137",
+  "source_sha256": "f922dbf2e54f22c121283b6e0af180a9b3513d5f2dc1262008549e15ffc4d10e",
+  "source_blob": "7994c0a4084cc8a38dd241a8d07779a78015358d",
+  "mcp_calls": 3,
+  "all_terminal_diagnostics": [
+    {
+      "column": 7,
+      "lean_tags": null,
+      "line": 221,
+      "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ∫ (x : (i : ?m.43) → ?m.46 i), ∏ i, ?f i (x i) ∂Measure.pi ?μ\nin the target expression\n  ∫ (U : Edge n → ↥G), ∏ e, R (Deg C e) (U e) (RW C x e) (CW C x e) ∂Measure.pi (LinkMu S A) = ∏ e, Weight C x S A e\n\nn : ℕ\nT : Type\ninst✝¹ : NeZero n\ninst✝ : Fintype T\nC : T → Plaquette n\nx : T → Chain\nS : Finset (Edge n)\nA : Edge n → ↥G\n⊢ ∫ (U : Edge n → ↥G), ∏ e, R (Deg C e) (U e) (RW C x e) (CW C x e) ∂Measure.pi (LinkMu S A) = ∏ e, Weight C x S A e",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWI_monomial_integral",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWI_character_moment",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWI_odd_internal_zero"
+  ],
+  "classification": {
+    "standard_only": 21,
+    "direct_obstruction": 1,
+    "dependency_only": 2,
+    "unobserved": 0
+  },
+  "archive_files": {
+    "AWI/AWIR1/full-source-evaluation.json": "7d037cb9c826cc987a6395ee3514d01c24b4ec14ee10b088c38c57c7a800fe4f",
+    "AWI/AWIR1/mcp-observation-1.json": "8525303aa92f0abeab897de14b13158d12e8c4d89b143187710f99080853e82f",
+    "AWI/AWIR1/receipt.json": "61343954e9f86bbf7af36e4f2333201633c58434cf77b475f96682d92b3731de",
+    "internal-repair/R1/repair-selection.json": "97a2a4ab2a8f60b6e2af727f0cc56020fbb32bea53f58a3d16577f5157c6c7b2",
+    "internal-repair/R1/slot-1-221/goal.json": "22985015a0fbe7a118b5acf1211e4b4714dbd3cb09319f4c5515e270bb5b100b",
+    "internal-repair/R1/slot-1-221/trials.json": "1d5b200768fb7f6b9caea6dfb9baf016511708684ed42421a0863baf3f4dfbca",
+    "internal-repair/R1/structural-obstruction-classification.json": "c88a747d764b8f474e37f4bff773bc5da4c58d5d5916745335ab7da023eea343",
+    "internal-repair/R1/all-proof-repair-observations.json": "98fa34c7e71d5d774c6d5989c5501305848bd8603086495528bc095886b2557c"
+  },
+  "exact_edit": {
+    "old_text": "  rw [integral_fintype_prod_eq_prod]\n  simp only [p4Q2PZ37AWI_link_integral]",
+    "new_text": "  calc\n    _ = ∏ e : Edge n, (∫ g : G, R (Deg C e) g (RW C x e) (CW C x e) ∂LinkMu S A e) :=\n      integral_fintype_prod_eq_prod (E := fun _ : Edge n => G) (μ := LinkMu S A)\n        (fun e g => R (Deg C e) g (RW C x e) (CW C x e))\n    _ = _ := Finset.prod_congr rfl (fun e _ => p4Q2PZ37AWI_link_integral C x S A e)"
+  },
+  "expected_repair_lines": 278,
+  "expected_repair_blob": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+  "expected_repair_sha256": "b68505b41fde6d9bd28cc9f6517a557de961a9bb6fd0782fe3e5f2febd4e53f5",
+  "reason": "Higher-order rewrite failed to infer the coordinate family. Apply pinned integral_fintype_prod_eq_prod with explicit constant SU(2) carrier and exact AWH link measure, then Finset.prod_congr and the already established single-link integral.",
+  "mathlib_source": {
+    "ref": "5450b53e5d",
+    "path": "Mathlib/MeasureTheory/Integral/Pi.lean",
+    "blob": "be5a1cca66f96d084e2401da35f0b8a9d6bf357e"
+  }
+}
