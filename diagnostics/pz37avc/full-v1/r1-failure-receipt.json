@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "stage": "AVC R1A",
+  "classification": "DIRECT_LEAN_FAILURE",
+  "baseline_commit": "ea534e87985e3669164dd516d5809ca98b18e6cd",
+  "source_head": "315b230460447a6d8f909635d94995e6bee29dde",
+  "source_blob": "70af1a4a3e300c43ae1cc9e417e27e8b7477f09d",
+  "pack_blob": "c58ecf1525f13e4104f160e7cefc464e64a92320",
+  "run_id": 46826564722,
+  "job_id": 143273048573,
+  "record": {
+    "baseline_commit": "ea534e87985e3669164dd516d5809ca98b18e6cd",
+    "blob": "70af1a4a3e300c43ae1cc9e417e27e8b7477f09d",
+    "candidate": "R1A",
+    "complete": true,
+    "direct_seconds": 30.009,
+    "exit_code": 1,
+    "group": "AVC",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "d7f32166c1aadd6bdf796ad8624d8d5d1f65cc3df655dc230635ac58c42ef059",
+    "source_head": "315b230460447a6d8f909635d94995e6bee29dde",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "baseline_tree_preserved": true,
+  "artifact": {
+    "id": 15578685261,
+    "digest": "sha256:39e8105a3ba3999694a7135f2d948b6f0e1653855bae07795526ec8d5ee8c242"
+  },
+  "observed_errors": [
+    "2026-12-02T06:44:02.5703556Z codeai_candidates/WarmV1/AVC/R1A/Candidate.lean:86:50: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "2026-12-02T06:44:02.5712888Z codeai_candidates/WarmV1/AVC/R1A/Candidate.lean:90:61: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+    "2026-12-02T06:44:02.5717447Z codeai_candidates/WarmV1/AVC/R1A/Candidate.lean:302:34: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-02T06:44:02.5719479Z codeai_candidates/WarmV1/AVC/R1A/Candidate.lean:312:39: error: unsolved goals"
+  ],
+  "repairs": [
+    {
+      "lines": [
+        86,
+        90
+      ],
+      "cause": "rectangular matrix multiplication does not use square matrix MulOneClass",
+      "change": "Matrix.mul_one explicitly"
+    },
+    {
+      "line": 302,
+      "cause": "unnecessarySeqFocus",
+      "change": "sequential rw then rfl"
+    },
+    {
+      "line": 313,
+      "cause": "condition rewritten but distinct classical decision instances",
+      "change": "simp only on dimension and fusion iff triangle"
+    }
+  ],
+  "replacement": {
+    "candidate": "R2A",
+    "blob": "b421e3609806d2be85b6024cf177edd04393e68c"
+  },
+  "source_promoted": false,
+  "independent_ci_success": false
+}
