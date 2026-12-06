@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "kind": "terminal_full_source_structural_observation",
+  "source_head": "e3a28eb83be8f184d0bba5a64589cfdac65a46f4",
+  "canonical_head": "e0a5227904277261e8d74f877b76b1bae554a9a2",
+  "source_tree": "8c08ceaa54e509c980eff4d7ae014c6665b4282a",
+  "pr": 7362,
+  "run_id": 47203668194,
+  "job_id": 144602097152,
+  "artifact_id": 15777178522,
+  "artifact_digest": "sha256:c22090d2f76d62379cafd33dd7726a222144933bdea86eea8c896e0eb35c3e8c",
+  "artifact_bytes_verified": true,
+  "artifact_members": {
+    "summary.json": "2bd39ce443f42cebdf06658b8a63a815dc275f4d9350802e6b17c422b46b96fd",
+    "AVR/AVRR1/receipt.json": "626b6432a75a82d5edcc5e5a9f207f32cf76693edcd56a03fae9ca20146b44d7",
+    "AVR/AVRR1/full-source-evaluation.json": "2f605388ce9027ecaa67e44e5eaa70b9db82483c330cfb4e8e25b7ed5d230411",
+    "AVR/AVRR1/Candidate.lean": "3f932e57ecf5376d0af95088b7deca268ffa9e8119a5f44b67d4424b46d715f3",
+    "AVR/AVRR1/mcp-observation-1.json": "80d02845f2159b35e9e79fb5444d27a3541c1f69bda110d538a8fe889a7ae4b6",
+    "AVR/AVRR1/mcp-observation-2.json": "e6a6f4c76f7351a27909026aa79e6996d6be8ba658c9be9d1af5fb93409ba7ff",
+    "AVR/AVRR1/mcp-observation-3.json": "4ea54e7409f599bcf0af7bf1f30d6bf33bc8b442b8c9c15bbde2be59746f5345",
+    "initial-synthesis/GeneratedHelper.lean.txt": "3f932e57ecf5376d0af95088b7deca268ffa9e8119a5f44b67d4424b46d715f3",
+    "initial-synthesis/repair-transition.json": "3b9ce0d36ffd0b9932622268fa96c42b90b8aed8de4d64881f700ab201f64eb4",
+    "internal-repair/R1/all-proof-repair-observations.json": "6a60ed8999dfb98026c734ec4db182cd968b339ded3de978cab3c2166d384a98",
+    "internal-repair/R1/native-repair-synthesis.json": "cd3ed3a46a4b339a822fea022fae64790b935a785f164878b5253f352961fe99"
+  },
+  "summary_blob": "256426932e3bffb5ee6b1141ba3794c52fd086d8",
+  "summary_canonical_sha256": "d537bebf6b0991261dd2ff6aa87a8e8d0c24b6c323cd50fd1d4d9fa5204febde",
+  "summary_log_artifact_equality": true,
+  "source_blob": "02b43b29ba839a5aa658da666d4764396305f3d7",
+  "source_sha256": "3f932e57ecf5376d0af95088b7deca268ffa9e8119a5f44b67d4424b46d715f3",
+  "expected_repair_blob": "7534ed83ac87fbd313a6c78aa66b47fe0f370f88",
+  "expected_repair_sha256": "8a162f3cceddd564adfc58ee43c4d66b12a630f27a17731e88b6764a6041357e",
+  "errors": 35,
+  "warnings": 8,
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_full_sector",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_total_sector",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_leftSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_rightSynthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_left_inverse",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_right_inverse",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_left_range",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_right_range",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_left_fixed",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_right_fixed",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_right_total_fixed",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_quotient",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_quotient_pair",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_localCoordinateL",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_localCoordinateR",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_local_left_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_local_right_injective",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_edge34_local",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVR_edge34_global"
+  ],
+  "local_search": {
+    "observations": 0,
+    "unresolved": 12,
+    "timeout_groups": 10,
+    "no_bounded_tactic_line": 2
+  },
+  "exact_source_edits": [
+    {
+      "old_text": "  rw [map_mul,p4Q2PZ37AVR_full_kron,p4Q2PZ37AVR_full_channel,p4Q2PZ37AVR_carrier_sector]\n",
+      "new_text": "  rw [map_mul,p4Q2PZ37AVR_full_kron,p4Q2PZ37AVR_full_channel,p4Q2PZ37AVR_carrier_sector]\n  rfl\n"
+    },
+    {
+      "old_text": "variable (t : Fin (hdeg+1))\n",
+      "new_text": "variable (t : Fin (b+(c+d)+1))\n"
+    },
+    {
+      "old_text": "local notation \"F0\" => ((Fbase).transpose)\n",
+      "new_text": "local notation \"F0\" => (Matrix.transpose (p4Q2PZ37AVK_liftedRecoupling b c d a q k l m j t.val s))\n"
+    },
+    {
+      "old_text": "  exact p4Q2PZ37AVL_coordinate_injective_of_project WL (UF XL) (D t.val)\n    (p4Q2PZ37AVI_frame_project XL) (p4Q2PZ37AVR_left_fixed a b c d q j k l m s t)\n",
+      "new_text": "  exact @p4Q2PZ37AVL_coordinate_injective_of_project (Word (n+q))\n    (p4Q2PZ37AVL_columnIndex WL) (p4Q2PZ37AVL_columnIndex (UF XL))\n    (inferInstance) (inferInstance) (inferInstance) WL (UF XL) (D t.val)\n    (p4Q2PZ37AVI_frame_project XL) (fun x => p4Q2PZ37AVR_left_fixed a b c d q j k l m s t x)\n"
+    },
+    {
+      "old_text": "  exact p4Q2PZ37AVL_coordinate_injective_of_project WR (UF XR) (D t.val)\n    (p4Q2PZ37AVI_frame_project XR) (p4Q2PZ37AVR_right_fixed a b c d q j k l m s t)\n",
+      "new_text": "  exact @p4Q2PZ37AVL_coordinate_injective_of_project (Word (n+q))\n    (p4Q2PZ37AVL_columnIndex WR) (p4Q2PZ37AVL_columnIndex (UF XR))\n    (inferInstance) (inferInstance) (inferInstance) WR (UF XR) (D t.val)\n    (p4Q2PZ37AVI_frame_project XR) (fun x => p4Q2PZ37AVR_right_fixed a b c d q j k l m s t x)\n"
+    }
+  ],
+  "classification": "full_sector definitional closure; projection syntax in F0; explicit Fin binder to preserve degree; explicit matrix column type and instance arguments for two timed-out injectivity proofs. All 43 diagnostics retained in summary. Remaining downstream obstructions, including right_total_fixed, are unresolved until fresh complete evaluation. No replay, no mathematical weakening, no disabling lint or quotation checks."
+}
