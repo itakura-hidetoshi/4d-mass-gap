@@ -1,0 +1,623 @@
+{
+  "baseline_commit": "8d466b392526555b0893d51c138247c77832b671",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 50.836,
+  "head": "8410b433c85beb0c75ca23a03e418421c00058bc",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('awa-r1-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [
+    {
+      "actual_error": null,
+      "all_observed_errors": [],
+      "authority_granted": false,
+      "candidate_id": "AWAInitial",
+      "candidate_selected": false,
+      "covered_slots": [
+        "total_eq_cut",
+        "edge_isometry",
+        "edge_coisometry",
+        "edge_reconstruct",
+        "edge_comp",
+        "edge_pentagon",
+        "family_transport",
+        "family_quot_synthesis",
+        "family_quot_pair",
+        "family_pentagon",
+        "family_pentagon_equiv",
+        "vertex_exhaustion",
+        "genuine_pentagon",
+        "genuine_edge12_root",
+        "vertex1_exhaustion",
+        "vertex2_exhaustion",
+        "vertex3_exhaustion",
+        "vertex4_exhaustion",
+        "vertex5_exhaustion",
+        "genuine_context_pentagon"
+      ],
+      "input_kind": "initial",
+      "native_receipt_digest": "4d06010602667a56cc80394e2c030e906aeaa3c804aa12299df83a7d76573ebd",
+      "native_status": "ready",
+      "new_helper_sha256": "ccc431a8cc6438851c3c0ecda38e2c8074bb75f82d0021112dd4516438e56290",
+      "observation_origin": "authored_recipe",
+      "prior_helper_sha256": "df55837b5090a9570bf56f317aa1f46e57889b2bbdff0707a4c44eecc3b3f7e6",
+      "prior_source_sha256": "df55837b5090a9570bf56f317aa1f46e57889b2bbdff0707a4c44eecc3b3f7e6",
+      "stage": "initial"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "966f051b3504c0a7410fd2b786c825f9cafc727c",
+      "candidate": "AWAR1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 37,
+        "all_diagnostics": [
+          {
+            "column": 14,
+            "lean_tags": null,
+            "line": 223,
+            "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a.mulVec (U.mulVec c) = U.mulVec c\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (Deg t + q) ι (JH (Deg t) q s (Cut t s))\nbut is expected to have type\n  Res (Deg t + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\ncase mpr\nt : FT\nq s : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nX : Res (Deg t) ι (Cut t s)\nB : AwaMat (Deg t) q\nU : Matrix (Word (Deg t + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH (Deg t) q s (Cut t s)\nhg : U.transpose * U = 1\nc : (i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i) → ℝ\nhc : U.mulVec c = (Flat (Deg t) q) B\n⊢ Matrix.mulVec (JH (Deg t) q s (Cut t s)) (U.mulVec c) = U.mulVec c",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 37,
+        "last_audit_line": 338,
+        "observed_scope": [
+          1,
+          338
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 302,
+            "axioms": [],
+            "declaration_line": 43,
+            "diagnostics": [],
+            "end_line": 44,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_leftTree",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 303,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 45,
+            "diagnostics": [],
+            "end_line": 46,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_pair",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 304,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 47,
+            "diagnostics": [],
+            "end_line": 48,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tripleL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 305,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 49,
+            "diagnostics": [],
+            "end_line": 62,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tripleR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 306,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 63,
+            "diagnostics": [],
+            "end_line": 64,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 307,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 65,
+            "diagnostics": [],
+            "end_line": 67,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree2",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 308,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 68,
+            "diagnostics": [],
+            "end_line": 70,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree3",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 309,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 71,
+            "diagnostics": [],
+            "end_line": 74,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree4",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 310,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 75,
+            "diagnostics": [],
+            "end_line": 77,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_tree5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 311,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 78,
+            "diagnostics": [],
+            "end_line": 80,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_total",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 312,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 81,
+            "diagnostics": [],
+            "end_line": 82,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex1",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 313,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 83,
+            "diagnostics": [],
+            "end_line": 84,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex2",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 314,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 85,
+            "diagnostics": [],
+            "end_line": 86,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex3",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 315,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 87,
+            "diagnostics": [],
+            "end_line": 88,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex4",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 316,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 89,
+            "diagnostics": [],
+            "end_line": 90,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex5",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 317,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 91,
+            "diagnostics": [],
+            "end_line": 96,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_total_eq_cut",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 318,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 97,
+            "diagnostics": [],
+            "end_line": 102,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 319,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 103,
+            "diagnostics": [],
+            "end_line": 109,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_isometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 320,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 110,
+            "diagnostics": [],
+            "end_line": 116,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_coisometry",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 321,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 117,
+            "diagnostics": [],
+            "end_line": 123,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_reconstruct",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 322,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 124,
+            "diagnostics": [],
+            "end_line": 131,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_comp",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 323,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 132,
+            "diagnostics": [],
+            "end_line": 141,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_edge_pentagon",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 324,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 142,
+            "diagnostics": [],
+            "end_line": 151,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 325,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 152,
+            "diagnostics": [],
+            "end_line": 163,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_familyQuot",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 326,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 164,
+            "diagnostics": [],
+            "end_line": 172,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_quot_synthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 327,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 173,
+            "diagnostics": [],
+            "end_line": 182,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_quot_pair",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 328,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 183,
+            "diagnostics": [],
+            "end_line": 194,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_pentagon",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 329,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 195,
+            "diagnostics": [],
+            "end_line": 209,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_family_pentagon_equiv",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 330,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 210,
+            "diagnostics": [
+              {
+                "column": 14,
+                "lean_tags": null,
+                "line": 223,
+                "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a.mulVec (U.mulVec c) = U.mulVec c\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (Deg t + q) ι (JH (Deg t) q s (Cut t s))\nbut is expected to have type\n  Res (Deg t + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\ncase mpr\nt : FT\nq s : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nX : Res (Deg t) ι (Cut t s)\nB : AwaMat (Deg t) q\nU : Matrix (Word (Deg t + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH (Deg t) q s (Cut t s)\nhg : U.transpose * U = 1\nc : (i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i) → ℝ\nhc : U.mulVec c = (Flat (Deg t) q) B\n⊢ Matrix.mulVec (JH (Deg t) q s (Cut t s)) (U.mulVec c) = U.mulVec c",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 227,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 331,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 228,
+            "diagnostics": [],
+            "end_line": 237,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_pentagon",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 332,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 238,
+            "diagnostics": [],
+            "end_line": 242,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_edge12_root",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 333,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 243,
+            "diagnostics": [],
+            "end_line": 250,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex1_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 334,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 251,
+            "diagnostics": [],
+            "end_line": 258,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex2_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 335,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 259,
+            "diagnostics": [],
+            "end_line": 266,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex3_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 336,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 267,
+            "diagnostics": [],
+            "end_line": 274,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex4_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 337,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 275,
+            "diagnostics": [],
+            "end_line": 282,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_vertex5_exhaustion",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 338,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 283,
+            "diagnostics": [],
+            "end_line": 301,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AWA_genuine_context_pentagon",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          }
+        ],
+        "source_lines": 338,
+        "source_sha256": "ccc431a8cc6438851c3c0ecda38e2c8074bb75f82d0021112dd4516438e56290",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AWA",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 14,
+          "lean_tags": null,
+          "line": 223,
+          "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a.mulVec (U.mulVec c) = U.mulVec c\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (Deg t + q) ι (JH (Deg t) q s (Cut t s))\nbut is expected to have type\n  Res (Deg t + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\ncase mpr\nt : FT\nq s : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nX : Res (Deg t) ι (Cut t s)\nB : AwaMat (Deg t) q\nU : Matrix (Word (Deg t + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH (Deg t) q s (Cut t s)\nhg : U.transpose * U = 1\nc : (i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i) → ℝ\nhc : U.mulVec c = (Flat (Deg t) q) B\n⊢ Matrix.mulVec (JH (Deg t) q s (Cut t s)) (U.mulVec c) = U.mulVec c",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 14,
+            "lean_tags": null,
+            "line": 223,
+            "message": "Tactic `rewrite` failed: motive is not type correct:\n  fun _a => _a.mulVec (U.mulVec c) = U.mulVec c\nError: Application type mismatch: The argument\n  Haar X q s\nhas type\n  Res (Deg t + q) ι (JH (Deg t) q s (Cut t s))\nbut is expected to have type\n  Res (Deg t + q) ι _a\nin the application\n  (Haar X q s).F\n\nExplanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.\n\nPossible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).\n\ncase mpr\nt : FT\nq s : ℕ\nι : Type\ninst✝¹ : Fintype ι\ninst✝ : DecidableEq ι\nX : Res (Deg t) ι (Cut t s)\nB : AwaMat (Deg t) q\nU : Matrix (Word (Deg t + q)) ((i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i)) ℝ := UF (Haar X q s)\nhp : U * U.transpose = JH (Deg t) q s (Cut t s)\nhg : U.transpose * U = 1\nc : (i : ι) × p4Q2PZ37AVD_Index ((Haar X q s).F i) → ℝ\nhc : U.mulVec c = (Flat (Deg t) q) B\n⊢ Matrix.mulVec (JH (Deg t) q s (Cut t s)) (U.mulVec c) = U.mulVec c",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "ccc431a8cc6438851c3c0ecda38e2c8074bb75f82d0021112dd4516438e56290",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 50.805,
+      "memory_promoted": false,
+      "sha256": "ccc431a8cc6438851c3c0ecda38e2c8074bb75f82d0021112dd4516438e56290",
+      "source_head": "8410b433c85beb0c75ca23a03e418421c00058bc",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}
