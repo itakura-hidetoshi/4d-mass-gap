@@ -1,0 +1,20 @@
+{
+  "mem_support": "simp [p4Q2PZ37AWN_support]",
+  "mem_component": "exact Finset.mem_filter",
+  "self_mem": "exact (p4Q2PZ37AWN_mem_component m p p).2 ⟨hp, Relation.EqvGen.refl p⟩",
+  "component_eq_of_connected": "ext x\nrw [p4Q2PZ37AWN_mem_component, p4Q2PZ37AWN_mem_component]\nconstructor\n· rintro ⟨hx, hpx⟩\n  exact ⟨hx, Relation.EqvGen.trans q p x (Relation.EqvGen.symm p q h) hpx⟩\n· rintro ⟨hx, hqx⟩\n  exact ⟨hx, Relation.EqvGen.trans p q x h hqx⟩",
+  "component_mem": "exact Finset.mem_image.mpr ⟨p, hp, rfl⟩",
+  "member_support": "obtain ⟨q, _, rfl⟩ := Finset.mem_image.mp hc\nexact ((p4Q2PZ37AWN_mem_component m q p).1 hp).1",
+  "component_nonempty": "obtain ⟨q, hq, rfl⟩ := Finset.mem_image.mp hc\nexact ⟨q, p4Q2PZ37AWN_self_mem m q hq⟩",
+  "component_member_eq": "obtain ⟨q, _, rfl⟩ := Finset.mem_image.mp hc\nexact p4Q2PZ37AWN_component_eq_of_connected m q p\n  ((p4Q2PZ37AWN_mem_component m q p).1 hp).2",
+  "cover": "constructor\n· intro hp\n  exact ⟨Comp m p, p4Q2PZ37AWN_component_mem m p hp, p4Q2PZ37AWN_self_mem m p hp⟩\n· rintro ⟨c, hc, hp⟩\n  exact p4Q2PZ37AWN_member_support m c hc p hp",
+  "unique_component": "refine ⟨Comp m p, ⟨p4Q2PZ37AWN_component_mem m p hp,\n  p4Q2PZ37AWN_self_mem m p hp⟩, ?_⟩\nintro c hc\nexact p4Q2PZ37AWN_component_member_eq m c hc.1 p hc.2",
+  "components_disjoint": "apply Finset.disjoint_left.mpr\nintro p hpc hpd\nexact hne ((p4Q2PZ37AWN_component_member_eq m c hc p hpc).trans\n  (p4Q2PZ37AWN_component_member_eq m d hd p hpd).symm)",
+  "component_closed": "rw [p4Q2PZ37AWN_component_member_eq m c hc p hp]\nexact (p4Q2PZ37AWN_mem_component m p q).2\n  ⟨(p4Q2PZ37AWN_mem_support m q).2 h.2.1, Relation.EqvGen.rel p q h⟩",
+  "edge_support_disjoint": "apply Finset.disjoint_left.mpr\nintro e hec hed\nobtain ⟨_, p, hp, hpe⟩ := Finset.mem_filter.mp hec\nobtain ⟨_, q, hq, hqe⟩ := Finset.mem_filter.mp hed\nhave hp0 := (p4Q2PZ37AWN_mem_support m p).1\n  (p4Q2PZ37AWN_member_support m c hc p hp)\nhave hq0 := (p4Q2PZ37AWN_mem_support m q).1\n  (p4Q2PZ37AWN_member_support m d hd q hq)\nhave ha : Adj m p q := ⟨hp0, hq0, e, hpe, hqe⟩\nhave h := p4Q2PZ37AWN_component_eq_of_connected m p q\n  (Relation.EqvGen.rel p q ha)\nexact hne ((p4Q2PZ37AWN_component_member_eq m c hc p hp).trans\n  (h.trans (p4Q2PZ37AWN_component_member_eq m d hd q hq).symm))",
+  "restrict_support": "ext p\nrw [p4Q2PZ37AWN_mem_support]\nconstructor\n· intro hp\n  by_contra hn\n  simp [p4Q2PZ37AWN_restrict, hn] at hp\n· intro hp\n  simpa [p4Q2PZ37AWN_restrict, hp] using\n    (p4Q2PZ37AWN_mem_support m p).1 (p4Q2PZ37AWN_member_support m c hc p hp)",
+  "restrict_sum": "by_cases hp : p ∈ Supp m\n· have hc := p4Q2PZ37AWN_component_mem m p hp\n  have hs := p4Q2PZ37AWN_self_mem m p hp\n  calc\n    _ = Restr m (Comp m p) p := by\n      apply Finset.sum_eq_single (Comp m p)\n      · intro c hcm hne\n        have hnp : p ∉ c := fun hpc =>\n          hne (p4Q2PZ37AWN_component_member_eq m c hcm p hpc)\n        simp [p4Q2PZ37AWN_restrict, hnp]\n      · intro hn\n        exact (hn hc).elim\n    _ = m p := by simp [p4Q2PZ37AWN_restrict, hs]\n· have hz : m p = 0 := Nat.eq_zero_of_not_pos\n    (fun hm => hp ((p4Q2PZ37AWN_mem_support m p).2 hm))\n  rw [hz]\n  apply Finset.sum_eq_zero\n  intro c _\n  simp [p4Q2PZ37AWN_restrict, hz]",
+  "profile_decomposition": "funext p\nsimpa only [Finset.sum_apply] using p4Q2PZ37AWN_restrict_sum m p",
+  "mass_decomposition": "unfold p4Q2PZ37AWM_mass\nrw [Finset.sum_comm]\napply Finset.sum_congr rfl\nintro p _\nexact (p4Q2PZ37AWN_restrict_sum m p).symm",
+  "degree_decomposition": "unfold p4Q2PZ37AWK_degree\nrw [Finset.sum_comm]\napply Finset.sum_congr rfl\nintro p _\nrw [← Finset.sum_mul, p4Q2PZ37AWN_restrict_sum]"
+}
