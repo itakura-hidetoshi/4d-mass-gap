@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "baseline_commit": "24320a216db381f9f9defdd28587e1143e5c9701",
+  "baseline_mgap4d_tree": "a089015d13ea79fbb58ade84ec3d93f8208fa988",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWU",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_visited",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_valid",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_walks",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rootedSupports",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_neighbor_symm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_root_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_detour",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_frontier",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_extend_cover",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_cover",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_valid_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_walk_count",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rooted_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWU_rooted_count"
+      ],
+      "candidates": [
+        {
+          "id": "R2Target",
+          "path": "diagnostics/pz37awu/codeai-r2-rooted-polymer-support-count-v1/target.lean.txt",
+          "blob": "e300805d18e61ed7649ea57b11bf75ccb9a4d0f2"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awu/codeai-r2-rooted-polymer-support-count-v1/target.lean.txt",
+    "candidate_blob": "e300805d18e61ed7649ea57b11bf75ccb9a4d0f2",
+    "recipe_path": "diagnostics/pz37awu/codeai-r2-rooted-polymer-support-count-v1/proof-recipes.json",
+    "recipe_blob": "a43f7b4227a4e983f3e2d607971dba7dcedae748",
+    "slots": [
+      "neighbor_symm",
+      "root_mem",
+      "detour",
+      "frontier",
+      "extend_cover",
+      "cover",
+      "valid_mem",
+      "walk_count",
+      "rooted_mem",
+      "rooted_count"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "ae0a0fe54aaa678774c923ba42c4e1ef1a1a0313",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47578517110,
+      "head_sha": "24320a216db381f9f9defdd28587e1143e5c9701",
+      "job_id": 145857351163,
+      "required_conclusion": "success",
+      "cache_status_at_submission": "success",
+      "artifact_id_at_submission": 15956804271,
+      "artifact_digest_at_submission": "sha256:5fc4c1b813bb57e53352906b1f8221338989be548e38075b0422b72508e5928d",
+      "certified_source_head": "40df33a3fd364566729baf4f966b40674106ef48",
+      "test_merge": "b8418a40bacecdf5e1d3d6ed045880272698ecd9",
+      "independent_run": 47577475189,
+      "independent_artifact": 15957655149,
+      "cache_publication_run": 47578517110,
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 19,
+      "exact_bytes": 161948
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean",
+    "expected_candidate_blob": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "prior_failure": {
+      "run_id": 47578840316,
+      "job_id": 145858564883,
+      "artifact_id": 15957845909,
+      "zip_bytes": 236583,
+      "zip_sha256": "819f0c8cf140f222a6d1a79059edb3083f2891af66f12fda98bf11f6127255a4",
+      "head": "cd42753e515d6e8b65722bbb2a4f5576786e1477",
+      "candidate_blob": "11db5d5996901abbbea6eb59b7ed1d05bac503cb",
+      "source_sha256": "ae29cccfc8426285c816a48072c3464832fd3625e79c1082049ea7a4f367b60a",
+      "mcp_sha256": "03abe13d03eb36f426f5fc09137dbdc0b77f43104a11b1add68ff620e5d26012",
+      "receipt_sha256": "8ce7e50575703d35191d41c8222bf9a21923cf80927c86fcdfa97b58b7979226",
+      "source_lines": 219,
+      "declarations": 14,
+      "warnings": [
+        {
+          "line": 71,
+          "column": 32,
+          "arg": "or_assoc"
+        },
+        {
+          "line": 71,
+          "column": 42,
+          "arg": "or_left_comm"
+        },
+        {
+          "line": 77,
+          "column": 34,
+          "arg": "or_assoc"
+        }
+      ],
+      "expected_r2_sha256": "680bfa000c5edb2e62592f5da4a7d2bdc2f4a7e862c0b39944a7e416134b6fb5"
+    }
+  }
+}
