@@ -34,10 +34,10 @@ native=native.replace("Preserve original shared-channel projectors and genuine q
 native=native.replace("PZ37AVL-R14-generator-repair","PZ37AXJ-R1-candidate").replace("r9-generator-from-mcp-observation","r1-native-rooted-tree-partial-sum").replace("avl-r9-generator-","axj-r1-").replace("AVL-"+'"','AXJ-'+ '"').replace("AVL:actual-AVI-AVK-edge15","AXJ:genuine-rooted-tree-partial-sum").replace("AVL:exact-generator-diagnostic","AXJ:exact-source-feedback").replace("AVK:exact-synthesis-index","AXI:exact-rooted-tree-partial-sum").replace("avl-r14-feedback","axj-r1-feedback").replace("avl-"+'"','axj-'+ '"').replace("observed_generator_repair","typed_recipe_feedback")
 native=replace_one(native,'"actual_error":chosen["rule"]["error"],"observation_origin":chosen["rule"]["error"]["origin"],','"actual_error":chosen["rule"]["error"],"all_observed_errors":errors,\n             "covered_slots":chosen["rule"].get("covered_slots"),"input_kind":failure.stage,\n             "observation_origin":("authored_recipe" if failure.stage=="initial" else chosen["rule"]["error"]["origin"]),')
 # Bind exactly the fixed 34-path canonical source observation inventory.
-native=replace_one(native,'"maxjmum_observed_paths":12,','"maxjmum_observed_paths":33,')
+native=replace_one(native,'"maximum_observed_paths":12,','"maximum_observed_paths":34,')
 native=replace_one(native,'    op=obs.seal({','    require(len(native_files)==34 and set(native_files)==set(pack["baseline_blobs"]), "exact AXJ observation inventory differs")\n    op=obs.seal({')
-native=replace_one(native,'"maxjmum_repository_snapshot_bytes":262144,','"maxjmum_repository_snapshot_bytes":cfg["snapshot_budget"]["exact_bytes"],')
-native=replace_one(native,'"maxjmum_intent_bytes":262144,','"maxjmum_intent_bytes":len(intent_text.encode("utf-8")),')
+native=replace_one(native,'"maximum_repository_snapshot_bytes":262144,','"maximum_repository_snapshot_bytes":cfg["snapshot_budget"]["exact_bytes"],')
+native=replace_one(native,'"maximum_intent_bytes":262144,','"maximum_intent_bytes":len(intent_text.encode("utf-8")),')
 native=replace_one(native,'    sp=synth.seal({','    require_snapshot_budget(root,pack,native_files)\n    require(len(intent_text.encode("utf-8"))<=1048576,"HOLD_INTENT_BUDGET")\n    sp=synth.seal({')
 src=src[:start]+native+src[end:]
 src=replace_one(src,'(?:def|theorem|abbrev) (p4Q2PZ37AXJ_', '(?:structure|inductive|def|theorem|abbrev) (p4Q2PZ37AXJ_')
@@ -69,7 +69,7 @@ def assemble(root,pack,template):
         indent=anchor.group(1)
         text=text.replace(mark,body.replace("\n","\n"+indent),1)
     require("__SLOT_" not in text and warm.source_contract(text)==warm.source_contract(template.decode()),"target contract changed")
-    require(not re.search(r"\b(?:sorry|admit|axjom|unsafe|native_decide)\b|debug\.skipKernelTC|set_option\s+linter\.",text),"forbidden source")
+    require(not re.search(r"\b(?:sorry|admit|axiom|unsafe|native_decide)\b|debug\.skipKernelTC|set_option\s+linter\.",text),"forbidden source")
     return text
 
 def batch(failure):
@@ -78,7 +78,7 @@ def batch(failure):
     errors=complete_errors(rec,raw)
     full=rec["direct_full_source_evaluation"] if rec["failure_stage"]=="direct_lean" else rec["full_source_evaluation"]
     structural=[d for d in full["all_diagnostics"] if any(k in str(d.get("message","")).lower() for k in
-      ("unknown identifier","unknown constant","unexpected token","invalid field","invalid atom","quot_precheck","ambiguous term","application type mismatch","failed to synthesize","timeout","maxjmum recursion depth"))]
+      ("unknown identifier","unknown constant","unexpected token","invalid field","invalid atom","quot_precheck","ambiguous term","application type mismatch","failed to synthesize","timeout","maximum recursion depth"))]
     warm.write_json(out/"structural-obstruction-classification.json",{"source_sha256":sha(raw),"all_terminal_diagnostics":full["all_diagnostics"],"structural":structural})
     require(not structural,"HOLD_STRUCTURAL_OBSTRUCTION_REQUIRES_EXACT_TYPED_REPAIR")
     cov=rec["direct_full_source_evaluation"] if rec["failure_stage"]=="direct_lean" else rec["full_source_evaluation"]

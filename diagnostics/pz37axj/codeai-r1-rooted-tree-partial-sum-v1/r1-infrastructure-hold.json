@@ -1,0 +1,54 @@
+{
+  "classification": "INFRASTRUCTURE_HOLD_BEFORE_LEAN",
+  "revision": "R1B",
+  "prior_head": "8d3475651c8f83db78f897d699a93747e0e29b2c",
+  "prior_tree": "24d549aa45a07352953494d0a84790b0e6ba36b5",
+  "prior_run": 47664334385,
+  "prior_job": 146128841808,
+  "prior_log_lines": 580,
+  "traceback": [
+    "2026-12-06T15:01:58.1188278Z Traceback (most recent call last):",
+    "2026-12-06T15:01:58.1189183Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/diagnostics/pz37axj/codeai-r1-rooted-tree-partial-sum-v1/run_codeai.py\", line 37, in <module>",
+    "2026-12-06T15:01:58.1190003Z     native=replace_one(native,'\"maxjmum_observed_paths\":12,','\"maxjmum_observed_paths\":33,')",
+    "2026-12-06T15:01:58.1190880Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/diagnostics/pz37axj/codeai-r1-rooted-tree-partial-sum-v1/run_codeai.py\", line 26, in replace_one",
+    "2026-12-06T15:01:58.1191653Z     assert s.count(a)==1,\"native adapter anchor differs: \"+a[:80]",
+    "2026-12-06T15:01:58.1192223Z AssertionError: native adapter anchor differs: \"maxjmum_observed_paths\":12,",
+    "2026-12-06T15:01:58.1309329Z ##[error]Process completed with exit code 1.",
+    "2026-12-06T15:01:58.1482314Z ##[group]Run actions/upload-artifact@v6"
+  ],
+  "artifact_count": 0,
+  "candidate_blob": "a4c956538a8ecfe107c5b3397b4cab6315e41219",
+  "candidate_source_lines": 346,
+  "candidate_declarations": 23,
+  "candidate_lean_evaluated": false,
+  "prior_runner_blob": "76071d0a986ed739ee85ab462db24f97ba1c1220",
+  "repaired_runner_blob": "f5e2d830159d57bcf67c0b21c60ed0315faa9b03",
+  "correction": "Restore exact maximum and axiom identifiers and set observed path limit to 34. Compare against identifier-scoped AXI adapter migration; exact match. Preserve candidate, theorem statements, recipe, pack, source pins and full-source gates. No prior Lean evaluation is repeated.",
+  "edits": [
+    {
+      "line": 37,
+      "old": "native=replace_one(native,'\"maxjmum_observed_paths\":12,','\"maxjmum_observed_paths\":33,')",
+      "new": "native=replace_one(native,'\"maximum_observed_paths\":12,','\"maximum_observed_paths\":34,')"
+    },
+    {
+      "line": 39,
+      "old": "native=replace_one(native,'\"maxjmum_repository_snapshot_bytes\":262144,','\"maxjmum_repository_snapshot_bytes\":cfg[\"snapshot_budget\"][\"exact_bytes\"],')",
+      "new": "native=replace_one(native,'\"maximum_repository_snapshot_bytes\":262144,','\"maximum_repository_snapshot_bytes\":cfg[\"snapshot_budget\"][\"exact_bytes\"],')"
+    },
+    {
+      "line": 40,
+      "old": "native=replace_one(native,'\"maxjmum_intent_bytes\":262144,','\"maxjmum_intent_bytes\":len(intent_text.encode(\"utf-8\")),')",
+      "new": "native=replace_one(native,'\"maximum_intent_bytes\":262144,','\"maximum_intent_bytes\":len(intent_text.encode(\"utf-8\")),')"
+    },
+    {
+      "line": 72,
+      "old": "    require(not re.search(r\"\\b(?:sorry|admit|axjom|unsafe|native_decide)\\b|debug\\.skipKernelTC|set_option\\s+linter\\.\",text),\"forbidden source\")",
+      "new": "    require(not re.search(r\"\\b(?:sorry|admit|axiom|unsafe|native_decide)\\b|debug\\.skipKernelTC|set_option\\s+linter\\.\",text),\"forbidden source\")"
+    },
+    {
+      "line": 81,
+      "old": "      (\"unknown identifier\",\"unknown constant\",\"unexpected token\",\"invalid field\",\"invalid atom\",\"quot_precheck\",\"ambiguous term\",\"application type mismatch\",\"failed to synthesize\",\"timeout\",\"maxjmum recursion depth\"))]",
+      "new": "      (\"unknown identifier\",\"unknown constant\",\"unexpected token\",\"invalid field\",\"invalid atom\",\"quot_precheck\",\"ambiguous term\",\"application type mismatch\",\"failed to synthesize\",\"timeout\",\"maximum recursion depth\"))]"
+    }
+  ]
+}
