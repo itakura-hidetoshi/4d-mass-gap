@@ -1,0 +1,20 @@
+{
+  "input_inter": "intro g\nhave h := congrArg (fun M : AVOMat hdeg => AM (a+b) c d M)\n  (p4Q2PZ37AVI_kron_inter (a+b) (c+d) _ _\n    (p4Q2PZ37AVB_input_inter a b j k)\n    (p4Q2PZ37AVB_fusion_inter c d l m v) g)\nsimpa only [map_mul,p4Q2PZ37AVG_assoc_rep,p4Q2PZ37AVO_input] using h",
+  "input_mul": "unfold p4Q2PZ37AVO_input\nrw [← map_mul,← p4Q2PZ37AVB_kron_mul,p4Q2PZ37AVB_input_idempotent,\n  p4Q2PZ37AVB_fusion_mul]\nby_cases h : v=w\n· simp only [h,and_self,if_true]\n· simp only [h,and_false,if_false,p4Q2PZ37AVB_kron_zero_right,map_zero]",
+  "input_complete": "have hsum : (∑ v : Fin (c+d+1), Q c d l m v.val)=E c d l m :=\n  (Fin.sum_univ_eq_sum_range (fun v : ℕ => Q c d l m v) (c+d+1)).trans\n    (p4Q2PZ37AVB_fusion_complete c d l m)\nunfold p4Q2PZ37AVO_input\nrw [← map_sum,← p4Q2PZ37AVI_kron_sum_right,hsum]\nexact p4Q2PZ37AVG_assoc_kron (a+b) c d (E a b j k) (P c l) (P d m)",
+  "sector_mul": "unfold p4Q2PZ37AVO_sectorProject\nrw [p4Q2PZ37AVH_project_mul n q s _ _ (p4Q2PZ37AVI_cut_inter n _ s\n  (p4Q2PZ37AVO_input_inter a b c d j k l m w))]\nrw [p4Q2PZ37AVI_cut_mul n _ _ s s (p4Q2PZ37AVO_input_inter a b c d j k l m w),\n  if_pos rfl,p4Q2PZ37AVO_input_mul]\nby_cases h : v=w\n· simp only [h,if_true]\n· simp only [h,if_false,p4Q2PZ37AVI_cut,Matrix.zero_mul,p4Q2PZ37AVH_project_zero]",
+  "sector_complete": "unfold p4Q2PZ37AVO_sectorProject p4Q2PZ37AVH_project p4Q2PZ37AVI_cut\nrw [← Matrix.sum_mul,← p4Q2PZ37AVI_kron_sum_left,← Matrix.sum_mul,\n  p4Q2PZ37AVO_input_complete]\nrfl",
+  "insertL_injective": "intro x y h\nexact congrArg (fun i : p4Q2PZ37AVM_path2 a b c d => (i.1,i.2.1)) h",
+  "insertR_injective": "intro x y h\nexact congrArg (fun i : p4Q2PZ37AVO_path3 b c d =>\n  (i.1,((i.2.1.1,i.2.1.2.1),i.2.2))) h",
+  "insertL_cover": "refine ⟨i.2.2,(i.1,i.2.1),?_⟩\nrfl",
+  "insertR_cover": "refine ⟨i.2.1.2.2,(i.1,((i.2.1.1,i.2.1.2.1),i.2.2)),?_⟩\nrfl",
+  "pathL_ident": "rfl",
+  "pathR_ident": "rfl",
+  "embedL_injective": "exact p4Q2PZ37AVM_embed_injective (XL v) X2 _ _\n  (p4Q2PZ37AVO_insertL_injective a b c d v)",
+  "embedR_injective": "exact p4Q2PZ37AVM_embed_injective (XR v) X3 _ _\n  (p4Q2PZ37AVO_insertR_injective b c d v)",
+  "local_reconstruct": "exact p4Q2PZ37AVH_overlap_reconstruct (UF (XL v)) (UF (XR v))\n  ((p4Q2PZ37AVI_frame_project (XL v)).trans (p4Q2PZ37AVI_frame_project (XR v)).symm)\n  (p4Q2PZ37AVI_frame_gram (XR v))",
+  "local_left_inverse": "exact p4Q2PZ37AVH_overlap_transpose_mul (UF (XL v)) (UF (XR v))\n  ((p4Q2PZ37AVI_frame_project (XL v)).trans (p4Q2PZ37AVI_frame_project (XR v)).symm)\n  (p4Q2PZ37AVI_frame_gram (XR v))",
+  "local_right_inverse": "exact p4Q2PZ37AVH_overlap_mul_transpose (UF (XL v)) (UF (XR v))\n  (p4Q2PZ37AVI_frame_gram (XL v))\n  ((p4Q2PZ37AVI_frame_project (XL v)).trans (p4Q2PZ37AVI_frame_project (XR v)).symm)",
+  "edge23_block": "exact p4Q2PZ37AVM_overlap_embed (XL v) X2 (XR v) X3\n  (p4Q2PZ37AVO_insertL a b c d v) (p4Q2PZ37AVO_insertR b c d v)\n  (p4Q2PZ37AVO_pathL_ident a b c d q j k l m s v)\n  (p4Q2PZ37AVO_pathR_ident a b c d q j k l m s v) i z",
+  "edge23_cross": "have hn : v.val≠w.val := fun e => hne (Fin.ext e)\nhave hz : D v.val*D w.val=0 := by rw [p4Q2PZ37AVO_sector_mul,if_neg hn]\nhave hzero := p4Q2PZ37AVM_cross_zero (XL v) (XR w) hz\ncalc\n  _ = O (UF (XL v)) (UF (XR w)) i z :=\n    p4Q2PZ37AVM_overlap_embed (XL v) X2 (XR w) X3\n      (p4Q2PZ37AVO_insertL a b c d v) (p4Q2PZ37AVO_insertR b c d w)\n      (p4Q2PZ37AVO_pathL_ident a b c d q j k l m s v)\n      (p4Q2PZ37AVO_pathR_ident a b c d q j k l m s w) i z\n  _ = 0 := by rw [hzero,Matrix.zero_apply]"
+}
