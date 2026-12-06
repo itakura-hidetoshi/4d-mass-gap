@@ -226,6 +226,9 @@ def evaluate_axe(root,output,pack,groups,client):
         require(isinstance(observed["artifact_id"],int) and observed["artifact_id"]>0 and re.fullmatch(r"sha256:[0-9a-f]{64}",observed["artifact_digest"]),"runtime artifact metadata missing")
         if expected["artifact_id_at_submission"] is not None:
             require(observed["artifact_id"]==expected["artifact_id_at_submission"] and observed["artifact_digest"]==expected["artifact_digest_at_submission"],"published receipt changed")
+        require(observed["publication"]==expected["publication"] and observed["independent_artifact_id"]==expected["independent_artifact"] and observed["independent_artifact_digest"]==expected["independent_artifact_digest"],"fallback evidence binding differs")
+        imported=json.loads((output/"axd-import-audit.json").read_text())
+        require(imported["status"]=="SUCCESS" and imported["head"]==pack["baseline_commit"] and imported["audit"]==observed["audit"] and imported["olean_sha256"]==expected["expected_olean_sha256"] and imported["olean_bytes"]==expected["expected_olean_bytes"],"independent module import gate differs")
         warm.write_json(output/"baseline-cache-receipt.json",{"submission":expected,"runtime":observed})
         cfg["baseline_ci"]={**expected,**observed}
         require(len(entries)==1,"candidate inventory differs")
