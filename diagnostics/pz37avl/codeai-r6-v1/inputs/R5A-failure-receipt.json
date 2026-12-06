@@ -1,0 +1,112 @@
+{
+  "schema": "avl-codeai-repair-input-v1",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "canonical_head": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "canonical_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "source_head": "dce554be1b5e0388e86cc3428af32ff39a45cf1d",
+  "source_blob": "2b00886132464f0146f3162c3d5d2cbac1df4952",
+  "source_path": "diagnostics/pz37avl/codeai-r5-v1/AVL_R5A.lean.txt",
+  "run_id": 46985420590,
+  "job_id": 143837807339,
+  "artifact_id": 15661599551,
+  "artifact_digest": "sha256:722543c59375cfcc596461f299d5454275d700f049b7440a4d0cc598675d8822",
+  "artifact_verified_sha256": "722543c59375cfcc596461f299d5454275d700f049b7440a4d0cc598675d8822",
+  "direct_log_artifact_path": "AVL/R5A/direct.log",
+  "direct_log_sha256": "4443584a16477076847dc03dadea80bb5a62887dec9e0e9bf6c21bc9563090d7",
+  "summary": {
+    "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 191.183,
+    "head": "dce554be1b5e0388e86cc3428af32ff39a45cf1d",
+    "independent_ci_success": false,
+    "mcp_calls": 0,
+    "mcp_client_starts": 0,
+    "memory_promoted": false,
+    "records": [
+      {
+        "baseline_commit": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+        "blob": "2b00886132464f0146f3162c3d5d2cbac1df4952",
+        "candidate": "R5A",
+        "complete": true,
+        "direct_seconds": 191.182,
+        "exit_code": 1,
+        "group": "AVL",
+        "independent_ci_success": false,
+        "mcp_called": false,
+        "mcp_seconds": 0,
+        "memory_promoted": false,
+        "obstruction": "Lean exit status is not zero",
+        "sha256": "36a0f92a7d77f4200c04930f8ec2c1fcfbf8125bbc0260a3f7720e23c7b7557e",
+        "source_head": "dce554be1b5e0388e86cc3428af32ff39a45cf1d",
+        "source_promoted": false,
+        "status": "DIRECT_FAILED"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {}
+  },
+  "native_emission": {
+    "candidate_blob": "2b00886132464f0146f3162c3d5d2cbac1df4952",
+    "candidate_selected": false,
+    "candidate_sha256": "36a0f92a7d77f4200c04930f8ec2c1fcfbf8125bbc0260a3f7720e23c7b7557e",
+    "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+    "execution_authority_granted": false,
+    "failed_source_blob": "b5b51a23dbb0d529a3ac8108dac659d12877d6d3",
+    "failure_run": 46981365066,
+    "live_model_inference": false,
+    "mode": "authored_strategy",
+    "native_status": "ready",
+    "provider_boundary": "CANDIDATE",
+    "repair_context_digest": "a388f1e060e40609d4a30bb310b6442bf8c77262e51d659d9eb099fb3a67cca0"
+  },
+  "first_diagnostics": [
+    "Candidate.lean:328:7: error: declaration uses `sorry`",
+    "Candidate.lean:331:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (2000000) has been reached",
+    "Candidate.lean:332:7: error: declaration uses `sorry`",
+    "Candidate.lean:335:24: error: Unknown identifier `p4Q2PZ37AVL_localMatrixR` at quotation precheck",
+    "Candidate.lean:339:16: error: typeclass instance problem is stuck; Module ?m.26 ?m.28"
+  ],
+  "diagnostics": [
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:352:2: error: this tactic is never executed",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:353:2: error: this tactic is never executed",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:355:63: error: elaboration function for `_private.codeai_candidates.WarmV1.AVL.R5A.Candidate.0.MGAP4D.MathlibAnalytic.termWR` has not been implemented",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:356:25: error: elaboration function for `_private.codeai_candidates.WarmV1.AVL.R5A.Candidate.0.MGAP4D.MathlibAnalytic.termWR` has not been implemented",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:356:34: error: elaboration function for `_private.codeai_candidates.WarmV1.AVL.R5A.Candidate.0.MGAP4D.MathlibAnalytic.termWR` has not been implemented",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:359:4: error: elaboration function for `_private.codeai_candidates.WarmV1.AVL.R5A.Candidate.0.MGAP4D.MathlibAnalytic.termWR` has not been implemented",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:360:8: error: No goals to be solved",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:364:23: error: elaboration function for `_private.codeai_candidates.WarmV1.AVL.R5A.Candidate.0.MGAP4D.MathlibAnalytic.termCL` has not been implemented",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:365:58: error(lean.unknownIdentifier): Unknown identifier `q`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:43: error(lean.unknownIdentifier): Unknown identifier `a`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:45: error(lean.unknownIdentifier): Unknown identifier `b`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:47: error(lean.unknownIdentifier): Unknown identifier `c`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:49: error(lean.unknownIdentifier): Unknown identifier `d`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:51: error(lean.unknownIdentifier): Unknown identifier `q`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:53: error(lean.unknownIdentifier): Unknown identifier `j`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:55: error(lean.unknownIdentifier): Unknown identifier `k`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:57: error(lean.unknownIdentifier): Unknown identifier `l`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:59: error(lean.unknownIdentifier): Unknown identifier `m`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:366:61: error(lean.unknownIdentifier): Unknown identifier `s`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:38: error(lean.unknownIdentifier): Unknown identifier `a`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:40: error(lean.unknownIdentifier): Unknown identifier `b`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:42: error(lean.unknownIdentifier): Unknown identifier `c`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:44: error(lean.unknownIdentifier): Unknown identifier `d`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:46: error(lean.unknownIdentifier): Unknown identifier `q`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:48: error(lean.unknownIdentifier): Unknown identifier `j`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:50: error(lean.unknownIdentifier): Unknown identifier `k`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:52: error(lean.unknownIdentifier): Unknown identifier `l`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:54: error(lean.unknownIdentifier): Unknown identifier `m`",
+    "codeai_candidates/WarmV1/AVL/R5A/Candidate.lean:367:56: error: maximum number of errors (100; from option `maxErrors`) reached, exiting"
+  ],
+  "earlier_failure_sources": [
+    {
+      "pr": 7321,
+      "head": "4a466bc81e4ffa983b6845ea4845c22bb874aaf3"
+    },
+    {
+      "pr": 7322,
+      "head": "dce554be1b5e0388e86cc3428af32ff39a45cf1d"
+    }
+  ],
+  "memory_promotion": "HOLD",
+  "failure_rerun": false
+}
