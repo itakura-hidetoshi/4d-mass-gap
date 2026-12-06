@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "baseline_commit": "cecdbd03e84cfd44789a3b321078e3303ab6dde2",
+  "baseline_mgap4d_tree": "32a4c7946c8891f05e502f59dcecd6ac753f6517",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicFiniteOrientedGeometry.lean": "a46809af80b27bd95d2b7cc80df0f0ca7f6943d6",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicPlaquetteIncidenceSupport.lean": "bbdf56072d9073fbce6e637fa960bce9dea75c4d",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineSignedIncidenceNetworkV5_PZ37AWG.lean": "baf4a08016b7dcfccd3f6d6e622fdfc123a58e40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalTensorHaarInvariantProjectorV5_PZ37AUJ.lean": "a8f427ccac9085bbcca7a0dfceec1aa24f527c25",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2ThreeModeKrylovAdjacentPairHaarQuaternionHaarAverageV5_PZ35C.lean": "98ae12419c1952f4a04e1c0cc5f51c361825583d",
+    "MGAP4D/MathlibAnalytic/SpecialUnitaryCompactOrientedGaugeWilsonSystem.lean": "fc09aa297dbb3f04179dcbc3103af06324868e03",
+    "MGAP4D/MathlibAnalytic/SpecialUnitaryWilsonPlaquetteEnergy.lean": "7d7039711d506ef5945890d8234113dfd34b1aa8",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI",
+    "MGAP4D.MathlibAnalytic.PeriodicHypercubicSpecialUnitaryWilsonSystem",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWJ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_char_abs",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_char_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hol_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_face_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total_abs",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_total_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_majorant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_majorant_summable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_tensorMoment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_bad",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_moment_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_tensorMoment_eq_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_bad_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_parity_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_orderCoefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_term_expansion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_integral_term",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_coefficient_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_absolute_series",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hasSum_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_hasSum_coefficients",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_action",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_action_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_boltzmann_factor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_partition_series",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWJ_original_partition"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37awj/codeai-r1-wilson-exponential-series-v1/target.lean.txt",
+          "blob": "f337827106644cc4af32c8b568d7b96c0c61d58c"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awj/codeai-r1-wilson-exponential-series-v1/target.lean.txt",
+    "candidate_blob": "f337827106644cc4af32c8b568d7b96c0c61d58c",
+    "recipe_path": "diagnostics/pz37awj/codeai-r1-wilson-exponential-series-v1/proof-recipes.json",
+    "recipe_blob": "89acc0ca0f67ebf899b29b0f2b87bf3e93e8ec3e",
+    "slots": [
+      "char_abs",
+      "char_cont",
+      "hol_cont",
+      "face_cont",
+      "total_abs",
+      "total_cont",
+      "term_cont",
+      "term_bound",
+      "majorant_summable",
+      "moment_cont",
+      "tensorMoment_eq_integral",
+      "bad_zero",
+      "parity_sum",
+      "term_expansion",
+      "integral_term",
+      "coefficient_bound",
+      "absolute_series",
+      "hasSum_integral",
+      "hasSum_coefficients",
+      "action_eq",
+      "boltzmann_factor",
+      "partition_series",
+      "original_partition"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "f2e54570fe4c1347e713687056ccb7bbc1fc6dce",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47478545150,
+      "head_sha": "cecdbd03e84cfd44789a3b321078e3303ab6dde2",
+      "conclusion": "success",
+      "job_id": 145543700881,
+      "artifact_id": 15914782563,
+      "artifact_digest": "sha256:10c21141298d17e5c9d2c1e34154cc4c82b6b05486c764e18609a97ef78984a5",
+      "certified_source_head": "234e9f8d47c8f41ec36040f7e5fd394ff2aec989",
+      "test_merge": "91b9f215fa76bb32d8e645762acd3dc9e70ceab6",
+      "cache_publication_run": 47479151320,
+      "cache_status_at_submission": "in_progress",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 15,
+      "exact_bytes": 100679
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean"
+  }
+}
