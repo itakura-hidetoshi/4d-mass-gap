@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "stage": "ASV",
+  "status": "PREFLIGHT_ONLY_TEST_REQUIRED",
+  "old_candidate": {
+    "id": "R1A",
+    "blob": "54ec6791068785f66d4bd5b7e2dfbf009a063206",
+    "head": "5800f8fe4278199a78ee085e35dba06644d9f5cf",
+    "executed": false
+  },
+  "new_candidate": {
+    "id": "R1B",
+    "blob": "e4a44ad5da551f4f04c48b30c7a5a3f1699362b1"
+  },
+  "reason": "Synthesis into the ordinary coefficient Pi space needs only AddCommGroup and Module, not the inappropriate InnerProductSpace instance for its sup norm. Gram arguments still require a real inner-product space. Also explicit single-goal rewrites avoid redundant tactics. R1A not executed; preserve as untested rather than failed. Mathematical target unchanged."
+}
