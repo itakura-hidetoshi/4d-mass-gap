@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "baseline_commit": "66176ba57eec3f13f7130e0e31edaddd3cf33375",
+  "baseline_mgap4d_tree": "80693f2c5bd601edd12bdd6dd8f53fb13af34825",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalTypedFiniteIntertwinerNetworkV5_PZ37AUX",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AUY",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_sandwich",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_left_entry_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_sandwich_entry_cont",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_sandwich_integrable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_sandwich_average",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_weighted_average",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_weighted_glue",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_haar_glue",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_path_weighted_glue",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_sum_weighted_glue",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_weighted_trace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_block_of_projector",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_projected_glue_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_projected_glue_block",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_Cuts",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_integralEval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_projectEval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_integral_eq_projection",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_project_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_integral_inter",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_erase",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_accept",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_project_block",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_integral_block",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_incompatible_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AUY_integral_reconstruct"
+      ],
+      "candidates": [
+        {
+          "id": "R1A",
+          "path": "diagnostics/pz37auy/full-v1/AUY_R1A.lean.txt",
+          "blob": "c0567889cbc393774b7caf079c8e0652a4dbdb8f"
+        }
+      ]
+    }
+  ]
+}
