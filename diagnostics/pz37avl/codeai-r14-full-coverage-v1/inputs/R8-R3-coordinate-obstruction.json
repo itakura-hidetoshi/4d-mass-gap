@@ -1,0 +1,315 @@
+{
+  "schema": "avl-r8-r3-coordinate-obstruction-v1",
+  "source_head": "ef85a387b068fc4879271c9341e5a914cf10f561",
+  "canonical_head": "532ab293531197bb218e6d3c00c40bbc6bf02355",
+  "canonical_tree": "8d2b19307b5863e1b3b56389fad43329c67aa61e",
+  "run_id": 46995861804,
+  "job_id": 143875064477,
+  "artifact_id": 15666563205,
+  "artifact_digest": "sha256:baf4e6a5d12cafa91ec9130cef1b3a43ba262250c4929e6f46a5f634fb972123",
+  "artifact_bytes_reobserved": false,
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineQuotientRecouplingV5_PZ37AVK.lean": "ef4ca3a9166ad015657485ad3ec8d8ef630f9672",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLocalToGlobalRecouplingV5_PZ37AVJ.lean": "500844ac0d47d528f6a7c9c11ac4ad473afc80f1",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePentagonCoherenceV5_PZ37AVI.lean": "fa37910828423982fa9505c095400f23614b58d7",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineOrthonormalTrivalentIntertwinerFrameV5_PZ37AVD.lean": "0fc4492eeb77c745edaf21e340cadd74d4e92eb5",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTrivalentIntertwinerSpaceV5_PZ37AVC.lean": "b421e3609806d2be85b6024cf177edd04393e68c"
+  },
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineQuotientRecouplingV5_PZ37AVK",
+    "Mathlib.Tactic"
+  ],
+  "parent_observation": {
+    "direct_log_sha256": "36b4ce5fd1baf1fbecb18144927103ec0a96ca651efe421fffb32d8674c8408f",
+    "observations": [
+      {
+        "hover_sha256": "ab7d14c083ad97771b8fdee1234cf0c462e0e64ed61204cf501072626c18869f",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "type_sha256": "1f73392e251dfb696d54169ac0c22dacc7e7a9e2ea2edd71c8919ba6dec860da"
+      },
+      {
+        "hover_sha256": "92525b7519b066dd733a6f54a15a8158c631cbe01c1873076d68c858fa4de9fd",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "type_sha256": "2c227f3aea5c96c3f6ae77207599a8647ae8cbd0793513b8aa30dc3fcc70e2d0"
+      },
+      {
+        "hover_sha256": "bad3cecbd3e300326a9a245626b8abfd3b2058ca37f047b1264b2a2fd16be489",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "type_sha256": "5233b95f4ab7428abbb43957a6647b68121ecf7daf889a2798313deb30d91925"
+      },
+      {
+        "hover_sha256": "85181125b7f5eaea2c231fe1949783d4e99ef3629c04508089a5cb52ba660a9e",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "type_sha256": "d2ab9624f6a1aef02dbdd5926651bc55b457291bf8a90ad2240b957ffdfc2628"
+      },
+      {
+        "hover_sha256": "96da377c9f7fbe28400cb934be74389341a409e5adf4b9c1ed2cd8a068c812e6",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "type_sha256": "aa8c89b166898f52fb04216feab297fd88e1ec85a78e27d56072437bab10a358"
+      },
+      {
+        "hover_sha256": "502f9169c464e69277ace0b277fbfea06dd1982f4231686717706f68fac81e87",
+        "rule": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair",
+        "type_sha256": "442e2416fe4af57e10d2b746c46d0e15e9e6f39f3845657c676d2613363df022"
+      }
+    ],
+    "parent_type_digest": "f48c8312833640723d86d4a78cf19da96faf56bb99216740f0c6fbd608370302",
+    "rule_pool": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+    ],
+    "source_sha256": "913f3820b1eb4426cfba1a6263ae0f191591d587f540d032d187b778711160f7",
+    "status": "PARENT_RULES_OBSERVED"
+  },
+  "parent_probe": {
+    "blob": "6b5eabafc451e6a463bea1e2692f0b528209236b",
+    "candidate": "ParentTypeProbe",
+    "complete": true,
+    "direct_audit": {
+      "audited_declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_liftedRecoupling",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_quotient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+      ],
+      "axioms": {
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_liftedRecoupling": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "error_count": 0,
+      "sorryAx": false,
+      "warning_count": 0
+    },
+    "direct_seconds": 34.816,
+    "exit_code": 0,
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_audit": {
+      "audited_declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_liftedRecoupling",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_quotient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+      ],
+      "axioms": {
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_liftedRecoupling": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "error_count": 0,
+      "sorryAx": false,
+      "warning_count": 0
+    },
+    "mcp_called": true,
+    "mcp_observation": {
+      "errors": [],
+      "partial": false,
+      "source_sha256": "913f3820b1eb4426cfba1a6263ae0f191591d587f540d032d187b778711160f7",
+      "success": true
+    },
+    "mcp_seconds": 35.741,
+    "memory_promoted": false,
+    "sha256": "913f3820b1eb4426cfba1a6263ae0f191591d587f540d032d187b778711160f7",
+    "source_head": "ef85a387b068fc4879271c9341e5a914cf10f561",
+    "source_promoted": false,
+    "status": "DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY"
+  },
+  "coordinate_obstruction": {
+    "blob": "7ea01c9502745f536fdee6efc99ea74a9f7a0517",
+    "candidate": "CoordinateConstructor",
+    "complete": true,
+    "direct_obstruction": "Lean exit status is not zero",
+    "direct_seconds": 12.973,
+    "exit_code": 1,
+    "group": "AVL",
+    "independent_ci_success": false,
+    "mcp_called": true,
+    "mcp_observation": {
+      "errors": [
+        {
+          "column": 53,
+          "lean_tags": null,
+          "line": 79,
+          "message": "invalid atom",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 441,
+          "message": "Unknown identifier `avl_codeai_coordinate`",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 443,
+          "message": "Unknown identifier `avl_codeai_coordinate`",
+          "severity": "error"
+        },
+        {
+          "column": 25,
+          "lean_tags": null,
+          "line": 444,
+          "message": "Unknown identifier `p4Q2PZ37AVL_leftCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+          "severity": "error"
+        },
+        {
+          "column": 25,
+          "lean_tags": null,
+          "line": 445,
+          "message": "Unknown identifier `p4Q2PZ37AVL_rightCoordinate` at quotation precheck\n\nNote: You can use `set_option quotPrecheck false` to disable this check.",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 487,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_leftCoordinate`",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 488,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AVL_rightCoordinate`",
+          "severity": "error"
+        }
+      ],
+      "partial": false,
+      "source_sha256": "5d17a7987b1e782ae0392c83d6723e23ee8132a6d6ab35ad9dbb6777621f92a3",
+      "success": false
+    },
+    "mcp_seconds": 26.555,
+    "memory_promoted": false,
+    "sha256": "5d17a7987b1e782ae0392c83d6723e23ee8132a6d6ab35ad9dbb6777621f92a3",
+    "source_head": "ef85a387b068fc4879271c9341e5a914cf10f561",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "summary_status": "HOLD: ValueError: coordinate kernel construction HOLD: Lean exit status is not zero",
+  "helper_old_blob": "6842a531b8612f2c2837d7c11e1f4f953aaded05",
+  "repair": {
+    "kind": "exact_syntax_atom_split",
+    "old": "elab \"avl_codeai_coordinate \" label:str \" (\" a:term \") (\" u:term \")\" : term => do",
+    "new": "elab \"avl_codeai_coordinate \" label:str \"(\" a:term \")\" \"(\" u:term \")\" : term => do",
+    "diagnostic": "invalid atom"
+  },
+  "proof_authority": false,
+  "memory_promoted": false
+}
