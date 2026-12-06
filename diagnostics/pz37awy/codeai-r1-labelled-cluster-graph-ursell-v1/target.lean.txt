@@ -1,0 +1,208 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX
+import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Tactic
+
+/-! Labelled cluster graphs from the actual AWQ polymer gas. Distinct labels
+may carry identical profiles, and such labels are incompatible for genuine
+polymers. Ordered edge codes represent each undirected edge exactly once.
+The exact hard-core Mayer product is expanded over finite edge subsets.
+The connected signed sum is the unnormalized Ursell coefficient; its
+tree case and disconnected case are evaluated, and each connected subset
+contains an actual spanning tree. General tree-graph cancellation and
+infinite cluster convergence remain separate tasks. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Compat" => p4Q2PZ37AWQ_compatible
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+
+variable {n k : ℕ}
+
+def p4Q2PZ37AWY_graph [NeZero n] (gamma : Fin k → Plaquette n → ℕ) :
+    SimpleGraph (Fin k) :=
+  SimpleGraph.fromRel (fun i j => Incompat (gamma i) (gamma j))
+
+local notation "Graph" => p4Q2PZ37AWY_graph
+
+def p4Q2PZ37AWY_orderedEdges (H : SimpleGraph (Fin k)) : Finset (Fin k × Fin k) :=
+  Finset.univ.filter (fun e => e.1 < e.2 ∧ H.Adj e.1 e.2)
+
+local notation "OE" => p4Q2PZ37AWY_orderedEdges
+
+def p4Q2PZ37AWY_edgeGraph (E : Finset (Fin k × Fin k)) : SimpleGraph (Fin k) :=
+  SimpleGraph.fromRel (fun i j => (i, j) ∈ E)
+
+local notation "EG" => p4Q2PZ37AWY_edgeGraph
+
+def p4Q2PZ37AWY_connectedEdges (H : SimpleGraph (Fin k)) :
+    Finset (Finset (Fin k × Fin k)) :=
+  (OE H).powerset.filter (fun E => (EG E).Connected)
+
+local notation "CE" => p4Q2PZ37AWY_connectedEdges
+
+def p4Q2PZ37AWY_treeEdges (H : SimpleGraph (Fin k)) :
+    Finset (Finset (Fin k × Fin k)) :=
+  (OE H).powerset.filter (fun E => (EG E).IsTree)
+
+local notation "TE" => p4Q2PZ37AWY_treeEdges
+
+def p4Q2PZ37AWY_ursell (H : SimpleGraph (Fin k)) : ℝ :=
+  ∑ E ∈ CE H, (-1 : ℝ) ^ E.card
+
+local notation "Ursell" => p4Q2PZ37AWY_ursell
+
+def p4Q2PZ37AWY_clusterCoefficient [NeZero n] (gamma : Fin k → Plaquette n → ℕ) : ℝ :=
+  Ursell (Graph gamma)
+
+def p4Q2PZ37AWY_mayerFactor [NeZero n] (gamma : Fin k → Plaquette n → ℕ)
+    (e : Fin k × Fin k) : ℝ :=
+  if (Graph gamma).Adj e.1 e.2 then -1 else 0
+
+local notation "Factor" => p4Q2PZ37AWY_mayerFactor
+
+def p4Q2PZ37AWY_pairProduct [NeZero n] (gamma : Fin k → Plaquette n → ℕ) : ℝ :=
+  ∏ e ∈ OE (⊤ : SimpleGraph (Fin k)), (Factor gamma e + 1)
+
+local notation "PairProduct" => p4Q2PZ37AWY_pairProduct
+
+theorem p4Q2PZ37AWY_incompatible_symm [NeZero n] (r s : Plaquette n → ℕ)
+    (h : Incompat r s) : Incompat s r := by
+  __SLOT_incompatible_symm__
+
+theorem p4Q2PZ37AWY_incompatible_self [NeZero n] (r : Plaquette n → ℕ)
+    (hr : Poly r) : Incompat r r := by
+  __SLOT_incompatible_self__
+
+theorem p4Q2PZ37AWY_graph_adj [NeZero n] (gamma : Fin k → Plaquette n → ℕ)
+    (i j : Fin k) : (Graph gamma).Adj i j ↔ i ≠ j ∧ Incompat (gamma i) (gamma j) := by
+  __SLOT_graph_adj__
+
+theorem p4Q2PZ37AWY_repeated_adj [NeZero n] (gamma : Fin k → Plaquette n → ℕ)
+    (i j : Fin k) (hne : i ≠ j) (heq : gamma i = gamma j) (hp : Poly (gamma i)) :
+    (Graph gamma).Adj i j := by
+  __SLOT_repeated_adj__
+
+theorem p4Q2PZ37AWY_compatible_iff [NeZero n] (gamma : Fin k → Plaquette n → ℕ)
+    (hg : ∀ i, Poly (gamma i)) :
+    (∀ i j, i ≠ j → ¬ Incompat (gamma i) (gamma j)) ↔
+      Function.Injective gamma ∧ Compat ((Finset.univ : Finset (Fin k)).image gamma) := by
+  __SLOT_compatible_iff__
+
+theorem p4Q2PZ37AWY_ordered_mem (H : SimpleGraph (Fin k)) (e : Fin k × Fin k) :
+    e ∈ OE H ↔ e.1 < e.2 ∧ H.Adj e.1 e.2 := by
+  __SLOT_ordered_mem__
+
+theorem p4Q2PZ37AWY_ordered_mono (H K : SimpleGraph (Fin k)) (h : H ≤ K) :
+    OE H ⊆ OE K := by
+  __SLOT_ordered_mono__
+
+theorem p4Q2PZ37AWY_edgeGraph_ordered (H : SimpleGraph (Fin k)) :
+    EG (OE H) = H := by
+  __SLOT_edgeGraph_ordered__
+
+theorem p4Q2PZ37AWY_ordered_edgeGraph (E : Finset (Fin k × Fin k))
+    (hE : ∀ e ∈ E, e.1 < e.2) : OE (EG E) = E := by
+  __SLOT_ordered_edgeGraph__
+
+theorem p4Q2PZ37AWY_edgeGraph_le (H : SimpleGraph (Fin k))
+    (E : Finset (Fin k × Fin k)) (h : E ⊆ OE H) : EG E ≤ H := by
+  __SLOT_edgeGraph_le__
+
+theorem p4Q2PZ37AWY_connected_mem (H : SimpleGraph (Fin k))
+    (E : Finset (Fin k × Fin k)) : E ∈ CE H ↔ E ⊆ OE H ∧ (EG E).Connected := by
+  __SLOT_connected_mem__
+
+theorem p4Q2PZ37AWY_tree_mem (H : SimpleGraph (Fin k))
+    (E : Finset (Fin k × Fin k)) : E ∈ TE H ↔ E ⊆ OE H ∧ (EG E).IsTree := by
+  __SLOT_tree_mem__
+
+theorem p4Q2PZ37AWY_tree_subset_connected (H : SimpleGraph (Fin k)) :
+    TE H ⊆ CE H := by
+  __SLOT_tree_subset_connected__
+
+theorem p4Q2PZ37AWY_tree_cover (H : SimpleGraph (Fin k))
+    (E : Finset (Fin k × Fin k)) (hE : E ∈ CE H) :
+    ∃ T ∈ TE H, T ⊆ E := by
+  __SLOT_tree_cover__
+
+theorem p4Q2PZ37AWY_tree_nonempty_iff (H : SimpleGraph (Fin k)) :
+    (TE H).Nonempty ↔ H.Connected := by
+  __SLOT_tree_nonempty_iff__
+
+theorem p4Q2PZ37AWY_ursell_disconnected (H : SimpleGraph (Fin k))
+    (hc : ¬ H.Connected) : Ursell H = 0 := by
+  __SLOT_ursell_disconnected__
+
+theorem p4Q2PZ37AWY_ursell_tree (H : SimpleGraph (Fin k)) (ht : H.IsTree) :
+    Ursell H = (-1 : ℝ) ^ (OE H).card := by
+  __SLOT_ursell_tree__
+
+theorem p4Q2PZ37AWY_ursell_singleton (H : SimpleGraph (Fin 1)) : Ursell H = 1 := by
+  __SLOT_ursell_singleton__
+
+theorem p4Q2PZ37AWY_cluster_disconnected [NeZero n]
+    (gamma : Fin k → Plaquette n → ℕ) (hc : ¬ (Graph gamma).Connected) :
+    p4Q2PZ37AWY_clusterCoefficient gamma = 0 := by
+  __SLOT_cluster_disconnected__
+
+theorem p4Q2PZ37AWY_pair_product_expansion [NeZero n]
+    (gamma : Fin k → Plaquette n → ℕ) :
+    PairProduct gamma = ∑ E ∈ (OE (Graph gamma)).powerset, (-1 : ℝ) ^ E.card := by
+  __SLOT_pair_product_expansion__
+
+theorem p4Q2PZ37AWY_pair_product_indicator [NeZero n]
+    (gamma : Fin k → Plaquette n → ℕ) (hg : ∀ i, Poly (gamma i)) :
+    PairProduct gamma =
+      if Function.Injective gamma ∧ Compat ((Finset.univ : Finset (Fin k)).image gamma)
+      then 1 else 0 := by
+  __SLOT_pair_product_indicator__
+
+theorem p4Q2PZ37AWY_mayer_family_indicator [NeZero n]
+    (gamma : Fin k → Plaquette n → ℕ) (hg : ∀ i, Poly (gamma i)) :
+    (∑ E ∈ (OE (Graph gamma)).powerset, (-1 : ℝ) ^ E.card) =
+      if Function.Injective gamma ∧ Compat ((Finset.univ : Finset (Fin k)).image gamma)
+      then 1 else 0 := by
+  __SLOT_mayer_family_indicator__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_graph
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_orderedEdges
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_edgeGraph
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_connectedEdges
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_treeEdges
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ursell
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_clusterCoefficient
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_mayerFactor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_pairProduct
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_incompatible_symm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_incompatible_self
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_graph_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_repeated_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_compatible_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ordered_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ordered_mono
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_edgeGraph_ordered
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ordered_edgeGraph
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_edgeGraph_le
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_connected_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_tree_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_tree_subset_connected
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_tree_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_tree_nonempty_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ursell_disconnected
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ursell_tree
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_ursell_singleton
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_cluster_disconnected
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_pair_product_expansion
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_pair_product_indicator
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWY_mayer_family_indicator
