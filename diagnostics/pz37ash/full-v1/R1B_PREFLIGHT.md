@@ -1,0 +1,2 @@
+# ASH preflight review — R1B, untested
+R1A preserved and not executed. Before the first sandbox, use the same explicit finrank/cardinality normalization pattern as the certified ARY_projected_approx proof (simpa [U] using finrank_range_le_card). This avoids relying on definitional equality of Fintype.card (Fin d) and d. No change to statements, imports, assumptions, or audit targets. Only R1B will run. This is static review, not a recorded Lean failure or success.

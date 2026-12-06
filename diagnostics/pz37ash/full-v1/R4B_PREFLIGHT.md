@@ -1,0 +1,2 @@
+# ASH R4B preflight correction — untested
+R4A commit a30981bef6707ed39df17f3b6a60825724d09ee7 was submitted before noticing that the automated binder rename also replaced the two continuous-linear-map notation tokens →L[ℝ] with →ker[ℝ]. Restore precisely those two tokens. Preserve R4A and its pack; select only R4B in pack-r6. This is a detected source defect, not an observed Lean result. All public signatures and mathematical assumptions unchanged. R3A parser failure still leaves the abstract repair untested. Independent CI only after direct Lean and real MCP GREEN.
