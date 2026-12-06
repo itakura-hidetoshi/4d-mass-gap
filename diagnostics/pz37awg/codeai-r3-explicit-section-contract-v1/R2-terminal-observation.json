@@ -1,0 +1,95 @@
+{
+  "run_id": 47467929837,
+  "job_id": 145509303881,
+  "artifact_id": 15911165112,
+  "artifact_size_bytes": 281152,
+  "artifact_sha256": "a20ff29257d27a50f334ccf9edafa6d77727d684c5f6c35b4d67bbfc5ea748fd",
+  "archive_summary_sha256": "0d199e873ab7620c83b7d3d36ed314e7e0ff75d968426b8b5373e4bfd97791db",
+  "job_log_summary_sha256": "4835a0a7d72e7d71723ddf18b86074fb6c1938783d486c59d4ead1d03b9f452c",
+  "source_head": "f1c31a31fd6975a5584e2434bac7502b77bae41c",
+  "canonical_head": "8600a6d1ac9c077ca7daf0fb05014ce223effdc3",
+  "mcp_calls": 6,
+  "candidates": [
+    {
+      "candidate": "AWGR2A1",
+      "source_sha256": "efb3d7638816a66be587caa7c6fa4d07225c643cb10749629d6c6ccca868eb1f",
+      "source_blob": "b0bf206100b880b4e970b4da74bc4d972247bbb1",
+      "all_terminal_diagnostics": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 91,
+          "message": "automatically included section variable(s) unused in theorem `MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_pin_univ`:\n  [DecidableEq E]\n  [(e : E) → Fintype (I e)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq E] [(e : E) → Fintype (I e)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        }
+      ],
+      "classification": {
+        "standard_only": 19,
+        "diagnostic_standard_only": 1,
+        "sorryAx_dependent": 0,
+        "unobserved": 0
+      }
+    },
+    {
+      "candidate": "AWGR2A2",
+      "source_sha256": "08e58abfe8290de80db24c632083fb42a506e4877f93703026e70840cf8b6516",
+      "source_blob": "4449cdcf55b5eda460f019421916f185f767b0c9",
+      "all_terminal_diagnostics": [
+        {
+          "column": 1,
+          "lean_tags": null,
+          "line": 91,
+          "message": "automatically included section variable(s) unused in theorem `MGAP4D.MathlibAnalytic.p4Q2PZ37AWG_pin_univ`:\n  [DecidableEq E]\n  [(e : E) → Fintype (I e)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq E] [(e : E) → Fintype (I e)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        }
+      ],
+      "classification": {
+        "standard_only": 19,
+        "diagnostic_standard_only": 1,
+        "sorryAx_dependent": 0,
+        "unobserved": 0
+      }
+    }
+  ],
+  "archive_files": {
+    "AWG/AWGR2A1/full-source-evaluation.json": "aa01516a8cbb3810187dfdfe0c9e0af2eec66571e2e3922bed4d9b3c019273b5",
+    "AWG/AWGR2A1/mcp-observation-1.json": "4f60fbb14398ea62df1260aba36cbde20b8d498749d18029354ca45ae7efa24b",
+    "AWG/AWGR2A1/receipt.json": "32de390a268b1af583e9708b4a2f0682fb9a5215c80c05ad2b68942fc93b3bb8",
+    "AWG/AWGR2A2/full-source-evaluation.json": "cd60115f033c6a251d468df52601f32225a0a17bb51a8c5db472547ceb76299b",
+    "AWG/AWGR2A2/mcp-observation-1.json": "228ebd98404443c6d6ba317b0d07c94f2989fc94f8b032eb1f3788851c49486f",
+    "AWG/AWGR2A2/receipt.json": "1dff2e079f70c48039ee7044ece8f1590d31a8299f9684711dab313dd0aee96f",
+    "internal-repair/R1/slot-1-97/goal.json": "09763b5298f9abf1f98facb13225b678e19592f5bded81c2c0c74b7201df41d8",
+    "internal-repair/R1/slot-1-97/trials.json": "b1405989990eda886896bb6e33a67b6b0f071fead943b9abbec61d80128338c8",
+    "internal-repair/R1/repair-selection.json": "62f35e56f1c4314f55d4af0a1c2cccb5d4766024819a4eddc291ecb336169325",
+    "internal-repair/R2/slot-1-97/goal.json": "7628b3a8b13a1e142392f547a7080120972d1dca615189d2f450f9658dee0beb",
+    "internal-repair/R2/slot-1-97/trials.json": "ce4852b00041fe3be54b13f742ff85caf8f45ece314f570f2ec20b7d8cb3294f",
+    "internal-repair/R2/repair-selection.json": "17b0ee20e707578d2446d9c2f8d0e5c712a0aefb2f8db994b0affdc423946655",
+    "R1-complete-history/terminal-observation.json": "7e071aaaadfc4011721d40b6e8262f0c2b7c6d32912f7fce68010526530a103f"
+  },
+  "selected_repair_input": "AWGR2A1",
+  "reason": "Both A1 and A2 carry the same terminal warning. Preserve the explicit simp proof from A1 instead of the unsuccessful aesop substitution.",
+  "lean_linter_source": {
+    "repo": "leanprover/lean4",
+    "ref": "v4.30.0-rc2",
+    "path": "src/Lean/Elab/MutualDef.lean",
+    "blob": "3f6e14799923584bd7a461916ff36cce39e08d5d",
+    "scope": "Explicit includedVars retained, no lint options changed."
+  },
+  "expected_repair_lines": 301,
+  "expected_repair_sha256": "c496d77ae36afd23f5beabf99495dd6debe76235fb4dcf5d6094523012808ed6",
+  "expected_repair_blob": "6bbc3e9de113352828054440ae3a2f4850bbea86",
+  "exact_edits": [
+    {
+      "kind": "name_section_instances",
+      "old_text": "variable {E : Type} [DecidableEq E] {I : E → Type} [∀ e, Fintype (I e)]",
+      "new_text": "variable {E : Type} [instE : DecidableEq E] {I : E → Type} [instI : ∀ e, Fintype (I e)]"
+    },
+    {
+      "kind": "retain_original_section_instances",
+      "old_text": "theorem p4Q2PZ37AWG_pin_univ",
+      "new_text": "include instE instI in\ntheorem p4Q2PZ37AWG_pin_univ"
+    }
+  ]
+}
