@@ -1,0 +1,5 @@
+# ASL R2A failure / R3A minimal lint repair — TEST_REQUIRED
+
+R2A #46202388524 job 141157343543; direct Lean 40.211s, exit 1, one diagnostic, MCP not called. Candidate blob 0def3c1413c1ead52b75df443f954ed37889d39f, SHA256 dfeb6a1cd17ad13bbd6ad7fabc38739e34056e1b61ef33dab9de61361e670584. All fifteen public axiom lists contain only standard axioms; no sorryAx printed. This is NOT a successful candidate because strict lint rejected a redundant change tactic at line 139. All previous R1B diagnostics are resolved. Exact ASK base unchanged, cache relay #46198849661 SUCCESS. Evidence artifacts: [{"id":15286053166,"name":"warm-lean-reusable-evidence","expired":false}].
+
+Read full R2A and prior fixed dependency APIs. In degreeWeight_succ, omega already proves the arithmetic step; the change tactic is definitionally identical to the existing goal and is rejected by linter.unusedTactic. Remove exactly that line; no changes to any statement, assumptions, imports, other tactics, heartbeat limits or lint policy. Preserve R1A/R1B/R2A and exclude them from subsequent runs. R3A must pass fresh direct Lean and real MCP before independent CI.
