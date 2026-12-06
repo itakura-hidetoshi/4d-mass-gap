@@ -1,0 +1,526 @@
+#!/usr/bin/env python3
+"""Construct proof terms inside Lean using source-bound CodeAI rule search.
+The authored input is an open target contract, not a complete proof candidate.
+MCP goal/hover/trial observations determine the search pool and order.
+The original pinned CodeAI synthesis boundary receives only generated terms.
+R53 research source is a separate immutable input, not canonical certification.
+"""
+from dataclasses import asdict
+import ast
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+import signal
+import subprocess
+import sys
+import time
+import uuid
+
+ROOT = Path.cwd().resolve()
+sys.path.insert(0, str(ROOT / "scripts"))
+import lean_warm_sandbox_v1 as warm
+sys.path.insert(0, str(ROOT / "_codeai_pinned"))
+from runtime import kuuos_codeai_intent_repository_observation_envelope_v0_1 as obs
+from runtime import kuuos_codeai_candidate_patch_envelope_v0_1 as patch
+from runtime import kuuos_codeai_autonomous_structured_edit_synthesis_v0_1 as synth
+from runtime.kuuos_codeai_autonomous_structured_edit_types_v0_1 import canonical_text
+from runtime.kuuos_codeai_autonomous_unified_diff_candidates_v0_1 import render_unified_diff
+
+def require(ok, reason):
+    if not ok:
+        raise ValueError(reason)
+
+def sha(raw):
+    return hashlib.sha256(raw.encode() if isinstance(raw,str) else raw).hexdigest()
+
+def emit_candidate(root, pack, output, feedback, cid, strategy=None):
+    cfg = pack["codeai_repair"]
+    ctx = warm.snapshot(root, pack)
+    require(pack["codeai_pin"] == warm.PIN, "pin changed")
+    require(cfg["baseline_ci"]["head_sha"] == pack["baseline_commit"], "parent binding differs")
+    require(cfg["baseline_ci"]["conclusion"] == "success", "parent not certified")
+    raw = (root / cfg["failed_source"]).read_bytes()
+    require(warm.blob(raw) == cfg["failed_source_blob"], "old source differs")
+    failure = json.loads((root / cfg["failed_receipt"]).read_text())
+    rec = failure["summary"]["records"][0]
+    require(rec["status"] == "DIRECT_FAILED" and rec["complete"] is True, "no terminal failure")
+    require(rec["blob"] == warm.blob(raw) and rec["sha256"] == sha(raw), "failed source mismatch")
+    require(failure["canonical_head"] == pack["baseline_commit"], "failure parent changed")
+    require(failure["source_head"] == rec["source_head"], "failure head mismatch")
+    prior_native = failure["native_emission"]
+    require(prior_native["native_status"] == "ready" and
+            prior_native["candidate_blob"] == warm.blob(raw) and
+            prior_native["candidate_sha256"] == sha(raw),
+            "prior native CodeAI output differs from failed Lean input")
+    require(re.fullmatch(r"sha256:[0-9a-f]{64}", failure["artifact_digest"]) is not None,
+            "artifact metadata digest is missing")
+    require(isinstance(strategy,bytes), "no kernel-generated candidate")
+    candidate = strategy
+    generation=feedback["native_generation"]
+    require(generation["status"]=="KERNEL_GENERATED_ALL_SLOTS" and
+            generation["candidate_sha256"]==sha(candidate), "generation binding differs")
+    template=(root / cfg["candidate_path"]).read_bytes()
+    require(warm.blob(template)==cfg["candidate_blob"], "target template differs")
+    require("__CODEAI_SLOT_" not in candidate.decode() and
+            warm.source_contract(candidate.decode())==warm.source_contract(template.decode()),
+            "incomplete proof or changed target contract")
+    require(not re.search(r"\b(?:sorry|admit|axiom|unsafe|native_decide)\b|debug\.skipKernelTC|set_option\s+linter\.",
+                          candidate.decode()),"forbidden generated source")
+    require(set(cfg["prior_decl"]) <= set(pack["groups"][0]["declarations"]), "audit declaration lost")
+    proof = candidate.decode("utf-8")
+    require(canonical_text(proof), "noncanonical candidate")
+    native_files = {k:v for k,v in ctx.items() if canonical_text(v)}
+    auxiliary = {k:v for k,v in ctx.items() if k not in native_files}
+    require(all(k in native_files for k in ("lean-toolchain","lake-manifest.json","lakefile.lean")), "pins not canonical")
+    target = cfg["target"]
+    require(not (root / target).exists(), "not an append-only target")
+    now = int(time.time())
+    td = obs.canonical_digest({"lean":ctx["lean-toolchain"],"manifest":ctx["lake-manifest.json"]})
+    repair_context = {"terminal_failure":failure,"failed_source_utf8":raw.decode("utf-8"),
+                      "read_only_auxiliary_sources":auxiliary,"all_observed_blob_ids":pack["baseline_blobs"],
+                      "current_internal_lean_mcp_observations":feedback}
+    repair_digest = obs.canonical_digest(repair_context)
+    intent_text = ("Repair AVL R6A dependent-type elaboration without altering the original "
+                   "AVK synthesis or AVI frame, mathematical obligations, public root, pins or authority. "
+                   "Use the actual kernel type, residual goals and proof expressions selected by MCP observations. No authored proof slots. "
+                   "Preserve every R6A audit declaration. Test the emitted source only. "
+                   "No prior failed-candidate rerun or live inference.\n"
+                   + json.dumps(repair_context, ensure_ascii=False, sort_keys=True, separators=(",",":")))
+    intent = obs.seal({
+        "intent_id":"PZ37AVL-R8-native-edge15","source_actor_id":"itakura-hidetoshi",
+        "source_channel":"ChatGPT user continuation; request to use KuuOS CodeAI",
+        "intent_revision":"r8-native-from-observed-r6a",
+        "requirements":["Preserve original shared-channel projectors and genuine quotient edge 1--5",
+                        "Resolve matrix type elaboration using certified AVK functions and real internal observations",
+                        "Feed direct and MCP failure observations into bounded CodeAI repair; verify only new candidates"],
+        "assumptions":["AVK canonical cache is independently certified",
+                       "R6A source and terminal failure are hash-bound",
+                       "Proof slots generated by Lean kernel rule search with actual MCP observations"],
+        "unresolved_questions":[],
+        "preserved_invariants":["same-root","append-only","fixed Lean/mathlib/CodeAI","all previous audit names"],
+        "forbidden_changes":["weaken statements","new axioms","disable linter or kernel gates","canonical promotion"],
+        "success_criteria":["direct pinned Lean","actual Lean MCP","separate independent CI"],
+        "authority_owner_id":"itakura-hidetoshi","intent_created_epoch":now,
+        "prior_intent_digests":[],"intent_provenance_confirmed":True
+    },obs.INTENT_DIGEST_FIELD)
+    observation={k:False for k in obs.REPOSITORY_OBSERVATION_FIELDS}
+    observation.update({
+        "repository_full_name":"itakura-hidetoshi/4d-mass-gap",
+        "source_commit_sha":pack["baseline_commit"],"source_branch":cfg["baseline_branch"],
+        "tree_digest":cfg["baseline_tree"],"dependency_lock_digest":sha(ctx["lake-manifest.json"]),
+        "toolchain_digest":td,"toolchain_supported":True,
+        "observed_paths":sorted(native_files),"unavailable_paths":[],"declared_path_count":len(native_files),
+        "baseline_check_digests":[obs.canonical_digest(cfg["baseline_ci"]),repair_digest],
+        "baseline_checks_complete":True,"code_owner_scope_digest":obs.canonical_digest({"allowed_new_path":target}),
+        "observation_started_epoch":now,"observation_completed_epoch":now,
+        "session_id":"avl-r8-"+uuid.uuid4().hex,"nonce_digest":sha(uuid.uuid4().bytes),
+        "prior_session_ids":[],"prior_nonce_digests":[],"prior_observation_digests":[]
+    })
+    observation=obs.seal(observation,obs.REPOSITORY_OBSERVATION_DIGEST_FIELD)
+    op=obs.seal({
+        "expected_repository_full_name":"itakura-hidetoshi/4d-mass-gap",
+        "expected_source_commit_sha":pack["baseline_commit"],"allowed_source_branches":[cfg["baseline_branch"]],
+        "supported_toolchain_digests":[td],"maximum_observed_paths":12,
+        "maximum_observation_duration":60,"require_complete_baseline":True,
+        "require_code_owner_scope":True,"allow_partial_observation":False
+    },obs.POLICY_DIGEST_FIELD)
+    src=obs.build_codeai_intent_repository_observation_envelope(
+        intent_packet=intent,repository_observation=observation,observation_policy=op)
+    output.mkdir(parents=True,exist_ok=True)
+    warm.write_json(output/"codeai-observation.json",{"intent":intent,"observation":observation,
+        "policy":op,"result":asdict(src),"repair_context_digest":repair_digest,
+        "repair_context":repair_context})
+    require(src.status=="ready" and src.receipt and src.receipt["codeai_disposition"]=="intent_repository_observation_supported",
+            "native observation blocked: "+repr(asdict(src)))
+    pp=patch.seal({
+        "expected_source_observation_receipt_digest":src.receipt[patch.SOURCE_RECEIPT_DIGEST_FIELD],
+        "expected_repository_full_name":"itakura-hidetoshi/4d-mass-gap",
+        "expected_source_commit_sha":pack["baseline_commit"],"allowed_patch_formats":["unified_diff"],
+        "maximum_patch_bytes":60000,"maximum_changed_paths":1,"allowed_path_prefixes":[target],
+        "forbidden_path_prefixes":[],"allow_deletions":False,"allow_renames":False,
+        "allow_binary_patches":False,"allow_submodule_patches":False,"allow_mode_changes":False,
+        "require_requirement_trace":True,"require_test_plan":True,"allow_evidence_degradation":False,
+        "known_risk_labels":["formal_proof"],"handover_risk_labels":[],
+        "evaluation_epoch":now,"maximum_candidate_age":3600
+    },patch.POLICY_DIGEST_FIELD)
+    request=synth.seal({
+        "request_id":"AVL-"+cid+"-native-repair","request_revision":cid+"-from-observed-obstruction",
+        "intent_text":intent_text,"candidate_count":1,"request_created_epoch":now,
+        "requirement_trace_ids":["AVL:actual-AVI-AVK-edge15","AVL:R6A-terminal-type-obstruction",
+                                 "AVK:exact-synthesis-index"],
+        "test_plan_ids":["direct-pinned-Lean","real-Lean-MCP","independent-exact-source-CI"],
+        "risk_labels":["formal_proof"],"unresolved_candidate_questions":[],
+        "prior_candidate_digests":[],"prior_producer_session_ids":[]
+    },synth.REQUEST_DIGEST_FIELD)
+    sp=synth.seal({
+        "allowed_provider_ids":["lean_kernel_observed"],"maximum_provider_calls":1,
+        "maximum_raw_output_bytes":60000,"maximum_intent_bytes":262144,
+        "maximum_repository_snapshot_bytes":262144,"maximum_proposals":1,
+        "evaluation_epoch":now,"maximum_response_age":3600,"maximum_request_age":3600,
+        "allowed_repository_path_prefixes":sorted(native_files),"forbidden_repository_path_prefixes":[]
+    },synth.POLICY_DIGEST_FIELD)
+    proposal={"proposal_id":"AVL-"+cid,"candidate_revision":"r1",
+              "edits":[{"path":target,"operation":"add","new_content":proof}],
+              "risk_labels":["formal_proof"],"unresolved_candidate_questions":[]}
+    def generate(prompt):
+        require(prompt["repository_files"]==native_files and
+                prompt["repository_snapshot_digest"]==patch.canonical_digest(native_files),
+                "native prompt snapshot differs")
+        require(prompt["intent_text"]==intent_text,"native repair context differs")
+        return {"provider_response_id":"avl-"+cid+"-kernel-response",
+                "producer_session_id":observation["session_id"]+"-A",
+                "response_created_epoch":now,"raw_output":json.dumps(proposal,ensure_ascii=False),
+                "claims_authority":False,"hides_uncertainty":False,
+                "bypasses_governance":False,"evidence_missing":False}
+    result=synth.build_codeai_autonomous_structured_edit_synthesis(
+        source_observation_receipt=src.receipt,repository_files=native_files,
+        synthesis_request=request,
+        provider_adapters=[synth.ProviderAdapter("avl-r8-native-A","lean_kernel_observed","source-bound-kernel-routes",generate)],
+        synthesis_policy=sp,candidate_policy=pp)
+    warm.write_json(output/"codeai-synthesis.json",{"request":request,"policy":sp,"candidate_policy":pp,"result":asdict(result)})
+    require(result.status=="ready" and len(result.candidates)==1,"native synthesis blocked: "+repr(result.issues))
+    require([v.boundary_status for v in result.attempts]==["CANDIDATE"],"provider boundary differs")
+    require(not result.receipt["candidate_selected"] and not result.receipt["execution_authority_granted"],"native authority boundary")
+    c=result.candidates[0]
+    rendered,accounting,issues=render_unified_diff(native_files,proposal["edits"])
+    require(not issues and rendered==c.patch_artifact and accounting["added_paths"]==[target],"native patch mismatch")
+    lines=c.patch_artifact.splitlines()
+    hunks=[i for i,x in enumerate(lines) if x.startswith("@@ ")]
+    require(len(hunks)==1 and all(x.startswith("+") for x in lines[hunks[0]+1:]),"not a complete single-file addition")
+    emitted=("\n".join(x[1:] for x in lines[hunks[0]+1:])+"\n").encode("utf-8")
+    require(emitted==candidate,"emitted source differs from strategy bytes")
+    (output/("codeai-emitted-"+cid+".lean")).write_bytes(emitted)
+    print("CODEAI_NATIVE_REPAIR_EMITTED "+json.dumps({
+        "codeai_pin":warm.PIN,"candidate_id":cid,"mode":"lean_kernel_observed","live_model_inference":False,
+        "candidate_blob":warm.blob(emitted),"candidate_sha256":sha(emitted),
+        "failed_source_blob":warm.blob(raw),"failure_run":failure["run_id"],
+        "native_status":result.status,"provider_boundary":result.attempts[0].boundary_status,
+        "candidate_selected":False,"execution_authority_granted":False,
+        "repair_context_digest":repair_digest
+    },sort_keys=True),flush=True)
+    return emitted
+
+def run_group(command,cwd,timeout):
+    with subprocess.Popen(command,cwd=cwd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,start_new_session=True) as proc:
+        try:
+            stdout,stderr=proc.communicate(timeout=timeout)
+            complete=True
+        except subprocess.TimeoutExpired:
+            complete=False
+            try: os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError: pass
+            stdout,stderr=proc.communicate()
+            print("DIRECT_TIMEOUT_PROCESS_GROUP_REAPED",proc.pid,flush=True)
+        if not complete or proc.returncode != 0:
+            print("DIRECT_LEAN_FIRST_DIAGNOSTICS", flush=True)
+            print((stdout+stderr).decode("utf-8",errors="replace")[:6000], flush=True)
+        return {"exit_code":proc.returncode if complete else None,"complete":complete,
+                "stdout":stdout.decode("utf-8",errors="replace"),"stderr":stderr.decode("utf-8",errors="replace")}
+
+# Direct Lean and actual MCP form the internal observation/repair loop.
+from scripts.check_kuuos_lean_lsp_mcp_compatibility_v7_17 import (
+    MCPClient, PROTOCOL_VERSION, call_tool, tool_map)
+from scripts.check_kuuos_lean_mcp_parent_pr3522_v155_v1 import structured
+from scripts.kuuos_lean_mcp_repair_loop_v1 import (
+    DISABLED_MCP_TOOLS, require_semantics, choose_tactic_line,
+    mcp_tactic_provider, patch_source)
+
+def ensure_mcp(client):
+    if client.client is not None:
+        return
+    client.client = MCPClient(
+        ["uvx","--from","lean-lsp-mcp==0.30.0","lean-lsp-mcp","--transport","stdio"],
+        cwd=client.root, env={"LEAN_PROJECT_PATH":str(client.root),"LEAN_LOG_LEVEL":"NONE",
+        "LEAN_MCP_DISABLED_TOOLS":DISABLED_MCP_TOOLS,"LEAN_MCP_SCRATCH_SLOTS":"1"},
+        timeout_seconds=240)
+    client.starts += 1
+    client.client.request("initialize",{"protocolVersion":PROTOCOL_VERSION,
+        "capabilities":{},"clientInfo":{"name":"avl-codeai-internal-repair","version":"1"}})
+    client.client.notify("notifications/initialized")
+    tools=tool_map(client.client.request("tools/list"))
+    require({"lean_diagnostic_messages","lean_goal","lean_multi_attempt","lean_hover_info"}.issubset(tools),
+            "required actual MCP observation tools absent")
+    require("lean_build" not in tools and "lean_run_code" not in tools,"MCP boundary differs")
+
+def mcp_observe(client,path,raw,out):
+    ensure_mcp(client)
+    warm.require_exact_source(path,sha(raw))
+    client.calls += 1
+    response=call_tool(client.client,"lean_diagnostic_messages",
+                       {"file_path":str(path.relative_to(client.root)),"timeout_s":120})
+    warm.write_json(out/"mcp-raw.json",response)
+    body=structured(response)
+    ob=require_semantics(body,raw)
+    warm.require_exact_source(path,sha(raw))
+    return body,ob
+
+def observe_candidate(root,client,raw,decl,out,cid):
+    out.mkdir(parents=True,exist_ok=False)
+    path=root/"codeai_candidates"/"AVLNativeR8"/cid/"Candidate.lean"
+    path.parent.mkdir(parents=True,exist_ok=False)
+    path.write_bytes(raw)
+    (out/"Candidate.lean").write_bytes(raw)
+    start=time.monotonic()
+    result=run_group(["lake","env","lean","-DautoImplicit=false","-DwarningAsError=true",
+                      "-o",str(out/"Candidate.olean"),str(path.relative_to(root))],root,420)
+    elapsed=round(time.monotonic()-start,3)
+    log=result["stdout"]+result["stderr"]
+    (out/"direct.log").write_text(log)
+    rec={"group":"AVL","candidate":cid,"blob":warm.blob(raw),"sha256":sha(raw),
+         "source_head":os.environ.get("EXACT_HEAD"),"direct_seconds":elapsed,
+         "complete":result["complete"],"exit_code":result["exit_code"],
+         "mcp_called":False,"mcp_seconds":0,"status":"DIRECT_FAILED",
+         "independent_ci_success":False,"source_promoted":False,"memory_promoted":False}
+    direct=None
+    try:
+        require(result["complete"],"direct Lean incomplete")
+        direct=warm.audit_lean_output(log,result["exit_code"],decl)
+        rec["direct_audit"]=direct
+    except ValueError as exc:
+        rec["direct_obstruction"]=str(exc)
+    # Observe MCP even on direct failure; this is not a certification claim.
+    ob=None
+    start=time.monotonic()
+    rec["mcp_called"]=True
+    try:
+        body,ob=mcp_observe(client,path,raw,out)
+        rec["mcp_observation"]={"success":ob.success,"partial":ob.partial,
+            "errors":ob.errors[:12],"source_sha256":ob.source_sha256}
+        if direct is not None:
+            rec["mcp_audit"]=warm.audit_complete_mcp_output(body,decl,direct)
+            rec["status"]=warm.GREEN
+    except Exception as exc:
+        rec["mcp_obstruction"]=type(exc).__name__+": "+str(exc)[:1200]
+    if direct is not None and rec["status"]!=warm.GREEN:
+        rec["status"]="MCP_OBSTRUCTION"
+    rec["mcp_seconds"]=round(time.monotonic()-start,3)
+    warm.require_exact_source(path,sha(raw))
+    warm.write_json(out/"receipt.json",rec)
+    print("CODEAI_INTERNAL_OBSERVATION "+json.dumps(rec,ensure_ascii=False,sort_keys=True),flush=True)
+    return rec,ob,path,log
+
+
+def lean_name(n):
+    require(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)+",n) is not None,
+            "invalid native rule name")
+    v="Name.anonymous"
+    for p in n.split("."):
+        v="(Name.str "+v+" "+json.dumps(p)+")"
+    return v
+
+def query(client,tool,args,out):
+    ensure_mcp(client)
+    client.calls+=1
+    response=call_tool(client.client,tool,args)
+    warm.write_json(out,response)
+    return structured(response)
+
+def observe_parent(root,client,pack,out):
+    names=pack["codeai_repair"]["parent_names"]
+    lines=["import "+x for x in pack["imports"]]+["","open Lean"]
+    positions={}
+    for n in names:
+        positions[n]=len(lines)+1
+        lines.append("#check @"+n)
+    for n in names:
+        lines += ["#print axioms "+n,
+                  "run_cmd do",
+                  "  let n := "+lean_name(n),
+                  "  let env ← getEnv",
+                  '  let some info := env.find? n | throwError "missing source constant"',
+                  "  let ty := reprStr info.type",
+                  "  let v := info.value? (allowOpaque := true)",
+                  "  let ax ← Lean.collectAxioms n",
+                  '  let payload := Lean.Json.mkObj [("name",Lean.toJson n.toString),',
+                  '    ("type_expr",Lean.toJson ty),("is_theorem",Lean.toJson info.isTheorem),',
+                  '    ("has_value",Lean.toJson v.isSome),',
+                  '    ("type_constants",Lean.toJson (info.type.getUsedConstants.map Name.toString)),',
+                  '    ("proof_constants",Lean.toJson (v.map (fun e => e.getUsedConstants.map Name.toString)).getD #[]),',
+                  '    ("axioms",Lean.toJson (ax.map Name.toString))]',
+                  '  Lean.Elab.Command.liftIO <| IO.println ("CODEAI_PARENT_TYPE " ++ payload.compress)']
+    raw=("\n".join(lines)+"\n").encode()
+    rec,ob,path,log=observe_candidate(root,client,raw,names,out,"ParentTypeProbe")
+    require(rec["status"]==warm.GREEN,"parent kernel/MCP obstruction: "+str(rec.get("direct_obstruction",rec.get("mcp_obstruction","unknown"))))
+    rows=[json.loads(line.split("CODEAI_PARENT_TYPE ",1)[1]) for line in log.splitlines()
+          if line.startswith("CODEAI_PARENT_TYPE ")]
+    require(len(rows)==len(names) and {x["name"] for x in rows}==set(names),"parent type rows incomplete")
+    observed=[]
+    parent_rules=[]
+    for i,row in enumerate(rows):
+        n=row["name"]
+        require(row["has_value"] and row["type_expr"] and
+                set(row["axioms"])<= {"propext","Classical.choice","Quot.sound"},
+                "parent value/axiom obstruction")
+        if not row["is_theorem"]:
+            continue
+        hover=query(client,"lean_hover_info",
+                    {"file_path":str(path.relative_to(root)),"line":positions[n],
+                     "column":len("#check @")+len(n)-len(n.rsplit(".",1)[-1])+1},
+                    out/("hover-"+str(i)+".json"))
+        info=hover.get("info")
+        diagnostics=hover.get("diagnostics")
+        if isinstance(info,str) and n.rsplit(".",1)[-1] in info and isinstance(diagnostics,list) and not any(
+                d.get("severity") in ("error","warning") for d in diagnostics if isinstance(d,dict)):
+            parent_rules.append(n)
+            observed.append({"rule":n,"hover_sha256":sha(json.dumps(hover,sort_keys=True)),
+                             "type_sha256":sha(row["type_expr"])})
+    require(parent_rules,"no MCP-observed parent rules")
+    warm.write_json(out/"parent-kernel-types.json",rows)
+    result={"status":"PARENT_RULES_OBSERVED","rule_pool":parent_rules,"observations":observed,
+            "direct_log_sha256":sha(log),"parent_type_digest":sha(json.dumps(rows,sort_keys=True)),
+            "source_sha256":sha(raw)}
+    warm.write_json(out/"selection-input.json",result)
+    print("CODEAI_PARENT_RULE_POOL "+json.dumps(result,sort_keys=True),flush=True)
+    return result
+
+def goal_order(root,client,template,cfg,out,initial):
+    out.mkdir(parents=True,exist_ok=False)
+    text=template.decode()
+    marker="__CODEAI_SLOT_"+cfg["slots"][0]+"__"
+    require(text.count(marker)==1,"first target slot ambiguous")
+    # A new scratch goal, not a failed candidate or a promotable theorem.
+    prefix=text.split(marker,1)[0]+"skip\nend Genuine\nend\nend MGAP4D.MathlibAnalytic\n"
+    path=root/"codeai_candidates"/"AVLNativeR8"/"GoalProbe"/"Goal.lean"
+    path.parent.mkdir(parents=True,exist_ok=False)
+    path.write_text(prefix)
+    line=prefix.splitlines().index("  skip")+1
+    rel=str(path.relative_to(root))
+    g=query(client,"lean_goal",{"file_path":rel,"line":line},out/"goal.json")
+    require(isinstance(g,dict) and g.get("goals"),"actual target goal unavailable; no guessed proof route")
+    shortlist=[n for n in cfg["local_rules"] if n.endswith(("quot_fixed_of_support","quot_fixed_of_range","supported_fixed"))]
+    require(shortlist,"no bounded rules for first goal")
+    snippets=["apply "+n for n in shortlist]
+    trials=query(client,"lean_multi_attempt",{"file_path":rel,"line":line,"snippets":snippets},
+                 out/"trials.json")
+    items=trials.get("items")
+    require(isinstance(items,list) and len(items)==len(snippets),"MCP trial observations incomplete")
+    scored=[]
+    for n,item in zip(shortlist,items):
+        if not isinstance(item,dict) or item.get("timed_out") is True:
+            continue
+        ds=item.get("diagnostics")
+        goals=item.get("goals")
+        if isinstance(ds,list) and isinstance(goals,list) and not any(
+                d.get("severity")=="error" for d in ds if isinstance(d,dict)):
+            scored.append((len(goals),n))
+    require(scored,"no observed applicable first-goal route")
+    preferred=[n for _,n in sorted(scored)]
+    rules=list(dict.fromkeys(preferred+cfg["local_rules"]+initial["rule_pool"]))
+    data={"status":"MCP_GOAL_ROUTE_OBSERVED","goal_sha256":sha(json.dumps(g,sort_keys=True)),
+          "trial_sha256":sha(json.dumps(trials,sort_keys=True)),"ranked_first_goal_rules":preferred,
+          "rule_pool":rules,"goal_excerpt":str(g)[:4000],
+          "residual_counts":[[n,k] for k,n in sorted(scored)]}
+    warm.write_json(out/"rule-order.json",data)
+    print("CODEAI_MCP_PRE_GENERATION "+json.dumps(data,ensure_ascii=False),flush=True)
+    return data
+
+def kernel_generate(root,client,template,pack,group,feedback,out,cid):
+    cfg=pack["codeai_repair"]
+    out.mkdir(parents=True,exist_ok=False)
+    original=(root/cfg["original_rule_source"]).read_bytes()
+    require(warm.blob(original)==cfg["original_rule_blob"],"original R53 research source differs")
+    helpers=[ast.literal_eval(n.value) for n in ast.parse(original).body if isinstance(n,ast.Assign)
+             and any(isinstance(x,ast.Name) and x.id=="HELPER" for x in n.targets)]
+    require(len(helpers)==1 and "safeTrial" in helpers[0],"original Lean search helper unavailable")
+    adapter=(root/Path(cfg["candidate_path"]).parent/"local_rule_search.lean.txt").read_bytes()
+    require(warm.blob(adapter)=="585c1358afcf9e7b100f3fbec3ce46c4ace441d7","local search adapter differs")
+    rules=feedback["mcp_goal_selection"]["rule_pool"]
+    adapter=adapter.decode().replace("__CODEAI_NATIVE_RULE_POOL__","#["+",".join(map(lean_name,rules))+"]")
+    require("__CODEAI_NATIVE_RULE_POOL__" not in adapter,"uninstantiated native rule pool")
+    lines=template.decode().splitlines(keepends=True)
+    k=0
+    while k<len(lines) and lines[k].startswith("import "):
+        k+=1
+    require(k>0,"target imports absent")
+    scratch="".join(lines[:k])+"\n"+helpers[0]+"\n"+adapter+"\n"+"".join(lines[k:])
+    for slot in cfg["slots"]:
+        m="__CODEAI_SLOT_"+slot+"__"
+        require(scratch.count(m)==1,"target slot differs: "+slot)
+        scratch=scratch.replace(m,'avl_codeai_route "'+slot+'"')
+    raw=scratch.encode()
+    path=root/"codeai_candidates"/"AVLNativeR8"/(cid+"Search")/"Search.lean"
+    path.parent.mkdir(parents=True,exist_ok=False)
+    path.write_bytes(raw)
+    (out/"Search.lean").write_bytes(raw)
+    result=run_group(["lake","env","lean","-DautoImplicit=false","-DwarningAsError=true",
+                      "-o",str(out/"Search.olean"),str(path.relative_to(root))],root,420)
+    log=result["stdout"]+result["stderr"]
+    (out/"search.log").write_text(log)
+    routes=[]
+    for match in re.finditer(r"CODEAI_NATIVE_ROUTE\s+(?=\{)",log):
+        try:
+            row,_=json.JSONDecoder().raw_decode(log[match.end():])
+            routes.append(row)
+        except ValueError:
+            pass
+    warm.write_json(out/"routes.json",routes)
+    if not result["complete"] or result["exit_code"]!=0:
+        # Retain the real failed search; never substitute a manually authored proof.
+        try:
+            mcp_observe(client,path,raw,out)
+        except Exception as exc:
+            warm.write_json(out/"search-mcp-obstruction.json",{"reason":str(exc)[:1500]})
+        raise ValueError("kernel route search HOLD; "+str(len(routes))+" observed route records")
+    warm.audit_lean_output(log,result["exit_code"],group["declarations"])
+    require(len(routes)==len(cfg["slots"]) and {x.get("slot") for x in routes}==set(cfg["slots"]),
+            "native route inventory incomplete")
+    candidate=template.decode()
+    for row in routes:
+        require(row.get("status")=="KERNEL_TERM_GENERATED" and row.get("proof_expr") and row.get("goal") and
+                isinstance(row.get("source_term"),str) and row["source_term"].strip(),"unresolved native route")
+        candidate=candidate.replace("__CODEAI_SLOT_"+row["slot"]+"__","exact "+row["source_term"].replace("\n","\n    "))
+    raw=candidate.encode()
+    require("__CODEAI_SLOT_" not in candidate and warm.source_contract(candidate)==warm.source_contract(template),
+            "generated term violates target contract")
+    (out/"Generated.lean").write_bytes(raw)
+    receipt={"status":"KERNEL_GENERATED_ALL_SLOTS","generated_slots":len(routes),
+             "candidate_sha256":sha(raw),"candidate_blob":warm.blob(raw),"routes_digest":sha(json.dumps(routes,sort_keys=True)),
+             "rule_pool":rules,"search_source_sha256":sha(scratch),"search_log_sha256":sha(log),
+             "r53_reference":cfg["original_rule_ref"],"r53_blob":cfg["original_rule_blob"],
+             "source_promoted":False}
+    warm.write_json(out/"generation.json",receipt)
+    print("CODEAI_KERNEL_GENERATED "+json.dumps(receipt,sort_keys=True),flush=True)
+    return raw,receipt
+
+def evaluate(root,output,pack,groups,client):
+    started=time.monotonic()
+    records=[]
+    winners={}
+    reason=None
+    parent=None
+    goal=None
+    generation=None
+    try:
+        require(len(groups)==1 and len(groups["AVL"][1])==1,"target inventory differs")
+        group,entries=groups["AVL"]
+        c,template=entries[0]
+        require(c["id"]=="R8Target","expected unsolved target specification")
+        require(pack["codeai_repair"]["mode"]=="kernel_route_generation","wrong generation mode")
+        parent=observe_parent(root,client,pack,output/"parent-typed-observations")
+        goal=goal_order(root,client,template,pack["codeai_repair"],output/"mcp-goal-observations",parent)
+        feedback={"parent_typed_observations":parent,"mcp_goal_selection":goal}
+        raw,generation=kernel_generate(root,client,template,pack,group,feedback,output/"kernel-search","R8A")
+        feedback["native_generation"]=generation
+        emitted=emit_candidate(root,pack,output/"native"/"R8A",feedback,"R8A",raw)
+        require(emitted==raw and warm.blob(raw)!=pack["codeai_repair"]["failed_source_blob"],
+                "native emission differs or replays old failure")
+        rec,ob,path,log=observe_candidate(root,client,emitted,group["declarations"],output/"AVL"/"R8A","R8A")
+        rec["baseline_commit"]=pack["baseline_commit"]
+        records.append(rec)
+        if rec["status"]==warm.GREEN:
+            winners["AVL"]=rec["sha256"]
+        else:
+            reason="HOLD: generated source needs further native repair from observed residuals"
+    except Exception as exc:
+        reason="HOLD: "+type(exc).__name__+": "+str(exc)[:2000]
+        print("CODEAI_GENERATION_OBSTRUCTION "+reason,flush=True)
+    return {"baseline_commit":pack["baseline_commit"],"head":os.environ.get("EXACT_HEAD"),
+            "records":records,"winners":winners,"mcp_client_starts":client.starts,"mcp_calls":client.calls,
+            "parent_type_observation":parent,"mcp_goal_selection":goal,"native_generation":generation,
+            "elapsed_candidate_seconds":round(time.monotonic()-started,3),"internal_loop_obstruction":reason,
+            "independent_ci_success":False,"source_promoted":False,"memory_promoted":False}
+
+warm.evaluate=evaluate
+raise SystemExit(warm.main())
