@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "candidate": "R2A",
+  "head": "4b785f6e1ba809cf4e5f31def27a17ec544934fb",
+  "blob": "b80cae32d9177cf4c9a26ba946aa9595bbf672a9",
+  "sha256": "c7e56951383d2a0138aa5e444d02e705bd1a9b02de4842d9dcd94c76a856dd19",
+  "run": 46218131189,
+  "job": 141206764666,
+  "direct_seconds": 40.087,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "baseline": "b3f90b048ddc4ce823aeefa19ef51aaa0657a126",
+  "error_count": 1,
+  "diagnostics": [
+    "2026-11-29T03:00:18.3798466Z codeai_candidates/WarmV1/ASQ/R2A/Candidate.lean:566:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern"
+  ],
+  "structural_repair": "At incident-link injectivity proof, apply generates a beta-redex in the equality of shifted vertices. Explicitly change to the definitional direct Shift equality and compose hxt, hyt.symm, and a typed direction congrArg using hd.symm. No theorem statement or assumption changes.",
+  "replacement": {
+    "candidate": "R3A",
+    "blob": "2666035d06744dd0cbb792b681f75463d0523f0a",
+    "audit_count": 44
+  },
+  "policy": "Retain failed source and pack; do not recompute R2A."
+}
