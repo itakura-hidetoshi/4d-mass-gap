@@ -1,0 +1,22 @@
+{
+  "total_eq_cut": "rfl",
+  "edge_isometry": "exact p4Q2PZ37AVH_overlap_transpose_mul (UF X) (UF Y)\n  ((p4Q2PZ37AVI_frame_project X).trans (p4Q2PZ37AVI_frame_project Y).symm)\n  (p4Q2PZ37AVI_frame_gram Y)",
+  "edge_coisometry": "exact p4Q2PZ37AVH_overlap_mul_transpose (UF X) (UF Y)\n  (p4Q2PZ37AVI_frame_gram X)\n  ((p4Q2PZ37AVI_frame_project X).trans (p4Q2PZ37AVI_frame_project Y).symm)",
+  "edge_reconstruct": "exact p4Q2PZ37AVH_overlap_reconstruct (UF X) (UF Y)\n  ((p4Q2PZ37AVI_frame_project X).trans (p4Q2PZ37AVI_frame_project Y).symm)\n  (p4Q2PZ37AVI_frame_gram Y)",
+  "edge_comp": "exact p4Q2PZ37AVI_overlap_comp (UF X) (UF Y) (UF Z)\n  ((p4Q2PZ37AVI_frame_project Y).trans (p4Q2PZ37AVI_frame_project Z).symm)\n  (p4Q2PZ37AVI_frame_gram Z)",
+  "edge_pentagon": "rw [p4Q2PZ37AWA_edge_comp,p4Q2PZ37AWA_edge_comp,p4Q2PZ37AWA_edge_comp]",
+  "family_transport": "exact p4Q2PZ37AVK_family_transport T (UF X) (UF Y)\n  ((p4Q2PZ37AVI_frame_project X).trans (p4Q2PZ37AVI_frame_project Y).symm)\n  (p4Q2PZ37AVI_frame_gram Y)",
+  "family_quot_synthesis": "exact p4Q2PZ37AVK_quotRecoupling_synthesis (FM T (UF X)) (FM T (UF Y))\n  (Lift η (Edge X Y)) _ _ _ x",
+  "family_quot_pair": "unfold p4Q2PZ37AVK_quotPair\nrw [p4Q2PZ37AWA_family_quot_synthesis,p4Q2PZ37AWA_family_quot_synthesis]",
+  "family_pentagon": "apply p4Q2PZ37AVK_quotSynthesis_injective (FM T (UF X1))\nsimp only [p4Q2PZ37AWA_family_quot_synthesis]",
+  "family_pentagon_equiv": "apply LinearEquiv.ext\nintro x\nexact p4Q2PZ37AWA_family_pentagon T X1 X2 X3 X4 X5 x",
+  "vertex_exhaustion": "let U := UF (Haar X q s)\nhave hp : U*U.transpose = JH (Deg t) q s (Cut t s) := p4Q2PZ37AVI_frame_project _\nhave hg : U.transpose*U = 1 := p4Q2PZ37AVI_frame_gram _\nrw [p4Q2PZ37AVY_haar_fixed_iff]\nchange _ ↔ ∃ c, U.mulVec c = Flat (Deg t) q B\nconstructor\n· intro hx\n  refine ⟨U.transpose.mulVec (Flat (Deg t) q B),?_⟩\n  rw [Matrix.mulVec_mulVec,hp,hx]\n· rintro ⟨c,hc⟩\n  rw [← hc,← hp,Matrix.mulVec_mulVec,Matrix.mul_assoc,hg,Matrix.mul_one]",
+  "genuine_pentagon": "dsimp only\nexact p4Q2PZ37AWA_edge_pentagon _ _ _ _ _",
+  "genuine_edge12_root": "rfl",
+  "vertex1_exhaustion": "exact p4Q2PZ37AWA_vertex_exhaustion (p4Q2PZ37AWA_leftTree L M R Z) q s\n  (p4Q2PZ37AWA_tree1 L M R Z s) B",
+  "vertex2_exhaustion": "exact p4Q2PZ37AWA_vertex_exhaustion (p4Q2PZ37AWA_leftTree L M R Z) q s\n  (p4Q2PZ37AWA_tree2 L M R Z s) B",
+  "vertex3_exhaustion": "exact p4Q2PZ37AWA_vertex_exhaustion (p4Q2PZ37AWA_leftTree L M R Z) q s\n  (p4Q2PZ37AWA_tree3 L M R Z s) B",
+  "vertex4_exhaustion": "exact p4Q2PZ37AWA_vertex_exhaustion (p4Q2PZ37AWA_leftTree L M R Z) q s\n  (p4Q2PZ37AWA_tree4 L M R Z s) B",
+  "vertex5_exhaustion": "exact p4Q2PZ37AWA_vertex_exhaustion (p4Q2PZ37AWA_leftTree L M R Z) q s\n  (p4Q2PZ37AWA_tree5 L M R Z s) B",
+  "genuine_context_pentagon": "dsimp only\nexact p4Q2PZ37AWA_family_pentagon_equiv _ _ _ _ _ _"
+}
