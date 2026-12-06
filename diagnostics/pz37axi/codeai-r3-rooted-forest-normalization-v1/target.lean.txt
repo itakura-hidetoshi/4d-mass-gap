@@ -1,0 +1,214 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestDecorationV5_PZ37AXH
+import Mathlib.Tactic
+
+/-! Remove the actual root-frame and component-order multiplicities.
+All profiles and degrees have finite bounds from the actual nonroot
+vertex set. An incompatible profile has an empty frame fiber, rather
+than an identification of different components. Combine AXH's genuine
+weighted decoration equivalence with exact finite normalization. No
+infinite-volume, absolute-convergence or continuum assertion. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "TopG" => p4Q2PZ37AXE_ambient
+local notation "NR" => p4Q2PZ37AXB_Nonroot
+local notation "Data" => p4Q2PZ37AXD_Data
+local notation "Forest" => p4Q2PZ37AXD_Forest
+local notation "Local" => p4Q2PZ37AXD_Local
+local notation "Attach" => p4Q2PZ37AXD_Attach
+local notation "Frame" => p4Q2PZ37AXF_Frame
+local notation "PV" => p4Q2PZ37AXG_Vertices
+local notation "CCodes" => p4Q2PZ37AXG_ChildCodes
+local notation "Decorated" => p4Q2PZ37AXG_Decorated
+local notation "Ordered" => p4Q2PZ37AXH_Ordered
+local notation "AllOrd" => p4Q2PZ37AXH_AllOrdered
+local notation "Actual" => p4Q2PZ37AXG_actualData
+
+variable {k d : ℕ} (r : Fin k)
+
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) : Fintype (Forest H r) :=
+  Fintype.ofFinite _
+local instance (F : SimpleGraph (NR r)) : Fintype F.ConnectedComponent := Fintype.ofFinite _
+local instance (F : SimpleGraph (NR r)) (c : F.ConnectedComponent) : Fintype c := Fintype.ofFinite _
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) (F : Forest H r)
+    (c : F.1.ConnectedComponent) : Fintype (Local H r F c) := Fintype.ofFinite _
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) (F : Forest H r) :
+    Fintype (Attach H r F) := by
+  unfold p4Q2PZ37AXD_Attach
+  infer_instance
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) : Fintype (Data H r) := by
+  unfold p4Q2PZ37AXD_Data
+  infer_instance
+
+abbrev p4Q2PZ37AXI_Profile (k d : ℕ) := Fin d → Fin k
+local notation "BP" => p4Q2PZ37AXI_Profile
+
+def p4Q2PZ37AXI_values (p : BP k d) : Fin d → ℕ := fun i => (p i).val
+local notation "Sizes" => p4Q2PZ37AXI_values
+
+def p4Q2PZ37AXI_frameMass (s : Fin d → ℕ) : ℝ :=
+  ∏ i : Fin d, (Nat.factorial (s i) : ℝ)
+local notation "Mass" => p4Q2PZ37AXI_frameMass
+
+theorem p4Q2PZ37AXI_mass_pos (s : Fin d → ℕ) : 0 < Mass s := by
+  __SLOT_mass_pos__
+
+theorem p4Q2PZ37AXI_nonroot_card : Fintype.card (NR r) = k-1 := by
+  __SLOT_nonroot_card__
+
+theorem p4Q2PZ37AXI_degree_lt (D : Data (TopG k) r) :
+    Fintype.card D.1.1.ConnectedComponent < k := by
+  __SLOT_degree_lt__
+
+theorem p4Q2PZ37AXI_component_lt (D : Data (TopG k) r) (c : D.1.1.ConnectedComponent) :
+    Fintype.card c - 1 < k := by
+  __SLOT_component_lt__
+
+def p4Q2PZ37AXI_actualProfile (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) : BP k d :=
+  fun i => ⟨Fintype.card (o i)-1,p4Q2PZ37AXI_component_lt r D (o i)⟩
+local notation "AP" => p4Q2PZ37AXI_actualProfile
+
+theorem p4Q2PZ37AXI_actual_size (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) (i : Fin d) :
+    Fintype.card (o i) = Sizes (AP r D o) i + 1 := by
+  __SLOT_actual_size__
+
+abbrev p4Q2PZ37AXI_FrameFamily (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) (p : BP k d) :=
+  ∀ i : Fin d, Frame (Sizes p i) (D.2 (o i)).1
+local notation "FF" => p4Q2PZ37AXI_FrameFamily
+
+theorem p4Q2PZ37AXI_profile_unique (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) (p : BP k d) (f : FF r D o p) :
+    p = AP r D o := by
+  __SLOT_profile_unique__
+
+theorem p4Q2PZ37AXI_actual_frame_card (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) :
+    (Fintype.card (FF r D o (AP r D o)) : ℝ) = Mass (Sizes (AP r D o)) := by
+  __SLOT_actual_frame_card__
+
+theorem p4Q2PZ37AXI_frame_fiber_sum (D : Data (TopG k) r)
+    (o : Fin d ≃ D.1.1.ConnectedComponent) (p : BP k d) (w : ℝ) :
+    (∑ _f : FF r D o p, w / Mass (Sizes p)) =
+      if p = AP r D o then w else 0 := by
+  __SLOT_frame_fiber_sum__
+
+theorem p4Q2PZ37AXI_fixed_degree_sum (D : Data (TopG k) r) (w : ℝ) :
+    (∑ p : BP k d, ∑ _z : Ordered (Sizes p) r D, w / Mass (Sizes p)) =
+      (Fintype.card (Fin d ≃ D.1.1.ConnectedComponent) : ℝ) * w := by
+  __SLOT_fixed_degree_sum__
+
+theorem p4Q2PZ37AXI_ordering_card (D : Data (TopG k) r) :
+    Fintype.card (Fin d ≃ D.1.1.ConnectedComponent) =
+      if d = Fintype.card D.1.1.ConnectedComponent then Nat.factorial d else 0 := by
+  __SLOT_ordering_card__
+
+theorem p4Q2PZ37AXI_forest_normalized (D : Data (TopG k) r) (w : ℝ) :
+    (∑ j : Fin k, (∑ p : BP k j.val, ∑ _z : Ordered (Sizes p) r D,
+      w / Mass (Sizes p)) / (Nat.factorial j.val : ℝ)) = w := by
+  __SLOT_forest_normalized__
+
+theorem p4Q2PZ37AXI_all_profile_sum (w : Data (TopG k) r → ℝ) :
+    (∑ D : Data (TopG k) r, w D) =
+      ∑ j : Fin k, ∑ p : BP k j.val,
+        (∑ D : Data (TopG k) r, ∑ _z : Ordered (Sizes p) r D,
+          w D / Mass (Sizes p)) / (Nat.factorial j.val : ℝ) := by
+  __SLOT_all_profile_sum__
+
+section Genuine
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "L" => p4Q2PZ37AXE_Label
+local notation "Weight" => p4Q2PZ37AWW_weight
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+local notation "RM" => p4Q2PZ37AXE_rootedMajorant
+local notation "FW" => p4Q2PZ37AXH_forestWeight
+local notation "CW" => p4Q2PZ37AXH_codeWeight
+local notation "Code" => p4Q2PZ37AXD_Code
+variable {n : ℕ}
+
+local instance {j : ℕ} : Fintype (Code (TopG j)) := Fintype.ofFinite _
+local instance (s : Fin d → ℕ) : Fintype (Decorated s (NR r)) := Fintype.ofFinite _
+
+theorem p4Q2PZ37AXI_ordered_weight_sum [NeZero n]
+    (s : Fin d → ℕ) (u : Finset (Plaquette n → ℕ)) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ D : Data (TopG k) r, ∑ _z : Ordered s r D, FW r u D root beta eta S A) =
+      ∑ q : (PV s ≃ NR r) × CCodes s, CW s u q.2 root beta eta S A := by
+  __SLOT_ordered_weight_sum__
+
+theorem p4Q2PZ37AXI_coordinate_card (s : Fin d → ℕ) :
+    Fintype.card (PV s ≃ NR r) =
+      if (∑ i : Fin d, (s i+1)) = k-1 then Nat.factorial (k-1) else 0 := by
+  __SLOT_coordinate_card__
+
+def p4Q2PZ37AXI_branch [NeZero n] (u : Finset (Plaquette n → ℕ))
+    (root : Plaquette n → ℕ) (beta eta : ℝ) (S : Finset (Edge n))
+    (A : Edge n → G) (m : ℕ) : ℝ :=
+  ∑ p : L u, if Incompat root p.1 then
+    Weight beta eta p.1 S A * RM u (0 : Fin (m+1)) p.1 beta eta S A else 0
+local notation "Branch" => p4Q2PZ37AXI_branch
+
+theorem p4Q2PZ37AXI_child_factor [NeZero n]
+    (s : Fin d → ℕ) (u : Finset (Plaquette n → ℕ)) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ E : CCodes s, CW s u E root beta eta S A) =
+      Mass s * ∏ i : Fin d, Branch u root beta eta S A (s i) := by
+  __SLOT_child_factor__
+
+theorem p4Q2PZ37AXI_profile_normalized [NeZero n]
+    (s : Fin d → ℕ) (u : Finset (Plaquette n → ℕ)) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ D : Data (TopG k) r, ∑ _z : Ordered s r D,
+      FW r u D root beta eta S A / Mass s) =
+      if (∑ i : Fin d, (s i+1)) = k-1 then
+        (Nat.factorial (k-1) : ℝ) * ∏ i : Fin d, Branch u root beta eta S A (s i)
+      else 0 := by
+  __SLOT_profile_normalized__
+
+theorem p4Q2PZ37AXI_rooted_recursion [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    RM u r root beta eta S A =
+      ∑ j : Fin k, ∑ p : BP k j.val,
+        if (∑ i : Fin j.val, (Sizes p i+1)) = k-1 then
+          (∏ i : Fin j.val, Branch u root beta eta S A (Sizes p i)) /
+            (Nat.factorial j.val : ℝ)
+        else 0 := by
+  __SLOT_rooted_recursion__
+
+end Genuine
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_Profile
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_values
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_frameMass
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_mass_pos
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_nonroot_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_degree_lt
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_component_lt
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_actualProfile
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_actual_size
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_FrameFamily
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_profile_unique
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_actual_frame_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_frame_fiber_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_fixed_degree_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_ordering_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_forest_normalized
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_all_profile_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_ordered_weight_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_coordinate_card
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_branch
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_child_factor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_profile_normalized
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXI_rooted_recursion
