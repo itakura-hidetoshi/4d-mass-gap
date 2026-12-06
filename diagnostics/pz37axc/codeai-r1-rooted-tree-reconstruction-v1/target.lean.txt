@@ -1,0 +1,251 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB
+import Mathlib.Tactic
+
+/-! Inverse reconstruction on the original labelled vertex type.
+An acyclic graph on nonroot vertices and one chosen vertex of each
+connected component determine a tree by adjoining one root edge per
+component. A finite partial assembly never reaches an unjoined
+component from the root. Restore the deleted graph and attachment
+data, and reconstruct every original tree exactly. The construction
+preserves inclusion in the actual incompatibility graph.
+No normalized infinite tree sum or cluster convergence is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+section Assembly
+variable {V : Type}
+local notation "NR" => p4Q2PZ37AXB_Nonroot
+local notation "Del" => p4Q2PZ37AXB_deleted
+
+def p4Q2PZ37AXC_embed (r : V) : NR r ↪ V :=
+  ⟨Subtype.val, Subtype.val_injective⟩
+local notation "Emb" => p4Q2PZ37AXC_embed
+
+abbrev p4Q2PZ37AXC_Choice {r : V} (F : SimpleGraph (NR r)) :=
+  ∀ c : F.ConnectedComponent, c
+local notation "Choice" => p4Q2PZ37AXC_Choice
+
+def p4Q2PZ37AXC_endpoint {r : V} {F : SimpleGraph (NR r)}
+    (a : Choice F) (c : F.ConnectedComponent) : V :=
+  (a c).1.1
+local notation "End" => p4Q2PZ37AXC_endpoint
+
+def p4Q2PZ37AXC_base {r : V} (F : SimpleGraph (NR r)) : SimpleGraph V :=
+  F.map (Emb r)
+local notation "Base" => p4Q2PZ37AXC_base
+
+def p4Q2PZ37AXC_inside {r : V} (F : SimpleGraph (NR r))
+    (c : F.ConnectedComponent) (v : V) : Prop :=
+  ∃ x : NR r, x.1 = v ∧ F.connectedComponentMk x = c
+local notation "Inside" => p4Q2PZ37AXC_inside
+
+def p4Q2PZ37AXC_partial {r : V} (F : SimpleGraph (NR r)) (a : Choice F)
+    (s : Finset F.ConnectedComponent) : SimpleGraph V :=
+  Base F ⊔ s.sup (fun c => SimpleGraph.edge r (End a c))
+local notation "Part" => p4Q2PZ37AXC_partial
+
+local instance {r : V} [Fintype V] (F : SimpleGraph (NR r)) :
+    Fintype F.ConnectedComponent := Fintype.ofFinite _
+
+def p4Q2PZ37AXC_full {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) : SimpleGraph V :=
+  Part F a Finset.univ
+local notation "Full" => p4Q2PZ37AXC_full
+
+theorem p4Q2PZ37AXC_endpoint_ne {r : V} {F : SimpleGraph (NR r)}
+    (a : Choice F) (c : F.ConnectedComponent) : End a c ≠ r := by
+  __SLOT_endpoint_ne__
+
+theorem p4Q2PZ37AXC_inside_nonroot {r : V} (F : SimpleGraph (NR r))
+    (c : F.ConnectedComponent) (x : NR r) :
+    Inside F c x.1 ↔ F.connectedComponentMk x = c := by
+  __SLOT_inside_nonroot__
+
+theorem p4Q2PZ37AXC_inside_root {r : V} (F : SimpleGraph (NR r))
+    (c : F.ConnectedComponent) : ¬ Inside F c r := by
+  __SLOT_inside_root__
+
+theorem p4Q2PZ37AXC_inside_endpoint {r : V} {F : SimpleGraph (NR r)}
+    (a : Choice F) (c d : F.ConnectedComponent) :
+    Inside F c (End a d) ↔ d = c := by
+  __SLOT_inside_endpoint__
+
+theorem p4Q2PZ37AXC_base_no_root {r : V} (F : SimpleGraph (NR r)) (v : V) :
+    ¬ (Base F).Adj r v := by
+  __SLOT_base_no_root__
+
+theorem p4Q2PZ37AXC_base_nonroot {r : V} (F : SimpleGraph (NR r)) (u v : NR r) :
+    (Base F).Adj u.1 v.1 ↔ F.Adj u v := by
+  __SLOT_base_nonroot__
+
+theorem p4Q2PZ37AXC_base_deleted {r : V} (F : SimpleGraph (NR r)) :
+    Del (Base F) r = F := by
+  __SLOT_base_deleted__
+
+theorem p4Q2PZ37AXC_base_acyclic {r : V} (F : SimpleGraph (NR r))
+    (hF : F.IsAcyclic) : (Base F).IsAcyclic := by
+  __SLOT_base_acyclic__
+
+theorem p4Q2PZ37AXC_partial_empty {r : V} (F : SimpleGraph (NR r)) (a : Choice F) :
+    Part F a ∅ = Base F := by
+  __SLOT_partial_empty__
+
+theorem p4Q2PZ37AXC_partial_insert {r : V} (F : SimpleGraph (NR r)) (a : Choice F)
+    (s : Finset F.ConnectedComponent) (c : F.ConnectedComponent) :
+    Part F a (insert c s) = Part F a s ⊔ SimpleGraph.edge r (End a c) := by
+  __SLOT_partial_insert__
+
+theorem p4Q2PZ37AXC_partial_adj {r : V} (F : SimpleGraph (NR r)) (a : Choice F)
+    (s : Finset F.ConnectedComponent) (u v : V) :
+    (Part F a s).Adj u v ↔
+      (Base F).Adj u v ∨ ∃ c ∈ s, (SimpleGraph.edge r (End a c)).Adj u v := by
+  __SLOT_partial_adj__
+
+theorem p4Q2PZ37AXC_base_preserves {r : V} (F : SimpleGraph (NR r))
+    (c : F.ConnectedComponent) {u v : V} (h : (Base F).Adj u v) :
+    Inside F c u ↔ Inside F c v := by
+  __SLOT_base_preserves__
+
+theorem p4Q2PZ37AXC_partial_preserves {r : V} (F : SimpleGraph (NR r)) (a : Choice F)
+    (s : Finset F.ConnectedComponent) (c : F.ConnectedComponent) (hc : c ∉ s)
+    {u v : V} (h : (Part F a s).Adj u v) :
+    Inside F c u ↔ Inside F c v := by
+  __SLOT_partial_preserves__
+
+theorem p4Q2PZ37AXC_reachable_preserves {r : V} (F : SimpleGraph (NR r))
+    (a : Choice F) (s : Finset F.ConnectedComponent) (c : F.ConnectedComponent)
+    (hc : c ∉ s) {u v : V} (h : (Part F a s).Reachable u v) :
+    Inside F c u ↔ Inside F c v := by
+  __SLOT_reachable_preserves__
+
+theorem p4Q2PZ37AXC_unjoined {r : V} (F : SimpleGraph (NR r)) (a : Choice F)
+    (s : Finset F.ConnectedComponent) (c : F.ConnectedComponent) (hc : c ∉ s) :
+    ¬ (Part F a s).Reachable r (End a c) := by
+  __SLOT_unjoined__
+
+theorem p4Q2PZ37AXC_partial_acyclic {r : V} (F : SimpleGraph (NR r))
+    (a : Choice F) (s : Finset F.ConnectedComponent) (hF : F.IsAcyclic) :
+    (Part F a s).IsAcyclic := by
+  __SLOT_partial_acyclic__
+
+theorem p4Q2PZ37AXC_full_base_le {r : V} [Fintype V] (F : SimpleGraph (NR r)) (a : Choice F) :
+    Base F ≤ Full F a := by
+  __SLOT_full_base_le__
+
+theorem p4Q2PZ37AXC_full_root_adj {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) (v : V) :
+    (Full F a).Adj r v ↔ ∃ c : F.ConnectedComponent, End a c = v := by
+  __SLOT_full_root_adj__
+
+theorem p4Q2PZ37AXC_full_nonroot_adj {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) (u v : NR r) :
+    (Full F a).Adj u.1 v.1 ↔ F.Adj u v := by
+  __SLOT_full_nonroot_adj__
+
+theorem p4Q2PZ37AXC_full_deleted {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) : Del (Full F a) r = F := by
+  __SLOT_full_deleted__
+
+theorem p4Q2PZ37AXC_full_connected {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) : (Full F a).Connected := by
+  __SLOT_full_connected__
+
+theorem p4Q2PZ37AXC_full_tree {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) (hF : F.IsAcyclic) : (Full F a).IsTree := by
+  __SLOT_full_tree__
+
+theorem p4Q2PZ37AXC_endpoint_injective {r : V} {F : SimpleGraph (NR r)}
+    (a : Choice F) : Function.Injective (End a) := by
+  __SLOT_endpoint_injective__
+
+theorem p4Q2PZ37AXC_choice_unique {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a b : Choice F) (h : Full F a = Full F b) : a = b := by
+  __SLOT_choice_unique__
+
+def p4Q2PZ37AXC_extractChoice (T : SimpleGraph V) (r : V) (ht : T.IsTree) :
+    Choice (Del T r) :=
+  fun c => ⟨p4Q2PZ37AXB_childVertex T r (p4Q2PZ37AXB_componentRoot T r ht c),
+    p4Q2PZ37AXB_root_component T r ht c⟩
+local notation "Extract" => p4Q2PZ37AXC_extractChoice
+
+theorem p4Q2PZ37AXC_extract_root_iff (T : SimpleGraph V) (r : V) (ht : T.IsTree)
+    (v : V) : T.Adj r v ↔ ∃ c : (Del T r).ConnectedComponent,
+      End (Extract T r ht) c = v := by
+  __SLOT_extract_root_iff__
+
+theorem p4Q2PZ37AXC_reconstruct_original [Fintype V] (T : SimpleGraph V) (r : V)
+    (ht : T.IsTree) : Full (Del T r) (Extract T r ht) = T := by
+  __SLOT_reconstruct_original__
+
+theorem p4Q2PZ37AXC_full_le {r : V} [Fintype V] (F : SimpleGraph (NR r))
+    (a : Choice F) (H : SimpleGraph V)
+    (hinner : ∀ u v : NR r, F.Adj u v → H.Adj u.1 v.1)
+    (hroot : ∀ c, H.Adj r (End a c)) : Full F a ≤ H := by
+  __SLOT_full_le__
+
+end Assembly
+
+section Genuine
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+local notation "EG" => p4Q2PZ37AWY_edgeGraph
+local notation "OE" => p4Q2PZ37AWY_orderedEdges
+local notation "TE" => p4Q2PZ37AWY_treeEdges
+local notation "Graph" => p4Q2PZ37AWY_graph
+variable {n k : ℕ}
+
+theorem p4Q2PZ37AXC_genuine_reconstruction [NeZero n]
+    (gamma : Fin k → Plaquette n → ℕ) (r : Fin k)
+    (F : SimpleGraph (p4Q2PZ37AXB_Nonroot r))
+    (a : p4Q2PZ37AXC_Choice F) (hF : F.IsAcyclic)
+    (hi : ∀ u v : p4Q2PZ37AXB_Nonroot r,
+      F.Adj u v → Incompat (gamma u.1) (gamma v.1))
+    (hr : ∀ c, Incompat (gamma r) (gamma (p4Q2PZ37AXC_endpoint a c))) :
+    OE (p4Q2PZ37AXC_full F a) ∈ TE (Graph gamma) := by
+  __SLOT_genuine_reconstruction__
+
+end Genuine
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_Choice
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint_ne
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_nonroot
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_root
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_endpoint
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_no_root
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_nonroot
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_deleted
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_acyclic
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_empty
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_insert
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_preserves
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_preserves
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reachable_preserves
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_unjoined
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_acyclic
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_base_le
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_root_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_nonroot_adj
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_deleted
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_connected
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_tree
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_choice_unique
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_extractChoice
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_extract_root_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reconstruct_original
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_le
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_genuine_reconstruction
