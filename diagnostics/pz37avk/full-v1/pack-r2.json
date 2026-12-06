@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "baseline_commit": "364125ea018e29f8af1e351ffb5388cbc6971d8c",
+  "baseline_mgap4d_tree": "74aba817e8d2022d64fc18d1ed688ebe6c4fb321",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLocalToGlobalRecouplingV5_PZ37AVJ",
+    "Mathlib.LinearAlgebra.Isomorphisms",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.PosDef",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AVK",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_lift",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_lift_transpose",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_lift_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_lift_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_familyMatrix",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_family_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram_psd",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram_kernel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_synthesis_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_reverse_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_kernel_comap",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_kernel_image",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_gram_kernel_image",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_range_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rank_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotSynthesis_mk",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotSynthesis_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_mk",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_symm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_add_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_smul_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_nonneg",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotPair_zero_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotRecoupling",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotRecoupling_mk",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotRecoupling_synthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotRecoupling_pair",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_quotRangeEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_outerContext",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_synthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_synthesis_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_leftSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_rightSynthesis",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_liftedRecoupling",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_left_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_right_inverse",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_left_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_right_range",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_gram_kernel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_quotient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVK_genuine_pair"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37avk/full-v1/AVK_R2A.lean.txt",
+          "blob": "ef4ca3a9166ad015657485ad3ec8d8ef630f9672"
+        }
+      ]
+    }
+  ]
+}
