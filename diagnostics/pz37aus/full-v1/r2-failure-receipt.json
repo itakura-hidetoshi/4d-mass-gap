@@ -1,0 +1,14 @@
+{
+  "status": "DIRECT_FAILED",
+  "run_id": 46662842363,
+  "job_id": 142696870660,
+  "head": "219f891fc975f37dada6e90e819230af28d11b1d",
+  "source_blob": "18647cafd5ea3bf8ec8f48a75271f97eb9c7f093",
+  "source_sha256": "627e5c80194183e86fa370457271844b9402d9de88bccc070a7af935d65fa8ff",
+  "artifact_id": 15496172077,
+  "artifact_sha256": "2cff77302e9ceaa81581cf69d824fded41d925cc7effd1537f79a2f57a4db43a",
+  "direct_seconds": 44.496,
+  "mcp_executed": false,
+  "retained": true,
+  "obstruction": "Local notation R conflicts with mathlib named argument R"
+}
