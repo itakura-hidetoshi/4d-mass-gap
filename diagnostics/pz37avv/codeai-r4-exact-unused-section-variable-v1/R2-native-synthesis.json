@@ -1,0 +1,9 @@
+{
+  "attempts": [],
+  "candidates": [],
+  "issues": [
+    "intent_budget_exceeded"
+  ],
+  "receipt": null,
+  "status": "blocked"
+}
