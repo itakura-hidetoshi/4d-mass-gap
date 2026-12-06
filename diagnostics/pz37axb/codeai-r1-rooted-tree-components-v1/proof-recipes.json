@@ -1,0 +1,23 @@
+{
+  "deleted_adj": "rfl",
+  "map_avoids_root": "rw [SimpleGraph.Walk.support_map]\nintro h\nobtain ⟨x, _, hx⟩ := List.mem_map.mp h\nexact x.2 hx",
+  "neighbor_separation": "obtain ⟨p, hp⟩ := hr.exists_isPath\nlet q : T.Walk u.1 v.1 := p.map (p4Q2PZ37AXB_inclusion T r)\nhave hi : Function.Injective (p4Q2PZ37AXB_inclusion T r) :=\n  Subtype.val_injective\nhave hq : q.IsPath := SimpleGraph.Walk.map_isPath_of_injective hi hp\nhave hn : r ∉ q.support := p4Q2PZ37AXB_map_avoids_root T r p\nlet a : T.Path r v.1 := ⟨SimpleGraph.Walk.cons u.2 q, hq.cons hn⟩\nlet b : T.Path r v.1 := SimpleGraph.Path.singleton v.2\nhave he : a = b := ht.path_unique a b\nhave hm : u.1 ∈ (a : T.Walk r v.1).support := by\n  change u.1 ∈ r :: q.support\n  exact List.mem_cons_of_mem _ q.start_mem_support\nrw [he] at hm\nchange u.1 ∈ [r, v.1] at hm\nsimp only [List.mem_cons, List.not_mem_nil, or_false] at hm\nexact Subtype.ext (hm.resolve_left u.2.ne.symm)",
+  "child_injective": "intro u v h\nexact p4Q2PZ37AXB_neighbor_separation T r ht u v\n  (SimpleGraph.ConnectedComponent.exact h)",
+  "path_child": "cases p with\n| nil => exact (hv rfl).elim\n| cons e q =>\n  have hn := (SimpleGraph.Walk.cons_isPath_iff e q).1 hp\n  have hs : ∀ x ∈ q.support, x ∈ ({x : V | x ≠ r} : Set V) := by\n    intro x hx he\n    exact hn.2 (he ▸ hx)\n  exact ⟨⟨_, e⟩, (q.induce {x : V | x ≠ r} hs).reachable⟩",
+  "vertex_child": "obtain ⟨p, hp⟩ := (ht.preconnected r v.1).exists_isPath\nexact p4Q2PZ37AXB_path_child T r v.2 p hp",
+  "child_surjective": "intro c\nrefine SimpleGraph.ConnectedComponent.ind ?_ c\nintro v\nobtain ⟨u, hu⟩ := p4Q2PZ37AXB_vertex_child T r ht v\nexact ⟨u, SimpleGraph.ConnectedComponent.sound hu⟩",
+  "root_component": "exact (CE T r ht).apply_symm_apply c",
+  "root_unique": "refine ⟨CR T r ht c, p4Q2PZ37AXB_root_component T r ht c, ?_⟩\nintro u hu\nexact p4Q2PZ37AXB_child_injective T r ht.isAcyclic\n  (hu.trans (p4Q2PZ37AXB_root_component T r ht c).symm)",
+  "component_tree": "exact (ht.isAcyclic.induce {v : V | v ≠ r}).isTree_connectedComponent c",
+  "nonroot_edge_component": "exact SimpleGraph.ConnectedComponent.sound\n  ((p4Q2PZ37AXB_deleted_adj T r u v).2 h).reachable",
+  "no_cross_edge": "intro ha\nexact h (p4Q2PZ37AXB_nonroot_edge_component T r u v ha)",
+  "inner_adj": "rfl",
+  "component_card": "rw [← Fintype.card_sigma]\nexact Fintype.card_congr (p4Q2PZ37AXB_componentPartition T r)",
+  "child_count": "exact Fintype.card_congr (CE T r ht)",
+  "component_weights": "rw [← Fintype.prod_sigma']\nexact (p4Q2PZ37AXB_componentPartition T r).prod_comp w",
+  "ordering_free": "exact (p4Q2PZ37AXB_orderingEquiv e).injective",
+  "ordering_count": "rw [Fintype.card_equiv e, Fintype.card_fin]",
+  "genuine_attachment": "have hs := ((p4Q2PZ37AWY_tree_mem (Graph gamma) E).1 hE).1\nhave ha := p4Q2PZ37AWY_edgeGraph_le (Graph gamma) E hs u.2\nexact ((p4Q2PZ37AWY_graph_adj gamma r u.1).1 ha).2",
+  "genuine_subtree": "exact p4Q2PZ37AXB_component_tree (EG E) r\n  ((p4Q2PZ37AWY_tree_mem (Graph gamma) E).1 hE).2 c",
+  "genuine_inner_incompat": "have hs := ((p4Q2PZ37AWY_tree_mem (Graph gamma) E).1 hE).1\nhave he := (p4Q2PZ37AXB_inner_adj (EG E) r c u v).1 h\nhave ha := p4Q2PZ37AWY_edgeGraph_le (Graph gamma) E hs he\nexact ((p4Q2PZ37AWY_graph_adj gamma u.1.1 v.1.1).1 ha).2"
+}
