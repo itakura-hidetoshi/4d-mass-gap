@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "stage": "infrastructure",
+  "run_id": 47381860278,
+  "job_id": 145211830434,
+  "source_head": "71a3ba021637d1246702be8697dbe7133eb38c30",
+  "canonical_head": "e23180374ac630a91691cb5a211cde4cd12b25a1",
+  "candidate_blob": "746e2cdfb61afbb3684aa58a8e5d3bdcc7efc7bc",
+  "candidate_sha256": "7c28397bcd65df41c9dbee6c66a6cc78ac72e28d3e1b3d2c38f83ac553bbcbfd",
+  "observed": "select canonical cache SUCCESS; checkout SUCCESS; R1 ZIP fetch HTTP 401 after HTTP 302; select pack and verify skipped",
+  "lean_mcp_executed": false,
+  "direct_lean_executed": false,
+  "repair": "Follow API's signed HTTPS artifact redirect using a fresh request without API Authorization; retain exact size, digest, CRC and member checks. No proof or canonical source changes.",
+  "classification": "HOLD_INFRASTRUCTURE_NOT_PROOF_FAILURE"
+}

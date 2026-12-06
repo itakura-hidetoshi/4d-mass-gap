@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "run_id": 47377984310,
+  "job_id": 145198190667,
+  "artifact_id": 15863451021,
+  "artifact_size_bytes": 246192,
+  "artifact_sha256": "5b27587ea990bfae11659e526a4db867c7c712aca219543de406f4a50b74335d",
+  "archive_summary_sha256": "cfb7f946726c7af35921f5bb9bfd0ddd367dde1a1af18bbf09a9811213f25116",
+  "archive_raw_mcp_sha256": "8d0272feec4ee7b0ccab8004b091d67de453990adc93ccae0c8a11278b2c4c44",
+  "archive_evaluation_sha256": "7234020b30c3168290f53a7ea6b764d61237436a3f118bb88c6ab07cb80b1227",
+  "source_head": "27678cb9bba66c0184973915cb590d1050ecf1e1",
+  "canonical_head": "e23180374ac630a91691cb5a211cde4cd12b25a1",
+  "source_blob": "880e19d4a194f146809f61c77406c96b0882f674",
+  "source_sha256": "a9f6de0643dfb7923c7540eecf342359f3e7d1e10def0c87fb40a387ee5e9fa6",
+  "job_log_summary_sha256": "e3555b8e7397e198d610c208ae87dde2a53d3354f2ef22181a18adab86416e0d",
+  "archive_reverification": "required_in_selector_before_sandbox",
+  "all_terminal_diagnostics": [
+    {
+      "column": 34,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 140,
+      "message": "unsolved goals\na b c : ℕ\nA : AwbMat a a\nB : AwbMat b b\nC : AwbMat c c\n⊢ a + b + c = a + (b + c)",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 22,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 197,
+      "message": "unsolved goals\ncase left.h\nt✝ u✝ t u Z : FT\ne : Step t u\nih : SC ⋯ (Inp t) = Inp u\n⊢ Deg t = Deg u",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 23,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 201,
+      "message": "unsolved goals\ncase right.h\nt✝ u✝ t u Z : FT\ne : Step t u\nih : SC ⋯ (Inp t) = Inp u\n⊢ Deg t = Deg u",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 17,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 244,
+      "message": "unsolved goals\ncase cons.h\nt u t✝ u✝ v✝ : FT\ne : Step t✝ u✝\np : Path u✝ v✝\nih : SC ⋯ (Inp u✝) = Inp v✝\n⊢ Deg t✝ = Deg u✝\n\ncase cons.k\nt u t✝ u✝ v✝ : FT\ne : Step t✝ u✝\np : Path u✝ v✝\nih : SC ⋯ (Inp u✝) = Inp v✝\n⊢ Deg u✝ = Deg v✝",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 51,
+      "lean_tags": null,
+      "line": 303,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 12,
+      "lean_tags": null,
+      "line": 303,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 11,
+      "lean_tags": null,
+      "line": 309,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "lean_tags": null,
+      "line": 309,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "lean_tags": null,
+      "line": 324,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 329,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 36,
+      "lean_tags": null,
+      "line": 342,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 39,
+      "lean_tags": null,
+      "line": 360,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 35,
+      "lean_tags": null,
+      "line": 388,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 12,
+      "lean_tags": null,
+      "line": 345,
+      "message": "failed to synthesize instance of type class\n  HMul (Matrix (Word (Deg t + q)) ((i : Ix t) × Idx ((p4Q2PZ37AVW_haar t q s).F i)) ℝ) ℕ\n    (Matrix (Word (Deg t + q)) ((i : Ix t) × Idx ((p4Q2PZ37AVW_haar t q s).F i)) ℝ)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 17,
+      "lean_tags": null,
+      "line": 353,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 24,
+      "lean_tags": null,
+      "line": 356,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 17,
+      "lean_tags": null,
+      "line": 357,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 353,
+      "message": "unsolved goals\nt✝ u✝ : FT\nq s : ℕ\nt u v : FT\ne : Step t u\np : Path u v\nih : Frame u q s * PM q s p = sorry\nhq : Deg u + q = Deg t + q := congrArg (fun n => n + q) (Eq.symm (SD e))\n⊢ sorry * PM q s p = sorry * PM q s p",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 367,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 370,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 378,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 33,
+      "lean_tags": null,
+      "line": 394,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 18,
+      "lean_tags": null,
+      "line": 395,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 90,
+      "lean_tags": [
+        "unsolvedGoals"
+      ],
+      "line": 394,
+      "message": "unsolved goals\nt u : FT\nq s : ℕ\np : Path t u\nB : AwbMat (Deg t) q\n⊢ B ∈ Gen t q s ↔ ∃ c, sorry = (Flat (Deg t) q) B",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 128,
+      "lean_tags": null,
+      "line": 414,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 134,
+      "lean_tags": null,
+      "line": 423,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 136,
+      "lean_tags": null,
+      "line": 432,
+      "message": "Invalid argument name `t` for function `p4Q2PZ37AWB_aligned`\n\nHint: Perhaps you meant one of the following parameter names:\n  • `h`: t̵h̲\n  • `q`: t̵q̲\n  • `s`: t̵s̲",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "lean_tags": null,
+      "line": 435,
+      "message": "declaration uses `sorry`",
+      "origin": "real_lean_mcp",
+      "severity": "warning"
+    },
+    {
+      "column": 15,
+      "lean_tags": null,
+      "line": 494,
+      "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_sector`",
+      "origin": "real_lean_mcp",
+      "severity": "error"
+    }
+  ],
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_squareCast_assoc",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_step_input",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_input",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_aligned_gram",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_aligned_project",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_stepMatrix",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_step_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_pathMatrix",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_reconstruct",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_matrix_overlap",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_independent",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_isometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_coisometry",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_reconstructing_matrix_unique",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_sector",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_family_transport",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_pathQuot",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_quot_synthesis",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_quot_independent"
+  ],
+  "classification": {
+    "standard_only": 36,
+    "sorryAx": 18,
+    "absent": 1,
+    "diagnostic_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_squareCast_assoc",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_step_input",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_input",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_aligned_gram",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_aligned_project",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_stepMatrix",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_step_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_reconstruct",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_matrix_overlap",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_independent",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_isometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_coisometry",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_reconstructing_matrix_unique",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_sector",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_family_transport",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_pathQuot",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_quot_synthesis",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_path_quot_independent"
+    ],
+    "dependency_only": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AWB_pathMatrix"
+    ],
+    "unobserved": []
+  },
+  "exact_proof_edits": [
+    {
+      "old_text": "  apply (p4Q2PZ37AWB_squareCast_reverse (Nat.add_assoc a b c) _ _).mpr\n  rw [p4Q2PZ37AWB_squareCast_reindex,← p4Q2PZ37AWB_wordCast_symm,\n    ← p4Q2PZ37AWB_assoc_cast]\n  exact p4Q2PZ37AVG_assoc_kron a b c A B C",
+      "new_text": "  apply (p4Q2PZ37AWB_squareCast_reverse (Nat.add_assoc a b c)\n    (K (a+b) c (K a b A B) C) (K a (b+c) A (K b c B C))).mpr\n  have he : WC (Nat.add_assoc a b c).symm = (As a b c).symm :=\n    (p4Q2PZ37AWB_wordCast_symm (Nat.add_assoc a b c)).symm.trans\n      (congrArg (fun e : Word (a+b+c) ≃ Word (a+(b+c)) => e.symm)\n        (p4Q2PZ37AWB_assoc_cast a b c).symm)\n  calc\n    _ = Matrix.reindexAlgEquiv ℝ ℝ (WC (Nat.add_assoc a b c).symm)\n        (K a (b+c) A (K b c B C)) :=\n      p4Q2PZ37AWB_squareCast_reindex (Nat.add_assoc a b c).symm _\n    _ = Matrix.reindexAlgEquiv ℝ ℝ (As a b c).symm\n        (K a (b+c) A (K b c B C)) :=\n      congrArg (fun e : Word (a+(b+c)) ≃ Word (a+b+c) =>\n        Matrix.reindexAlgEquiv ℝ ℝ e (K a (b+c) A (K b c B C))) he\n    _ = _ := p4Q2PZ37AVG_assoc_kron a b c A B C"
+    },
+    {
+      "old_text": "    rw [p4Q2PZ37AWB_squareCast_kron_left,ih]",
+      "new_text": "    calc\n      _ = K (Deg u) (Deg Z) (SC (SD e) (Inp t)) (Inp Z) :=\n        p4Q2PZ37AWB_squareCast_kron_left (Deg Z) (SD e) (Inp t) (Inp Z)\n      _ = _ := congrArg (fun A : AwbMat (Deg u) (Deg u) =>\n        K (Deg u) (Deg Z) A (Inp Z)) ih"
+    },
+    {
+      "old_text": "    rw [p4Q2PZ37AWB_squareCast_kron_right,ih]",
+      "new_text": "    calc\n      _ = K (Deg Z) (Deg u) (Inp Z) (SC (SD e) (Inp t)) :=\n        p4Q2PZ37AWB_squareCast_kron_right (Deg Z) (SD e) (Inp Z) (Inp t)\n      _ = _ := congrArg (fun A : AwbMat (Deg u) (Deg u) =>\n        K (Deg Z) (Deg u) (Inp Z) A) ih"
+    },
+    {
+      "old_text": "  | cons e p ih =>\n    change SC ((SD e).trans (PD p)) (Inp _) = Inp _\n    rw [← p4Q2PZ37AWB_squareCast_trans,p4Q2PZ37AWB_step_input e,ih]",
+      "new_text": "  | @cons t u v e p ih =>\n    change SC ((SD e).trans (PD p)) (Inp t) = Inp v\n    calc\n      _ = SC (PD p) (SC (SD e) (Inp t)) :=\n        (p4Q2PZ37AWB_squareCast_trans (SD e) (PD p) (Inp t)).symm\n      _ = SC (PD p) (Inp u) :=\n        congrArg (fun A : AwbMat (Deg u) (Deg u) => SC (PD p) A)\n          (p4Q2PZ37AWB_step_input e)\n      _ = _ := ih"
+    },
+    {
+      "old_text": "  unfold p4Q2PZ37AWB_aligned\n  rw [p4Q2PZ37AWB_rowCast_gram,p4Q2PZ37AVY_frame_gram]",
+      "new_text": "  unfold p4Q2PZ37AWB_aligned\n  exact (p4Q2PZ37AWB_rowCast_gram\n    (congrArg (fun n : ℕ => n+q) h.symm) (Frame u q s)).trans\n      (p4Q2PZ37AVY_frame_gram u q s)"
+    },
+    {
+      "old_text": "    change Frame t q s * 1 = Frame t q s",
+      "new_text": "    change Frame t q s * (1 : Matrix (HI t q s) (HI t q s) ℝ) = Frame t q s"
+    },
+    {
+      "old_text": "    _ = Align (t:=t) (u:=u) (SD e) q s * PM q s p := by rw [p4Q2PZ37AWB_step_reconstruct]",
+      "new_text": "    _ = Align (t:=t) (u:=u) (SD e) q s * PM q s p :=\n      congrArg (fun M : Matrix (Word (Deg t+q)) (HI u q s) ℝ =>\n        M * PM q s p) (p4Q2PZ37AWB_step_reconstruct e q s)"
+    },
+    {
+      "old_text": "_ = Align (t:=t) (u:=v) (PD (.cons e p)) q s := p4Q2PZ37AWB_rowCast_trans _ _ _",
+      "new_text": "_ = Align (t:=t) (u:=v) (PD (.cons e p)) q s :=\n        p4Q2PZ37AWB_rowCast_trans\n          (congrArg (fun n : ℕ => n+q) (PD p).symm) hq (Frame v q s)"
+    },
+    {
+      "old_text": "  rw [p4Q2PZ37AWB_path_matrix_overlap q s p,p4Q2PZ37AWB_path_matrix_overlap q s p']",
+      "new_text": "  exact (p4Q2PZ37AWB_path_matrix_overlap q s p).trans\n    (p4Q2PZ37AWB_path_matrix_overlap q s p').symm"
+    },
+    {
+      "old_text": "    rw [Matrix.mulVec_mulVec,hp,hx]",
+      "new_text": "    calc\n      _ = (U*U.transpose).mulVec (Flat (Deg t) q B) := by\n        rw [Matrix.mulVec_mulVec]\n      _ = (JH (Deg t) q s (Cut t s)).mulVec (Flat (Deg t) q B) :=\n        congrArg (fun M : AwbMat (Deg t+q) (Deg t+q) =>\n          M.mulVec (Flat (Deg t) q B)) hp\n      _ = _ := hx"
+    },
+    {
+      "old_text": "  rw [p4Q2PZ37AWB_path_quot_synthesis,p4Q2PZ37AWB_path_quot_synthesis]",
+      "new_text": "  exact (p4Q2PZ37AWB_path_quot_synthesis q s n v C p x).trans\n    (p4Q2PZ37AWB_path_quot_synthesis q s n v C p' x).symm"
+    }
+  ],
+  "align_elaboration_rewrites": 17,
+  "expected_repair_blob": "746e2cdfb61afbb3684aa58a8e5d3bdcc7efc7bc",
+  "expected_repair_sha256": "7c28397bcd65df41c9dbee6c66a6cc78ac72e28d3e1b3d2c38f83ac553bbcbfd",
+  "expected_repair_lines": 537
+}
