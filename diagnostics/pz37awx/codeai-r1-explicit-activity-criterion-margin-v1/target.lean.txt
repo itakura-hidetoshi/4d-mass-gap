@@ -1,0 +1,142 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW
+import Mathlib.Tactic
+
+/-! Explicit positive coupling thresholds for the genuine AWW activity
+criterion. Separate the available budget from the exponential weight,
+so a strictly positive additional weight can be retained. The tail
+estimate concerns individual incompatible polymer activities by support
+size; no cluster convergence, correlation bound or continuum limit
+is asserted. All boundary data remain arbitrary. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+local notation "Weight" => p4Q2PZ37AWW_weight
+local notation "BScale" => p4Q2PZ37AWW_scale
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWX_capacity (budget : ℝ) : ℝ :=
+  budget / (21 + 400 * budget)
+
+local notation "Cap" => p4Q2PZ37AWX_capacity
+
+def p4Q2PZ37AWX_threshold (theta budget : ℝ) : ℝ :=
+  Real.log (1 + Cap budget * Real.exp (-theta))
+
+local notation "Threshold" => p4Q2PZ37AWX_threshold
+
+theorem p4Q2PZ37AWX_capacity_pos (budget : ℝ) (hb : 0 < budget) :
+    0 < Cap budget := by
+  __SLOT_capacity_pos__
+
+theorem p4Q2PZ37AWX_capacity_subcritical (budget : ℝ) (hb : 0 < budget) :
+    400 * Cap budget < 1 := by
+  __SLOT_capacity_subcritical__
+
+theorem p4Q2PZ37AWX_threshold_pos (theta budget : ℝ) (hb : 0 < budget) :
+    0 < Threshold theta budget := by
+  __SLOT_threshold_pos__
+
+theorem p4Q2PZ37AWX_threshold_scale (beta theta budget : ℝ)
+    (hb : 0 < budget) (hbeta : |beta| ≤ Threshold theta budget) :
+    BScale beta theta ≤ Cap budget := by
+  __SLOT_threshold_scale__
+
+theorem p4Q2PZ37AWX_capacity_criterion (b budget : ℝ) (hb : 0 < budget)
+    (hc : b ≤ Cap budget) :
+    400 * b < 1 ∧ 21 * (b / (1 - 400 * b)) ≤ budget := by
+  __SLOT_capacity_criterion__
+
+theorem p4Q2PZ37AWX_numerical_criterion (beta theta budget : ℝ)
+    (hb : 0 < budget) (hbeta : |beta| ≤ Threshold theta budget) :
+    400 * BScale beta theta < 1 ∧
+      21 * (BScale beta theta / (1 - 400 * BScale beta theta)) ≤ budget := by
+  __SLOT_numerical_criterion__
+
+theorem p4Q2PZ37AWX_budget_finite_bound [NeZero n] (beta theta budget : ℝ)
+    (hb : 0 < budget) (hbeta : |beta| ≤ Threshold theta budget)
+    (r : Plaquette n → ℕ) (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ m ∈ u, Poly m ∧ Incompat r m) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, Weight beta theta m S A) ≤ budget * ((Supp r).card : ℝ) := by
+  __SLOT_budget_finite_bound__
+
+theorem p4Q2PZ37AWX_budget_absolute_bound [NeZero n] (beta theta budget : ℝ)
+    (hb : 0 < budget) (hbeta : |beta| ≤ Threshold theta budget)
+    (r : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m} => Weight beta theta m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m}, Weight beta theta m.1 S A) ≤
+        budget * ((Supp r).card : ℝ) := by
+  __SLOT_budget_absolute_bound__
+
+theorem p4Q2PZ37AWX_kp_threshold [NeZero n] (beta alpha : ℝ)
+    (ha : 0 < alpha) (hbeta : |beta| ≤ Threshold alpha alpha)
+    (r : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m} => Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m}, Weight beta alpha m.1 S A) ≤
+        alpha * ((Supp r).card : ℝ) := by
+  __SLOT_kp_threshold__
+
+theorem p4Q2PZ37AWX_margin_threshold [NeZero n] (beta alpha eta : ℝ)
+    (ha : 0 < alpha) (hbeta : |beta| ≤ Threshold (alpha + eta) alpha)
+    (r : Plaquette n → ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m} =>
+      Weight beta (alpha + eta) m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m},
+        Weight beta (alpha + eta) m.1 S A) ≤ alpha * ((Supp r).card : ℝ) := by
+  __SLOT_margin_threshold__
+
+theorem p4Q2PZ37AWX_weight_tail_le [NeZero n] (beta alpha eta : ℝ)
+    (he : 0 ≤ eta) (m : Plaquette n → ℕ) (k : ℕ) (hk : k ≤ (Supp m).card)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Weight beta alpha m S A ≤ Weight beta (alpha + eta) m S A * Real.exp (-eta * (k : ℝ)) := by
+  __SLOT_weight_tail_le__
+
+theorem p4Q2PZ37AWX_tail_finite_bound [NeZero n] (beta alpha eta : ℝ)
+    (ha : 0 < alpha) (he : 0 ≤ eta) (hbeta : |beta| ≤ Threshold (alpha + eta) alpha)
+    (r : Plaquette n → ℕ) (k : ℕ) (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ m ∈ u, Poly m ∧ Incompat r m ∧ k ≤ (Supp m).card)
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, Weight beta alpha m S A) ≤
+      alpha * ((Supp r).card : ℝ) * Real.exp (-eta * (k : ℝ)) := by
+  __SLOT_tail_finite_bound__
+
+theorem p4Q2PZ37AWX_tail_absolute_bound [NeZero n] (beta alpha eta : ℝ)
+    (ha : 0 < alpha) (he : 0 < eta) (hbeta : |beta| ≤ Threshold (alpha + eta) alpha)
+    (r : Plaquette n → ℕ) (k : ℕ) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m ∧ k ≤ (Supp m).card} =>
+      Weight beta alpha m.1 S A) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ Incompat r m ∧ k ≤ (Supp m).card},
+        Weight beta alpha m.1 S A) ≤
+      alpha * ((Supp r).card : ℝ) * Real.exp (-eta * (k : ℝ)) := by
+  __SLOT_tail_absolute_bound__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_capacity
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_threshold
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_capacity_pos
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_capacity_subcritical
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_threshold_pos
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_threshold_scale
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_capacity_criterion
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_numerical_criterion
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_budget_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_budget_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_kp_threshold
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_margin_threshold
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_weight_tail_le
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_tail_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWX_tail_absolute_bound
