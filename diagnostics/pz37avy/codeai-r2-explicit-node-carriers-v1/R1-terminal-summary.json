@@ -1,0 +1,597 @@
+{
+  "baseline_commit": "1b42a031e4dc92e1013d42e17ea73a5e41a1f5b2",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 30.77,
+  "head": "f02f22c850b14ed6fcebbb54c6c25bf5c7914439",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avy-r1-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [
+    {
+      "actual_error": null,
+      "all_observed_errors": [],
+      "authority_granted": false,
+      "candidate_id": "AVYInitial",
+      "candidate_selected": false,
+      "covered_slots": [
+        "input_inter",
+        "input_idem",
+        "cut_inter",
+        "cut_right",
+        "cut_left",
+        "cut_idem",
+        "cut_supported",
+        "cut_complete",
+        "sew_mem",
+        "generated_le",
+        "branch_piece",
+        "piece_eq",
+        "sum_sewn",
+        "supported_le",
+        "generated_eq_supported",
+        "cut_space_iff",
+        "haar_fixed_iff",
+        "frame_gram",
+        "frame_project",
+        "frame_range_iff"
+      ],
+      "input_kind": "initial",
+      "native_receipt_digest": "3aa1ab856dcacf42f1b592256429055cf78b3e4e408883d1a9591dbd09454466",
+      "native_status": "ready",
+      "new_helper_sha256": "8d62aa07505cf794284c8c89e6313c35be0b2216d9a2b0feaa481ba94005186a",
+      "observation_origin": "authored_recipe",
+      "prior_helper_sha256": "99713569257dd0982517ed5d6470c0ac0ddfff6e8dfe859040b7017d7528e4df",
+      "prior_source_sha256": "99713569257dd0982517ed5d6470c0ac0ddfff6e8dfe859040b7017d7528e4df",
+      "stage": "initial"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "51e7561dabcf1376d5da03c1bafa068597a0c854",
+      "candidate": "AVYR1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 23,
+        "all_diagnostics": [
+          {
+            "column": 11,
+            "lean_tags": null,
+            "line": 112,
+            "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B\n\ncase node.refine_2\nL R : FT\nihL : ∀ (q s : ℕ), Gen L q s ≤ Sp (Deg L) q s (Inp L)\nihR : ∀ (q s : ℕ), Gen R q s ≤ Sp (Deg R) q s (Inp R)\nq s j k : ℕ\nD : AvyMat (Deg L) (Deg L)\nH : AvyMat (Deg R) (Deg R)\nB : AvyMat (Deg L + Deg R) q\nhD : D ∈ Gen L (Deg L) j\nhH : H ∈ Gen R (Deg R) k\nhB : B ∈ Br (Deg L) (Deg R) q j k s\nhDL : Inp L * D = D\nleft✝² : D * P (Deg L) j = D\nhDI : IT (Deg L) (Deg L) D\nhHL : Inp R * H = H\nleft✝¹ : H * P (Deg R) k = H\nhHI : IT (Deg R) (Deg R) H\nhBI : IT (Deg L + Deg R) q B\nleft✝ : E (Deg L) (Deg R) j k * B = B\nhBP : B * P q s = B\n⊢ K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 52,
+            "lean_tags": null,
+            "line": 136,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 155,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.60\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 162,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.94\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 141,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.73\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 141,
+            "message": "invalid 'calc' step, left-hand side is\n  true : Bool\nbut previous right-hand side is\n  (∑ j ∈ Finset.range (Deg L + 1), ∑ k ∈ Finset.range (Deg R + 1), K (Deg L) (Deg R) (Cut L j) (Cut R k)) *\n    X : Matrix (Word (Deg L + Deg R)) (Word q) ℝ",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 23,
+        "last_audit_line": 245,
+        "observed_scope": [
+          1,
+          245
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 223,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 33,
+            "diagnostics": [],
+            "end_line": 45,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 224,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 46,
+            "diagnostics": [],
+            "end_line": 50,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 225,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 51,
+            "diagnostics": [],
+            "end_line": 53,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_input_inter",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 226,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 54,
+            "diagnostics": [],
+            "end_line": 56,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_input_idem",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 227,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 57,
+            "diagnostics": [],
+            "end_line": 60,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_inter",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 228,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 61,
+            "diagnostics": [],
+            "end_line": 64,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_right",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 229,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 65,
+            "diagnostics": [],
+            "end_line": 68,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_left",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 230,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 69,
+            "diagnostics": [],
+            "end_line": 71,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_idem",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 231,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 72,
+            "diagnostics": [],
+            "end_line": 77,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_supported",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 232,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 78,
+            "diagnostics": [],
+            "end_line": 84,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_complete",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 233,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 85,
+            "diagnostics": [],
+            "end_line": 93,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_sew_mem",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 234,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 94,
+            "diagnostics": [
+              {
+                "column": 11,
+                "lean_tags": null,
+                "line": 112,
+                "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B\n\ncase node.refine_2\nL R : FT\nihL : ∀ (q s : ℕ), Gen L q s ≤ Sp (Deg L) q s (Inp L)\nihR : ∀ (q s : ℕ), Gen R q s ≤ Sp (Deg R) q s (Inp R)\nq s j k : ℕ\nD : AvyMat (Deg L) (Deg L)\nH : AvyMat (Deg R) (Deg R)\nB : AvyMat (Deg L + Deg R) q\nhD : D ∈ Gen L (Deg L) j\nhH : H ∈ Gen R (Deg R) k\nhB : B ∈ Br (Deg L) (Deg R) q j k s\nhDL : Inp L * D = D\nleft✝² : D * P (Deg L) j = D\nhDI : IT (Deg L) (Deg L) D\nhHL : Inp R * H = H\nleft✝¹ : H * P (Deg R) k = H\nhHI : IT (Deg R) (Deg R) H\nhBI : IT (Deg L + Deg R) q B\nleft✝ : E (Deg L) (Deg R) j k * B = B\nhBP : B * P q s = B\n⊢ K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 115,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated_le",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 235,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 116,
+            "diagnostics": [],
+            "end_line": 125,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_branch_piece",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 236,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 126,
+            "diagnostics": [],
+            "end_line": 133,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_piece_eq",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 237,
+            "axioms": [],
+            "declaration_line": 134,
+            "diagnostics": [
+              {
+                "column": 52,
+                "lean_tags": null,
+                "line": 136,
+                "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 9,
+                "lean_tags": null,
+                "line": 141,
+                "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.73\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 141,
+                "message": "invalid 'calc' step, left-hand side is\n  true : Bool\nbut previous right-hand side is\n  (∑ j ∈ Finset.range (Deg L + 1), ∑ k ∈ Finset.range (Deg R + 1), K (Deg L) (Deg R) (Cut L j) (Cut R k)) *\n    X : Matrix (Word (Deg L + Deg R)) (Word q) ℝ",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 145,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_sum_sewn",
+            "status": "DIAGNOSTIC_PRESENT"
+          },
+          {
+            "audit_line": 238,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 146,
+            "diagnostics": [
+              {
+                "column": 9,
+                "lean_tags": null,
+                "line": 155,
+                "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.60\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 9,
+                "lean_tags": null,
+                "line": 162,
+                "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.94\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 166,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_supported_le",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 239,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 167,
+            "diagnostics": [],
+            "end_line": 170,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_generated_eq_supported",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 240,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 171,
+            "diagnostics": [],
+            "end_line": 185,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_cut_space_iff",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 241,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 186,
+            "diagnostics": [],
+            "end_line": 193,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_haar_fixed_iff",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 242,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 194,
+            "diagnostics": [],
+            "end_line": 196,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 243,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 197,
+            "diagnostics": [],
+            "end_line": 200,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_gram",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 244,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 201,
+            "diagnostics": [],
+            "end_line": 205,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 245,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 206,
+            "diagnostics": [],
+            "end_line": 222,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVY_frame_range_iff",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 245,
+        "source_sha256": "8d62aa07505cf794284c8c89e6313c35be0b2216d9a2b0feaa481ba94005186a",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVY",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 112,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B\n\ncase node.refine_2\nL R : FT\nihL : ∀ (q s : ℕ), Gen L q s ≤ Sp (Deg L) q s (Inp L)\nihR : ∀ (q s : ℕ), Gen R q s ≤ Sp (Deg R) q s (Inp R)\nq s j k : ℕ\nD : AvyMat (Deg L) (Deg L)\nH : AvyMat (Deg R) (Deg R)\nB : AvyMat (Deg L + Deg R) q\nhD : D ∈ Gen L (Deg L) j\nhH : H ∈ Gen R (Deg R) k\nhB : B ∈ Br (Deg L) (Deg R) q j k s\nhDL : Inp L * D = D\nleft✝² : D * P (Deg L) j = D\nhDI : IT (Deg L) (Deg L) D\nhHL : Inp R * H = H\nleft✝¹ : H * P (Deg R) k = H\nhHI : IT (Deg R) (Deg R) H\nhBI : IT (Deg L + Deg R) q B\nleft✝ : E (Deg L) (Deg R) j k * B = B\nhBP : B * P q s = B\n⊢ K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 52,
+          "lean_tags": null,
+          "line": 136,
+          "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 9,
+          "lean_tags": null,
+          "line": 155,
+          "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.60\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 9,
+          "lean_tags": null,
+          "line": 162,
+          "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.94\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 9,
+          "lean_tags": null,
+          "line": 141,
+          "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.73\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 141,
+          "message": "invalid 'calc' step, left-hand side is\n  true : Bool\nbut previous right-hand side is\n  (∑ j ∈ Finset.range (Deg L + 1), ∑ k ∈ Finset.range (Deg R + 1), K (Deg L) (Deg R) (Cut L j) (Cut R k)) *\n    X : Matrix (Word (Deg L + Deg R)) (Word q) ℝ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 11,
+            "lean_tags": null,
+            "line": 112,
+            "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?L * ?M * ?N\nin the target expression\n  K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B\n\ncase node.refine_2\nL R : FT\nihL : ∀ (q s : ℕ), Gen L q s ≤ Sp (Deg L) q s (Inp L)\nihR : ∀ (q s : ℕ), Gen R q s ≤ Sp (Deg R) q s (Inp R)\nq s j k : ℕ\nD : AvyMat (Deg L) (Deg L)\nH : AvyMat (Deg R) (Deg R)\nB : AvyMat (Deg L + Deg R) q\nhD : D ∈ Gen L (Deg L) j\nhH : H ∈ Gen R (Deg R) k\nhB : B ∈ Br (Deg L) (Deg R) q j k s\nhDL : Inp L * D = D\nleft✝² : D * P (Deg L) j = D\nhDI : IT (Deg L) (Deg L) D\nhHL : Inp R * H = H\nleft✝¹ : H * P (Deg R) k = H\nhHI : IT (Deg R) (Deg R) H\nhBI : IT (Deg L + Deg R) q B\nleft✝ : E (Deg L) (Deg R) j k * B = B\nhBP : B * P q s = B\n⊢ K (Deg L) (Deg R) D H * B * P q s = K (Deg L) (Deg R) D H * B",
+            "severity": "error"
+          },
+          {
+            "column": 52,
+            "lean_tags": null,
+            "line": 136,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.34\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 155,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.60\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 162,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AVBMat✝ (Deg L + Deg R)) (MGAP4D.MathlibAnalytic.AVGMat✝ (Deg (L.node R)) q) ?m.94\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 9,
+            "lean_tags": null,
+            "line": 141,
+            "message": "failed to synthesize instance of type class\n  HMul (MGAP4D.MathlibAnalytic.AvwMat✝ (Deg (L.node R))) (AvyMat (Deg L + Deg R) q) ?m.73\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 141,
+            "message": "invalid 'calc' step, left-hand side is\n  true : Bool\nbut previous right-hand side is\n  (∑ j ∈ Finset.range (Deg L + 1), ∑ k ∈ Finset.range (Deg R + 1), K (Deg L) (Deg R) (Cut L j) (Cut R k)) *\n    X : Matrix (Word (Deg L + Deg R)) (Word q) ℝ",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "8d62aa07505cf794284c8c89e6313c35be0b2216d9a2b0feaa481ba94005186a",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 30.746,
+      "memory_promoted": false,
+      "sha256": "8d62aa07505cf794284c8c89e6313c35be0b2216d9a2b0feaa481ba94005186a",
+      "source_head": "f02f22c850b14ed6fcebbb54c6c25bf5c7914439",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}
