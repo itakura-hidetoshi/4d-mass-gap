@@ -1,0 +1,20 @@
+{
+  "label_mem": "unfold p4Q2PZ37AXK_labels\nexact Finset.mem_biUnion.mpr ⟨x,hx,Finset.mem_image.mpr ⟨v,Finset.mem_univ _,rfl⟩⟩",
+  "labels_poly": "unfold p4Q2PZ37AXK_labels at hp\nobtain ⟨x,_,hx⟩ := Finset.mem_biUnion.mp hp\nobtain ⟨v,_,hv⟩ := Finset.mem_image.mp hx\nrw [← hv]\nexact (x.2 v).2",
+  "size_lt": "have h : x.1 ≤ ∑ y ∈ F, y.1 :=\n  Finset.single_le_sum (f := fun y : Idx n => y.1) (fun _ _ => Nat.zero_le _) hx\nunfold p4Q2PZ37AXK_cutoff\nomega",
+  "cover": "intro x hx\nlet y : LI (Labels F) (Cut F) :=\n  ⟨⟨x.1,p4Q2PZ37AXK_size_lt F x hx⟩,\n    fun v => ⟨(x.2 v).1,p4Q2PZ37AXK_label_mem F x hx v⟩⟩\nrefine Finset.mem_map.mpr ⟨y,Finset.mem_univ _,?_⟩\nrcases x with ⟨m,f⟩\napply Sigma.ext rfl\napply heq_of_eq\nfunext v\napply Subtype.ext\nrfl",
+  "gamma_embed": "rcases q with ⟨j,f⟩\nfunext v\nchange Fin (j.val+1) at v\nrfl",
+  "labelWeight_nonneg": "exact Finset.prod_nonneg (fun v _ => p4Q2PZ37AWW_weight_nonneg beta eta (x.2 v).1 S A)",
+  "tree_nonneg": "unfold p4Q2PZ37AXK_treeTerm\nexact div_nonneg (mul_nonneg (by positivity)\n  (p4Q2PZ37AXK_labelWeight_nonneg beta eta S A x)) (by positivity)",
+  "tree_embed": "unfold p4Q2PZ37AXK_treeTerm\nrw [p4Q2PZ37AXK_gamma_embed u hu N q root]\nrfl",
+  "local_sum": "calc\n  _ = ∑ j : Fin N, ∑ f : NR (0 : Fin (j.val+1)) → L u,\n      Tree beta eta S A root (Embed u hu N ⟨j,f⟩) :=\n    Fintype.sum_sigma' (fun j f => Tree beta eta S A root (Embed u hu N ⟨j,f⟩))\n  _ = ∑ j : Fin N, Coeff u beta eta S A j.val root := by\n    apply Finset.sum_congr rfl\n    intro j _\n    unfold p4Q2PZ37AXJ_coeff p4Q2PZ37AXE_rootedMajorant\n    rw [Finset.sum_div]\n    apply Finset.sum_congr rfl\n    intro f _\n    rw [p4Q2PZ37AXK_tree_embed beta eta S A u hu N ⟨j,f⟩ root]\n    simp only [Nat.add_sub_cancel]\n  _ = _ := Fin.sum_univ_eq_sum_range (fun m => Coeff u beta eta S A m root) N",
+  "finite_bound": "let u := Labels F\nlet N := Cut F\nlet hu := p4Q2PZ37AXK_labels_poly F\ncalc\n  _ ≤ ∑ x ∈ (Finset.univ : Finset (LI u N)).map (Embed u hu N),\n      Tree beta eta S A root x :=\n    Finset.sum_le_sum_of_subset_of_nonneg (p4Q2PZ37AXK_cover F)\n      (fun x _ _ => p4Q2PZ37AXK_tree_nonneg beta eta S A root x)\n  _ = ∑ q : LI u N, Tree beta eta S A root (Embed u hu N q) := by\n    rw [Finset.sum_map]\n  _ = ∑ m ∈ Finset.range N, Coeff u beta eta S A m root :=\n    p4Q2PZ37AXK_local_sum beta eta S A u hu N root\n  _ ≤ _ := p4Q2PZ37AXJ_range_bound u beta eta S A alpha ha hbeta hu N root",
+  "tree_summable": "exact summable_of_sum_le (p4Q2PZ37AXK_tree_nonneg beta eta S A root)\n  (p4Q2PZ37AXK_finite_bound beta eta S A alpha ha hbeta root)",
+  "tree_tsum_bound": "exact Real.tsum_le_of_sum_le (p4Q2PZ37AXK_tree_nonneg beta eta S A root)\n  (p4Q2PZ37AXK_finite_bound beta eta S A alpha ha hbeta root)",
+  "abs_activity": "unfold p4Q2PZ37AXK_signedActivity p4Q2PZ37AWW_weight\nrw [abs_mul,abs_of_nonneg (pow_nonneg (Real.exp_nonneg eta) _),Real.norm_eq_abs]",
+  "abs_cluster_eq": "unfold p4Q2PZ37AXK_clusterTerm p4Q2PZ37AXK_labelWeight\nrw [abs_div,abs_mul,Finset.abs_prod,abs_of_nonneg (show 0 ≤ (Nat.factorial x.1 : ℝ) by positivity)]\nsimp only [p4Q2PZ37AXK_abs_activity]",
+  "abs_cluster_le": "rw [p4Q2PZ37AXK_abs_cluster_eq]\nunfold p4Q2PZ37AXK_treeTerm\napply div_le_div_of_nonneg_right _ (by positivity)\nexact mul_le_mul_of_nonneg_right (p4Q2PZ37AWZ_genuine_tree_graph_bound (Gamma root x))\n  (p4Q2PZ37AXK_labelWeight_nonneg beta eta S A x)",
+  "cluster_finite_bound": "refine le_trans (Finset.sum_le_sum (fun x _ => p4Q2PZ37AXK_abs_cluster_le beta eta S A root x)) ?_\nexact p4Q2PZ37AXK_finite_bound beta eta S A alpha ha hbeta root F",
+  "cluster_abs_summable": "exact summable_of_sum_le (fun _ => abs_nonneg _)\n  (p4Q2PZ37AXK_cluster_finite_bound beta eta S A alpha ha hbeta root)",
+  "cluster_abs_tsum_bound": "exact Real.tsum_le_of_sum_le (fun _ => abs_nonneg _)\n  (p4Q2PZ37AXK_cluster_finite_bound beta eta S A alpha ha hbeta root)"
+}
