@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "candidate": "R1A",
+  "baseline_commit": "1e98641f41da9dbf720c2d770a23b1b8bcf8401d",
+  "source_head": "82551c08c5db4892a28fbfe444f863732935b53c",
+  "source_blob": "b1f0ec3e0e40d39844d36e1043d0e9a0a946d1f2",
+  "source_sha256": "9833a2a823f048948d2aeb7499cb44c64d1c7c6cfd80a10416d0c59405cf542f",
+  "run_id": 46768692417,
+  "job_id": 143077783379,
+  "artifact_id": 15550258944,
+  "artifact_digest": "sha256:fce4648d452b833bb0ae8981e1ee2b392901e59e6bdd88e242d2d8a14c0f8cc3",
+  "direct_seconds": 31.367,
+  "exit_code": 1,
+  "mcp_called": false,
+  "status": "DIRECT_FAILED",
+  "obstructions": [
+    {
+      "lines": [
+        157,
+        161,
+        162,
+        167,
+        168
+      ],
+      "kind": "unknown_constructor_namespace_from_local_notation",
+      "repair": "replace Path.compose with p4Q2PZ37AUX_Path.compose at all nine references"
+    },
+    {
+      "lines": [
+        251,
+        252
+      ],
+      "kind": "dependent_missing_declarations",
+      "cause": "earlier constructor namespace failure"
+    }
+  ],
+  "preservation": "Retain R1A and pack-r1 unchanged; append R2A, pack-r2, receipt."
+}
