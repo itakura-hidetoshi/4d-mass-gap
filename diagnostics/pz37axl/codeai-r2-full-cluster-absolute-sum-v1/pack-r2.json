@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "baseline_commit": "695ec7f6b87d0a66b974f58374db1e74206a315c",
+  "baseline_mgap4d_tree": "b029412553018d3c193fb06a8cf3ed25ec727bb8",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean": "6301ed25adb1669c384b92745475e7ae155b1973",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX.lean": "9bc17fc79a667bc28bcbe4760f21d22f53ca3bb9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY.lean": "67df5480a34179e07647d552cd188572942e1306",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTreeGraphCancellationV5_PZ37AWZ.lean": "83f5f2049a4139d7c9040dcc084473e002975825",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeMajorantV5_PZ37AXA.lean": "fb002e75b1fadc601dbd04e707677e52f029e954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB.lean": "462fcc4a21c9e02c0cfb2ebfc2a071d17bbcec8a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReconstructionV5_PZ37AXC.lean": "7319bd9560544422ffa3e67d11b01d1fc2b5bb19",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReindexingV5_PZ37AXD.lean": "93db19990f9ef22244569aa0f124ffcf18e8d687",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeLabelSumV5_PZ37AXE.lean": "c6604e375a48abf2e4441d5608976a3784ee621a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeSizeProfileV5_PZ37AXF.lean": "2ade112a3b53650920cdb3a789d6de753cc77954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestProfileV5_PZ37AXG.lean": "d1955f6ce1b7b7f49580926a6a40992d78d65f34",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestDecorationV5_PZ37AXH.lean": "67b74d3c5a4740f0b38d9839980d7d33e1af8716",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestNormalizationV5_PZ37AXI.lean": "f839e7f566debccf9cac3d4334c1293eb574552a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreePartialSumV5_PZ37AXJ.lean": "5a7080a85edcb0424ee7f48a332c6c7f75a2bb77",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineInfiniteRootedClusterSumV5_PZ37AXK.lean": "3f70d6ad4d9a675f1ae0155f3540bf6d24853789"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineInfiniteRootedClusterSumV5_PZ37AXK",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AXL",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_RootIndex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_FullIndex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_assemble",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_fullEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_assemble_gamma",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_activity_product",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_rootTerm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_fullTerm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_full_transport",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_root_abs_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_polymer_finite_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_root_finite_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_root_abs_summable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_root_abs_tsum_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_full_abs_summable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_full_abs_tsum_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXL_full_summable"
+      ],
+      "candidates": [
+        {
+          "id": "R2Target",
+          "path": "diagnostics/pz37axl/codeai-r2-full-cluster-absolute-sum-v1/target.lean.txt",
+          "blob": "f33cda4c315b2c601ef409d44e18b74d90bc727b"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37axl/codeai-r2-full-cluster-absolute-sum-v1/target.lean.txt",
+    "candidate_blob": "f33cda4c315b2c601ef409d44e18b74d90bc727b",
+    "recipe_path": "diagnostics/pz37axl/codeai-r2-full-cluster-absolute-sum-v1/proof-recipes.json",
+    "recipe_blob": "4a9a148e1148748cb7fee8ca8ad0fd0ed8db8810",
+    "slots": [
+      "assemble_gamma",
+      "activity_product",
+      "full_transport",
+      "root_abs_le",
+      "polymer_finite_bound",
+      "root_finite_bound",
+      "root_abs_summable",
+      "root_abs_tsum_bound",
+      "full_abs_summable",
+      "full_abs_tsum_bound",
+      "full_summable"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "038faee58e91a97a236596cfe3a443d78bebdf0d",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47710227080,
+      "head_sha": "695ec7f6b87d0a66b974f58374db1e74206a315c",
+      "job_id": 146273947854,
+      "required_conclusion": "success",
+      "cache_status_at_submission": "completed_success",
+      "artifact_id_at_submission": 16012893287,
+      "artifact_digest_at_submission": "sha256:d573f82d25a5f13aa7d5f2e40292706b1e59b5c5f6d7eafdbe1949be3f44c097",
+      "certified_source_head": "1801b441c19bfe24c591dd5851f15f5465f97aba",
+      "test_merge": "8632e5c058159d1526d8baef7d8c7f010f9ab746",
+      "independent_run": 47708607114,
+      "independent_artifact": 16012771891,
+      "cache_publication_run": 47710227080,
+      "cache_requires_runtime_success": true,
+      "publication": "certified_no_build_relay",
+      "expected_olean_sha256": "e3beb95aad3f05bc14a28a099a4e18297deefda9351d6ed48a3dc2ed36f6f21b",
+      "expected_olean_bytes": 978480
+    },
+    "snapshot_budget": {
+      "path_count": 36,
+      "exact_bytes": 421170
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFullClusterAbsoluteSumV5_PZ37AXL.lean",
+    "expected_candidate_blob": "6e3b8178cb860483fac7b20a13d0d5622f92d172",
+    "initial_revision": 2,
+    "prior_terminal_failure": {
+      "run": 47710723745,
+      "job": 146275559472,
+      "head": "5fb795061eb27a550efb370de0b92a134217b72b",
+      "artifact": 16013227659,
+      "zip_bytes": 254538,
+      "zip_sha256": "2b7067cdb71fe298cfeb8bdae9ef96d4719b5ba15cfcca0bd4f0490d92e1a174",
+      "entries": 27,
+      "source_blob": "1b34c0bc1a8630121c693decf7826420e7fb59d6",
+      "source_sha256": "d162f5f78783e28abd921884b0daabc9f071d0484a15b09497d663405caa579c",
+      "coverage_sha256": "d6292909ff2fdefadd01c581ea474d4b1ad628f35c8fbd91190ad3df053388f5",
+      "mcp_sha256": "4e64b413ab105f1b69fc77c19e9e48d7d5723ae6278f93147668a5ef0089c963",
+      "receipt_sha256": "b100bbd47d96808b4e1720840be11d81079f16d66a57e45ef82dba8514c9c56b",
+      "baseline_receipt_sha256": "ebb60765178d1604cd9e64c79d748406cc869136278d847124c6063891f25038",
+      "lines": 260,
+      "good": 8,
+      "direct": [
+        "fullEquiv",
+        "root_abs_le",
+        "root_finite_bound",
+        "full_abs_summable"
+      ],
+      "dependency": [
+        "full_transport",
+        "root_abs_summable",
+        "root_abs_tsum_bound",
+        "full_abs_tsum_bound",
+        "full_summable"
+      ]
+    },
+    "exact_repairs": [
+      {
+        "declaration": "fullEquiv",
+        "kind": "inverse_proof",
+        "old": "    · apply Sigma.ext rfl\n      apply heq_of_eq\n      funext v\n      simp [p4Q2PZ37AXL_assemble,v.2]",
+        "new": "    · change (⟨m,fun v : NR (0 : Fin (m+1)) => Assemble (p,⟨m,f⟩) v.1⟩ : Idx n) = ⟨m,f⟩\n      refine congrArg (fun g : NR (0 : Fin (m+1)) → P n => (⟨m,g⟩ : Idx n)) ?_\n      funext v\n      simp [p4Q2PZ37AXL_assemble,v.2]"
+      },
+      {
+        "declaration": "fullEquiv",
+        "kind": "inverse_proof",
+        "old": "    apply Sigma.ext rfl\n    apply heq_of_eq\n    funext v\n    by_cases h : v = 0\n    · subst v\n      simp [p4Q2PZ37AXL_assemble]\n    · simp [p4Q2PZ37AXL_assemble,h]",
+        "new": "    change (⟨m,Assemble (f 0,⟨m,fun v : NR (0 : Fin (m+1)) => f v.1⟩)⟩ : FI n) = ⟨m,f⟩\n    refine congrArg (fun g : Fin (m+1) → P n => (⟨m,g⟩ : FI n)) ?_\n    funext v\n    by_cases h : v = (0 : Fin (m+1))\n    · subst v\n      simp [p4Q2PZ37AXL_assemble]\n    · simp [p4Q2PZ37AXL_assemble,h]"
+      },
+      {
+        "declaration": "root_abs_le",
+        "kind": "proof_body",
+        "old": "  have hd : (1 : ℝ) ≤ ((q.2.1+1 : ℕ) : ℝ) := by positivity",
+        "new": "  have hd : (1 : ℝ) ≤ ((q.2.1+1 : ℕ) : ℝ) := by\n    exact_mod_cast (show 1 ≤ q.2.1+1 by omega)"
+      },
+      {
+        "declaration": "root_finite_bound",
+        "kind": "proof_body",
+        "old": "      rw [Finset.sum_product]\n      simp only [Finset.mul_sum]",
+        "new": "      calc\n        _ = ∑ p ∈ u, ∑ x ∈ t, w p * |Cluster beta eta S A p.1 x| :=\n          Finset.sum_product u t (fun q : RI n => w q.1 * |Cluster beta eta S A q.1.1 q.2|)\n        _ = _ := by simp only [Finset.mul_sum]"
+      },
+      {
+        "declaration": "full_abs_summable",
+        "kind": "proof_body",
+        "old": "  apply (p4Q2PZ37AXL_fullEquiv n).summable_iff.mp\n  simpa only [p4Q2PZ37AXL_full_transport] using",
+        "new": "  apply (p4Q2PZ37AXL_fullEquiv n).summable_iff.mp\n  change Summable (fun q : RI n => |FullTerm beta eta S A (p4Q2PZ37AXL_fullEquiv n q)|)\n  simpa only [p4Q2PZ37AXL_full_transport] using"
+      }
+    ]
+  }
+}
