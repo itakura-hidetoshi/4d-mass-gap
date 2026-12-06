@@ -87,6 +87,41 @@ def audit(log):
     require(not any(LEAF + ":" in line and re.search(r"\b(?:error|warning):", line) for line in log.splitlines()), "AXD diagnostic in build log")
     return ans
 
+def prior_failure_audit():
+    q = PACK["codeai_repair"]["prior_terminal_failure"]
+    run = api("/actions/runs/%d" % q["run_id"])
+    require(run["head_sha"] == q["head"] and run["status"] == "completed" and run["conclusion"] == "failure", "prior failed sandbox binding")
+    jobs = api("/actions/runs/%d/jobs" % q["run_id"])["jobs"]
+    require(any(j["id"] == q["job_id"] and j["status"] == "completed" and j["conclusion"] == "failure" for j in jobs), "prior failed job missing")
+    with archive(q["run_id"], q["head"], q["artifact_id"], q["artifact_digest"], "warm-lean-reusable-evidence") as z:
+        require(len(z.infolist()) == q["archive_entries"], "prior archive inventory")
+        paths = {"source_sha256":"Candidate.lean","coverage_sha256":"full-source-evaluation.json","mcp_response_sha256":"mcp-observation-1.json","receipt_sha256":"receipt.json"}
+        payload = {k:z.read("AXE/AXER1/"+p) for k,p in paths.items()}
+        require(all(digest(b) == q[k] for k,b in payload.items()), "prior evidence digest differs")
+    src = payload["source_sha256"]
+    require(hashlib.sha1(b"blob "+str(len(src)).encode()+b"\\0"+src).hexdigest() == q["source_blob"] and len(src.decode().splitlines()) == q["source_lines"], "prior source binding")
+    cov = json.loads(payload["coverage_sha256"])
+    rec = json.loads(payload["receipt_sha256"])
+    m = json.loads(payload["mcp_response_sha256"])["result"]
+    body = json.loads(m["content"][0]["text"])
+    require(body == m["structuredContent"]["result"] and body["partial"] is False and body["timed_out"] is False and body["success"] is False, "prior raw MCP terminal mismatch")
+    require(rec["source_head"] == q["head"] and rec["sha256"] == q["source_sha256"] and rec["full_source_evaluation"] == cov, "prior receipt mismatch")
+    require(cov["source_sha256"] == q["source_sha256"] and cov["complete"] is True and cov["terminal"] is True and cov["accounted_declarations"] == cov["expected_declarations"] == q["expected_declarations"] and cov["source_lines"] == q["source_lines"], "prior coverage incomplete")
+    require(sorted(x["line"] for x in body["items"] if x["severity"] in ("error","warning")) == q["diagnostic_lines"] and sorted(x["line"] for x in cov["all_diagnostics"]) == q["diagnostic_lines"], "prior diagnostics differ")
+    good = {x["name"]:x["axioms"] for x in cov["rows"] if x["status"] == "AXIOM_OBSERVED_STANDARD_ONLY"}
+    direct = {x["name"] for x in cov["rows"] if x["status"] == "AXIOM_OBSTRUCTION" and x["diagnostics"]}
+    dependency = {x["name"] for x in cov["rows"] if x["status"] == "AXIOM_OBSTRUCTION" and not x["diagnostics"]}
+    require(len(good) == q["good"] and direct == set(q["direct"]) and dependency == set(q["dependency"]) and len(good)+len(direct)+len(dependency) == q["expected_declarations"], "prior declaration partition differs")
+    require(all(set(v) <= ALLOWED for v in good.values()), "prior good axiom set invalid")
+    raw_audit = {}
+    for x in body["items"]:
+        m = re.fullmatch(r"'([^']+)' (?:depends on axioms: \\[([^\\]]*)\\]|does not depend on any axioms)", x["message"])
+        if m and x["severity"] == "info":
+            raw_audit[m[1]] = sorted(a.strip() for a in (m[2] or "").split(",") if a.strip())
+    require(len(raw_audit) == q["expected_declarations"] and raw_audit == {x["name"]:sorted(x["axioms"]) for x in cov["rows"]}, "prior raw axiom inventory differs")
+    print("AXE_R1_PRIOR_EVIDENCE_SUCCESS 34/34 declarations, 29 good / 2 direct / 3 dependency; no replay", flush=True)
+    return {"head":q["head"],"source_sha256":q["source_sha256"],"artifact_id":q["artifact_id"],"artifact_digest":q["artifact_digest"],"good_axioms":good,"direct":q["direct"],"dependency":q["dependency"]}
+
 def select():
     base = PACK["baseline_commit"]
     run_id, jid = CFG["run_id"], CFG["job_id"]
@@ -142,6 +177,7 @@ def select():
                "independent_artifact_digest":CFG["independent_artifact_digest"],
                "failed_relay_artifact":CFG["failed_relay_artifact"],"audit":actual,
                "olean_sha256":CFG["expected_olean_sha256"],"olean_bytes":CFG["expected_olean_bytes"]}
+    receipt["prior_terminal_failure"] = prior_failure_audit()
     with open(os.environ["GITHUB_OUTPUT"], "a") as out:
         out.write("cache_receipt=" + json.dumps(receipt, separators=(",",":")) + "\n")
     print("AXD_EXACT_FALLBACK_EVIDENCE_SUCCESS 8 delta payloads, 34/34 audit sets; failed relay retained.", flush=True)

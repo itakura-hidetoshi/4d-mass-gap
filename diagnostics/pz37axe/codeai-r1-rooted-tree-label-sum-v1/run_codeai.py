@@ -230,6 +230,10 @@ def evaluate_axe(root,output,pack,groups,client):
         imported=json.loads((output/"axd-import-audit.json").read_text())
         require(imported["status"]=="SUCCESS" and imported["head"]==pack["baseline_commit"] and imported["audit"]==observed["audit"] and imported["olean_sha256"]==expected["expected_olean_sha256"] and imported["olean_bytes"]==expected["expected_olean_bytes"],"independent module import gate differs")
         warm.write_json(output/"baseline-cache-receipt.json",{"submission":expected,"runtime":observed})
+        prior=observed["prior_terminal_failure"]
+        fixed_prior=cfg["prior_terminal_failure"]
+        require(all(prior[k]==fixed_prior[k] for k in ("head","source_sha256","artifact_id","artifact_digest","direct","dependency")) and len(prior["good_axioms"])==fixed_prior["good"],"prior terminal failure binding differs")
+        warm.write_json(output/"prior-terminal-failure.json",prior)
         cfg["baseline_ci"]={**expected,**observed}
         require(len(entries)==1,"candidate inventory differs")
         template=entries[0][1]
@@ -243,11 +247,17 @@ def evaluate_axe(root,output,pack,groups,client):
             require(sha(raw) not in seen,"HOLD_REPEATED_SOURCE")
             seen.add(sha(raw))
             static_preflight(root,raw)
-            cid="AXER"+str(i+1)
+            cid="AXER"+str(i+cfg["initial_revision"])
             rec,ob,path,log=observe_candidate(root,client,raw,group["declarations"],output/"AXE"/cid,cid)
             records.append(rec)
             if rec["status"]==warm.GREEN:
                 require(rec["gate_order"]==["real_lean_mcp","direct_lean"] and rec["mcp_gate"]==rec["direct_gate"]=="SUCCESS","ordered gates missing")
+                for key in ("full_source_evaluation","direct_full_source_evaluation"):
+                    coverage=rec[key]
+                    require(coverage["complete"] and coverage["terminal"] and coverage["source_sha256"]==rec["sha256"] and coverage["accounted_declarations"]==34,"R2 terminal coverage incomplete")
+                    audits={x["name"]:x["axioms"] for x in coverage["rows"]}
+                    require(all(audits.get(name)==ax for name,ax in prior["good_axioms"].items()),"R1 successful axiom set changed")
+                warm.write_json(output/"prior-successful-axiom-preservation.json",{"matched":len(prior["good_axioms"]),"source_sha256":rec["sha256"],"prior_source_sha256":prior["source_sha256"],"status":"SUCCESS"})
                 green=output/"GREEN";green.mkdir(exist_ok=False)
                 (green/"AXE.lean").write_bytes(raw);warm.require_exact_source(green/"AXE.lean",rec["sha256"])
                 rec["gate_order"].append("output");warm.write_json(green/"receipt.json",rec)
