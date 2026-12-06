@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "baseline_commit": "419b1a29b3e5fc8c91fe36c9f8eb0d7647107b83",
+  "baseline_mgap4d_tree": "9cc0509f924c6fdab4ee46dc40cbf36e0dd5201c",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean": "6301ed25adb1669c384b92745475e7ae155b1973",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX.lean": "9bc17fc79a667bc28bcbe4760f21d22f53ca3bb9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY.lean": "67df5480a34179e07647d552cd188572942e1306",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTreeGraphCancellationV5_PZ37AWZ.lean": "83f5f2049a4139d7c9040dcc084473e002975825",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeMajorantV5_PZ37AXA.lean": "fb002e75b1fadc601dbd04e707677e52f029e954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB.lean": "462fcc4a21c9e02c0cfb2ebfc2a071d17bbcec8a"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AXC",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_embed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_Choice",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint_ne",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_nonroot",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_root",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_endpoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_no_root",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_nonroot",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_deleted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_acyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_empty",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_adj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_base_preserves",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_preserves",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reachable_preserves",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_unjoined",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_acyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_base_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_root_adj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_nonroot_adj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_deleted",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_connected",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_tree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_choice_unique",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_extractChoice",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_extract_root_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reconstruct_original",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_genuine_reconstruction"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37axc/codeai-r2-rooted-tree-reconstruction-v1/target.lean.txt",
+          "blob": "79a5540c9827b49f0e621a181307170179484298"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37axc/codeai-r2-rooted-tree-reconstruction-v1/target.lean.txt",
+    "candidate_blob": "79a5540c9827b49f0e621a181307170179484298",
+    "recipe_path": "diagnostics/pz37axc/codeai-r2-rooted-tree-reconstruction-v1/proof-recipes.json",
+    "recipe_blob": "2c9824ec81fd7eb23e4ca203eff9678803aef875",
+    "slots": [
+      "endpoint_ne",
+      "inside_nonroot",
+      "inside_root",
+      "inside_endpoint",
+      "base_no_root",
+      "base_nonroot",
+      "base_deleted",
+      "base_acyclic",
+      "partial_empty",
+      "partial_insert",
+      "partial_adj",
+      "base_preserves",
+      "partial_preserves",
+      "reachable_preserves",
+      "unjoined",
+      "partial_acyclic",
+      "full_base_le",
+      "full_root_adj",
+      "full_nonroot_adj",
+      "full_deleted",
+      "full_connected",
+      "full_tree",
+      "endpoint_injective",
+      "choice_unique",
+      "extract_root_iff",
+      "reconstruct_original",
+      "full_le",
+      "genuine_reconstruction"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "e4d622e3070aa26fef8a23dcad5befd70eccad2b",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47605581650,
+      "head_sha": "419b1a29b3e5fc8c91fe36c9f8eb0d7647107b83",
+      "job_id": 145943301473,
+      "required_conclusion": "success",
+      "cache_status_at_submission": "success",
+      "artifact_id_at_submission": 15969396650,
+      "artifact_digest_at_submission": "sha256:a5d23abfb83562acdbd050768cf9b75d8c6e71585da2625c51df04e417f13dff",
+      "certified_source_head": "6ecb0214aab0e7563a00a57fa291056e685645ed",
+      "test_merge": "81940fc9083f42dfedeb2694da35f2a6266351cd",
+      "independent_run": 47604874910,
+      "independent_artifact": 15969240792,
+      "cache_publication_run": 47605581650,
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 27,
+      "exact_bytes": 268743
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReconstructionV5_PZ37AXC.lean",
+    "expected_candidate_blob": "7319bd9560544422ffa3e67d11b01d1fc2b5bb19",
+    "prior_failure": {
+      "run_id": 47605968404,
+      "job_id": 145944570785,
+      "artifact_id": 15968902579,
+      "zip_bytes": 250551,
+      "zip_sha256": "833543053b5d5ffdda99aa6f480eb8ebbddfff8b8f415d731af343b76ac463f1",
+      "head": "60c9c9c6f30eea4087c60a9a56354d6209350f1a",
+      "candidate_blob": "a2c7120f1aad402e90dcf1e401c0981822962ebe",
+      "source_sha256": "fd1510d32bbcdf20b189611b695e93428d0ff3250168a7b862726a7ee749760f",
+      "mcp_sha256": "88b30f868f22073c1fc0473d20a46fbb0e96c0548864c04c1051c5cc13ee85b0",
+      "receipt_sha256": "a4229f845fee36664f72dfec1f0aa64480ff15648dc491037f4c8539daea5a3f",
+      "source_lines": 397,
+      "declarations": 36,
+      "diagnostics": [
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 82,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  Inside F c ↑↑(a d)\nin the target expression\n  Inside F c (End a d) ↔ d = c\n\nV : Type\nr : V\nF : SimpleGraph (NR r)\na : Choice F\nc d : F.ConnectedComponent\n⊢ Inside F c (End a d) ↔ d = c",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 212,
+          "message": "Invalid projection: Projections cannot be used on functions, and\n  SimpleGraph.edge_adj ?m.142 ?m.143\nhas function type\n  ∀ (v w : ?m.141),\n    (SimpleGraph.edge ?m.142 ?m.143).Adj v w ↔ (v = ?m.142 ∧ w = ?m.143 ∨ v = ?m.143 ∧ w = ?m.142) ∧ v ≠ w",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 9,
+          "lean_tags": null,
+          "line": 237,
+          "message": "Invalid projection: Projections cannot be used on functions, and\n  SimpleGraph.connected_iff_exists_forall_reachable\nhas function type\n  ∀ (G : SimpleGraph ?m.9), G.Connected ↔ ∃ v, ∀ (w : ?m.9), G.Reachable v w",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 238,
+          "message": "No goals to be solved",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 30,
+          "lean_tags": null,
+          "line": 127,
+          "message": "This simp argument is unused:\n  sup_assoc\n\nHint: Omit it from the simp argument list.\n  simp [p4Q2PZ37AXC_partial, s̵u̵p̵_̵a̵s̵s̵o̵c̵,̵ ̵sup_comm, sup_left_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`",
+          "origin": "real_lean_mcp",
+          "severity": "warning"
+        }
+      ],
+      "blocked_declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_inside_endpoint",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_preserves",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reachable_preserves",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_unjoined",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_partial_acyclic",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_root_adj",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_connected",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_tree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_endpoint_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_choice_unique",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_reconstruct_original",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_full_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXC_genuine_reconstruction"
+      ],
+      "edits": [
+        {
+          "line": 82,
+          "old": "  rw [p4Q2PZ37AXC_inside_nonroot F c (a d).1]",
+          "new": "  change Inside F c (a d).1.1 ↔ d = c\n  rw [p4Q2PZ37AXC_inside_nonroot F c (a d).1]",
+          "slot": "inside_endpoint"
+        },
+        {
+          "line": 127,
+          "old": "  simp [p4Q2PZ37AXC_partial, sup_assoc, sup_comm, sup_left_comm]",
+          "new": "  simp [p4Q2PZ37AXC_partial, sup_comm, sup_left_comm]",
+          "slot": "partial_insert"
+        },
+        {
+          "line": 212,
+          "old": "    exact (SimpleGraph.edge_adj _ _).2",
+          "new": "    exact (SimpleGraph.edge_adj _ _ _ _).2",
+          "slot": "full_root_adj"
+        },
+        {
+          "line": 237,
+          "old": "  apply SimpleGraph.connected_iff_exists_forall_reachable.2",
+          "new": "  apply (SimpleGraph.connected_iff_exists_forall_reachable (Full F a)).2",
+          "slot": "full_connected"
+        }
+      ],
+      "expected_r2_sha256": "dea304730f3a38a7a27c83f16540ea3cc958b966762b15f76598915bffb4a2c3",
+      "standard_sets": 23
+    }
+  }
+}
