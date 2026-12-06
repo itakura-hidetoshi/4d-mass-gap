@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "baseline_commit": "0c5f5c3c553cffdb26b7f48784cc0b7c793e62b0",
+  "baseline_mgap4d_tree": "d66d8d4f9832a1624db18d4b41ec29ae39743035",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWW",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_scale",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_closed",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_scale_nonneg",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight_nonneg",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_weight_exp",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_finite_fiber_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_rooted_finite_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_closed_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_finite_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_subfamily_absolute_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_rooted_absolute_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_incompatible_absolute_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWW_criterion_bound"
+      ],
+      "candidates": [
+        {
+          "id": "R1Target",
+          "path": "diagnostics/pz37aww/codeai-r1-weighted-incompatible-polymer-sum-v1/target.lean.txt",
+          "blob": "6bab9df8d5eb72125757c82018c46aee8be97bfa"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37aww/codeai-r1-weighted-incompatible-polymer-sum-v1/target.lean.txt",
+    "candidate_blob": "6bab9df8d5eb72125757c82018c46aee8be97bfa",
+    "recipe_path": "diagnostics/pz37aww/codeai-r1-weighted-incompatible-polymer-sum-v1/proof-recipes.json",
+    "recipe_blob": "240ad0bf8c7c3a454fd05185c00ad974751e2c72",
+    "slots": [
+      "scale_nonneg",
+      "weight_nonneg",
+      "weight_exp",
+      "finite_fiber_bound",
+      "rooted_finite_bound",
+      "closed_bound",
+      "incompatible_iff",
+      "incompatible_finite_bound",
+      "subfamily_absolute_bound",
+      "rooted_absolute_bound",
+      "incompatible_absolute_bound",
+      "criterion_bound"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "a8a2357783099d9adceffe0cee712547893ee07b",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47588051872,
+      "head_sha": "0c5f5c3c553cffdb26b7f48784cc0b7c793e62b0",
+      "job_id": 145887677617,
+      "required_conclusion": "success",
+      "cache_status_at_submission": "in_progress",
+      "artifact_id_at_submission": null,
+      "artifact_digest_at_submission": null,
+      "certified_source_head": "eddcdf7d98fb8571970355c5b6d1e28184b34ecf",
+      "test_merge": "4cb8e8667ebb1ded144990491a43ecf0ab32a731",
+      "independent_run": 47586656980,
+      "independent_artifact": 15960349490,
+      "cache_publication_run": 47588051872,
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 21,
+      "exact_bytes": 180033
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean",
+    "expected_candidate_blob": "6301ed25adb1669c384b92745475e7ae155b1973"
+  }
+}
