@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "stage": "ASU",
+  "status": "TEST_REQUIRED",
+  "baseline_commit": "6f771e85100e56ff7b882c816aeeaa59dd18301a",
+  "failed_candidate": {
+    "id": "R1A",
+    "head": "7a5421d7a3b59abdb9161feab1900337cb20a264",
+    "blob": "1722ce8bc61821a8c22333a26c7406bd98e9e821",
+    "sha256": "de944b1610f8a17315cac0e934bbfcc4bd0df11cce399b0ccc5ae41d4a00354d",
+    "run_id": 46231757357,
+    "job_id": 141248936375,
+    "artifact_id": 15298685785,
+    "direct_seconds": 36.876,
+    "exit_code": 1,
+    "mcp_called": false,
+    "diagnostics": [
+      "134:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+      "148:2: error: unsolved goals",
+      "150:35: error: This simp argument is unused:",
+      "187:14: error: This simp argument is unused:",
+      "273:5: error(lean.unknownIdentifier): Unknown identifier `«EP».filter`",
+      "278:8: error: declaration uses `sorry`",
+      "303:35: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "312:41: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "314:17: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "332:14: error: declaration uses `sorry`",
+      "326:8: error: declaration uses `sorry`",
+      "364:44: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "379:47: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "382:24: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "397:14: error: declaration uses `sorry`",
+      "397:31: error: declaration uses `sorry`",
+      "385:8: error: declaration uses `sorry`",
+      "410:30: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`",
+      "411:25: error(lean.unknownIdentifier): Unknown identifier `«S6».symm`"
+    ]
+  },
+  "observed_root_causes": [
+    "congrArg projection beta redex blocks rewrite matching",
+    "simp substitutes source equality before testing target endpoint; explicit if_pos/if_neg avoid rewrite order",
+    "unused simp argument is an error under pinned runner",
+    "field notation on local notation parsed as unknown identifier (EP.filter, S6.symm)"
+  ],
+  "repair": [
+    "explicit change for projected equality",
+    "unfold incidence and use explicit branch witnesses",
+    "remove unused simp argument",
+    "qualified declaration field notation",
+    "compose norm_num with ring without assuming goals remain"
+  ],
+  "next": {
+    "id": "R2A",
+    "blob": "7f5492f1e791d656a65a6633dbcaf72827511744"
+  },
+  "policy": "Append-only, do not rerun R1A; unchanged mathematical statements; no new assumptions/axioms/sorry or linter suppression."
+}

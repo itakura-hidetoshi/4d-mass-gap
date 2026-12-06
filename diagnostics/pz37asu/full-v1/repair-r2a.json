@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "stage": "ASU",
+  "status": "TEST_REQUIRED",
+  "baseline_commit": "6f771e85100e56ff7b882c816aeeaa59dd18301a",
+  "failed_candidate": {
+    "id": "R2A",
+    "head": "4286f05b5edb79cb9cd120bea51b9420ea327bcb",
+    "blob": "7f5492f1e791d656a65a6633dbcaf72827511744",
+    "sha256": "cfc92ec7aec6ab963c9dbbc945c8d87d94d9048f0dc3252c9eacb47c775382e4",
+    "run_id": 46233134806,
+    "job_id": 141253217787,
+    "artifact_id": 15298712663,
+    "direct_seconds": 35.736,
+    "exit_code": 1,
+    "mcp_called": false,
+    "diagnostics": [
+      "302:61: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+    ],
+    "observed_audit": {
+      "matching_declarations": 40,
+      "standard_axioms_only": true,
+      "sorryAx": 0,
+      "certified": false
+    }
+  },
+  "observed_root_causes": [
+    "Single-goal sequential tactic combination unnecessarily uses <;>; pinned linter unnecessarySeqFocus is treated as error."
+  ],
+  "repair": [
+    "Use sequential norm_num then ring in the single-goal calculation; no linter suppression."
+  ],
+  "next": {
+    "id": "R3A",
+    "blob": "642da90535127805e2669b9ffe62f16f7b2856ba"
+  },
+  "policy": "Append-only. Never rerun R1A/R2A. No mathematical statement, assumption, axiom, dependency or pin change."
+}
