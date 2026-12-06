@@ -1,0 +1,93 @@
+/- Kernel expression construction from the actual AVK and AVI matrix types.
+This is a local CodeAI adapter, not a change to the certified parent.
+The authored inputs are the two matrix expressions, not a coordinate proof. -/
+open Lean Meta Elab Term
+namespace AVLNativeCoordinate
+set_option autoImplicit false
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 2000
+
+def coordinateName : Name :=
+  Name.str (Name.str (Name.mkSimple "MGAP4D") "MathlibAnalytic") "p4Q2PZ37AVL_coordinate"
+
+def matrixArguments (e : Expr) : MetaM (Array Expr) := do
+  let ty ← instantiateMVars (← inferType e)
+  unless ty.isAppOfArity ``Matrix 3 do
+    throwError "CodeAI coordinate: expected actual Matrix application, got {ty}"
+  return ty.getAppArgs
+
+def sourceText (e : Expr) : MetaM String :=
+  withOptions (fun o => o.setBool `pp.fullNames true |>.setBool `pp.proofs true) do
+    return (← ppExpr e).pretty
+
+/-- Bind generic coordinate parameters using the actual matrix types. Instance
+arguments are synthesized in the observed local context, never invented. -/
+def construct (a u : Expr) : MetaM (Expr × String × Array Json) := do
+  let aa ← matrixArguments a
+  let ua ← matrixArguments u
+  unless aa[0]!.equal ua[0]! || (← isDefEq aa[0]! ua[0]!) do
+    throwError "CodeAI coordinate: incompatible row types"
+  unless aa[2]!.equal ua[2]! || (← isDefEq aa[2]! ua[2]!) do
+    throwError "CodeAI coordinate: incompatible scalar types"
+  let f ← mkConstWithFreshMVarLevels coordinateName
+  let mut ty ← inferType f
+  let mut args : Array Expr := #[]
+  let mut texts : Array String := #[]
+  let mut trace : Array Json := #[]
+  for _ in [:16] do
+    match ty with
+    | .forallE binder domain body bi =>
+      let arg ← if bi.isInstImplicit then
+          synthInstance domain
+        else if binder == Name.mkSimple "ρ" then pure aa[0]!
+        else if binder == Name.mkSimple "ι" then pure aa[1]!
+        else if binder == Name.mkSimple "α" then pure ua[1]!
+        else if binder == Name.mkSimple "A" then pure a
+        else if binder == Name.mkSimple "U" then pure u
+        else throwError "CodeAI coordinate: unobserved binder {binder}"
+      let arg ← instantiateMVars arg
+      let aty ← instantiateMVars (← inferType arg)
+      let domain ← instantiateMVars domain
+      unless aty.equal domain || (← isDefEq aty domain) do
+        throwError "CodeAI coordinate: actual type mismatch at {binder}"
+      if arg.hasMVar || arg.hasLevelMVar || arg.hasLooseBVars then
+        throwError "CodeAI coordinate: unresolved argument {binder}"
+      let txt ← if bi.isInstImplicit then pure "inferInstance" else sourceText arg
+      texts := texts.push ("(" ++ txt ++ ")")
+      args := args.push arg
+      trace := trace.push (Json.mkObj [("binder",toJson binder.toString),
+        ("type",toJson (reprStr domain)),("argument",toJson (reprStr arg)),
+        ("instance",toJson bi.isInstImplicit)])
+      ty := body.instantiate1 arg
+    | _ => break
+  if ty.isForall then
+    throwError "CodeAI coordinate: binder budget exhausted"
+  let e ← instantiateMVars (mkAppN f args)
+  if e.hasMVar || e.hasLevelMVar || e.hasLooseBVars then
+    throwError "CodeAI coordinate: incomplete constructed expression"
+  let actual ← instantiateMVars (← inferType e)
+  let wanted ← instantiateMVars ty
+  unless actual.equal wanted || (← isDefEq actual wanted) do
+    throwError "CodeAI coordinate: constructed expression type differs"
+  let rendered := "(@" ++ coordinateName.toString ++ " " ++ String.intercalate " " texts.toList ++ ")"
+  return (e, rendered, trace)
+
+elab "avl_codeai_coordinate " label:str "(" a:term ")" "(" u:term ")" : term => Term.withoutErrToSorry do
+  let av ← Term.elabTerm a none
+  let uv ← Term.elabTerm u none
+  Term.synthesizeSyntheticMVarsNoPostponing
+  let av ← instantiateMVars av
+  let uv ← instantiateMVars uv
+  if av.hasSorry || uv.hasSorry then
+    throwError "CodeAI coordinate: incomplete input matrix expression"
+  let (value, rendered, trace) ← construct av uv
+  if value.hasSorry || (← inferType value).hasSorry then
+    throwError "CodeAI coordinate: incomplete constructed expression"
+  let row := Json.mkObj [("slot",toJson label.getString),
+    ("status",toJson "KERNEL_COORDINATE_GENERATED"),
+    ("type_expr",toJson (reprStr (← inferType value))),
+    ("value_expr",toJson (reprStr value)),("source_term",toJson rendered),
+    ("bindings",toJson trace)]
+  logInfo m!"CODEAI_COORDINATE_TERM {row.compress}"
+  return value
+end AVLNativeCoordinate
