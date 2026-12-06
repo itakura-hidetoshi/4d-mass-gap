@@ -1,0 +1,1094 @@
+{
+  "baseline_commit": "1e12afc2e42699087d2e50f956381f7c70baee12",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 37.202,
+  "head": "d5f1cdf17c9f8baf4c841c55835d311d88a0cd1c",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avu-r1-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [
+    {
+      "actual_error": null,
+      "all_observed_errors": [],
+      "authority_granted": false,
+      "candidate_id": "AVUInitial",
+      "candidate_selected": false,
+      "covered_slots": [
+        "sum_mulVec",
+        "fin_orth",
+        "sumSynthesis",
+        "sector_action",
+        "sum_injective",
+        "total_sector",
+        "sum_fixed",
+        "totalMap_bijective",
+        "presentation_image",
+        "left15_range",
+        "right15_range",
+        "edge12_componentwise",
+        "edge23_componentwise",
+        "edge34_componentwise",
+        "edge45_componentwise",
+        "edge15_componentwise"
+      ],
+      "input_kind": "initial",
+      "native_receipt_digest": "54e8c8b9593188f193e5e7569481e520973844b19717d28252df1ed11a7730e6",
+      "native_status": "ready",
+      "new_helper_sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+      "observation_origin": "authored_recipe",
+      "prior_helper_sha256": "d7ad7f7b02de8d9d2532ec306bf5e490dc2cee28b34f87f7e483801cd6362a43",
+      "prior_source_sha256": "d7ad7f7b02de8d9d2532ec306bf5e490dc2cee28b34f87f7e483801cd6362a43",
+      "stage": "initial"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "4df3988f9613fbe809984810bb845fb2bc408351",
+      "candidate": "AVUR1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 35,
+        "all_diagnostics": [
+          {
+            "column": 7,
+            "lean_tags": null,
+            "line": 93,
+            "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 204,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 211,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 235,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 242,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 266,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 273,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 297,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 304,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 328,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 335,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 223,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right12 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left12 a b c d q j k l m s) fun t => (p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 254,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right23 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left23 a b c d q j k l m s) fun t => (p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 285,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right34 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left34 a b c d q j k l m s) fun t => (p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 316,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right45 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left45 a b c d q j k l m s) fun t => (p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 347,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s)) (x t) =\n    ∑ t,\n      (QS (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s))\n        ((p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right15 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left15 a b c d q j k l m s) fun t => (p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 35,
+        "last_audit_line": 393,
+        "observed_scope": [
+          1,
+          393
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 359,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 29,
+            "diagnostics": [],
+            "end_line": 36,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_mulVec",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 360,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 37,
+            "diagnostics": [],
+            "end_line": 51,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_fin_orth",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 361,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 52,
+            "diagnostics": [],
+            "end_line": 55,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_family",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 362,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 56,
+            "diagnostics": [],
+            "end_line": 65,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sumSynthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 363,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 66,
+            "diagnostics": [],
+            "end_line": 84,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sector_action",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 364,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 85,
+            "diagnostics": [
+              {
+                "column": 7,
+                "lean_tags": null,
+                "line": 93,
+                "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 95,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_injective",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 365,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 96,
+            "diagnostics": [],
+            "end_line": 105,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_total_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 366,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 106,
+            "diagnostics": [],
+            "end_line": 120,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 367,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 121,
+            "diagnostics": [],
+            "end_line": 127,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 368,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 128,
+            "diagnostics": [],
+            "end_line": 155,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap_bijective",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 369,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 156,
+            "diagnostics": [],
+            "end_line": 167,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalEquiv",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 370,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 168,
+            "diagnostics": [],
+            "end_line": 170,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_changePresentation",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 371,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 171,
+            "diagnostics": [],
+            "end_line": 182,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_presentation_image",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 372,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 183,
+            "diagnostics": [],
+            "end_line": 190,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 373,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 191,
+            "diagnostics": [],
+            "end_line": 198,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 374,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 199,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 204,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 205,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 375,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 206,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 211,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 212,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 376,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 213,
+            "diagnostics": [],
+            "end_line": 215,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 377,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 216,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 223,
+                "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right12 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left12 a b c d q j k l m s) fun t => (p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 229,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 378,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 230,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 235,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 236,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 379,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 237,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 242,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 243,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 380,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 244,
+            "diagnostics": [],
+            "end_line": 246,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 381,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 247,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 254,
+                "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right23 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left23 a b c d q j k l m s) fun t => (p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 260,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 382,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 261,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 266,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 267,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 383,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 268,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 273,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 274,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 384,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 275,
+            "diagnostics": [],
+            "end_line": 277,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 385,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 278,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 285,
+                "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right34 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left34 a b c d q j k l m s) fun t => (p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 291,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 386,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 292,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 297,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 298,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 387,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 299,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 304,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 305,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 388,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 306,
+            "diagnostics": [],
+            "end_line": 308,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 389,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 309,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 316,
+                "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right45 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left45 a b c d q j k l m s) fun t => (p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 322,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 390,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 323,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 328,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 329,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 391,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 330,
+            "diagnostics": [
+              {
+                "column": 5,
+                "lean_tags": null,
+                "line": 335,
+                "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 336,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 392,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 337,
+            "diagnostics": [],
+            "end_line": 339,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 393,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 340,
+            "diagnostics": [
+              {
+                "column": 3,
+                "lean_tags": null,
+                "line": 347,
+                "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s)) (x t) =\n    ∑ t,\n      (QS (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s))\n        ((p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right15 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left15 a b c d q j k l m s) fun t => (p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 358,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15_componentwise",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 393,
+        "source_sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVU",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 93,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 204,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 211,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 235,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 242,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 266,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 273,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 297,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 304,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 328,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 335,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 223,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right12 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left12 a b c d q j k l m s) fun t => (p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 254,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right23 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left23 a b c d q j k l m s) fun t => (p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 285,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right34 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left34 a b c d q j k l m s) fun t => (p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 316,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right45 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left45 a b c d q j k l m s) fun t => (p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 347,
+          "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s)) (x t) =\n    ∑ t,\n      (QS (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s))\n        ((p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right15 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left15 a b c d q j k l m s) fun t => (p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 7,
+            "lean_tags": null,
+            "line": 93,
+            "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (D i).mulVec ((SS W) x)\nin the target expression\n  (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n\ncase h.a\nρ E : Type\ninst✝² : Fintype ρ\ninst✝¹ : Fintype E\nI : E → Type\ninst✝ : (i : E) → Fintype (I i)\nD : E → Matrix ρ ρ ℝ\nW : (i : E) → Matrix ρ (I i) ℝ\nhr : ∀ (i : E), (W i).mulVecLin.range = (D i).mulVecLin.range\nho : ∀ (i j : E), D i * D j = if i = j then D j else 0\nx y : QF W\nh : (SS W) x = (SS W) y\ni : E\ne : (fun v => (D i).mulVec v) ((SS W) x) = (fun v => (D i).mulVec v) ((SS W) y)\n⊢ (QS (W i)) (x i) = (QS (W i)) (y i)",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 204,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 211,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + 1)),\n    p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVM_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 235,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 242,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (c + d + 1)),\n    p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVO_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 266,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 273,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.52),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.52 i j_1)\n        (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + (c + d) + 1)),\n    p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVQ_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 297,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 304,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.44),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.44 i j_1)\n        (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (b + c + 1)),\n    p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVS_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 328,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 5,
+            "lean_tags": null,
+            "line": 335,
+            "message": "Application type mismatch: The argument\n  p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s)\nhas type\n  ∀ (i j_1 : Fin ?m.53),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1) (instDecidableEqFin ?m.53 i j_1)\n        (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nbut is expected to have type\n  ∀ (i j_1 : Fin (a + b + c + 1)),\n    p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑i * p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1 =\n      @ite (Matrix (Word (a + b + c + d + q)) (Word (a + b + c + d + q)) ℝ) (i = j_1)\n        (Classical.propDecidable (i = j_1)) (p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑j_1) 0\nin the application\n  p4Q2PZ37AVU_totalEquiv (fun t => p4Q2PZ37AVL_sectorProject a b c d q j k l m s ↑t)\n    (J (a + b + c + d) q s (p4Q2PZ37AVI_total a b c d j k l m s))\n    (fun t => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s) ⋯ ⋯ ⋯",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 223,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right12 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left12 a b c d q j k l m s) fun t => (p4Q2PZ37AVN_quotient a b c d q j k l m s t) (x t))",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 254,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right23 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left23 a b c d q j k l m s) fun t => (p4Q2PZ37AVP_quotient a b c d q j k l m s t) (x t))",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 285,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right34 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left34 a b c d q j k l m s) fun t => (p4Q2PZ37AVR_quotient a b c d q j k l m s t) (x t))",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 316,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)) (x t) =\n    ∑ t, (QS (p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)) ((p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right45 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left45 a b c d q j k l m s) fun t => (p4Q2PZ37AVT_quotient a b c d q j k l m s t) (x t))",
+            "severity": "error"
+          },
+          {
+            "column": 3,
+            "lean_tags": null,
+            "line": 347,
+            "message": "'change' tactic failed, pattern\n  ∑ t, (QS (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m (↑t) s)) (x t) =\n    ∑ t,\n      (QS (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m (↑t) s))\n        ((p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))\nis not definitionally equal to target\n  ↑((p4Q2PZ37AVU_right15 a b c d q j k l m s) x) =\n    ↑((p4Q2PZ37AVU_left15 a b c d q j k l m s) fun t => (p4Q2PZ37AVK_genuine_quotient a b c d q j k l m (↑t) s) (x t))",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 37.168,
+      "memory_promoted": false,
+      "sha256": "588da81f701e026d8a7b2be0bad588b8954e8086672defb1e241a9daebe4ed45",
+      "source_head": "d5f1cdf17c9f8baf4c841c55835d311d88a0cd1c",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}

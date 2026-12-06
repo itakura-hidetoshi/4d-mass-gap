@@ -1,0 +1,274 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineMiddlePairProjectorSewnQuotientV5_PZ37AVT
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRightTripleSewnQuotientV5_PZ37AVR
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRightPairProjectorSewnQuotientV5_PZ37AVP
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineSharedPairProjectorSewnQuotientV5_PZ37AVN
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineSharedChannelLocalEdgeIdentificationV5_PZ37AVL
+import Mathlib.Tactic
+
+/-! AVU: reconstruct the entire genuine Haar image from the dependent
+finite family of actual synthesis-kernel quotients on each of the five
+edges. All channels and coefficient kernels remain explicit. The
+edge presentation changes are transported through the common image
+and agree componentwise with the already certified local recouplings.
+The global pentagon comparison is reserved for a subsequent leaf. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Topology Classical BigOperators Kronecker InnerProductSpace
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 200000
+set_option maxRecDepth 3000
+
+local notation "Word" => p4Q2PZ37AUJ_Word
+local notation "QS" => p4Q2PZ37AVK_quotSynthesis
+local notation "J" => p4Q2PZ37AVH_project
+
+section FiniteSum
+variable {ρ E : Type} [Fintype ρ]
+
+theorem p4Q2PZ37AVU_sum_mulVec (D : E → Matrix ρ ρ ℝ) (s : Finset E)
+    (v : ρ → ℝ) : (∑ i ∈ s, D i).mulVec v=∑ i ∈ s, (D i).mulVec v := by
+  __SLOT_sum_mulVec__
+
+theorem p4Q2PZ37AVU_fin_orth {n : ℕ} (D : ℕ → Matrix ρ ρ ℝ)
+    (h : ∀ i j : ℕ, D i*D j=if i=j then D j else 0) (i j : Fin n) :
+    D i.val*D j.val=if i=j then D j.val else 0 := by
+  __SLOT_fin_orth__
+
+end FiniteSum
+
+section QuotientFamily
+variable {ρ E : Type} [Fintype ρ] [Fintype E]
+variable {I : E → Type} [∀ i, Fintype (I i)]
+
+abbrev p4Q2PZ37AVU_family (W : (i : E) → Matrix ρ (I i) ℝ) :=
+  ∀ i : E, (I i → ℝ) ⧸ LinearMap.ker (W i).mulVecLin
+local notation "QF" => p4Q2PZ37AVU_family
+
+def p4Q2PZ37AVU_sumSynthesis (W : (i : E) → Matrix ρ (I i) ℝ) : QF W →ₗ[ℝ] (ρ → ℝ) := by
+  __SLOT_sumSynthesis__
+local notation "SS" => p4Q2PZ37AVU_sumSynthesis
+
+theorem p4Q2PZ37AVU_sector_action (D : E → Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (ho : ∀ i j : E, D i*D j=if i=j then D j else 0)
+    (x : QF W) (i : E) :
+    (D i).mulVec (SS W x)=QS (W i) (x i) := by
+  __SLOT_sector_action__
+
+theorem p4Q2PZ37AVU_sum_injective (D : E → Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (ho : ∀ i j : E, D i*D j=if i=j then D j else 0) :
+    Function.Injective (SS W) := by
+  __SLOT_sum_injective__
+
+theorem p4Q2PZ37AVU_total_sector (D : E → Matrix ρ ρ ℝ) (T : Matrix ρ ρ ℝ)
+    (hc : ∑ i, D i=T) (ho : ∀ i j : E, D i*D j=if i=j then D j else 0) (i : E) : T*D i=D i := by
+  __SLOT_total_sector__
+
+theorem p4Q2PZ37AVU_sum_fixed (D : E → Matrix ρ ρ ℝ) (T : Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (hc : ∑ i, D i=T) (ho : ∀ i j : E, D i*D j=if i=j then D j else 0)
+    (x : QF W) : T.mulVec (SS W x)=SS W x := by
+  __SLOT_sum_fixed__
+
+def p4Q2PZ37AVU_totalMap (D : E → Matrix ρ ρ ℝ) (T : Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (hc : ∑ i, D i=T) (ho : ∀ i j : E, D i*D j=if i=j then D j else 0) :
+    QF W →ₗ[ℝ] LinearMap.range T.mulVecLin :=
+  LinearMap.codRestrict (LinearMap.range T.mulVecLin) (SS W)
+    (fun x => ⟨SS W x,p4Q2PZ37AVU_sum_fixed D T W hr hc ho x⟩)
+
+theorem p4Q2PZ37AVU_totalMap_bijective (D : E → Matrix ρ ρ ℝ) (T : Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (hc : ∑ i, D i=T) (ho : ∀ i j : E, D i*D j=if i=j then D j else 0) :
+    Function.Bijective (p4Q2PZ37AVU_totalMap D T W hr hc ho) := by
+  __SLOT_totalMap_bijective__
+
+def p4Q2PZ37AVU_totalEquiv (D : E → Matrix ρ ρ ℝ) (T : Matrix ρ ρ ℝ) (W : (i : E) → Matrix ρ (I i) ℝ)
+    (hr : ∀ i, LinearMap.range (W i).mulVecLin=LinearMap.range (D i).mulVecLin)
+    (hc : ∑ i, D i=T) (ho : ∀ i j : E, D i*D j=if i=j then D j else 0) :
+    QF W ≃ₗ[ℝ] LinearMap.range T.mulVecLin :=
+  LinearEquiv.ofBijective (p4Q2PZ37AVU_totalMap D T W hr hc ho)
+    (p4Q2PZ37AVU_totalMap_bijective D T W hr hc ho)
+end QuotientFamily
+
+section Presentations
+variable {V V' H : Type} [AddCommGroup V] [Module ℝ V]
+  [AddCommGroup V'] [Module ℝ V'] [AddCommGroup H] [Module ℝ H]
+
+def p4Q2PZ37AVU_changePresentation (L : V ≃ₗ[ℝ] H) (R : V' ≃ₗ[ℝ] H) : V' ≃ₗ[ℝ] V :=
+  R.trans L.symm
+
+theorem p4Q2PZ37AVU_presentation_image (L : V ≃ₗ[ℝ] H) (R : V' ≃ₗ[ℝ] H) (x : V') :
+    L (p4Q2PZ37AVU_changePresentation L R x)=R x := by
+  __SLOT_presentation_image__
+end Presentations
+
+section Genuine
+variable (a b c d q j k l m s : ℕ)
+local notation "n" => (a+b+c+d)
+local notation "Tot" => (J n q s (p4Q2PZ37AVI_total a b c d j k l m s))
+local notation "D15" => (p4Q2PZ37AVL_sectorProject a b c d q j k l m s)
+local notation "Z15" => (p4Q2PZ37AVJ_sector a b c d j k l m)
+
+theorem p4Q2PZ37AVU_left15_range (t : Fin (a+b+c+1)) :
+    LinearMap.range (p4Q2PZ37AVK_leftSynthesis a b c d q j k l m t.val s).mulVecLin=
+      LinearMap.range (D15 t.val).mulVecLin := by
+  __SLOT_left15_range__
+
+theorem p4Q2PZ37AVU_right15_range (t : Fin (a+b+c+1)) :
+    LinearMap.range (p4Q2PZ37AVK_rightSynthesis a b c d q j k l m t.val s).mulVecLin=
+      LinearMap.range (D15 t.val).mulVecLin := by
+  __SLOT_right15_range__
+
+def p4Q2PZ37AVU_left12 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (a+b+1) => (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (a+b+1) => p4Q2PZ37AVN_leftSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVN_left_range a b c d q j k l m s t)
+    (p4Q2PZ37AVM_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_right12 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (a+b+1) => (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (a+b+1) => p4Q2PZ37AVN_rightSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVN_right_range a b c d q j k l m s t)
+    (p4Q2PZ37AVM_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVM_sectorProject a b c d q j k l m s) (p4Q2PZ37AVM_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_edge12 :=
+  p4Q2PZ37AVU_changePresentation (p4Q2PZ37AVU_left12 a b c d q j k l m s) (p4Q2PZ37AVU_right12 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVU_edge12_componentwise (x : _) :
+    p4Q2PZ37AVU_edge12 a b c d q j k l m s x=
+      fun t : Fin (a+b+1) => p4Q2PZ37AVN_quotient a b c d q j k l m s t (x t) := by
+  __SLOT_edge12_componentwise__
+
+def p4Q2PZ37AVU_left23 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (c+d+1) => (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (c+d+1) => p4Q2PZ37AVP_leftSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVP_left_range a b c d q j k l m s t)
+    (p4Q2PZ37AVO_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_right23 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (c+d+1) => (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (c+d+1) => p4Q2PZ37AVP_rightSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVP_right_range a b c d q j k l m s t)
+    (p4Q2PZ37AVO_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVO_sectorProject a b c d q j k l m s) (p4Q2PZ37AVO_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_edge23 :=
+  p4Q2PZ37AVU_changePresentation (p4Q2PZ37AVU_left23 a b c d q j k l m s) (p4Q2PZ37AVU_right23 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVU_edge23_componentwise (x : _) :
+    p4Q2PZ37AVU_edge23 a b c d q j k l m s x=
+      fun t : Fin (c+d+1) => p4Q2PZ37AVP_quotient a b c d q j k l m s t (x t) := by
+  __SLOT_edge23_componentwise__
+
+def p4Q2PZ37AVU_left34 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (b+(c+d)+1) => (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (b+(c+d)+1) => p4Q2PZ37AVR_leftSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVR_left_range a b c d q j k l m s t)
+    (p4Q2PZ37AVQ_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_right34 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (b+(c+d)+1) => (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (b+(c+d)+1) => p4Q2PZ37AVR_rightSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVR_right_range a b c d q j k l m s t)
+    (p4Q2PZ37AVQ_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVQ_sectorProject a b c d q j k l m s) (p4Q2PZ37AVQ_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_edge34 :=
+  p4Q2PZ37AVU_changePresentation (p4Q2PZ37AVU_left34 a b c d q j k l m s) (p4Q2PZ37AVU_right34 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVU_edge34_componentwise (x : _) :
+    p4Q2PZ37AVU_edge34 a b c d q j k l m s x=
+      fun t : Fin (b+(c+d)+1) => p4Q2PZ37AVR_quotient a b c d q j k l m s t (x t) := by
+  __SLOT_edge34_componentwise__
+
+def p4Q2PZ37AVU_left45 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (b+c+1) => (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (b+c+1) => p4Q2PZ37AVT_leftSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVT_left_range a b c d q j k l m s t)
+    (p4Q2PZ37AVS_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_right45 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (b+c+1) => (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (b+c+1) => p4Q2PZ37AVT_rightSynthesis a b c d q j k l m s t)
+    (fun t => p4Q2PZ37AVT_right_range a b c d q j k l m s t)
+    (p4Q2PZ37AVS_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVS_sectorProject a b c d q j k l m s) (p4Q2PZ37AVS_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_edge45 :=
+  p4Q2PZ37AVU_changePresentation (p4Q2PZ37AVU_left45 a b c d q j k l m s) (p4Q2PZ37AVU_right45 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVU_edge45_componentwise (x : _) :
+    p4Q2PZ37AVU_edge45 a b c d q j k l m s x=
+      fun t : Fin (b+c+1) => p4Q2PZ37AVT_quotient a b c d q j k l m s t (x t) := by
+  __SLOT_edge45_componentwise__
+
+def p4Q2PZ37AVU_left15 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (a+b+c+1) => (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (a+b+c+1) => p4Q2PZ37AVK_leftSynthesis a b c d q j k l m t.val s)
+    (fun t => p4Q2PZ37AVU_left15_range a b c d q j k l m s t)
+    (p4Q2PZ37AVL_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_right15 :=
+  p4Q2PZ37AVU_totalEquiv (fun t : Fin (a+b+c+1) => (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) t.val) Tot
+    (fun t : Fin (a+b+c+1) => p4Q2PZ37AVK_rightSynthesis a b c d q j k l m t.val s)
+    (fun t => p4Q2PZ37AVU_right15_range a b c d q j k l m s t)
+    (p4Q2PZ37AVL_sector_complete a b c d q j k l m s)
+    (p4Q2PZ37AVU_fin_orth (p4Q2PZ37AVL_sectorProject a b c d q j k l m s) (p4Q2PZ37AVL_sector_mul a b c d q j k l m s))
+
+def p4Q2PZ37AVU_edge15 :=
+  p4Q2PZ37AVU_changePresentation (p4Q2PZ37AVU_left15 a b c d q j k l m s) (p4Q2PZ37AVU_right15 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVU_edge15_componentwise (x : _) :
+    p4Q2PZ37AVU_edge15 a b c d q j k l m s x=
+      fun t : Fin (a+b+c+1) => p4Q2PZ37AVK_genuine_quotient a b c d q j k l m t.val s (x t) := by
+  __SLOT_edge15_componentwise__
+
+end Genuine
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_mulVec
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_fin_orth
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_family
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sumSynthesis
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sector_action
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_total_sector
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_sum_fixed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalMap_bijective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_totalEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_changePresentation
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_presentation_image
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15_range
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15_range
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left12
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right12
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge12_componentwise
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left23
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right23
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge23_componentwise
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left34
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right34
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge34_componentwise
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left45
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right45
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge45_componentwise
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_left15
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_right15
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVU_edge15_componentwise
