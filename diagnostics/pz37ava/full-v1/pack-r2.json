@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "baseline_commit": "a0f0faf3ba2681f09aa63d107acaa23a0d0ed050",
+  "baseline_mgap4d_tree": "69c95692f4ca1166375592d75d581067cfb51fe1",
+  "baseline_blobs": {
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineHaarTripleFusionV5_PZ37AUZ",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AVA",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_weighted_character_convolution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_weighted_poly_convolution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_coefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_projectedTrace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_trace_eval",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_projectedTrace_character",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_projectedTrace_one",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_rank_coefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_coefficient_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_coefficient_nonneg",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_coefficient_above",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_projectedTrace_above",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_trace_reconstruct",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_trace_orthogonal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AVA_projected_fusion_moment"
+      ],
+      "candidates": [
+        {
+          "id": "R2A",
+          "path": "diagnostics/pz37ava/full-v1/AVA_R2A.lean.txt",
+          "blob": "4a85d31523d9db2751e348e5c6a3dcfe23312fa7"
+        }
+      ]
+    }
+  ]
+}
