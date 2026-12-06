@@ -1,0 +1,41 @@
+name: PZ37AXE CodeAI genuine rooted tree label sum R1
+on:
+  pull_request:
+    paths:
+      - "diagnostics/pz37axe/codeai-r1-rooted-tree-label-sum-v1/**"
+      - ".github/workflows/pz37axe-codeai-r1-rooted-tree-label-sum-v1.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pz37axe-codeai-r1-rooted-tree-label-sum-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+      cache_receipt: ${{ steps.baseline.outputs.cache_receipt }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Require exact AXD fallback build and independent delta evidence
+        id: baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 diagnostics/pz37axe/codeai-r1-rooted-tree-label-sum-v1/verify_axd_fallback.py select
+      - name: Select exact AXE R1 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37axe/codeai-r1-rooted-tree-label-sum-v1/pack-r1.json" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-axe-codeai-r1-rooted-tree-label-sum-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: 299c36e623ba2425f0438ee39ebd46282034abb3
+      cache_receipt: ${{ needs.select.outputs.cache_receipt }}

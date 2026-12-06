@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "kind": "infrastructure_repair",
+  "prior": {
+    "head": "fedfd7ce77a799c581019d355d8d921eea18ae8c",
+    "run": 47619496218,
+    "job": 145987120918,
+    "stage": "select",
+    "diagnostic": "prior source binding",
+    "math_evaluation": "not_started"
+  },
+  "preserved": {
+    "candidate_blob": "c6604e375a48abf2e4441d5608976a3784ee621a",
+    "recipe_blob": "b22113fe0f5aded2349d67c0321d2fd253f13eb1",
+    "target_blob": "2ff50bf731cfc720b6597c1d95b2c1db1b93daf4",
+    "prior_terminal_failure": {
+      "head": "05f9ed1a2a4bbee47ff60d1c68bf38a8fc6e5698",
+      "run_id": 47618743558,
+      "job_id": 145984813882,
+      "artifact_id": 15974697560,
+      "artifact_digest": "sha256:a4cdab15c975370f5595b3c97e34503e785249fea64dac416e339f5235c63b57",
+      "artifact_bytes": 252319,
+      "archive_entries": 19,
+      "source_blob": "9f02a171b4585acf48c0fbb03b638292101bb494",
+      "source_sha256": "5be2df64c8127ac1f890bd343b48528f0639301b6e29934fd75fc63d4e919ea9",
+      "coverage_sha256": "bb5c9c6567f0c43569fb2a3ab5b478227dac13201a4a3620abdbf7ef8dabc900",
+      "mcp_response_sha256": "0d41164870cba116403c268be653edbdcefeef7fc5a14c9af6fe0956a96b4109",
+      "receipt_sha256": "e30d3cdc30a85b7ef0d69bad0c602e80fdea6e00a76f31a8ced697935af34c7a",
+      "source_lines": 504,
+      "expected_declarations": 34,
+      "good": 29,
+      "direct": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ambient_reindex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_label_factor"
+      ],
+      "dependency": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_component_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_ambient_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_component_reindex"
+      ],
+      "diagnostic_lines": [
+        266,
+        380
+      ]
+    }
+  },
+  "repair": [
+    "Use bytes([0]) for the Git blob NUL delimiter; previous helper encoded literal backslash-zero.",
+    "Correct doubled regex escapes for literal axiom brackets."
+  ],
+  "local_archive_check": {
+    "archive": 15974697560,
+    "bytes": 252319,
+    "sha256": "a4cdab15c975370f5595b3c97e34503e785249fea64dac416e339f5235c63b57",
+    "crc": "success",
+    "entries": 19,
+    "source_git_blob": "9f02a171b4585acf48c0fbb03b638292101bb494",
+    "source_lines": 504,
+    "raw_structured_match": true,
+    "receipt_coverage_match": true,
+    "terminal_diagnostic_lines": [
+      266,
+      380
+    ],
+    "raw_audit_exact_match": 34,
+    "good": 29,
+    "direct": 2,
+    "dependency": 3
+  },
+  "policy": "No proof contract or gate weakening; no prior candidate reexecution. R2 candidate remains unchanged and untested."
+}

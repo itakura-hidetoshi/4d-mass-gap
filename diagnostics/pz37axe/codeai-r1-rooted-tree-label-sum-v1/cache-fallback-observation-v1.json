@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "infrastructure_observation_append",
+  "candidate_blob": "9f02a171b4585acf48c0fbb03b638292101bb494",
+  "prior_diagnostic_head": "8457234b88d539112cf838319ca4530e2f6e161b",
+  "failed_sandbox": {
+    "run_id": 47611578630,
+    "job_id": 145962234189,
+    "stage": "select",
+    "lean_mcp": "not_started",
+    "source_evaluation": "not_started",
+    "cause": "exact relay success gate after fallback cache recovered"
+  },
+  "failed_relay": {
+    "run_id": 47610432406,
+    "job_id": 145958618790,
+    "artifact": 15971572056,
+    "archive_sha256": "cb621248f0e370ad8e67512752db00834dc783588c5af0ab54d9e369057477a5",
+    "verified_receipt_sha256": "c641a734bff9d265330c026ee48a29bf70b2c876dba9d278bd5278ea4d4bf7d2",
+    "published_receipt": false
+  },
+  "canonical_fallback": {
+    "head": "299c36e623ba2425f0438ee39ebd46282034abb3",
+    "run_id": 47610432406,
+    "job_id": 145961812090,
+    "artifact": 15971318677,
+    "archive_sha256": "66bff61a05768b5abb29382511fe299186bd86174dbf80868a461a75aa0821cc",
+    "saved_log_sha256": "7e659187595c0b10dd3942bd293fc16a244d5bef048270091887b6101dbfcd6f",
+    "build_jobs": 11786,
+    "public_log_lines": 34442,
+    "saved_log_lines": 28006,
+    "axiom_sets_matched": 34,
+    "axiom_distribution": {
+      "none": 1,
+      "Quot.sound+propext": 6,
+      "Classical.choice+Quot.sound+propext": 27
+    },
+    "leaf_warnings": 0,
+    "leaf_errors": 0,
+    "sorryAx": 0
+  },
+  "independent_delta": {
+    "artifact": 15970143328,
+    "archive_sha256": "453a21a352fffac3cd7f696b5061d649c67d50200474190417e26bafa0b35980",
+    "receipt_sha256": "935c392dba5eb88b593d389f2c88d62588a454c38c5c7a94fe8d52b593c4df5c",
+    "verified_payloads": 8,
+    "olean_bytes": 871496,
+    "olean_sha256": "5bf4a843e6af55267bf0fee612d1f0c73c406be36d5a3c67bac1b6c3ec3bded4"
+  },
+  "policy": "Use only exact canonical fallback cache, require independently certified module byte match and import-only 34/34 audit. Do not label the failed relay a publication success. Preserve old head and candidate. No independent CI before GREEN."
+}

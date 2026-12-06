@@ -1,0 +1,356 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReindexingV5_PZ37AXD
+import Mathlib.Tactic
+
+/-! Exact finite sums over genuine labelled ambient tree codes and their
+forest attachment data. Transport the nonroot labels along the actual
+component partition and split the weight and compatibility constraints.
+Keep the actual distinct components in the ordering count. The full
+recursive identification with AXA and infinite convergence remain open. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+variable {k : ℕ}
+local notation "NR" => p4Q2PZ37AXB_Nonroot
+local notation "TE" => p4Q2PZ37AWY_treeEdges
+local notation "EG" => p4Q2PZ37AWY_edgeGraph
+local notation "OE" => p4Q2PZ37AWY_orderedEdges
+local notation "Code" => p4Q2PZ37AXD_Code
+local notation "Forest" => p4Q2PZ37AXD_Forest
+local notation "Local" => p4Q2PZ37AXD_Local
+local notation "Attach" => p4Q2PZ37AXD_Attach
+local notation "Data" => p4Q2PZ37AXD_Data
+local notation "Pack" => p4Q2PZ37AXD_pack
+local notation "Assemble" => p4Q2PZ37AXD_assemble
+local notation "Forget" => p4Q2PZ37AXD_forget
+local notation "Choice" => p4Q2PZ37AXC_Choice
+local notation "Full" => p4Q2PZ37AXC_full
+local notation "End" => p4Q2PZ37AXC_endpoint
+
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) : Fintype (Forest H r) :=
+  Fintype.ofFinite _
+
+local instance {r : Fin k} (F : SimpleGraph (NR r)) :
+    Fintype F.ConnectedComponent := Fintype.ofFinite _
+
+local instance {r : Fin k} (F : SimpleGraph (NR r))
+    (c : F.ConnectedComponent) : Fintype c := Fintype.ofFinite _
+
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) (F : Forest H r)
+    (c : F.1.ConnectedComponent) : Fintype (Local H r F c) :=
+  Fintype.ofFinite _
+
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) (F : Forest H r) :
+    Fintype (Attach H r F) := by
+  unfold p4Q2PZ37AXD_Attach
+  infer_instance
+
+local instance (H : SimpleGraph (Fin k)) (r : Fin k) :
+    Fintype (Data H r) := by
+  unfold p4Q2PZ37AXD_Data
+  infer_instance
+
+local instance (H : SimpleGraph (Fin k)) : Fintype (Code H) :=
+  Fintype.ofFinite _
+
+section Components
+variable {r : Fin k}
+
+def p4Q2PZ37AXE_labelEquiv (F : SimpleGraph (NR r)) (P : Type) :
+    (NR r → P) ≃ (∀ c : F.ConnectedComponent, c → P) where
+  toFun f c v := f v.1
+  invFun f v := f (F.connectedComponentMk v) ⟨v,rfl⟩
+  left_inv := by
+    intro f
+    funext v
+    rfl
+  right_inv := by
+    intro f
+    funext c v
+    rcases v with ⟨v,hv⟩
+    change F.connectedComponentMk v = c at hv
+    subst c
+    rfl
+
+local notation "Labels" => p4Q2PZ37AXE_labelEquiv
+
+theorem p4Q2PZ37AXE_component_label_sum (F : SimpleGraph (NR r))
+    (P : Type) [Fintype P] (K : ∀ c : F.ConnectedComponent, (c → P) → ℝ) :
+    (∑ f : NR r → P, ∏ c : F.ConnectedComponent, K c (Labels F P f c)) =
+      ∏ c : F.ConnectedComponent, ∑ g : c → P, K c g := by
+  __SLOT_component_label_sum__
+
+def p4Q2PZ37AXE_rootLabelEquiv {C P : Type} (v : C) :
+    (C → P) ≃ (P × ({x : C // x ≠ v} → P)) where
+  toFun f := (f v, fun x => f x.1)
+  invFun g x := if h : x = v then g.1 else g.2 ⟨x,h⟩
+  left_inv := by
+    intro f
+    funext x
+    by_cases h : x = v
+    · subst x
+      simp
+    · simp [h]
+  right_inv := by
+    intro g
+    apply Prod.ext
+    · simp
+    · funext x
+      simp [x.2]
+
+theorem p4Q2PZ37AXE_root_label_sum {C P : Type} [Fintype C] [Fintype P]
+    (v : C) (K : P × ({x : C // x ≠ v} → P) → ℝ) :
+    (∑ f : C → P, K (p4Q2PZ37AXE_rootLabelEquiv v f)) =
+      ∑ g : P × ({x : C // x ≠ v} → P), K g := by
+  __SLOT_root_label_sum__
+
+theorem p4Q2PZ37AXE_component_size_sum (F : SimpleGraph (NR r)) :
+    (∑ c : F.ConnectedComponent, Fintype.card c) = Fintype.card (NR r) := by
+  __SLOT_component_size_sum__
+
+theorem p4Q2PZ37AXE_ordered_size_sum (F : SimpleGraph (NR r))
+    {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) :
+    (∑ i : Fin d, Fintype.card (e i)) = Fintype.card (NR r) := by
+  __SLOT_ordered_size_sum__
+
+theorem p4Q2PZ37AXE_ordering_count (F : SimpleGraph (NR r))
+    {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) :
+    Fintype.card (Fin d ≃ F.ConnectedComponent) = Nat.factorial d := by
+  __SLOT_ordering_count__
+
+theorem p4Q2PZ37AXE_ordering_sum (F : SimpleGraph (NR r))
+    {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) (g : F.ConnectedComponent → ℝ) :
+    (∑ o : Fin d ≃ F.ConnectedComponent, ∏ i : Fin d, g (o i)) =
+      (Nat.factorial d : ℝ) * (∏ c : F.ConnectedComponent, g c) := by
+  __SLOT_ordering_sum__
+
+theorem p4Q2PZ37AXE_ordering_normalized (F : SimpleGraph (NR r))
+    {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) (g : F.ConnectedComponent → ℝ) :
+    (∑ o : Fin d ≃ F.ConnectedComponent, ∏ i : Fin d, g (o i)) /
+      (Nat.factorial d : ℝ) = ∏ c : F.ConnectedComponent, g c := by
+  __SLOT_ordering_normalized__
+
+def p4Q2PZ37AXE_sizeMinus (F : SimpleGraph (NR r))
+    {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) (i : Fin d) : ℕ :=
+  Fintype.card (e i) - 1
+
+theorem p4Q2PZ37AXE_size_succ (F : SimpleGraph (NR r))
+    (a : Choice F) {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) (i : Fin d) :
+    p4Q2PZ37AXE_sizeMinus F e i + 1 = Fintype.card (e i) := by
+  __SLOT_size_succ__
+
+theorem p4Q2PZ37AXE_profile_normalization (F : SimpleGraph (NR r))
+    (a : Choice F) {d : ℕ} (e : Fin d ≃ F.ConnectedComponent) :
+    ((Nat.multinomial Finset.univ (fun i => Fintype.card (e i)) : ℕ) : ℝ) *
+      (∏ i : Fin d, (Fintype.card (e i) : ℝ)) /
+      ((Nat.factorial (∑ i : Fin d, Fintype.card (e i)) : ℝ) *
+        (Nat.factorial d : ℝ)) =
+    1 / ((∏ i : Fin d, (Nat.factorial (p4Q2PZ37AXE_sizeMinus F e i) : ℝ)) *
+        (Nat.factorial d : ℝ)) := by
+  __SLOT_profile_normalization__
+
+theorem p4Q2PZ37AXE_inner_components (F : SimpleGraph (NR r))
+    (H : SimpleGraph (Fin k)) :
+    (∀ u v : NR r, F.Adj u v → H.Adj u.1 v.1) ↔
+      ∀ c : F.ConnectedComponent, ∀ u v : c,
+        c.toSimpleGraph.Adj u v → H.Adj u.1.1 v.1.1 := by
+  __SLOT_inner_components__
+
+theorem p4Q2PZ37AXE_assemble_components (F : SimpleGraph (NR r))
+    (a : Choice F) (H : SimpleGraph (Fin k)) :
+    Full F a ≤ H ↔ ∀ c : F.ConnectedComponent,
+      (∀ u v : c, c.toSimpleGraph.Adj u v → H.Adj u.1.1 v.1.1) ∧
+        H.Adj r (End a c) := by
+  __SLOT_assemble_components__
+
+end Components
+
+abbrev p4Q2PZ37AXE_ambient (k : ℕ) := (⊤ : SimpleGraph (Fin k))
+
+local notation "TopG" => p4Q2PZ37AXE_ambient
+
+theorem p4Q2PZ37AXE_tree_mono (H K : SimpleGraph (Fin k)) (h : H ≤ K) :
+    TE H ⊆ TE K := by
+  __SLOT_tree_mono__
+
+theorem p4Q2PZ37AXE_ambient_mem_iff (H : SimpleGraph (Fin k))
+    (E : Code (TopG k)) : E.1 ∈ TE H ↔ EG E.1 ≤ H := by
+  __SLOT_ambient_mem_iff__
+
+theorem p4Q2PZ37AXE_ambient_count (H : SimpleGraph (Fin k)) (w : ℝ) :
+    ((TE H).card : ℝ) * w =
+      ∑ E : Code (TopG k), if E.1 ∈ TE H then w else 0 := by
+  __SLOT_ambient_count__
+
+theorem p4Q2PZ37AXE_ambient_reindex (H : SimpleGraph (Fin k))
+    (r : Fin k) (w : ℝ) :
+    ((TE H).card : ℝ) * w =
+      ∑ d : Data (TopG k) r, if Assemble (TopG k) r d ≤ H then w else 0 := by
+  __SLOT_ambient_reindex__
+
+section Genuine
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "Weight" => p4Q2PZ37AWW_weight
+local notation "Incompat" => p4Q2PZ37AWW_incompatible
+local notation "Graph" => p4Q2PZ37AWY_graph
+local notation "FS" => p4Q2PZ37AXD_forestSum
+local notation "Labels" => p4Q2PZ37AXE_labelEquiv
+variable {n : ℕ}
+
+abbrev p4Q2PZ37AXE_Label (u : Finset (Plaquette n → ℕ)) :=
+  {p : Plaquette n → ℕ // p ∈ u}
+
+local notation "L" => p4Q2PZ37AXE_Label
+
+def p4Q2PZ37AXE_gamma {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (root : Plaquette n → ℕ) (f : NR r → L u) (v : Fin k) :
+    Plaquette n → ℕ :=
+  if h : v = r then root else (f ⟨v,h⟩).1
+
+local notation "Gamma" => p4Q2PZ37AXE_gamma
+
+theorem p4Q2PZ37AXE_gamma_root {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (root : Plaquette n → ℕ) (f : NR r → L u) :
+    Gamma r root f r = root := by
+  __SLOT_gamma_root__
+
+theorem p4Q2PZ37AXE_gamma_nonroot {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (root : Plaquette n → ℕ) (f : NR r → L u) (v : NR r) :
+    Gamma r root f v.1 = (f v).1 := by
+  __SLOT_gamma_nonroot__
+
+def p4Q2PZ37AXE_labelWeight [NeZero n] {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (f : NR r → L u) (beta eta : ℝ) (S : Finset (Edge n))
+    (A : Edge n → G) : ℝ :=
+  ∏ v : NR r, Weight beta eta (f v).1 S A
+
+local notation "LW" => p4Q2PZ37AXE_labelWeight
+
+def p4Q2PZ37AXE_childAllowed [NeZero n] {u : Finset (Plaquette n → ℕ)}
+    {r : Fin k} (F : SimpleGraph (NR r)) (a : Choice F)
+    (root : Plaquette n → ℕ) (c : F.ConnectedComponent) (l : c → L u) : Prop :=
+  (∀ x y : c, c.toSimpleGraph.Adj x y → Incompat (l x).1 (l y).1) ∧
+    Incompat root (l (a c)).1
+
+local notation "CA" => p4Q2PZ37AXE_childAllowed
+
+def p4Q2PZ37AXE_childFactor [NeZero n] {u : Finset (Plaquette n → ℕ)}
+    {r : Fin k} (F : SimpleGraph (NR r)) (a : Choice F)
+    (root : Plaquette n → ℕ) (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G)
+    (c : F.ConnectedComponent) (l : c → L u) : ℝ :=
+  if CA F a root c l then ∏ v : c, Weight beta eta (l v).1 S A else 0
+
+local notation "CF" => p4Q2PZ37AXE_childFactor
+
+theorem p4Q2PZ37AXE_allowed_labels [NeZero n] {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (d : Data (TopG k) r) (root : Plaquette n → ℕ) (f : NR r → L u) :
+    Assemble (TopG k) r d ≤ Graph (Gamma r root f) ↔
+      ∀ c : d.1.1.ConnectedComponent,
+        CA d.1.1 (Forget (TopG k) r d.1 d.2) root c (Labels d.1.1 (L u) f c) := by
+  __SLOT_allowed_labels__
+
+theorem p4Q2PZ37AXE_label_factor [NeZero n] {u : Finset (Plaquette n → ℕ)}
+    (r : Fin k) (d : Data (TopG k) r) (root : Plaquette n → ℕ) (f : NR r → L u)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (if Assemble (TopG k) r d ≤ Graph (Gamma r root f) then LW r f beta eta S A else 0) =
+      ∏ c : d.1.1.ConnectedComponent,
+        CF d.1.1 (Forget (TopG k) r d.1 d.2) root beta eta S A c
+          (Labels d.1.1 (L u) f c) := by
+  __SLOT_label_factor__
+
+theorem p4Q2PZ37AXE_genuine_component_sum [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (d : Data (TopG k) r)
+    (root : Plaquette n → ℕ) (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ f : NR r → L u, if Assemble (TopG k) r d ≤ Graph (Gamma r root f)
+        then LW r f beta eta S A else 0) =
+      ∏ c : d.1.1.ConnectedComponent, ∑ l : c → L u,
+        CF d.1.1 (Forget (TopG k) r d.1 d.2) root beta eta S A c l := by
+  __SLOT_genuine_component_sum__
+
+def p4Q2PZ37AXE_rootedMajorant [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) : ℝ :=
+  (∑ f : NR r → L u, ((TE (Graph (Gamma r root f))).card : ℝ) *
+      LW r f beta eta S A) / (Nat.factorial (k-1) : ℝ)
+
+local notation "RM" => p4Q2PZ37AXE_rootedMajorant
+
+theorem p4Q2PZ37AXE_genuine_axd_label_sum [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    RM u r root beta eta S A =
+      (∑ f : NR r → L u, FS (Graph (Gamma r root f)) r
+        (fun v => Weight beta eta (Gamma r root f v.1) S A)) /
+        (Nat.factorial (k-1) : ℝ) := by
+  __SLOT_genuine_axd_label_sum__
+
+theorem p4Q2PZ37AXE_genuine_ambient_sum [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    RM u r root beta eta S A =
+      (∑ d : Data (TopG k) r, ∑ f : NR r → L u,
+        if Assemble (TopG k) r d ≤ Graph (Gamma r root f) then LW r f beta eta S A else 0) /
+        (Nat.factorial (k-1) : ℝ) := by
+  __SLOT_genuine_ambient_sum__
+
+theorem p4Q2PZ37AXE_genuine_component_reindex [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    RM u r root beta eta S A =
+      (∑ d : Data (TopG k) r, ∏ c : d.1.1.ConnectedComponent, ∑ l : c → L u,
+        CF d.1.1 (Forget (TopG k) r d.1 d.2) root beta eta S A c l) /
+        (Nat.factorial (k-1) : ℝ) := by
+  __SLOT_genuine_component_reindex__
+
+theorem p4Q2PZ37AXE_genuine_ursell_bound [NeZero n]
+    (u : Finset (Plaquette n → ℕ)) (r : Fin k) (root : Plaquette n → ℕ)
+    (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ f : NR r → L u, |p4Q2PZ37AWY_clusterCoefficient (Gamma r root f)| *
+      LW r f beta eta S A) / (Nat.factorial (k-1) : ℝ) ≤
+      RM u r root beta eta S A := by
+  __SLOT_genuine_ursell_bound__
+
+end Genuine
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_labelEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_component_label_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_rootLabelEquiv
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_root_label_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_component_size_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ordered_size_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ordering_count
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ordering_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ordering_normalized
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_sizeMinus
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_size_succ
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_profile_normalization
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_inner_components
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_assemble_components
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ambient
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_tree_mono
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ambient_mem_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ambient_count
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_ambient_reindex
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_Label
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_gamma
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_gamma_root
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_gamma_nonroot
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_labelWeight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_childAllowed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_childFactor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_allowed_labels
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_label_factor
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_component_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_rootedMajorant
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_axd_label_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_ambient_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_component_reindex
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXE_genuine_ursell_bound
