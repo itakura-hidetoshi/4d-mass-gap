@@ -1,0 +1,17 @@
+{
+  "coefficient_cont": "unfold p4Q2PZ37AWH_coefficient\nsimp only [Matrix.mul_apply]\nexact continuous_finset_sum _ (fun k _ =>\n  (p4Q2PZ37AUJ_tensor_cont _ i.1 k).mul continuous_const)",
+  "integral_coefficient": "have h := p4Q2PZ37AUJ_integrate_mul_right (Deg (Tree d)+d.q)\n  (R (Deg (Tree d)+d.q)) (p4Q2PZ37AUJ_tensor_cont _) (Support d)\nchange p4Q2PZ37AUJ_project (Deg (Tree d)+d.q) * Support d =\n  ((fun a b => ∫ g : G, (R (Deg (Tree d)+d.q) g * Support d) a b ∂eta) : AwhMat d) at h\nhave hc := p4Q2PZ37AVH_input_comm (Deg (Tree d)) d.q d.s\n  (p4Q2PZ37AVY_cut (Tree d) d.s) (p4Q2PZ37AVY_cut_inter (Tree d) d.s)\nunfold p4Q2PZ37AWF_haarWeight p4Q2PZ37AVH_project\nchange (∫ g : G, Coeff d i g ∂eta) =\n  (Support d * p4Q2PZ37AUS_channel (Deg (Tree d)+d.q) 0) i.1 i.2\nrw [p4Q2PZ37AUS_channel_zero]\nhave hs : p4Q2PZ37AUJ_project (Deg (Tree d)+d.q) * Support d =\n    Support d * p4Q2PZ37AUJ_project (Deg (Tree d)+d.q) := by\n  simpa only [p4Q2PZ37AWH_support,p4Q2PZ37AUS_channel_zero] using hc.symm\nexact congrArg (fun M : AwhMat d => M i.1 i.2) (h.symm.trans hs)",
+  "odd_weight": "unfold p4Q2PZ37AWF_haarWeight p4Q2PZ37AVH_project\nsimp only [p4Q2PZ37AUS_channel_zero,p4Q2PZ37AUJ_project_odd _ h,Matrix.mul_zero,Matrix.zero_apply]",
+  "link_probability": "unfold p4Q2PZ37AWH_linkMeasure\nsplit <;> infer_instance",
+  "measure_probability": "unfold p4Q2PZ37AWH_measure\ninfer_instance",
+  "measure_boundary_congr": "unfold p4Q2PZ37AWH_measure\ncongr 1\nfunext e\nby_cases he : e ∈ S\n· simp [p4Q2PZ37AWH_linkMeasure,he]\n· simp [p4Q2PZ37AWH_linkMeasure,he,h e he]",
+  "measure_univ": "unfold p4Q2PZ37AWH_measure\ncongr 1\nfunext e\nsimp [p4Q2PZ37AWH_linkMeasure]",
+  "link_integral": "by_cases he : e ∈ S\n· simp only [p4Q2PZ37AWH_linkMeasure,p4Q2PZ37AWH_weight,if_pos he]\n  exact p4Q2PZ37AWH_integral_coefficient (D e) i\n· simp only [p4Q2PZ37AWH_linkMeasure,p4Q2PZ37AWH_weight,if_neg he]\n  exact integral_dirac _ _",
+  "term_cont": "exact (continuous_finset_prod _ (fun e _ =>\n  (p4Q2PZ37AWH_coefficient_cont (D e) (x e)).comp (continuous_apply e))).mul\n    continuous_const",
+  "integral_global": "unfold p4Q2PZ37AWH_integrand p4Q2PZ37AWG_global\nrw [integral_finset_sum _ (fun x _ =>\n  (p4Q2PZ37AWH_term_cont D x (Network ps W B x)).integrable_of_hasCompactSupport\n    (HasCompactSupport.of_compactSpace _))]\napply Finset.sum_congr rfl\nintro x _\nrw [integral_mul_const]\nunfold p4Q2PZ37AWH_measure\nrw [integral_fintype_prod_eq_prod]\nsimp only [p4Q2PZ37AWH_link_integral]",
+  "all_haar": "have h := p4Q2PZ37AWH_integral_global D Finset.univ (fun _ => (1:G)) ps W B\nrw [p4Q2PZ37AWH_measure_univ] at h\nsimpa only [p4Q2PZ37AWH_weight,Finset.mem_univ,if_true] using h",
+  "mixed_onepass": "exact (p4Q2PZ37AWG_network_onepass _ ps W B l hn hc x).trans\n  (p4Q2PZ37AWH_integral_global D S A ps W B).symm",
+  "left_haar": "exact (p4Q2PZ37AWG_left_global D ps W B l hn hc x).trans\n  (p4Q2PZ37AWH_all_haar D ps W B).symm",
+  "right_haar": "exact (p4Q2PZ37AWG_right_global D ps W B l hn hc x).trans\n  (p4Q2PZ37AWH_all_haar D ps W B).symm",
+  "internal_odd_zero": "rw [p4Q2PZ37AWH_integral_global]\nunfold p4Q2PZ37AWG_global\napply Finset.sum_eq_zero\nintro x _\nhave hz : Weight D S A e (x e) = 0 := by\n  simp only [p4Q2PZ37AWH_weight,if_pos he]\n  exact p4Q2PZ37AWH_odd_weight (D e) (x e) ho\nrw [Finset.prod_eq_zero (Finset.mem_univ e) hz,zero_mul]"
+}
