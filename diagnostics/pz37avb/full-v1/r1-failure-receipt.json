@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "stage": "AVB R1A",
+  "classification": "STATIC_PREFLIGHT_REJECTED_PROOF_UNTESTED",
+  "baseline_commit": "803ec41b98ef02594e294384fac93f6fdab131e1",
+  "source_head": "ecea99d4cff6e5b999e4ff4cdd7b50db642073f9",
+  "source_blob": "54e13cb27dcabb39d85863b54e24f7a1d63422f0",
+  "pack_blob": "08b7d9ed5d5deefc179a9e8f326cd6e313386fee",
+  "run_id": 46817134974,
+  "job_id": 143241625372,
+  "workflow_status": "completed",
+  "workflow_conclusion": "failure",
+  "step": "Bind pack and source pins",
+  "direct_lean": "not_run",
+  "real_lean_mcp": "not_run",
+  "artifact": null,
+  "observed_log": [
+    "2026-12-02T05:27:07.9088555Z Traceback (most recent call last):",
+    "2026-12-02T05:27:07.9091567Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/scripts/lean_warm_sandbox_v1.py\", line 79, in validate_pack",
+    "2026-12-02T05:27:07.9092671Z   File \"/home/runner/work/4d-mass-gap/4d-mass-gap/scripts/lean_warm_sandbox_v1.py\", line 50, in read_candidate",
+    "2026-12-02T05:27:07.9093289Z     check(not re.search(r\"\\b(?:sorry|admit|axiom|unsafe|native_decide)\\b|debug\\.skipKernelTC\", source),",
+    "2026-12-02T05:27:07.9126521Z ValueError: forbidden proof construct",
+    "2026-12-02T05:27:08.0712381Z ##[warning]No files were found with the provided path: /home/runner/work/_temp/warm-evidence. No artifacts will be uploaded."
+  ],
+  "obstruction": {
+    "line": 266,
+    "match": "axiom",
+    "context": "doc comment",
+    "rule": "forbidden proof construct"
+  },
+  "repair": {
+    "candidate": "R2A",
+    "blob": "ee38af2bfd2685ef0bc9d6bd9cdff7eaf4b280bf",
+    "change": "doc comment only; all declarations, proofs, imports, gates and pins unchanged"
+  },
+  "source_promoted": false,
+  "independent_ci_success": false
+}
