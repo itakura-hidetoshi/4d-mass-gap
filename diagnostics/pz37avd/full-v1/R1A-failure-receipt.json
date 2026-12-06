@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "group": "AVD",
+  "candidate": "R1A",
+  "baseline_commit": "ce33f51e2b42923651bdba5c864256b46e315cd2",
+  "source_head": "652b67a5f9d6384be910f6eb1dc4e4d9d277d044",
+  "source_blob": "2f8a7378c8c774480789f7235f4653698ec461f4",
+  "source_sha256": "30bc14f3d5ccc9690c9cc7584f886397f1206e45451fc4e889805fee5d9d3253",
+  "pack_blob": "ec788c148c0bfb22f65f52ecf0fb51498ab99008",
+  "run_id": 46830125242,
+  "job_id": 143285331623,
+  "artifact_id": 15579612181,
+  "artifact_sha256": "b09de74f5231d292c9ae60079b58183271265dfbbd711e00e84e1a48e883a500",
+  "status": "DIRECT_FAILED",
+  "direct_seconds": 34.419,
+  "exit_code": 1,
+  "mcp_called": false,
+  "baseline_tree_preserved": true,
+  "source_promoted": false,
+  "independent_ci_success": false,
+  "obstruction": {
+    "declaration": "p4Q2PZ37AVD_glue_matrix",
+    "line": 177,
+    "column": 53,
+    "goal": "L * (U A * ((U A).transpose * C)) = L * (U (U A * (U A).transpose) * ((U (U A * (U A).transpose)).transpose * C))"
+  },
+  "repair_candidate": "R2A",
+  "repair_blob": "0fc4492eeb77c745edaf21e340cadd74d4e92eb5",
+  "repair_kind": "congrArg on fixed multiplication context; no theorem statement or audit list change",
+  "log_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46830125242/job/143285331623",
+  "artifact_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/46830125242/artifacts/15579612181"
+}
