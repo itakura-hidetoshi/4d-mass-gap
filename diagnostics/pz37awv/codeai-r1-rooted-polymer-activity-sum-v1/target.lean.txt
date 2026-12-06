@@ -1,0 +1,84 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU
+import Mathlib.Tactic
+
+/-! Volume-independent rooted absolute activity for the actual AWQ polymers
+and original AWM signed activity. Partition finite partial sums by the
+actual support and then its positive size, apply the certified AWS fiber
+bound and AWU rooted support count, and compare with a geometric series.
+The original mixed Haar/Dirac boundary data remain arbitrary. No cluster
+expansion convergence, infinite volume limit or mass gap is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open MeasureTheory
+open scoped Topology Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Term" => p4Q2PZ37AWM_term
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Rooted" => p4Q2PZ37AWU_rootedSupports
+
+variable {n : ℕ}
+
+def p4Q2PZ37AWV_scale (beta : ℝ) : ℝ :=
+  Real.exp |beta| - 1
+
+local notation "Scale" => p4Q2PZ37AWV_scale
+
+theorem p4Q2PZ37AWV_scale_nonneg (beta : ℝ) : 0 ≤ Scale beta := by
+  __SLOT_scale_nonneg__
+
+theorem p4Q2PZ37AWV_shell_bound [NeZero n] (a : ℝ) (ha : 0 ≤ a)
+    (p : Plaquette n) (j : ℕ) (t : Finset (Finset (Plaquette n)))
+    (ht : t ⊆ Rooted p (j + 1)) :
+    (∑ c ∈ t, a ^ c.card) ≤ a * (400 * a) ^ j := by
+  __SLOT_shell_bound__
+
+theorem p4Q2PZ37AWV_support_sum_bound [NeZero n] (a : ℝ) (ha : 0 ≤ a)
+    (h : 400 * a < 1) (p : Plaquette n) (t : Finset (Finset (Plaquette n)))
+    (ht : ∀ c ∈ t, p ∈ c ∧ ∃ m : Plaquette n → ℕ, Poly m ∧ Supp m = c) :
+    (∑ c ∈ t, a ^ c.card) ≤ a / (1 - 400 * a) := by
+  __SLOT_support_sum_bound__
+
+theorem p4Q2PZ37AWV_finite_profile_bound [NeZero n] (beta : ℝ)
+    (p : Plaquette n) (h : 400 * Scale beta < 1) (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ m ∈ u, Poly m ∧ p ∈ Supp m) (S : Finset (Edge n)) (A : Edge n → G) :
+    (∑ m ∈ u, ‖Term beta m S A‖) ≤ Scale beta / (1 - 400 * Scale beta) := by
+  __SLOT_finite_profile_bound__
+
+theorem p4Q2PZ37AWV_rooted_activity_absolute_bound [NeZero n] (beta : ℝ)
+    (p : Plaquette n) (h : 400 * Scale beta < 1) (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m} => ‖Term beta m.1 S A‖) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m}, ‖Term beta m.1 S A‖) ≤
+        Scale beta / (1 - 400 * Scale beta) := by
+  __SLOT_rooted_activity_absolute_bound__
+
+theorem p4Q2PZ37AWV_log_threshold (beta : ℝ)
+    (hb : |beta| < Real.log (1 + (1 : ℝ) / 400)) : 400 * Scale beta < 1 := by
+  __SLOT_log_threshold__
+
+theorem p4Q2PZ37AWV_rooted_activity_small_beta [NeZero n] (beta : ℝ)
+    (p : Plaquette n) (hb : |beta| < Real.log (1 + (1 : ℝ) / 400))
+    (S : Finset (Edge n)) (A : Edge n → G) :
+    Summable (fun m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m} => ‖Term beta m.1 S A‖) ∧
+      (∑' m : {m : Plaquette n → ℕ // Poly m ∧ p ∈ Supp m}, ‖Term beta m.1 S A‖) ≤
+        Scale beta / (1 - 400 * Scale beta) := by
+  __SLOT_rooted_activity_small_beta__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_scale
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_scale_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_shell_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_support_sum_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_finite_profile_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_rooted_activity_absolute_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_log_threshold
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWV_rooted_activity_small_beta
