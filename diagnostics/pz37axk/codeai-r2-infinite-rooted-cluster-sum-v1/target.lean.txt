@@ -1,0 +1,228 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreePartialSumV5_PZ37AXJ
+import Mathlib.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Tactic
+
+/-! Infinite actual polymer labels, with arbitrary finite lists of nonroot
+labels and the original genuine Wilson activities. Every finite subset
+of the dependent cluster index is contained in a finite label/size
+envelope. AXJ's uniform bound applies to that envelope. Retain actual
+label multiplicities and the exact factorial normalization; no quotient
+by permutations, no replacement of genuine graph coefficients.
+The rooted cluster summability here does not identify the logarithm of
+the partition function, nor establish a continuum limit. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+local notation "Plaquette" => PeriodicHypercubicPlaquette
+local notation "Edge" => PeriodicHypercubicEdge
+local notation "G" => Matrix.specialUnitaryGroup (Fin 2) ℂ
+local notation "NR" => p4Q2PZ37AXB_Nonroot
+local notation "Poly" => p4Q2PZ37AWQ_isPolymer
+local notation "Supp" => p4Q2PZ37AWN_support
+local notation "Activity" => p4Q2PZ37AWM_term
+local notation "Weight" => p4Q2PZ37AWW_weight
+local notation "Graph" => p4Q2PZ37AWY_graph
+local notation "TE" => p4Q2PZ37AWY_treeEdges
+local notation "Ursell" => p4Q2PZ37AWY_clusterCoefficient
+local notation "L" => p4Q2PZ37AXE_Label
+local notation "Coeff" => p4Q2PZ37AXJ_coeff
+
+abbrev p4Q2PZ37AXK_Polymer (n : ℕ) [NeZero n] :=
+  {p : Plaquette n → ℕ // Poly p}
+local notation "P" => p4Q2PZ37AXK_Polymer
+
+abbrev p4Q2PZ37AXK_Index (n : ℕ) [NeZero n] :=
+  Σ m : ℕ, NR (0 : Fin (m+1)) → P n
+local notation "Idx" => p4Q2PZ37AXK_Index
+
+abbrev p4Q2PZ37AXK_LocalIndex {n : ℕ} (u : Finset (Plaquette n → ℕ)) (N : ℕ) :=
+  Σ m : Fin N, NR (0 : Fin (m.val+1)) → L u
+local notation "LI" => p4Q2PZ37AXK_LocalIndex
+
+variable {n : ℕ} [NeZero n]
+
+def p4Q2PZ37AXK_embed (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ p ∈ u, Poly p) (N : ℕ) : LI u N ↪ Idx n where
+  toFun x := ⟨x.1.val, fun v => ⟨(x.2 v).1,hu _ (x.2 v).2⟩⟩
+  inj' := by
+    rintro ⟨m,f⟩ ⟨j,g⟩ h
+    have hm : m.val = j.val := congrArg Sigma.fst h
+    have he : m = j := Fin.ext hm
+    subst j
+    have hh : (fun v : NR (0 : Fin (m.val+1)) =>
+        (⟨(f v).1,hu _ (f v).2⟩ : P n)) =
+      (fun v : NR (0 : Fin (m.val+1)) =>
+        (⟨(g v).1,hu _ (g v).2⟩ : P n)) :=
+      eq_of_heq (Sigma.mk.inj_iff.mp h).2
+    have hfg : f = g := by
+      funext v
+      apply Subtype.ext
+      exact congrArg (fun q : NR (0 : Fin (m.val+1)) → P n => (q v).1) hh
+    subst g
+    rfl
+local notation "Embed" => p4Q2PZ37AXK_embed
+
+def p4Q2PZ37AXK_labels (F : Finset (Idx n)) : Finset (Plaquette n → ℕ) :=
+  F.biUnion (fun x => Finset.univ.image (fun v : NR (0 : Fin (x.1+1)) => (x.2 v).1))
+local notation "Labels" => p4Q2PZ37AXK_labels
+
+theorem p4Q2PZ37AXK_label_mem (F : Finset (Idx n)) (x : Idx n) (hx : x ∈ F)
+    (v : NR (0 : Fin (x.1+1))) : (x.2 v).1 ∈ Labels F := by
+  __SLOT_label_mem__
+
+theorem p4Q2PZ37AXK_labels_poly (F : Finset (Idx n)) (p : Plaquette n → ℕ)
+    (hp : p ∈ Labels F) : Poly p := by
+  __SLOT_labels_poly__
+
+def p4Q2PZ37AXK_cutoff (F : Finset (Idx n)) : ℕ :=
+  (∑ x ∈ F, x.1)+1
+local notation "Cut" => p4Q2PZ37AXK_cutoff
+
+theorem p4Q2PZ37AXK_size_lt (F : Finset (Idx n)) (x : Idx n) (hx : x ∈ F) :
+    x.1 < Cut F := by
+  __SLOT_size_lt__
+
+theorem p4Q2PZ37AXK_cover (F : Finset (Idx n)) :
+    F ⊆ (Finset.univ : Finset (LI (Labels F) (Cut F))).map
+      (Embed (Labels F) (p4Q2PZ37AXK_labels_poly F) (Cut F)) := by
+  __SLOT_cover__
+
+def p4Q2PZ37AXK_gamma (root : Plaquette n → ℕ) (x : Idx n)
+    (v : Fin (x.1+1)) : Plaquette n → ℕ :=
+  if h : v = 0 then root else (x.2 ⟨v,h⟩).1
+local notation "Gamma" => p4Q2PZ37AXK_gamma
+
+theorem p4Q2PZ37AXK_gamma_embed (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ p ∈ u, Poly p) (N : ℕ) (q : LI u N) (root : Plaquette n → ℕ) :
+    Gamma root (Embed u hu N q) = p4Q2PZ37AXE_gamma (0 : Fin (q.1.val+1)) root q.2 := by
+  __SLOT_gamma_embed__
+
+variable (beta eta : ℝ) (S : Finset (Edge n)) (A : Edge n → G)
+
+def p4Q2PZ37AXK_labelWeight (x : Idx n) : ℝ :=
+  ∏ v : NR (0 : Fin (x.1+1)), Weight beta eta (x.2 v).1 S A
+local notation "LW" => p4Q2PZ37AXK_labelWeight
+
+theorem p4Q2PZ37AXK_labelWeight_nonneg (x : Idx n) :
+    0 ≤ LW beta eta S A x := by
+  __SLOT_labelWeight_nonneg__
+
+def p4Q2PZ37AXK_treeTerm (root : Plaquette n → ℕ) (x : Idx n) : ℝ :=
+  ((TE (Graph (Gamma root x))).card : ℝ) * LW beta eta S A x /
+    (Nat.factorial x.1 : ℝ)
+local notation "Tree" => p4Q2PZ37AXK_treeTerm
+
+theorem p4Q2PZ37AXK_tree_nonneg (root : Plaquette n → ℕ) (x : Idx n) :
+    0 ≤ Tree beta eta S A root x := by
+  __SLOT_tree_nonneg__
+
+theorem p4Q2PZ37AXK_tree_embed (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ p ∈ u, Poly p) (N : ℕ) (q : LI u N) (root : Plaquette n → ℕ) :
+    Tree beta eta S A root (Embed u hu N q) =
+      ((TE (Graph (p4Q2PZ37AXE_gamma (0 : Fin (q.1.val+1)) root q.2))).card : ℝ) *
+        p4Q2PZ37AXE_labelWeight (0 : Fin (q.1.val+1)) q.2 beta eta S A /
+          (Nat.factorial q.1.val : ℝ) := by
+  __SLOT_tree_embed__
+
+theorem p4Q2PZ37AXK_local_sum (u : Finset (Plaquette n → ℕ))
+    (hu : ∀ p ∈ u, Poly p) (N : ℕ) (root : Plaquette n → ℕ) :
+    (∑ q : LI u N, Tree beta eta S A root (Embed u hu N q)) =
+      ∑ m ∈ Finset.range N, Coeff u beta eta S A m root := by
+  __SLOT_local_sum__
+
+theorem p4Q2PZ37AXK_finite_bound (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) (F : Finset (Idx n)) :
+    (∑ x ∈ F, Tree beta eta S A root x) ≤ Real.exp (alpha * ((Supp root).card : ℝ)) := by
+  __SLOT_finite_bound__
+
+theorem p4Q2PZ37AXK_tree_summable (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) :
+    Summable (Tree beta eta S A root) := by
+  __SLOT_tree_summable__
+
+theorem p4Q2PZ37AXK_tree_tsum_bound (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) :
+    (∑' x : Idx n, Tree beta eta S A root x) ≤ Real.exp (alpha * ((Supp root).card : ℝ)) := by
+  __SLOT_tree_tsum_bound__
+
+def p4Q2PZ37AXK_signedActivity (p : Plaquette n → ℕ) : ℝ :=
+  Activity beta p S A * Real.exp eta ^ (Supp p).card
+local notation "Signed" => p4Q2PZ37AXK_signedActivity
+
+theorem p4Q2PZ37AXK_abs_activity (p : Plaquette n → ℕ) :
+    |Signed beta eta S A p| = Weight beta eta p S A := by
+  __SLOT_abs_activity__
+
+def p4Q2PZ37AXK_clusterTerm (root : Plaquette n → ℕ) (x : Idx n) : ℝ :=
+  Ursell (Gamma root x) *
+    (∏ v : NR (0 : Fin (x.1+1)), Signed beta eta S A (x.2 v).1) /
+      (Nat.factorial x.1 : ℝ)
+local notation "Cluster" => p4Q2PZ37AXK_clusterTerm
+
+theorem p4Q2PZ37AXK_abs_cluster_eq (root : Plaquette n → ℕ) (x : Idx n) :
+    |Cluster beta eta S A root x| =
+      |Ursell (Gamma root x)| * LW beta eta S A x / (Nat.factorial x.1 : ℝ) := by
+  __SLOT_abs_cluster_eq__
+
+theorem p4Q2PZ37AXK_abs_cluster_le (root : Plaquette n → ℕ) (x : Idx n) :
+    |Cluster beta eta S A root x| ≤ Tree beta eta S A root x := by
+  __SLOT_abs_cluster_le__
+
+theorem p4Q2PZ37AXK_cluster_finite_bound (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) (F : Finset (Idx n)) :
+    (∑ x ∈ F, |Cluster beta eta S A root x|) ≤ Real.exp (alpha * ((Supp root).card : ℝ)) := by
+  __SLOT_cluster_finite_bound__
+
+theorem p4Q2PZ37AXK_cluster_abs_summable (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) :
+    Summable (fun x : Idx n => |Cluster beta eta S A root x|) := by
+  __SLOT_cluster_abs_summable__
+
+theorem p4Q2PZ37AXK_cluster_abs_tsum_bound (alpha : ℝ) (ha : 0 < alpha)
+    (hbeta : |beta| ≤ p4Q2PZ37AWX_threshold (alpha + eta) alpha)
+    (root : Plaquette n → ℕ) :
+    (∑' x : Idx n, |Cluster beta eta S A root x|) ≤ Real.exp (alpha * ((Supp root).card : ℝ)) := by
+  __SLOT_cluster_abs_tsum_bound__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_Polymer
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_Index
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_LocalIndex
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_labels
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_label_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_labels_poly
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_cutoff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_size_lt
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_gamma
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_gamma_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_labelWeight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_labelWeight_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_treeTerm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_tree_nonneg
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_tree_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_local_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_tree_summable
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_tree_tsum_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_signedActivity
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_abs_activity
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_clusterTerm
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_abs_cluster_eq
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_abs_cluster_le
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_cluster_finite_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_cluster_abs_summable
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AXK_cluster_abs_tsum_bound
