@@ -1,0 +1,270 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineSharedChannelLocalEdgeIdentificationV5_PZ37AVL
+import Mathlib.Tactic
+
+/-! AVM: fix the actual shared ab channel in AVI tree1 and tree2.
+The two restricted Haar resolutions retain all dependent multiplicities.
+Compare their orthogonal overlap with the corresponding global matrix
+entries. No assertion of factorization through a sewn trivalent quotient. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Topology Classical BigOperators Kronecker InnerProductSpace
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 2000000
+set_option synthInstance.maxHeartbeats 100000
+set_option maxRecDepth 2000
+
+local notation "Word" => p4Q2PZ37AUJ_Word
+local notation "P" => p4Q2PZ37AUS_channel
+local notation "K" => p4Q2PZ37AVB_kron
+local notation "Q" => p4Q2PZ37AVB_fusionProject
+local notation "IT" => p4Q2PZ37AUM_intertwines
+local notation "Cut" => p4Q2PZ37AVI_cut
+local notation "J" => p4Q2PZ37AVH_project
+local notation "Res" => p4Q2PZ37AVI_Resolution
+local notation "Leaf" => p4Q2PZ37AVI_leaf
+local notation "Ten" => p4Q2PZ37AVI_tensor
+local notation "Root" => p4Q2PZ37AVI_fixedCut
+local notation "All" => p4Q2PZ37AVI_allCuts
+local notation "AL" => p4Q2PZ37AVI_assocLeft
+local notation "Pair" => p4Q2PZ37AVI_pair
+local notation "Haar" => p4Q2PZ37AVI_haar
+local notation "Idx" => p4Q2PZ37AVD_Index
+local notation "U" => p4Q2PZ37AVD_frame
+local notation "UF" => p4Q2PZ37AVI_frame
+local notation "O" => p4Q2PZ37AVH_overlap
+private abbrev AVMMat (n : ℕ) := Matrix (Word n) (Word n) ℝ
+
+section Restrict
+
+abbrev p4Q2PZ37AVM_index {n : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι]
+    {A : AVMMat n} (X : Res n ι A) : Type :=
+  Sigma (fun i : ι => Idx (X.F i))
+local notation "Ix" => p4Q2PZ37AVM_index
+
+theorem p4Q2PZ37AVM_frame_cast {n : ℕ} {A B : AVMMat n}
+    (h : A=B) (i : Idx A) (w : Word n) :
+    U B w (cast (congrArg (fun M : AVMMat n => Idx M) h) i) = U A w i := by
+  __SLOT_frame_cast__
+
+def p4Q2PZ37AVM_embed {n : ℕ} {ι κ : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    {A B : AVMMat n} (X : Res n ι A) (Y : Res n κ B)
+    (e : ι → κ) (h : ∀ i, X.F i=Y.F (e i)) : Ix X → Ix Y :=
+  fun x => ⟨e x.1, cast (congrArg (fun M : AVMMat n => Idx M) (h x.1)) x.2⟩
+
+theorem p4Q2PZ37AVM_embed_injective {n : ℕ} {ι κ : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    {A B : AVMMat n} (X : Res n ι A) (Y : Res n κ B)
+    (e : ι → κ) (h : ∀ i, X.F i=Y.F (e i)) (he : Function.Injective e) :
+    Function.Injective (p4Q2PZ37AVM_embed X Y e h) := by
+  __SLOT_embed_injective__
+
+theorem p4Q2PZ37AVM_frame_embed {n : ℕ} {ι κ : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    {A B : AVMMat n} (X : Res n ι A) (Y : Res n κ B)
+    (e : ι → κ) (h : ∀ i, X.F i=Y.F (e i)) (w : Word n) (x : Ix X) :
+    UF Y w (p4Q2PZ37AVM_embed X Y e h x)=UF X w x := by
+  __SLOT_frame_embed__
+
+theorem p4Q2PZ37AVM_overlap_embed {n : ℕ} {ι κ α β : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β]
+    {A B C D : AVMMat n} (X : Res n ι A) (Y : Res n κ B)
+    (X' : Res n α C) (Y' : Res n β D)
+    (e : ι → κ) (f : α → β)
+    (h : ∀ i, X.F i=Y.F (e i)) (g : ∀ i, X'.F i=Y'.F (f i))
+    (x : Ix X) (y : Ix X') :
+    O (UF Y) (UF Y') (p4Q2PZ37AVM_embed X Y e h x)
+      (p4Q2PZ37AVM_embed X' Y' f g y) = O (UF X) (UF X') x y := by
+  __SLOT_overlap_embed__
+
+theorem p4Q2PZ37AVM_cross_zero {n : ℕ} {ι κ : Type}
+    [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    {A B : AVMMat n} (X : Res n ι A) (Y : Res n κ B) (hz : A*B=0) :
+    O (UF X) (UF Y)=0 := by
+  __SLOT_cross_zero__
+end Restrict
+
+section Sector
+variable (a b c d q j k l m s : ℕ)
+local notation "n" => (a+b+c+d)
+local notation "p" => (a+b+c)
+
+def p4Q2PZ37AVM_input (u : ℕ) : AVMMat n :=
+  K p d (K (a+b) c (Q a b j k u) (P c l)) (P d m)
+local notation "H" => (p4Q2PZ37AVM_input a b c d j k l m)
+
+theorem p4Q2PZ37AVM_input_inter (u : ℕ) : IT n n (H u) := by
+  __SLOT_input_inter__
+
+theorem p4Q2PZ37AVM_input_mul (u v : ℕ) :
+    H u * H v = if u=v then H v else 0 := by
+  __SLOT_input_mul__
+
+def p4Q2PZ37AVM_sectorProject (u : ℕ) : AVMMat (n+q) :=
+  J n q s (Cut n (H u) s)
+local notation "D" => (p4Q2PZ37AVM_sectorProject a b c d q j k l m s)
+
+theorem p4Q2PZ37AVM_sector_mul (u v : ℕ) :
+    D u * D v = if u=v then D v else 0 := by
+  __SLOT_sector_mul__
+
+theorem p4Q2PZ37AVM_sector_complete :
+    (∑ u : Fin (a+b+1), D u.val) =
+      J n q s (p4Q2PZ37AVI_total a b c d j k l m s) := by
+  __SLOT_sector_complete__
+end Sector
+
+abbrev p4Q2PZ37AVM_pathL (a b c : ℕ) : Type :=
+  (((Unit × Unit) × Unit) × Fin (a+b+c+1)) × Unit
+abbrev p4Q2PZ37AVM_pathR (c d : ℕ) : Type :=
+  (Unit × Unit) × ((Unit × Unit) × Fin (c+d+1))
+abbrev p4Q2PZ37AVM_path1 (a b c : ℕ) : Type :=
+  ((((Unit × Unit) × Fin (a+b+1)) × Unit) × Fin (a+b+c+1)) × Unit
+abbrev p4Q2PZ37AVM_path2 (a b c d : ℕ) : Type :=
+  ((Unit × Unit) × Fin (a+b+1)) × ((Unit × Unit) × Fin (c+d+1))
+
+def p4Q2PZ37AVM_insertL (a b c : ℕ) (u : Fin (a+b+1)) :
+    p4Q2PZ37AVM_pathL a b c → p4Q2PZ37AVM_path1 a b c :=
+  fun i => ((((i.1.1.1,u),i.1.1.2),i.1.2),i.2)
+
+def p4Q2PZ37AVM_insertR (a b c d : ℕ) (u : Fin (a+b+1)) :
+    p4Q2PZ37AVM_pathR c d → p4Q2PZ37AVM_path2 a b c d :=
+  fun i => ((i.1,u),i.2)
+
+theorem p4Q2PZ37AVM_insertL_injective (a b c : ℕ) (u : Fin (a+b+1)) :
+    Function.Injective (p4Q2PZ37AVM_insertL a b c u) := by
+  __SLOT_insertL_injective__
+
+theorem p4Q2PZ37AVM_insertR_injective (a b c d : ℕ) (u : Fin (a+b+1)) :
+    Function.Injective (p4Q2PZ37AVM_insertR a b c d u) := by
+  __SLOT_insertR_injective__
+
+theorem p4Q2PZ37AVM_insertL_cover (a b c : ℕ) (i : p4Q2PZ37AVM_path1 a b c) :
+    ∃ u x, p4Q2PZ37AVM_insertL a b c u x=i := by
+  __SLOT_insertL_cover__
+
+theorem p4Q2PZ37AVM_insertR_cover (a b c d : ℕ) (i : p4Q2PZ37AVM_path2 a b c d) :
+    ∃ u x, p4Q2PZ37AVM_insertR a b c d u x=i := by
+  __SLOT_insertR_cover__
+
+section Genuine
+variable (a b c d q j k l m s : ℕ)
+variable (u v : Fin (a+b+1))
+local notation "n" => (a+b+c+d)
+local notation "Tot" => (J n q s (p4Q2PZ37AVI_total a b c d j k l m s))
+local notation "D" => (p4Q2PZ37AVM_sectorProject a b c d q j k l m s)
+
+def p4Q2PZ37AVM_resolutionL :
+    Res (n+q) (p4Q2PZ37AVM_pathL a b c) (D u.val) :=
+  Haar (Root (Ten (All (Ten (Root (Ten (Leaf a j) (Leaf b k)) u.val)
+    (Leaf c l))) (Leaf d m)) s) q s
+
+def p4Q2PZ37AVM_resolutionR :
+    Res (n+q) (p4Q2PZ37AVM_pathR c d) (D u.val) :=
+  Haar (Root (AL (a+b) c d (Q a b j k u.val) (P c l) (P d m)
+    (Ten (Root (Ten (Leaf a j) (Leaf b k)) u.val) (Pair c d l m))) s) q s
+
+def p4Q2PZ37AVM_resolution1 :
+    Res (n+q) (p4Q2PZ37AVM_path1 a b c) Tot :=
+  Haar (p4Q2PZ37AVI_tree1 a b c d j k l m s) q s
+
+def p4Q2PZ37AVM_resolution2 :
+    Res (n+q) (p4Q2PZ37AVM_path2 a b c d) Tot :=
+  Haar (p4Q2PZ37AVI_tree2 a b c d j k l m s) q s
+
+local notation "XL" => (p4Q2PZ37AVM_resolutionL a b c d q j k l m s)
+local notation "XR" => (p4Q2PZ37AVM_resolutionR a b c d q j k l m s)
+local notation "X1" => (p4Q2PZ37AVM_resolution1 a b c d q j k l m s)
+local notation "X2" => (p4Q2PZ37AVM_resolution2 a b c d q j k l m s)
+
+theorem p4Q2PZ37AVM_pathL_ident (i : p4Q2PZ37AVM_pathL a b c) :
+    (XL u).F i=X1.F (p4Q2PZ37AVM_insertL a b c u i) := by
+  __SLOT_pathL_ident__
+
+theorem p4Q2PZ37AVM_pathR_ident (i : p4Q2PZ37AVM_pathR c d) :
+    (XR u).F i=X2.F (p4Q2PZ37AVM_insertR a b c d u i) := by
+  __SLOT_pathR_ident__
+
+def p4Q2PZ37AVM_embedL : Ix (XL u) → Ix X1 :=
+  p4Q2PZ37AVM_embed (XL u) X1 (p4Q2PZ37AVM_insertL a b c u)
+    (p4Q2PZ37AVM_pathL_ident a b c d q j k l m s u)
+
+def p4Q2PZ37AVM_embedR : Ix (XR u) → Ix X2 :=
+  p4Q2PZ37AVM_embed (XR u) X2 (p4Q2PZ37AVM_insertR a b c d u)
+    (p4Q2PZ37AVM_pathR_ident a b c d q j k l m s u)
+
+local notation "EL" => (p4Q2PZ37AVM_embedL a b c d q j k l m s)
+local notation "ER" => (p4Q2PZ37AVM_embedR a b c d q j k l m s)
+
+theorem p4Q2PZ37AVM_embedL_injective : Function.Injective (EL u) := by
+  __SLOT_embedL_injective__
+
+theorem p4Q2PZ37AVM_embedR_injective : Function.Injective (ER u) := by
+  __SLOT_embedR_injective__
+
+def p4Q2PZ37AVM_localOverlap : Matrix (Ix (XL u)) (Ix (XR u)) ℝ :=
+  O (UF (XL u)) (UF (XR u))
+local notation "F" => (p4Q2PZ37AVM_localOverlap a b c d q j k l m s u)
+
+theorem p4Q2PZ37AVM_local_reconstruct : UF (XL u)*F=UF (XR u) := by
+  __SLOT_local_reconstruct__
+
+theorem p4Q2PZ37AVM_local_left_inverse : F.transpose*F=1 := by
+  __SLOT_local_left_inverse__
+
+theorem p4Q2PZ37AVM_local_right_inverse : F*F.transpose=1 := by
+  __SLOT_local_right_inverse__
+
+theorem p4Q2PZ37AVM_edge12_block (i : Ix (XL u)) (z : Ix (XR u)) :
+    O (UF X1) (UF X2) (EL u i) (ER u z)=F i z := by
+  __SLOT_edge12_block__
+
+theorem p4Q2PZ37AVM_edge12_cross (hne : u≠v)
+    (i : Ix (XL u)) (z : Ix (XR v)) :
+    O (UF X1) (UF X2) (EL u i) (ER v z)=0 := by
+  __SLOT_edge12_cross__
+end Genuine
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_index
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_frame_cast
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embed_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_frame_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_overlap_embed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_cross_zero
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_input
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_input_inter
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_input_mul
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_sectorProject
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_sector_mul
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_sector_complete
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_pathL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_pathR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_path1
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_path2
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertL_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertR_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertL_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_insertR_cover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_resolutionL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_resolutionR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_resolution1
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_resolution2
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_pathL_ident
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_pathR_ident
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embedL
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embedR
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embedL_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_embedR_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_localOverlap
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_local_reconstruct
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_local_left_inverse
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_local_right_inverse
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_edge12_block
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AVM_edge12_cross
