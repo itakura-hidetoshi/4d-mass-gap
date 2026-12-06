@@ -1,0 +1,84 @@
+name: PZ37AVR CodeAI right-triple sewn quotient R1
+on:
+  pull_request:
+    paths:
+      - "diagnostics/pz37avr/codeai-r1-right-triple-sewn-quotient-v1/**"
+      - ".github/workflows/pz37avr-codeai-r1-right-triple-sewn-quotient-v1.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pz37avr-codeai-r1-right-triple-sewn-quotient-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+    steps:
+      - name: Require published exact AVQ canonical cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_BASE: e0a5227904277261e8d74f877b76b1bae554a9a2
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          root = os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          def read(path):
+              req = urllib.request.Request(root + path, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+          for _ in range(90):
+              runs = read("/actions/runs?head_sha=" + os.environ["EXPECTED_BASE"] + "&event=push&per_page=100")["workflow_runs"]
+              exact = [x for x in runs if x["name"] == "PR Lean Fast Check" and x["head_sha"] == os.environ["EXPECTED_BASE"] and x["event"] == "push"]
+              if not exact:
+                  time.sleep(10)
+                  continue
+              run = read("/actions/runs/" + str(max(exact, key=lambda x: x["id"])["id"]))
+              assert run["head_sha"] == os.environ["EXPECTED_BASE"]
+              if run["status"] == "completed":
+                  assert run["conclusion"] == "success", "AVQ canonical verification did not succeed"
+                  jobs = read("/actions/runs/" + str(run["id"]) + "/jobs")["jobs"]
+                  def passed(job, name):
+                      return (job["status"] == "completed" and
+                              job["conclusion"] == "success" and
+                              any(x["name"] == name and x["status"] == "completed" and
+                                  x["conclusion"] == "success" for x in (job.get("steps") or [])))
+                  relay = next(j for j in jobs if j["name"] == "Relay independently certified Lean leaf outputs")
+                  if all(passed(relay, name) for name in (
+                      "Bind exact successful independent PR and verified leaf delta",
+                      "Verify delta and no-build imports without re-elaboration",
+                      "Publish exact merged full cache without a second Lean build",
+                      "Confirm exact merged cache is visible")):
+                      print("Exact AVQ canonical cache published by no-build relay")
+                      break
+                  rebuild = next(j for j in jobs if j["name"] == "Changed Lean fast check")
+                  if all(passed(rebuild, name) for name in (
+                      "Restore the exact checkout's pinned manifest",
+                      "Run changed Lean fast check",
+                      "Save MGAP4D project olean cache from trusted branches")):
+                      print("Exact AVQ canonical cache published after successful full fallback verification")
+                      break
+                  raise RuntimeError("Infrastructure HOLD: neither certified cache publication path succeeded")
+              time.sleep(10)
+          else:
+              raise RuntimeError("Infrastructure HOLD: AVQ cache publication not confirmed")
+          PY
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Select exact AVR R1 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37avr/codeai-r1-right-triple-sewn-quotient-v1/pack-r1.json" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-avr-codeai-r1-right-triple-sewn-quotient-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: e0a5227904277261e8d74f877b76b1bae554a9a2
