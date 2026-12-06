@@ -1,0 +1,21 @@
+{
+  "forget_injective": "intro a b h\nfunext c\nexact Subtype.ext (congrFun h c)",
+  "assemble_tree": "exact p4Q2PZ37AXC_full_tree _ _ d.1.2.1",
+  "assemble_le": "apply p4Q2PZ37AXC_full_le\n· intro u v huv\n  exact (p4Q2PZ37AXB_deleted_adj H r u v).1 (d.1.2.2 huv)\n· intro c\n  exact (d.2 c).2",
+  "assemble_deleted": "exact p4Q2PZ37AXC_full_deleted _ _",
+  "pack_graph": "exact p4Q2PZ37AWY_edgeGraph_ordered _",
+  "pack_injective": "intro d e h\nhave hg : Assemble H r d = Assemble H r e := by\n  have hh := congrArg (fun x : Code H => EG x.1) h\n  simpa only [p4Q2PZ37AXD_pack_graph] using hh\nrcases d with ⟨F,a⟩\nrcases e with ⟨K,b⟩\nhave hf : F = K := by\n  apply Subtype.ext\n  calc\n    F.1 = Del (Assemble H r ⟨F,a⟩) r :=\n      (p4Q2PZ37AXD_assemble_deleted H r ⟨F,a⟩).symm\n    _ = Del (Assemble H r ⟨K,b⟩) r := congrArg (fun T => Del T r) hg\n    _ = K.1 := p4Q2PZ37AXD_assemble_deleted H r ⟨K,b⟩\nsubst K\nhave ha : Forget H r F a = Forget H r F b :=\n  p4Q2PZ37AXC_choice_unique F.1 _ _ hg\nhave hab : a = b := p4Q2PZ37AXD_forget_injective H r F ha\nsubst b\nrfl",
+  "code_tree": "exact ((p4Q2PZ37AWY_tree_mem H E.1).1 E.2).2",
+  "code_le": "exact p4Q2PZ37AWY_edgeGraph_le H E.1 ((p4Q2PZ37AWY_tree_mem H E.1).1 E.2).1",
+  "extract_assemble": "exact p4Q2PZ37AXC_reconstruct_original (EG E.1) r (p4Q2PZ37AXD_code_tree H E)",
+  "pack_extract": "apply Subtype.ext\nchange OE (Assemble H r (Extract H r E)) = E.1\nrw [p4Q2PZ37AXD_extract_assemble]\napply p4Q2PZ37AWY_ordered_edgeGraph\nintro e he\nexact ((p4Q2PZ37AWY_ordered_mem H e).1\n  (((p4Q2PZ37AWY_tree_mem H E.1).1 E.2).1 he)).1",
+  "extract_pack": "apply p4Q2PZ37AXD_pack_injective H r\nexact p4Q2PZ37AXD_pack_extract H r (Pack H r d)",
+  "card": "calc\n  _ = Fintype.card (Code H) := Fintype.card_congr (p4Q2PZ37AXD_equiv H r)\n  _ = _ := Fintype.card_coe (TE H)",
+  "partition_weight": "rw [← Fintype.prod_sigma']\nexact (p4Q2PZ37AXD_partition F).prod_comp w",
+  "childWeight_eq": "exact (Fintype.prod_eq_mul_prod_subtype_ne (fun x : c => w x.1) v).symm",
+  "dataWeight_eq": "unfold p4Q2PZ37AXD_dataWeight\ncalc\n  _ = ∏ c : d.1.1.ConnectedComponent, ∏ v : c, w v.1 := by\n    apply Finset.prod_congr rfl\n    intro c _\n    exact p4Q2PZ37AXD_childWeight_eq d.1.1 c (d.2 c).1 w\n  _ = _ := p4Q2PZ37AXD_partition_weight d.1.1 w",
+  "local_sum": "unfold p4Q2PZ37AXD_dataWeight\nexact (Fintype.prod_sum (fun c (v : Local H r F c) => CW F.1 c v.1 w)).symm",
+  "weighted_reindex": "calc\n  _ = ∑ F : Forest H r, ∑ a : Attach H r F, DW H r ⟨F,a⟩ w := by\n    unfold p4Q2PZ37AXD_forestSum\n    apply Finset.sum_congr rfl\n    intro F _\n    exact (p4Q2PZ37AXD_local_sum H r F w).symm\n  _ = ∑ d : Data H r, DW H r d w := (Fintype.sum_sigma' _).symm\n  _ = ∑ _d : Data H r, ∏ v : NR r, w v := by\n    apply Finset.sum_congr rfl\n    intro d _\n    exact p4Q2PZ37AXD_dataWeight_eq H r d w\n  _ = _ := by simp [p4Q2PZ37AXD_card H r]",
+  "genuine_weighted_bound": "rw [p4Q2PZ37AXD_weighted_reindex]\nexact mul_le_mul_of_nonneg_right (p4Q2PZ37AWZ_genuine_tree_graph_bound gamma)\n  (Finset.prod_nonneg (fun v _ => p4Q2PZ37AWW_weight_nonneg beta eta (gamma v.1) S A))",
+  "genuine_normalized_bound": "exact div_le_div_of_nonneg_right\n  (p4Q2PZ37AXD_genuine_weighted_bound gamma r beta eta S A) (by positivity)"
+}
