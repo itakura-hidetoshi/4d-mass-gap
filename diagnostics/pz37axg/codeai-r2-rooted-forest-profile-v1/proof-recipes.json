@@ -1,0 +1,20 @@
+{
+  "liftWalk": "revert hu hv\ninduction p with\n| nil =>\n  intro hu hv\n  exact ⟨SimpleGraph.Walk.nil,rfl⟩\n| @cons u w v h' p ih =>\n  intro hu hv\n  have hw : f w = i := (h h').symm.trans hu\n  obtain ⟨q,hq⟩ := ih hw hv\n  refine ⟨SimpleGraph.Walk.cons (show (FG G f i).Adj ⟨u,hu⟩ ⟨w,hw⟩ from h') q, ?_⟩\n  change SimpleGraph.Walk.cons h'\n    (q.map (SimpleGraph.Hom.comap (Subtype.val : {v : V // f v = i} → V) G)) =\n    SimpleGraph.Walk.cons h' p\n  exact congrArg (fun t : G.Walk w v => SimpleGraph.Walk.cons h' t) hq",
+  "acyclic_of_fibers": "intro v p hp\nobtain ⟨q,hq⟩ := p4Q2PZ37AXG_liftWalk G f h (f v) p rfl rfl\napply hf (f v) q\napply (SimpleGraph.Walk.map_isCycle_iff_of_injective\n  (f := SimpleGraph.Hom.comap (Subtype.val : {w : V // f w = f v} → V) G)\n  Subtype.val_injective).mp\nrw [hq]\nexact hp",
+  "reachable_fiber": "obtain ⟨p⟩ := hr\ninduction p with\n| nil => rfl\n| cons h' _ ih => exact (h h').trans ih",
+  "blocks_same": "constructor\n· rintro ⟨h,hxy⟩\n  exact hxy\n· intro h\n  exact ⟨rfl,h⟩",
+  "blocks_index": "obtain ⟨h',_⟩ := h\nexact h'",
+  "blocks_acyclic": "apply p4Q2PZ37AXG_acyclic_of_fibers (BG T) Sigma.fst (fun h => p4Q2PZ37AXG_blocks_index T h)\nintro i\nexact (p4Q2PZ37AXG_fiberIso T i).isAcyclic_iff.mp (hT i)",
+  "blocks_reachable": "constructor\n· exact p4Q2PZ37AXG_reachable_fiber (BG T) Sigma.fst (fun h => p4Q2PZ37AXG_blocks_index T h)\n· rcases u with ⟨i,x⟩\n  rcases v with ⟨j,y⟩\n  intro h\n  change i = j at h\n  subst j\n  exact ((hT i) x y).map (p4Q2PZ37AXG_blockHom T i)",
+  "child_tree": "exact ((p4Q2PZ37AWY_tree_mem (TopG (s i+1)) _).1 (E i).2).2",
+  "rebuild_same": "change (p4Q2PZ37AXG_blocks (CG s E)).Adj (e.symm (e ⟨i,x⟩)) (e.symm (e ⟨i,y⟩)) ↔ _\nsimp only [Equiv.symm_apply_apply]\nexact p4Q2PZ37AXG_blocks_same (B := fun j : Fin d => Fin (s j+1)) (CG s E) i x y",
+  "component_mem": "change F.1.connectedComponentMk (e x) = F.1.connectedComponentMk (e ⟨i,0⟩) ↔ x.1 = i\nexact SimpleGraph.ConnectedComponent.eq.trans (F.2.2 x ⟨i,0⟩)",
+  "component_size": "rw [← Nat.card_congr (CF s e F i), Nat.card_fin]",
+  "extract_same": "unfold p4Q2PZ37AXG_childGraph p4Q2PZ37AXG_extract\nrw [p4Q2PZ37AXF_treeCode_graph]\nrfl",
+  "rebuild_extract": "apply Subtype.ext\next u v\nobtain ⟨⟨i,x⟩,rfl⟩ := e.surjective u\nobtain ⟨⟨j,y⟩,rfl⟩ := e.surjective v\nby_cases h : i = j\n· subst j\n  exact (p4Q2PZ37AXG_rebuild_same s e (Extract s e F) i x y).trans (p4Q2PZ37AXG_extract_same s e F i x y)\n· constructor\n  · intro ha\n    exact False.elim (h (((Rebuild s e (Extract s e F)).2.2 ⟨i,x⟩ ⟨j,y⟩).mp ha.reachable))\n  · intro ha\n    exact False.elim (h ((F.2.2 ⟨i,x⟩ ⟨j,y⟩).mp ha.reachable))",
+  "extract_rebuild": "funext i\napply Subtype.ext\nhave h : CG s (Extract s e (Rebuild s e E)) i = CG s E i := by\n  ext x y\n  exact (p4Q2PZ37AXG_extract_same s e (Rebuild s e E) i x y).trans (p4Q2PZ37AXG_rebuild_same s e E i x y)\nhave code_eq (D : Code (TopG (s i+1))) : OE (EG D.1) = D.1 := by\n  apply p4Q2PZ37AWY_ordered_edgeGraph\n  intro a ha\n  exact ((p4Q2PZ37AWY_ordered_mem (TopG (s i+1)) a).1\n    (((p4Q2PZ37AWY_tree_mem (TopG (s i+1)) _).1 D.2).1 ha)).1\nchange (Extract s e (Rebuild s e E) i).1 = (E i).1\ncalc\n  _ = OE (EG (Extract s e (Rebuild s e E) i).1) :=\n    (code_eq (Extract s e (Rebuild s e E) i)).symm\n  _ = OE (EG (E i).1) := congrArg OE h\n  _ = _ := code_eq (E i)",
+  "vertex_card": "change Fintype.card (Σ i : Fin d, Fin (s i+1)) = _\nsimp",
+  "coordinate_count": "rw [Fintype.card_equiv e, p4Q2PZ37AXG_vertex_card]",
+  "actualData_graph": "rfl",
+  "actualData_root": "change e ⟨(p4Q2PZ37AXG_componentOrder s e F).symm (Comp s e F i),0⟩ = e ⟨i,0⟩\nexact congrArg (fun j : Fin d => e ⟨j,0⟩)\n  ((p4Q2PZ37AXG_componentOrder s e F).symm_apply_apply i)"
+}
