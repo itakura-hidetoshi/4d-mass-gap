@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "baseline_commit": "814b244c418681f8c72cd4bbc5358f12486c1479",
+  "baseline_mgap4d_tree": "cda3e162dddd6f914535c686ee7934432e5211da",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWK",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_multiplicity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_total_multiplicity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_product_descends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_boundaryMultiplicity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_degreeEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_degree_by_occurrence",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_degree",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_degree_descends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_bad",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_bad_descends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_moment",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_moment_descends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_moment_invariant",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_profiles",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_fiberCount",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_profile_mass",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_profile_bad_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_sum_grouped",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_sum_grouped_parity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_coefficient",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_coefficient_eq",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_absolute_series",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_hasSum_coefficients",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWK_partition_series"
+      ],
+      "candidates": [
+        {
+          "id": "R1Observed",
+          "path": "diagnostics/pz37awk/codeai-r2-unused-simp-v1/r1-candidate.lean.txt",
+          "blob": "c4d6d727ae358111f715ffe05cb0ef5f22242651"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awk/codeai-r2-unused-simp-v1/r1-candidate.lean.txt",
+    "candidate_blob": "c4d6d727ae358111f715ffe05cb0ef5f22242651",
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "90ad1cf5e11828270da657dd29e6792abc5fc878",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47498200882,
+      "head_sha": "814b244c418681f8c72cd4bbc5358f12486c1479",
+      "conclusion": "success",
+      "job_id": 145606009900,
+      "artifact_id": 15923388091,
+      "artifact_digest": "sha256:3d82aeb0e9cadd6228a48bea59ed7d6b5cc53575638a939c5f1db798054ae050",
+      "certified_source_head": "249fbfb79a494df2b460687431b3c05cd08fd65e",
+      "test_merge": "68c991cacf803ea4d5b526290311bdc4a27a027c",
+      "cache_publication_run": 47499229966,
+      "cache_status_at_submission": "success",
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 9,
+      "exact_bytes": 65563
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean",
+    "r1_evidence": {
+      "run_id": 47500473605,
+      "job_id": 145613171407,
+      "artifact_id": 15924486863,
+      "source_head": "67f978210b5e37553e161454ad4a1e4c05e00cbf",
+      "zip_bytes": 229011,
+      "zip_sha256": "9bb292d05d966fe424b8f58301d4555b7e8b4d38c29be217f7a618409c68323b",
+      "members": {
+        "AWK/AWKR1/Candidate.lean": "ede548e4a012dbbc3809c52a1bda907e192a72dd1e9439bd0fd968b7e923f293",
+        "AWK/AWKR1/mcp-observation-1.json": "6374737e30a3eb37c9a80259e1298feb8cb28b7c361bea04f742c843f571104d",
+        "AWK/AWKR1/full-source-evaluation.json": "46ca3eab3ab71c315522b84c8bdfde6e13a9322366ae9eebb27ff8faed9f625d",
+        "AWK/AWKR1/receipt.json": "c60d53f7b22e75b152676e6d557c6a4beb2c68af386cfb0c4457dcb1a2105678",
+        "initial-synthesis/GeneratedHelper.lean.txt": "ede548e4a012dbbc3809c52a1bda907e192a72dd1e9439bd0fd968b7e923f293",
+        "summary.json": "d02f6de0f545a580d3ebabbb1b81b5242e971b603ac5a10c99f08988b037ef1f",
+        "internal-repair/R1/all-proof-repair-observations.json": "4cc736f1d7b2df5b339f1750b9bf652f8601f5b0ecfeea54b420aafe6201276b",
+        "internal-repair/R1/repair-selection.json": "38dbfc30d3b28fc8c26a4c16e94f5a2cf2ecb3e796cc45eac7eede0fae260cb6",
+        "internal-repair/R1/slot-1-99/goal.json": "db1cc0e40276482f638fb99c78c40b8ae97468cf0329c0caf100705c40098f51",
+        "internal-repair/R1/slot-1-99/trials.json": "89a46515c965b516909e5b4d787ba91bd46a861c55f6c657f33dc8d1c238aab8"
+      }
+    },
+    "expected_r2_sha256": "2d805b719723dfc0ab8b53f44323aa5b11d71a4c255ee95ee70e2f8ed948a5fe",
+    "expected_r2_blob": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6"
+  }
+}
