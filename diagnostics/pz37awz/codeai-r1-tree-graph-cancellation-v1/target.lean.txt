@@ -1,0 +1,224 @@
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY
+import Mathlib.Tactic
+
+/-! Tree-graph cancellation on the exact AWY ordered edge codes.
+An injective natural rank fixes a total edge order. An edge of the ambient
+graph is active if its endpoints are joined by strictly earlier selected
+edges, irrespective of whether the active edge itself is selected.
+Toggle the least active edge; earlier reachability witnesses and the
+least active edge are preserved, as is connectedness. The signed terms
+cancel in pairs. A surviving connected edge set has no active edge and
+is acyclic by insertion in increasing rank order. Thus its contribution
+is bounded by the actual number of spanning trees.
+No infinite cluster convergence or continuum limit is asserted. -/
+namespace MGAP4D.MathlibAnalytic
+open scoped Classical BigOperators
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option synthInstance.maxHeartbeats 400000
+set_option maxRecDepth 5000
+
+variable {k : ℕ}
+
+local notation "EType" => (Fin k × Fin k)
+local notation "OE" => p4Q2PZ37AWY_orderedEdges
+local notation "EG" => p4Q2PZ37AWY_edgeGraph
+local notation "CE" => p4Q2PZ37AWY_connectedEdges
+local notation "TE" => p4Q2PZ37AWY_treeEdges
+local notation "Ursell" => p4Q2PZ37AWY_ursell
+
+def p4Q2PZ37AWZ_rank (e : EType) : ℕ :=
+  Encodable.encode e
+
+local notation "Rank" => p4Q2PZ37AWZ_rank
+
+def p4Q2PZ37AWZ_lower (E : Finset EType) (e : EType) : Finset EType :=
+  E.filter (fun f => Rank f < Rank e)
+
+local notation "Lower" => p4Q2PZ37AWZ_lower
+
+def p4Q2PZ37AWZ_active (H : SimpleGraph (Fin k)) (E : Finset EType) : Finset EType :=
+  (OE H).filter (fun e => (EG (Lower E e)).Reachable e.1 e.2)
+
+local notation "Active" => p4Q2PZ37AWZ_active
+
+def p4Q2PZ37AWZ_toggle (E : Finset EType) (e : EType) : Finset EType :=
+  if e ∈ E then E.erase e else insert e E
+
+local notation "Toggle" => p4Q2PZ37AWZ_toggle
+
+def p4Q2PZ37AWZ_least (H : SimpleGraph (Fin k)) (E : Finset EType) (e : EType) : Prop :=
+  e ∈ Active H E ∧ ∀ f ∈ Active H E, Rank e ≤ Rank f
+
+local notation "Least" => p4Q2PZ37AWZ_least
+
+def p4Q2PZ37AWZ_pick (H : SimpleGraph (Fin k)) (E : Finset EType)
+    (h : (Active H E).Nonempty) : EType :=
+  Classical.choose (Finset.exists_min_image (Active H E) Rank h)
+
+local notation "Pick" => p4Q2PZ37AWZ_pick
+
+def p4Q2PZ37AWZ_cancelled (H : SimpleGraph (Fin k)) : Finset (Finset EType) :=
+  (CE H).filter (fun E => (Active H E).Nonempty)
+
+local notation "Cancelled" => p4Q2PZ37AWZ_cancelled
+
+def p4Q2PZ37AWZ_survivors (H : SimpleGraph (Fin k)) : Finset (Finset EType) :=
+  (CE H).filter (fun E => ¬ (Active H E).Nonempty)
+
+local notation "Survivors" => p4Q2PZ37AWZ_survivors
+
+theorem p4Q2PZ37AWZ_rank_injective : Function.Injective (Rank : EType → ℕ) := by
+  __SLOT_rank_injective__
+
+theorem p4Q2PZ37AWZ_edgeGraph_mono (E F : Finset EType) (h : E ⊆ F) :
+    EG E ≤ EG F := by
+  __SLOT_edgeGraph_mono__
+
+theorem p4Q2PZ37AWZ_edgeGraph_insert (E : Finset EType) (e : EType) :
+    EG (insert e E) = EG E ⊔ SimpleGraph.edge e.1 e.2 := by
+  __SLOT_edgeGraph_insert__
+
+theorem p4Q2PZ37AWZ_edgeGraph_empty : EG (∅ : Finset EType) = (⊥ : SimpleGraph (Fin k)) := by
+  __SLOT_edgeGraph_empty__
+
+theorem p4Q2PZ37AWZ_lower_mono (E F : Finset EType) (e : EType) (h : E ⊆ F) :
+    Lower E e ⊆ Lower F e := by
+  __SLOT_lower_mono__
+
+theorem p4Q2PZ37AWZ_lower_erase_subset (E : Finset EType) (e : EType) :
+    Lower E e ⊆ E.erase e := by
+  __SLOT_lower_erase_subset__
+
+theorem p4Q2PZ37AWZ_toggle_subset (E F : Finset EType) (e : EType)
+    (hs : E ⊆ F) (he : e ∈ F) : Toggle E e ⊆ F := by
+  __SLOT_toggle_subset__
+
+theorem p4Q2PZ37AWZ_toggle_twice (E : Finset EType) (e : EType) :
+    Toggle (Toggle E e) e = E := by
+  __SLOT_toggle_twice__
+
+theorem p4Q2PZ37AWZ_toggle_ne (E : Finset EType) (e : EType) :
+    Toggle E e ≠ E := by
+  __SLOT_toggle_ne__
+
+theorem p4Q2PZ37AWZ_toggle_sign (E : Finset EType) (e : EType) :
+    (-1 : ℝ) ^ (Toggle E e).card = -((-1 : ℝ) ^ E.card) := by
+  __SLOT_toggle_sign__
+
+theorem p4Q2PZ37AWZ_lower_toggle (E : Finset EType) (e f : EType)
+    (h : Rank f ≤ Rank e) : Lower (Toggle E e) f = Lower E f := by
+  __SLOT_lower_toggle__
+
+theorem p4Q2PZ37AWZ_active_mem (H : SimpleGraph (Fin k)) (E : Finset EType) (e : EType) :
+    e ∈ Active H E ↔ e ∈ OE H ∧ (EG (Lower E e)).Reachable e.1 e.2 := by
+  __SLOT_active_mem__
+
+theorem p4Q2PZ37AWZ_active_toggle_iff (H : SimpleGraph (Fin k))
+    (E : Finset EType) (e f : EType) (h : Rank f ≤ Rank e) :
+    f ∈ Active H (Toggle E e) ↔ f ∈ Active H E := by
+  __SLOT_active_toggle_iff__
+
+theorem p4Q2PZ37AWZ_reachable_insert (E : Finset EType) (e : EType)
+    (he : (EG E).Reachable e.1 e.2) (u v : Fin k) :
+    (EG (insert e E)).Reachable u v ↔ (EG E).Reachable u v := by
+  __SLOT_reachable_insert__
+
+theorem p4Q2PZ37AWZ_reachable_toggle (E : Finset EType) (e : EType)
+    (he : (EG (Lower E e)).Reachable e.1 e.2) (u v : Fin k) :
+    (EG (Toggle E e)).Reachable u v ↔ (EG E).Reachable u v := by
+  __SLOT_reachable_toggle__
+
+theorem p4Q2PZ37AWZ_connected_toggle (H : SimpleGraph (Fin k))
+    (E : Finset EType) (e : EType) (hE : E ∈ CE H) (he : e ∈ Active H E) :
+    Toggle E e ∈ CE H := by
+  __SLOT_connected_toggle__
+
+theorem p4Q2PZ37AWZ_pick_least (H : SimpleGraph (Fin k)) (E : Finset EType)
+    (h : (Active H E).Nonempty) : Least H E (Pick H E h) := by
+  __SLOT_pick_least__
+
+theorem p4Q2PZ37AWZ_least_unique (H : SimpleGraph (Fin k)) (E : Finset EType)
+    (e f : EType) (he : Least H E e) (hf : Least H E f) : e = f := by
+  __SLOT_least_unique__
+
+theorem p4Q2PZ37AWZ_least_toggle (H : SimpleGraph (Fin k)) (E : Finset EType)
+    (e : EType) (he : Least H E e) : Least H (Toggle E e) e := by
+  __SLOT_least_toggle__
+
+theorem p4Q2PZ37AWZ_cancel_mem (H : SimpleGraph (Fin k)) (E : Finset EType) (h : E ∈ Cancelled H) :
+    Toggle E (Pick H E (Finset.mem_filter.mp h).2) ∈ Cancelled H := by
+  __SLOT_cancel_mem__
+
+theorem p4Q2PZ37AWZ_cancel_involution (H : SimpleGraph (Fin k)) (E : Finset EType)
+    (h : E ∈ Cancelled H) :
+    Toggle (Toggle E (Pick H E (Finset.mem_filter.mp h).2))
+      (Pick H _ (Finset.mem_filter.mp (p4Q2PZ37AWZ_cancel_mem H E h)).2) = E := by
+  __SLOT_cancel_involution__
+
+theorem p4Q2PZ37AWZ_cancel_sum (H : SimpleGraph (Fin k)) :
+    (∑ E ∈ Cancelled H, (-1 : ℝ) ^ E.card) = 0 := by
+  __SLOT_cancel_sum__
+
+theorem p4Q2PZ37AWZ_acyclic_of_inactive (E : Finset EType)
+    (hn : ∀ e ∈ E, ¬ (EG (Lower E e)).Reachable e.1 e.2) :
+    (EG E).IsAcyclic := by
+  __SLOT_acyclic_of_inactive__
+
+theorem p4Q2PZ37AWZ_survivors_subset_trees (H : SimpleGraph (Fin k)) :
+    Survivors H ⊆ TE H := by
+  __SLOT_survivors_subset_trees__
+
+theorem p4Q2PZ37AWZ_ursell_survivors (H : SimpleGraph (Fin k)) :
+    Ursell H = ∑ E ∈ Survivors H, (-1 : ℝ) ^ E.card := by
+  __SLOT_ursell_survivors__
+
+theorem p4Q2PZ37AWZ_tree_graph_bound (H : SimpleGraph (Fin k)) :
+    |Ursell H| ≤ ((TE H).card : ℝ) := by
+  __SLOT_tree_graph_bound__
+
+theorem p4Q2PZ37AWZ_genuine_tree_graph_bound {n : ℕ} [NeZero n]
+    (gamma : Fin k → PeriodicHypercubicPlaquette n → ℕ) :
+    |p4Q2PZ37AWY_clusterCoefficient gamma| ≤
+      ((TE (p4Q2PZ37AWY_graph gamma)).card : ℝ) := by
+  __SLOT_genuine_tree_graph_bound__
+
+end
+end MGAP4D.MathlibAnalytic
+
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_rank
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_pick
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancelled
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_survivors
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_rank_injective
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_mono
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_insert
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_empty
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_mono
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_erase_subset
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_subset
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_twice
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_ne
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_sign
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_toggle
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active_toggle_iff
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_insert
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_toggle
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_connected_toggle
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_pick_least
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least_unique
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least_toggle
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_mem
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_involution
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_sum
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_acyclic_of_inactive
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_survivors_subset_trees
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_ursell_survivors
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_tree_graph_bound
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_genuine_tree_graph_bound
