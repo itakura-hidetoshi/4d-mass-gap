@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "baseline_commit": "d6bf5f974c44a9e52ed45955fb9bcc088336c92e",
+  "baseline_mgap4d_tree": "f736bb5d514c9f8e24e8f210cec13a923434b02a",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean": "6301ed25adb1669c384b92745475e7ae155b1973",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX.lean": "9bc17fc79a667bc28bcbe4760f21d22f53ca3bb9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY.lean": "67df5480a34179e07647d552cd188572942e1306"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AWZ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_rank",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_pick",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancelled",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_survivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_rank_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_mono",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_edgeGraph_empty",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_mono",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_erase_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_subset",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_twice",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_ne",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_toggle_sign",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_lower_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_active_toggle_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_connected_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_pick_least",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least_unique",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_least_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_involution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_acyclic_of_inactive",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_survivors_subset_trees",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_ursell_survivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_tree_graph_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_genuine_tree_graph_bound"
+      ],
+      "candidates": [
+        {
+          "id": "R2Target",
+          "path": "diagnostics/pz37awz/codeai-r2-tree-graph-cancellation-v1/target.lean.txt",
+          "blob": "cd19b62605905f0a2f22b98d5acda75b493c6040"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "candidate_path": "diagnostics/pz37awz/codeai-r2-tree-graph-cancellation-v1/target.lean.txt",
+    "candidate_blob": "cd19b62605905f0a2f22b98d5acda75b493c6040",
+    "recipe_path": "diagnostics/pz37awz/codeai-r2-tree-graph-cancellation-v1/proof-recipes.json",
+    "recipe_blob": "c982c8d72254443d0bcb2c94c734119e8e693b85",
+    "slots": [
+      "rank_injective",
+      "edgeGraph_mono",
+      "edgeGraph_insert",
+      "edgeGraph_empty",
+      "lower_mono",
+      "lower_erase_subset",
+      "toggle_subset",
+      "toggle_twice",
+      "toggle_ne",
+      "toggle_sign",
+      "lower_toggle",
+      "active_mem",
+      "active_toggle_iff",
+      "reachable_insert",
+      "reachable_toggle",
+      "connected_toggle",
+      "pick_least",
+      "least_unique",
+      "least_toggle",
+      "cancel_mem",
+      "cancel_involution",
+      "cancel_sum",
+      "acyclic_of_inactive",
+      "survivors_subset_trees",
+      "ursell_survivors",
+      "tree_graph_bound",
+      "genuine_tree_graph_bound"
+    ],
+    "max_internal_rounds": 32,
+    "max_mcp_calls": 128,
+    "max_wall_seconds": 5400,
+    "max_same_source_observations": 12,
+    "baseline_tree": "20d7e65a171318df14e6e6854db675d26ff450dc",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "run_id": 47595708280,
+      "head_sha": "d6bf5f974c44a9e52ed45955fb9bcc088336c92e",
+      "job_id": 145912076054,
+      "required_conclusion": "success",
+      "cache_status_at_submission": "success",
+      "artifact_id_at_submission": 15964308134,
+      "artifact_digest_at_submission": "sha256:06589db46e51c165789a1b3f75f39121f7dfa478f104071108d280d4e0b6c644",
+      "certified_source_head": "b383da225f1e76ff0ce492660557b939448c7159",
+      "test_merge": "67317507222e48728d6869f812a66e4f2c6c0101",
+      "independent_run": 47595213404,
+      "independent_artifact": 15964367798,
+      "cache_publication_run": 47595708280,
+      "cache_requires_runtime_success": true
+    },
+    "snapshot_budget": {
+      "path_count": 24,
+      "exact_bytes": 219919
+    },
+    "target": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTreeGraphCancellationV5_PZ37AWZ.lean",
+    "expected_candidate_blob": "83f5f2049a4139d7c9040dcc084473e002975825",
+    "prior_failure": {
+      "run_id": 47595890741,
+      "job_id": 145913357679,
+      "artifact_id": 15964798708,
+      "zip_bytes": 239971,
+      "zip_sha256": "af4b9bbfce0f8f235afc756ea16356f55e21a96de36f5dc0ad350de2fb756eeb",
+      "head": "a590359d7af9fe30152858bf8baa1235d1241548",
+      "candidate_blob": "07d19105ed4ee1f6092f4c45a49d0088f8e64f9c",
+      "source_sha256": "eab2ba18cfbd3078555ce9a0b4bd3b84a0209818edd82a0f72175c4c8d2578b7",
+      "mcp_sha256": "bbab40ae164bfe06b77f6cb5e560517c334956cb98abb60c70b5f219138d9cb3",
+      "receipt_sha256": "890d3bdb1084be0c4bb2ba8d2c3c7c975303bd6728c072c8bfa0a7e2132adc2e",
+      "source_lines": 369,
+      "declarations": 35,
+      "mathlib_connected_blob": "b04d5089322c05fe7c19118d4df58e0ae825b2a8",
+      "blocked_declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_insert",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_reachable_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_connected_toggle",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_involution",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_cancel_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_ursell_survivors",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_tree_graph_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AWZ_genuine_tree_graph_bound"
+      ],
+      "errors": [
+        {
+          "line": 184,
+          "column": 16,
+          "message": "Function expected at\n  SimpleGraph.reachable_iff_reflTransGen ?m.149 ?m.150\nbut this term has type\n  SimpleGraph.Reachable ?m.148 ?m.149 ?m.150 ↔ Relation.ReflTransGen (SimpleGraph.Adj ?m.148) ?m.149 ?m.150\n\nNote: Expected a function because this term is being applied to the argument\n  _"
+        },
+        {
+          "line": 185,
+          "column": 16,
+          "message": "Function expected at\n  SimpleGraph.reachable_iff_reflTransGen ?m.156 ?m.157\nbut this term has type\n  SimpleGraph.Reachable ?m.155 ?m.156 ?m.157 ↔ Relation.ReflTransGen (SimpleGraph.Adj ?m.155) ?m.156 ?m.157\n\nNote: Expected a function because this term is being applied to the argument\n  _"
+        },
+        {
+          "line": 209,
+          "column": 9,
+          "message": "Invalid `⟨...⟩` notation: The expected type\n  ∀ (u v : Fin k), (EG (Toggle E e)).Reachable u v\nis not an inductive type\n\nNote: This notation can only be used when the expected type is an inductive type with a single constructor"
+        },
+        {
+          "line": 209,
+          "column": 9,
+          "message": "failed to synthesize instance of type class\n  Nonempty (Fin k)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command."
+        }
+      ],
+      "edits": [
+        {
+          "line": 184,
+          "old": "      · exact (SimpleGraph.reachable_iff_reflTransGen _ _ _).1 he",
+          "new": "      · exact (SimpleGraph.reachable_iff_reflTransGen _ _).1 he"
+        },
+        {
+          "line": 185,
+          "old": "      · exact (SimpleGraph.reachable_iff_reflTransGen _ _ _).1 he.symm",
+          "new": "      · exact (SimpleGraph.reachable_iff_reflTransGen _ _).1 he.symm"
+        },
+        {
+          "line": 209,
+          "old": "  exact ⟨fun u v => (p4Q2PZ37AWZ_reachable_toggle E e hr u v).2 (hc.preconnected u v), hc.nonempty⟩",
+          "new": "  letI : Nonempty (Fin k) := hc.nonempty\n  exact ⟨fun u v => (p4Q2PZ37AWZ_reachable_toggle E e hr u v).2 (hc.preconnected u v)⟩"
+        }
+      ],
+      "expected_r2_sha256": "60c365424de67ce8d7caea0eea29b5ef9f87d3a79e47d4dbac540c88fed2ef5c"
+    }
+  }
+}
