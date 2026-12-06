@@ -1,0 +1,944 @@
+{
+  "baseline_commit": "14a2e2f2458993ddc1d632531fe04562f8a4f141",
+  "baseline_tree_preserved": true,
+  "elapsed_candidate_seconds": 53.052,
+  "head": "653ae4e03e5c75117e3911c68afdc9a233f48dbf",
+  "independent_ci_success": false,
+  "internal_loop_obstruction": "HOLD: ValueError: native diagnostic synthesis blocked: ('avt-r1-feedback:provider_exception:ValueError',)",
+  "internal_repair_count": 0,
+  "internal_repair_transitions": [
+    {
+      "actual_error": null,
+      "all_observed_errors": [],
+      "authority_granted": false,
+      "candidate_id": "AVTInitial",
+      "candidate_selected": false,
+      "covered_slots": [
+        "carrier_append",
+        "carrier_kron",
+        "carrier_rep",
+        "carrier_channel",
+        "word_append",
+        "kron_transport",
+        "transport_rep",
+        "transport_channel",
+        "rows_mul",
+        "rows_project",
+        "rows_gram",
+        "context_transport",
+        "pair_channel",
+        "sew_flat",
+        "lift_input",
+        "lift_total",
+        "context_project",
+        "sector_idem",
+        "total_sector",
+        "transport",
+        "left_inverse",
+        "right_inverse",
+        "left_range",
+        "right_range",
+        "left_fixed",
+        "right_fixed",
+        "right_total_fixed",
+        "quotient_pair",
+        "local_left_injective",
+        "local_right_injective",
+        "edge45_local",
+        "edge45_global"
+      ],
+      "input_kind": "initial",
+      "native_receipt_digest": "c97f5554b103927c10d86c9d7f3917c45785ebd52d4fd95465db7ae11363169c",
+      "native_status": "ready",
+      "new_helper_sha256": "aff5769fe8caf3da688442dbdfa10e9fab992d9f89303c63c2744ab4cf7d5373",
+      "observation_origin": "authored_recipe",
+      "prior_helper_sha256": "33fbde78d22fe4f9448fd27a8a4f10d04e0ae750d0b46fcd397bf159509e1fda",
+      "prior_source_sha256": "33fbde78d22fe4f9448fd27a8a4f10d04e0ae750d0b46fcd397bf159509e1fda",
+      "stage": "initial"
+    }
+  ],
+  "mcp_calls": 1,
+  "mcp_client_starts": 1,
+  "memory_promoted": false,
+  "records": [
+    {
+      "blob": "c4566e49d8854ffe418bf9f97c0adf0a3ce290c9",
+      "candidate": "AVTR1",
+      "complete": null,
+      "direct_called": false,
+      "direct_seconds": 0,
+      "exit_code": null,
+      "failure_stage": "real_lean_mcp",
+      "full_source_evaluation": {
+        "accounted_declarations": 44,
+        "all_diagnostics": [
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 277,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 278,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 285,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 286,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 306,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 307,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 315,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 316,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "origin": "real_lean_mcp",
+            "severity": "error"
+          }
+        ],
+        "complete": true,
+        "expected_declarations": 44,
+        "last_audit_line": 367,
+        "observed_scope": [
+          1,
+          367
+        ],
+        "origin": "real_lean_mcp",
+        "partial": false,
+        "proof_authority": false,
+        "rows": [
+          {
+            "audit_line": 324,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 45,
+            "diagnostics": [],
+            "end_line": 48,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrierWord",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 325,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 49,
+            "diagnostics": [],
+            "end_line": 52,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrierMatrix",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 326,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 53,
+            "diagnostics": [],
+            "end_line": 56,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrier_append",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 327,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 57,
+            "diagnostics": [],
+            "end_line": 66,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrier_kron",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 328,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 67,
+            "diagnostics": [],
+            "end_line": 70,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrier_rep",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 329,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 71,
+            "diagnostics": [],
+            "end_line": 82,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_carrier_channel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 330,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 83,
+            "diagnostics": [],
+            "end_line": 86,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_wordEquiv",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 331,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 87,
+            "diagnostics": [],
+            "end_line": 90,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_transportMatrix",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 332,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 91,
+            "diagnostics": [],
+            "end_line": 95,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_transportRows",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 333,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 96,
+            "diagnostics": [],
+            "end_line": 99,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_word_append",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 334,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 100,
+            "diagnostics": [],
+            "end_line": 108,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_kron_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 335,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 109,
+            "diagnostics": [],
+            "end_line": 112,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_transport_rep",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 336,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 113,
+            "diagnostics": [],
+            "end_line": 123,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_transport_channel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 337,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 124,
+            "diagnostics": [],
+            "end_line": 129,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_rows_mul",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 338,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 130,
+            "diagnostics": [],
+            "end_line": 135,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_rows_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 339,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 136,
+            "diagnostics": [],
+            "end_line": 155,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_rows_gram",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 340,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 156,
+            "diagnostics": [],
+            "end_line": 159,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_liftPair",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 341,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 160,
+            "diagnostics": [],
+            "end_line": 163,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_contextMatrix",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 342,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 164,
+            "diagnostics": [],
+            "end_line": 167,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_context_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 343,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 168,
+            "diagnostics": [],
+            "end_line": 171,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_pair_channel",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 344,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 172,
+            "diagnostics": [],
+            "end_line": 176,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_sew_flat",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 345,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 177,
+            "diagnostics": [],
+            "end_line": 188,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_lift_input",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 346,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 189,
+            "diagnostics": [],
+            "end_line": 193,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_lift_total",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 347,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 194,
+            "diagnostics": [],
+            "end_line": 199,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_context_project",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 348,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 200,
+            "diagnostics": [],
+            "end_line": 202,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_sector_idem",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 349,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 203,
+            "diagnostics": [],
+            "end_line": 223,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_total_sector",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 350,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 224,
+            "diagnostics": [],
+            "end_line": 224,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_leftSynthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 351,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 225,
+            "diagnostics": [],
+            "end_line": 228,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_rightSynthesis",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 352,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 229,
+            "diagnostics": [],
+            "end_line": 232,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_transport",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 353,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 233,
+            "diagnostics": [],
+            "end_line": 236,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_left_inverse",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 354,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 237,
+            "diagnostics": [],
+            "end_line": 240,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_right_inverse",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 355,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 241,
+            "diagnostics": [],
+            "end_line": 247,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_left_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 356,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 248,
+            "diagnostics": [],
+            "end_line": 254,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_right_range",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 357,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 255,
+            "diagnostics": [],
+            "end_line": 260,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_left_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 358,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 261,
+            "diagnostics": [],
+            "end_line": 266,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_right_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 359,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 267,
+            "diagnostics": [],
+            "end_line": 273,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_right_total_fixed",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 360,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 274,
+            "diagnostics": [
+              {
+                "column": 47,
+                "lean_tags": null,
+                "line": 277,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 278,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 280,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_quotient",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 361,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 281,
+            "diagnostics": [
+              {
+                "column": 47,
+                "lean_tags": null,
+                "line": 285,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 286,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 287,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_quotient_pair",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 362,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 288,
+            "diagnostics": [],
+            "end_line": 288,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_localCoordinateL",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 363,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 289,
+            "diagnostics": [],
+            "end_line": 293,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_localCoordinateR",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 364,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 294,
+            "diagnostics": [],
+            "end_line": 297,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_local_left_injective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 365,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "declaration_line": 298,
+            "diagnostics": [],
+            "end_line": 301,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_local_right_injective",
+            "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+          },
+          {
+            "audit_line": 366,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 302,
+            "diagnostics": [
+              {
+                "column": 47,
+                "lean_tags": null,
+                "line": 306,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 307,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 309,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_edge45_local",
+            "status": "AXIOM_OBSTRUCTION"
+          },
+          {
+            "audit_line": 367,
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext",
+              "sorryAx"
+            ],
+            "declaration_line": 310,
+            "diagnostics": [
+              {
+                "column": 47,
+                "lean_tags": null,
+                "line": 315,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              },
+              {
+                "column": 48,
+                "lean_tags": null,
+                "line": 316,
+                "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+                "origin": "real_lean_mcp",
+                "severity": "error"
+              }
+            ],
+            "end_line": 323,
+            "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_edge45_global",
+            "status": "AXIOM_OBSTRUCTION"
+          }
+        ],
+        "source_lines": 367,
+        "source_sha256": "aff5769fe8caf3da688442dbdfa10e9fab992d9f89303c63c2744ab4cf7d5373",
+        "still_elaborating_lines": null,
+        "terminal": true
+      },
+      "gate_order": [
+        "real_lean_mcp"
+      ],
+      "group": "AVT",
+      "independent_ci_success": false,
+      "mcp_called": true,
+      "mcp_diagnostics": [
+        {
+          "column": 47,
+          "lean_tags": null,
+          "line": 277,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 278,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 47,
+          "lean_tags": null,
+          "line": 285,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 286,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 47,
+          "lean_tags": null,
+          "line": 306,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 307,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 47,
+          "lean_tags": null,
+          "line": 315,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": null,
+          "line": 316,
+          "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ],
+      "mcp_gate": "HOLD",
+      "mcp_observation": {
+        "errors": [
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 277,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 278,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 285,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 286,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 306,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 307,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 47,
+            "lean_tags": null,
+            "line": 315,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_left_inverse a b c d q j k l m",
+            "severity": "error"
+          },
+          {
+            "column": 48,
+            "lean_tags": null,
+            "line": 316,
+            "message": "Application type mismatch: The argument\n  m\nhas type\n  ℕ\nbut is expected to have type\n  Fin (b + c + 1)\nin the application\n  p4Q2PZ37AVT_right_inverse a b c d q j k l m",
+            "severity": "error"
+          }
+        ],
+        "partial": false,
+        "source_sha256": "aff5769fe8caf3da688442dbdfa10e9fab992d9f89303c63c2744ab4cf7d5373",
+        "success": false
+      },
+      "mcp_obstruction": "ValueError: MCP semantic obstruction",
+      "mcp_seconds": 53.022,
+      "memory_promoted": false,
+      "sha256": "aff5769fe8caf3da688442dbdfa10e9fab992d9f89303c63c2744ab4cf7d5373",
+      "source_head": "653ae4e03e5c75117e3911c68afdc9a233f48dbf",
+      "source_promoted": false,
+      "status": "MCP_OBSTRUCTION"
+    }
+  ],
+  "source_promoted": false,
+  "winners": {}
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "run_id": 47228568898,
+  "job_id": 144689379226,
+  "artifact_id": 15785982649,
+  "artifact_digest": "sha256:380ffbcc33c40ee9bd287feebed48e4a6d2c8bc4b3488ab9adc23cf51440864b",
+  "artifact_byte_verification": "historical handoff; current observation confirmed artifact metadata and summary/log equality, not ZIP bytes",
+  "summary_log_equality": true,
+  "summary_blob": "8c183f0c05fb847fa03822cb6fd636ade8cf1c81",
+  "summary_sha256": "925a544a0c0b9c2dc5de9bbfcbc0f4623b65ee1b1d8d81c342f93095ed60b80b",
+  "canonical_head": "14a2e2f2458993ddc1d632531fe04562f8a4f141",
+  "source_head": "653ae4e03e5c75117e3911c68afdc9a233f48dbf",
+  "source_blob": "c4566e49d8854ffe418bf9f97c0adf0a3ce290c9",
+  "source_sha256": "aff5769fe8caf3da688442dbdfa10e9fab992d9f89303c63c2744ab4cf7d5373",
+  "affected": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_quotient",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_quotient_pair",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_edge45_local",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AVT_edge45_global"
+  ],
+  "exact_source_edits": [
+    {
+      "line": 277,
+      "old_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 278,
+      "old_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 285,
+      "old_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 286,
+      "old_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j k l m s u) x y",
+      "new_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j m s u) x y"
+    },
+    {
+      "line": 306,
+      "old_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 307,
+      "old_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 315,
+      "old_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_left_inverse a b c d q j m s u)"
+    },
+    {
+      "line": 316,
+      "old_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j k l m s u)",
+      "new_text": "    (p4Q2PZ37AVT_right_inverse a b c d q j m s u)"
+    }
+  ],
+  "expected_repair_sha256": "c76bfd069c3c192912ee9fa5fe74310a6e18f5a75d4cd9470d717a3e3eed30c8",
+  "expected_repair_blob": "b54e5d7f0138f5977111b17d66a5e72e5e7fa35b",
+  "classification": "section variable auto-inclusion: k and l absent from inverse theorem types; remove only excess arguments, preserve all mathematical statements",
+  "old_source_replayed": false
+}
