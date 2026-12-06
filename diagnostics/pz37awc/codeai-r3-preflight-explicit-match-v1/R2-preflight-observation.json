@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "stage": "static_preflight_only",
+  "source_head": "dccd06b7f7ca6114cddc945970f248033cc14db5",
+  "canonical_head": "3cf75c0a52fac6ef825bc5881be884873dd66b5d",
+  "sandbox_run_id": 47437794294,
+  "sandbox_job_id": 145407432922,
+  "artifact_id": 15896527712,
+  "artifact_size_bytes": 760755,
+  "artifact_sha256": "0f5a9cdb7005ac17057e7828f0c84a3e94eacef02bcca8ffb8d2bbf2a89be7cc",
+  "archive_summary_sha256": "44a7a348f9c8d7f99e36f37eff319404ec5a71e8c2a53ca30993db487219a8e4",
+  "green_receipt_sha256": "58b01a918ec6b889b35ab6c79f4722f7f6b7f44a103a375a1f609a64dea68ceb",
+  "raw_mcp_sha256": "44bdb96316de2c70f9fcbbd555de7df68e27ba6a997a02203c927805b13394ff",
+  "direct_log_sha256": "9a356cd3cbd632befe77134a81fb12718c53fd07ec81919b8bc74326e164567e",
+  "mcp_evaluation_sha256": "5279add6dbaaa40d9bf98b6788709003ad362085fd85e8a991fd0330b5e3b0d3",
+  "direct_evaluation_sha256": "01df4bd6a830c08a44cbc9b707558977ef34424a38dc0fe046d180d0f0d3f7f1",
+  "r2_source_blob": "385e9a32f7635ef9b09c8991dd1ed91e07ed5f68",
+  "r2_source_sha256": "f3b1ea97c9919938a5b49079e259a35f88c7bd432903d3f20fed5409796089fd",
+  "r2_source_bytes": 20458,
+  "r2_scope": [
+    1,
+    463
+  ],
+  "r2_audit_count": 52,
+  "artifact_bytes_verified": true,
+  "raw_audits_match": true,
+  "independent_pr": 7403,
+  "independent_head": "c4f33fc612474dab7a551de53df683b6704018d1",
+  "independent_test_merge": "63738776c1f67437e5aad53cb18684de8e759c3d",
+  "independent_run_id": 47439079063,
+  "independent_job_id": 145411742603,
+  "static_auditor_blob": "1d168a54dee7d6e5548ebc53b3011215b2a6fd94",
+  "static_log_line": "2026-12-04T22:33:03.5243480Z [preflight][error] MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLocalChartTransportV5_PZ37AWC.lean:281: declaration header has no nearby `:=` or `where` in the next 30 lines",
+  "independent_lean_called": false,
+  "local_header_rule_before": {
+    "n": 52,
+    "bad": [
+      281
+    ]
+  },
+  "local_header_rule_after": {
+    "n": 52,
+    "bad": []
+  },
+  "exact_edit": {
+    "old_text": "def p4Q2PZ37AWC_routeLeft (Z : FT) :\n    {t u : FT} → Route t u → Route (.node t Z) (.node u Z)\n  | _,_,.forward C L M R => .forward (.left C Z) L M R\n  | _,_,.backward C L M R => .backward (.left C Z) L M R",
+    "new_text": "def p4Q2PZ37AWC_routeLeft (Z : FT) :\n    {t u : FT} → Route t u → Route (.node t Z) (.node u Z) :=\n  fun {t u} r => match r with\n  | .forward C L M R => .forward (.left C Z) L M R\n  | .backward C L M R => .backward (.left C Z) L M R"
+  },
+  "expected_r3_blob": "8a72c20cc43987550dfc89c99a67857f6ec45325",
+  "expected_r3_sha256": "c803c8e08b8d1358e597a313c9228c7fd561282669ecca0812400bb2a715f1f6",
+  "expected_r3_lines": 464,
+  "proof_contract_preserved": true
+}
