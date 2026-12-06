@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "source": "GitHub Actions job log",
+  "run_id": 46873541588,
+  "job_id": 143433799373,
+  "artifact_id": 15600195415,
+  "artifact_digest": "sha256:69c470fa40f5a4b22c8b1e23d1c9d710ad6f4dd74d5dbc56014d792e3175d4a2",
+  "record": {
+    "baseline_commit": "aac0fb44066fe78c1d46c172bd9ad54667acb9ea",
+    "blob": "03a9b101cf7fc1cc2ddf936671d78ede049ca533",
+    "candidate": "R3A",
+    "complete": true,
+    "direct_seconds": 26.497,
+    "exit_code": 1,
+    "group": "AVI",
+    "independent_ci_success": false,
+    "mcp_called": false,
+    "mcp_seconds": 0,
+    "memory_promoted": false,
+    "obstruction": "Lean exit status is not zero",
+    "sha256": "1cd6ae75ba443d96577db497fcbfe14f4eb19e8e40c549e49bee731f774e5deb",
+    "source_head": "540fc796193b401eeb24c0f276fb8ae156ee253d",
+    "source_promoted": false,
+    "status": "DIRECT_FAILED"
+  },
+  "observed_diagnostics": [
+    "fixedCut line 161: change tactic does nothing",
+    "allCuts line 185: goal contains nested if True expressions; line 186: if_pos rfl unused"
+  ],
+  "structural_reason": "The fixedCut goal already has the requested form; allCuts substitution has reduced equality tests to True.",
+  "repair_hypothesis": "Remove redundant change; use simp only [if_true] for the observed goal; no statement or audit changes.",
+  "authority": "failure evidence only; no source or memory promotion"
+}
