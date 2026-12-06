@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "source_head": "60bc172538bb8286e2b5fcac07c44df6ded39acc",
+  "run_id": 47057626697,
+  "job_id": 144084952692,
+  "source": "decoded GitHub MCP job log",
+  "actual_log_lines": [
+    "2026-12-03T07:24:32.5065886Z CODEAI_R15_HOST_REGRESSION PASS: complete R14 source, all four slots, distinct helper, same solver and target; not Lean certification.",
+    "2026-12-03T07:24:32.5433944Z     require(sha(result)!=sha(raw) and warm.source_contract(result.decode())==warm.source_contract(raw.decode()),\"R16 target contract changed\")",
+    "2026-12-03T07:24:32.5434917Z ValueError: R16 target contract changed"
+  ],
+  "classification": "host contract scanner misinterprets documentation line as theorem",
+  "direct_lean_executed": false,
+  "real_mcp_executed": false,
+  "repair": {
+    "old_comment_line": "theorem or assumed residual proposition is introduced. -/",
+    "new_comment_line": "declaration or assumed residual proposition is introduced. -/",
+    "helper_blob": "7d1855984dcce2249ceaa7072a87c5518ed58a64",
+    "runner_blob": "bec0e507bfb84e5e0390cfae061dab2a970fdcd0"
+  },
+  "proof_authority": false
+}
