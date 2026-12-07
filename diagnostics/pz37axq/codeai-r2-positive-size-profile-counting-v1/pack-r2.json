@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "baseline_commit": "5a157b638ed8b6761f22debb2d95117f20d6d65e",
+  "baseline_mgap4d_tree": "be4778e1e528d6057cb5f2e23bed66a3c56ac7d8",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean": "6301ed25adb1669c384b92745475e7ae155b1973",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX.lean": "9bc17fc79a667bc28bcbe4760f21d22f53ca3bb9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY.lean": "67df5480a34179e07647d552cd188572942e1306",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTreeGraphCancellationV5_PZ37AWZ.lean": "83f5f2049a4139d7c9040dcc084473e002975825",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeMajorantV5_PZ37AXA.lean": "fb002e75b1fadc601dbd04e707677e52f029e954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB.lean": "462fcc4a21c9e02c0cfb2ebfc2a071d17bbcec8a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReconstructionV5_PZ37AXC.lean": "7319bd9560544422ffa3e67d11b01d1fc2b5bb19",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReindexingV5_PZ37AXD.lean": "93db19990f9ef22244569aa0f124ffcf18e8d687",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeLabelSumV5_PZ37AXE.lean": "c6604e375a48abf2e4441d5608976a3784ee621a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeSizeProfileV5_PZ37AXF.lean": "2ade112a3b53650920cdb3a789d6de753cc77954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestProfileV5_PZ37AXG.lean": "d1955f6ce1b7b7f49580926a6a40992d78d65f34",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestDecorationV5_PZ37AXH.lean": "67b74d3c5a4740f0b38d9839980d7d33e1af8716",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestNormalizationV5_PZ37AXI.lean": "f839e7f566debccf9cac3d4334c1293eb574552a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreePartialSumV5_PZ37AXJ.lean": "5a7080a85edcb0424ee7f48a332c6c7f75a2bb77",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineInfiniteRootedClusterSumV5_PZ37AXK.lean": "3f70d6ad4d9a675f1ae0155f3540bf6d24853789",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFullClusterAbsoluteSumV5_PZ37AXL.lean": "6e3b8178cb860483fac7b20a13d0d5622f92d172",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineConnectedComponentDecompositionV5_PZ37AXM.lean": "990b203f37d817a28203b3d812ab06d04f18c1a9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineDecoratedPartitionSumV5_PZ37AXN.lean": "21e7c53b1a43aa29162fb6753e6080e54dd757c5",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineUrsellLabelTransportV5_PZ37AXO.lean": "d8d4ad56de352e44174cddd8563d1b5d7db076ee",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledExponentialNormalizationV5_PZ37AXP.lean": "b62473534272d563ad874cb2efe6084872288e75"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineLabelledExponentialNormalizationV5_PZ37AXP",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AXQ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_Ordered",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_SizeFiber",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_Color",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorBlock",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorBlock_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorBlock_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index_exists",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index_iff",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index_block",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_toColor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_index_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_color_nonempty",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorPartition",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorOrder",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_fromColor",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_toColor_surjective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_sizeColorEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_Slots",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_labelFiber",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_Frame",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_Decorated",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_colorOf",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_extract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_pack",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_pack_map",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_pack_extract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_pack_injective",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_decorEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_frame_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_decor_card",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_factorial_count",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_profile_weight",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_SizeCode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_sizeCode",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_profileEquiv",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_ordered_profile_sum",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXQ_finite_exponential_coefficient"
+      ],
+      "candidates": [
+        {
+          "id": "AXQR2",
+          "path": "diagnostics/pz37axq/codeai-r2-positive-size-profile-counting-v1/candidate.lean.txt",
+          "blob": "b0a6908fb2be773777147bb00246b733d4e8989c"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "baseline_tree": "300268e05176119107029f9049840f409acd8f78",
+    "baseline_ci": {
+      "run_id": 47767113736,
+      "head_sha": "5a157b638ed8b6761f22debb2d95117f20d6d65e",
+      "job_id": 146454732754,
+      "conclusion": "success",
+      "publication": "certified_no_build_relay",
+      "expected_olean_bytes": 824952,
+      "expected_olean_sha256": "a52eb85ca6d8f364a3157174d572dabacb750ce2fb4874e828bb2fbfcfe50dbc",
+      "independent_run": 47764739558,
+      "independent_job": 146447201522,
+      "independent_artifact": 16034834051,
+      "independent_digest": "sha256:3cb8f8252aa3231a7770eb7de9e3abfef83595a5bfb11fca505f657f0dc74c14",
+      "formal_head": "aa7c57c5fc4d364efb01fbac39cb35c5404f4329",
+      "test_merge": "a8ad32f9438961fbb1720b06ed7cb88521afc074"
+    }
+  },
+  "prior_terminal_failure": {
+    "head": "f015f162829777ea90603eabb08bb94ac2eb76dd",
+    "run": 47767879032,
+    "job": 146457236885,
+    "artifact": 16038331847,
+    "zip_bytes": 217293,
+    "zip_sha256": "e029fb90f5ce0f3bbb80f623c98ed7fc85121bdbb422f84131759fe1eface8a1",
+    "entries": 14,
+    "source_blob": "4b00650995250ac5517991918a77fe5e08ef769d",
+    "source_sha256": "0adcc40e9a7b32b88e8ee9b0e4653886acde307a636422ea41bb7d1eee41b962",
+    "coverage_sha256": "445d4b03e97d49e06a0d1be75009059f551f1112a3b8ad5904e1274de1035952",
+    "mcp_sha256s": [
+      "58f0ac7ba0321477e27b01926f4a284d10a2205c2ece8f74e405ab75b7c68f37",
+      "b1838510da4e3482c3130a4768aa65ce2842d830c756557a8ee7d31e73399ade",
+      "e42a3cf419e9e5d0483f712ef706838698ceee6794f0bce6b98de71f6d4c6f7a",
+      "771ce11cb5ffae5fca81f5b326d74306938b120fdca546966d12853dc1bd9298",
+      "81ce9ab402357d6a180d85b1d2ae35671b993e5a34610b89b835efa393035a2d",
+      "dc939156e7e3dda4ee6d68e363b30c08632c56fc900df1937d85301f0db011a6",
+      "811b0e95d51fc3295812d642948e003dc89718641bbbd0016a03746257db7551"
+    ],
+    "receipt_sha256": "f2c15278d138cd112670ea575434cb06449a6b523060ac4a374a79af208804ea",
+    "baseline_receipt_sha256": "323a988f925a24b5482b6625bc5a83c6cb6dc6a7cbba7094dfd9b0462a5859a9",
+    "lines": 460,
+    "good": 37,
+    "direct": [
+      "ordered_profile_sum"
+    ],
+    "dependency": [
+      "finite_exponential_coefficient"
+    ],
+    "exact_repairs": [
+      {
+        "old": "      Fintype.sum_sigma' (fun p x => ∏ i : Fin d, (Nat.factorial (x.1.2 i).1.card : ℝ) * C (x.1.2 i).1.card)\n",
+        "new": "      Fintype.sum_sigma' (ι := SC k d)\n        (α := fun p : SC k d => SF k (fun i => (p i).val))\n        (fun (p : SC k d) (x : SF k (fun i => (p i).val)) =>\n          ∏ i : Fin d, (Nat.factorial (x.1.2 i).1.card : ℝ) * C (x.1.2 i).1.card)\n",
+        "kind": "explicit_dependent_sigma_type"
+      },
+      {
+        "old": "    split <;> simp_all only [if_pos,if_neg,mul_zero]\n",
+        "new": "    by_cases hp : (∀ i, 0 < (p i).val) ∧ (∑ i : Fin j.val, (p i).val) = k\n    · simp only [if_pos hp]\n    · simp only [if_neg hp,mul_zero]\n",
+        "kind": "branch_specific_simp"
+      }
+    ]
+  }
+}
