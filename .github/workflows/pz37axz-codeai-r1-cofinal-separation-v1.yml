@@ -1,0 +1,44 @@
+name: PZ37AXZ CodeAI genuine cofinal separation R1
+on:
+  pull_request:
+    paths:
+      - 'diagnostics/pz37axz/codeai-r1-cofinal-separation-v1/**'
+      - '.github/workflows/pz37axz-codeai-r1-cofinal-separation-v1.yml'
+      - '.github/workflows/lean-warm-sandbox-reusable-axz-codeai-r1-cofinal-separation-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+      cache_receipt: ${{ steps.parent.outputs.cache_receipt }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+          show-progress: false
+      - name: Select fixed AXZ R1 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37axz/codeai-r1-cofinal-separation-v1/pack-r1.json" >> "$GITHUB_OUTPUT"
+      - name: Require exact AXY canonical Fast Check recovery
+        id: parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACK: ${{ steps.pack.outputs.pack }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile diagnostics/pz37axz/codeai-r1-cofinal-separation-v1/verify_parent.py
+          python3 diagnostics/pz37axz/codeai-r1-cofinal-separation-v1/verify_parent.py --select
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-axz-codeai-r1-cofinal-separation-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: c7ee3a12abb9ca7f04790fa42833e6a9754b131e
+      cache_receipt: ${{ needs.select.outputs.cache_receipt }}
