@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "baseline_commit": "29910058907f2d13a9bd093320e486098924a8ae",
+  "baseline_mgap4d_tree": "85c83322747f689c0efa7eaec6d8c762bd36bbbb",
+  "baseline_blobs": {
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonExponentialSeriesV5_PZ37AWJ.lean": "7a730bc82bb043bd3d9be72ab432b10e4876c71b",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineCharacterMomentsV5_PZ37AWI.lean": "18a89bf526e3c77bb84a90126a2c1693d9ea6229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProductHaarBoundaryV5_PZ37AWH.lean": "9ede23bd052f1df924ad1da56d6b476c4d2fd565",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSignedGeometry.lean": "eb788f5bd99ca0e43fd80f80902ce5180723f2d0",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicSpecialUnitaryWilsonSystem.lean": "6db1b1f3e6a90ee7d981bd7eec4cc945067a20e2",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineMultiplicityFiberDescentV5_PZ37AWK.lean": "3856cb0aa557ba99565bd472bd034e3a4f1bf2a6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledMultiplicityCountV5_PZ37AWL.lean": "05cb51457385c3449cc9ba4baaeb5673bf4b51ea",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineProfileAbsoluteSeriesV5_PZ37AWM.lean": "628c971d225c4e5f0ca2a910dbf57fc37880a60a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWorldsheetComponentsV5_PZ37AWN.lean": "49affc848107f107cb43b7fdd6a9ede0db828819",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineComponentMomentFactorizationV5_PZ37AWO.lean": "e18b6923d247eb9c55c82b6e47653fb4258757cb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerActivityFactorizationV5_PZ37AWP.lean": "95dc5cd394920c448a97e3ece8f70628eec5fdfa",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerFamilyEquivalenceV5_PZ37AWQ.lean": "64b6ded3da8333e1185d759b983b8d9ea0953b65",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerPartitionFunctionV5_PZ37AWR.lean": "90e6c5279a06151c456ed2851dfc32fff0dbb04e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePolymerLocalActivityBoundV5_PZ37AWS.lean": "48f7a161c1589bbf7aa76b1eb95c5884dbfee1b3",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePhysicalIncidenceDegreeBoundV5_PZ37AWT.lean": "3a5ea1d8121036b2902c7d27e066b986c9f68f40",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerSupportCountV5_PZ37AWU.lean": "f3b4df8bd7428f5dcbac4b51aba82882b3b1d96e",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedPolymerActivitySumV5_PZ37AWV.lean": "2d5ebddab31c4325ead27ddd760405c1a547c0f4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWeightedIncompatiblePolymerSumV5_PZ37AWW.lean": "6301ed25adb1669c384b92745475e7ae155b1973",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineExplicitActivityCriterionMarginV5_PZ37AWX.lean": "9bc17fc79a667bc28bcbe4760f21d22f53ca3bb9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledClusterGraphUrsellV5_PZ37AWY.lean": "67df5480a34179e07647d552cd188572942e1306",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineTreeGraphCancellationV5_PZ37AWZ.lean": "83f5f2049a4139d7c9040dcc084473e002975825",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeMajorantV5_PZ37AXA.lean": "fb002e75b1fadc601dbd04e707677e52f029e954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeComponentsV5_PZ37AXB.lean": "462fcc4a21c9e02c0cfb2ebfc2a071d17bbcec8a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReconstructionV5_PZ37AXC.lean": "7319bd9560544422ffa3e67d11b01d1fc2b5bb19",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeReindexingV5_PZ37AXD.lean": "93db19990f9ef22244569aa0f124ffcf18e8d687",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeLabelSumV5_PZ37AXE.lean": "c6604e375a48abf2e4441d5608976a3784ee621a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreeSizeProfileV5_PZ37AXF.lean": "2ade112a3b53650920cdb3a789d6de753cc77954",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestProfileV5_PZ37AXG.lean": "d1955f6ce1b7b7f49580926a6a40992d78d65f34",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestDecorationV5_PZ37AXH.lean": "67b74d3c5a4740f0b38d9839980d7d33e1af8716",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedForestNormalizationV5_PZ37AXI.lean": "f839e7f566debccf9cac3d4334c1293eb574552a",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineRootedTreePartialSumV5_PZ37AXJ.lean": "5a7080a85edcb0424ee7f48a332c6c7f75a2bb77",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineInfiniteRootedClusterSumV5_PZ37AXK.lean": "3f70d6ad4d9a675f1ae0155f3540bf6d24853789",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineFullClusterAbsoluteSumV5_PZ37AXL.lean": "6e3b8178cb860483fac7b20a13d0d5622f92d172",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineConnectedComponentDecompositionV5_PZ37AXM.lean": "990b203f37d817a28203b3d812ab06d04f18c1a9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineDecoratedPartitionSumV5_PZ37AXN.lean": "21e7c53b1a43aa29162fb6753e6080e54dd757c5",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineUrsellLabelTransportV5_PZ37AXO.lean": "d8d4ad56de352e44174cddd8563d1b5d7db076ee",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineLabelledExponentialNormalizationV5_PZ37AXP.lean": "b62473534272d563ad874cb2efe6084872288e75",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuinePositiveSizeProfileCountingV5_PZ37AXQ.lean": "b0a6908fb2be773777147bb00246b733d4e8989c",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineAbsolutelyConvergentExponentialFormulaV5_PZ37AXR.lean": "73f454f5ab24401e78b7725bd6b95db2c4e781e0",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineInfinitePolymerAlphabetExponentialDescentV5_PZ37AXS.lean": "36217b3d116aaaad6d4b65aa8389af289f484830"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineInfinitePolymerAlphabetExponentialDescentV5_PZ37AXS",
+    "Mathlib.Combinatorics.SimpleGraph.Metric",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.Analysis.Normed.Group.InfiniteSum",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "AXT",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_freeze",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_freeze_preserving",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_integral_freeze",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_integral_local_congr",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_restrict_self",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_integrand_depends",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_moment_local",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_activity_local",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_faces",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_edges",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_cost",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_face_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_edge_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_faces_card_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_faceGraph",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_localGraph",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_shared_edge_reachable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_connected_transfer",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_rootFace",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_root_mem",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_rootVertex",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_root_reaches_face",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_roots_adjacent",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_roots_reachable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_faces_reachable",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_distance_le_cost",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_separated",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_meets_cost",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_full_local",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_full_disconnected",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_weight_identity",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_weight_tail",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_threshold_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_patch",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixedTerm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_zero_left",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_zero_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_nonzero_cost",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_abs_mixed_le",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_envelope",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_envelope_bound",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_logPartition",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixedLog",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_log_series",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37AXT_mixed_log_exponential_bound"
+      ],
+      "candidates": [
+        {
+          "id": "AXTR2",
+          "path": "diagnostics/pz37axt/codeai-r2-boundary-response-decay-v1/candidate.lean.txt",
+          "blob": "ec0a1899dcde7a4b3560422213c846e390fa97f4"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "baseline_tree": "1f906e50739d692097183cb2d310d75c85d40431",
+    "baseline_ci": {
+      "run_id": 47796579240,
+      "head_sha": "29910058907f2d13a9bd093320e486098924a8ae",
+      "job_id": 146551722094,
+      "conclusion": "success",
+      "publication": "certified_no_build_relay",
+      "expected_olean_bytes": 1408064,
+      "expected_olean_sha256": "4486b3b481b31919364f16cb784529fa4562a6180f5913b0bb53e071bc58eaa7",
+      "independent_run": 47791310239,
+      "independent_job": 146533955852,
+      "independent_artifact": 16047745511,
+      "independent_digest": "sha256:d9e3aaa90cffaf93694586fe9b205b0d39d58f5f6d892b305a595f353c1ad238",
+      "formal_head": "447a748579e37fb9e30a2c52c8e392e7d3dd0b67",
+      "test_merge": "88587e4669843a00258536ff0e4e341ccfe14e02"
+    }
+  },
+  "prior_terminal_failure": {
+    "run": 47798454998,
+    "job": 146558159802,
+    "artifact": 16049707387,
+    "head": "581899c9a44b967c60aeb3f03e0bd1dd17051f17",
+    "zip_bytes": 221213,
+    "zip_sha256": "c35106d1b771effb50ca178dd4eef6c432631f70bb894e2156a216b522e5fd64",
+    "entries": 8,
+    "source_blob": "bc08ea53df3496dcdb525a454f84f077ab89776b",
+    "source_sha256": "13ddca2eb5e78d97b74b6a52822a36a649409401c840d4df731eb2029d063e40",
+    "lines": 565,
+    "coverage_sha256": "4d8625b04e6fae2685de832f247ea7136d50ef20c7bbe411b345b9cc25abccc0",
+    "receipt_sha256": "07219b939bbcb4b431f2aa75af05f9fdfc8170d07d7ea3832c5e6dabfd55b397",
+    "mcp_sha256s": [
+      "d89d3e42e73a00f96a113830bbf276507951adf17db9df6876ddbd83fdb121fd"
+    ],
+    "baseline_receipt_sha256": "8e46c468308031f996081da2d730e5c24475219f8f36a38435fbc046c5a99cc2",
+    "direct": [
+      "integral_local_congr",
+      "restrict_self",
+      "threshold_le",
+      "mixed_zero_left",
+      "mixed_zero_right",
+      "mixed_nonzero_cost",
+      "envelope_bound",
+      "mixed_log_series"
+    ],
+    "dependency": [
+      "integrand_depends",
+      "moment_local",
+      "activity_local",
+      "full_local",
+      "mixed_bound",
+      "mixed_log_exponential_bound"
+    ],
+    "diagnostics": [
+      [
+        94,
+        "error"
+      ],
+      [
+        94,
+        "error"
+      ],
+      [
+        95,
+        "error"
+      ],
+      [
+        95,
+        "error"
+      ],
+      [
+        104,
+        "error"
+      ],
+      [
+        354,
+        "error"
+      ],
+      [
+        375,
+        "error"
+      ],
+      [
+        375,
+        "error"
+      ],
+      [
+        376,
+        "error"
+      ],
+      [
+        376,
+        "error"
+      ],
+      [
+        380,
+        "error"
+      ],
+      [
+        380,
+        "error"
+      ],
+      [
+        391,
+        "error"
+      ],
+      [
+        391,
+        "error"
+      ],
+      [
+        395,
+        "error"
+      ],
+      [
+        395,
+        "error"
+      ],
+      [
+        408,
+        "error"
+      ],
+      [
+        408,
+        "error"
+      ],
+      [
+        461,
+        "error"
+      ],
+      [
+        462,
+        "error"
+      ],
+      [
+        462,
+        "error"
+      ],
+      [
+        487,
+        "error"
+      ],
+      [
+        488,
+        "error"
+      ],
+      [
+        488,
+        "error"
+      ]
+    ],
+    "exact_repairs": [
+      {
+        "old": "  · simp only [Freeze,if_pos hs]\n  · simp only [Freeze,if_neg hs,h e he hs]",
+        "new": "  · simp only [p4Q2PZ37AXT_freeze,if_pos hs]\n  · simp only [p4Q2PZ37AXT_freeze,if_neg hs,h e he hs]"
+      },
+      {
+        "old": "      have h := fun hpos : 0 < m p => hp ((p4Q2PZ37AWN_mem_support m p).2 hpos)\n      omega",
+        "new": "      have h : ¬ 0 < m p := fun hpos => hp ((p4Q2PZ37AWN_mem_support m p).2 hpos)\n      exact Nat.eq_zero_of_not_pos h"
+      },
+      {
+        "old": "  exact add_le_add_left (mul_le_mul_of_nonneg_left he' hc.le) 1",
+        "new": "  exact add_le_add_right (mul_le_mul_of_nonneg_left he' hc.le) 1"
+      },
+      {
+        "old": "    by_cases ht : e ∈ E\n    · simp only [Patch,if_pos ht]\n    · simp only [Patch,if_neg ht,if_neg hd]",
+        "new": "    by_cases ht : e ∈ E\n    · simp only [p4Q2PZ37AXT_patch,if_pos ht]\n    · simp only [p4Q2PZ37AXT_patch,if_neg ht,if_neg hd]"
+      },
+      {
+        "old": "    simp only [Patch,if_neg (fun hm => Finset.disjoint_left.mp h he hm)]\n  unfold p4Q2PZ37AXT_mixedTerm\n  rw [h1,h2]\n  ring\n\ntheorem p4Q2PZ37AXT_mixed_zero_right",
+        "new": "    have hd : e ∉ D := fun hm => Finset.disjoint_left.mp h he hm\n    simp only [p4Q2PZ37AXT_patch,if_neg hd]\n  unfold p4Q2PZ37AXT_mixedTerm\n  rw [h1,h2]\n  ring\n\ntheorem p4Q2PZ37AXT_mixed_zero_right"
+      },
+      {
+        "old": "    simp only [Patch,if_neg (fun hm => Finset.disjoint_left.mp h he hm)]\n  have h2 : FullTerm beta 0 S (Patch E A C) y = FullTerm beta 0 S A y := by\n    apply p4Q2PZ37AXT_full_local\n    intro e he _\n    simp only [Patch,if_neg (fun hm => Finset.disjoint_left.mp h he hm)]",
+        "new": "    have hd : e ∉ E := fun hm => Finset.disjoint_left.mp h he hm\n    simp only [p4Q2PZ37AXT_patch,if_neg hd]\n  have h2 : FullTerm beta 0 S (Patch E A C) y = FullTerm beta 0 S A y := by\n    apply p4Q2PZ37AXT_full_local\n    intro e he _\n    have hd : e ∉ E := fun hm => Finset.disjoint_left.mp h he hm\n    simp only [p4Q2PZ37AXT_patch,if_neg hd]"
+      },
+      {
+        "old": "    simp only [Mix,p4Q2PZ37AXT_full_disconnected beta 0 S _ y hh,sub_zero,add_zero]",
+        "new": "    simp only [p4Q2PZ37AXT_mixedTerm,p4Q2PZ37AXT_full_disconnected beta 0 S _ y hh,sub_zero,add_zero]"
+      },
+      {
+        "old": "  change (∑' y : FI n, |FullTerm beta eta S A11 y| + |FullTerm beta eta S A10 y| +\n      |FullTerm beta eta S A01 y| + |FullTerm beta eta S A y|) ≤ _",
+        "new": "  change (∑' y : FI n, (|FullTerm beta eta S A11 y| + |FullTerm beta eta S A10 y| +\n      |FullTerm beta eta S A01 y| + |FullTerm beta eta S A y|)) ≤ _"
+      },
+      {
+        "old": "  change LP beta S A11 - LP beta S A10 - LP beta S A01 + LP beta S A =\n    ∑' y : FI n, FullTerm beta 0 S A11 y - FullTerm beta 0 S A10 y -\n      FullTerm beta 0 S A01 y + FullTerm beta 0 S A y",
+        "new": "  change LP beta S A11 - LP beta S A10 - LP beta S A01 + LP beta S A =\n    ∑' y : FI n, (FullTerm beta 0 S A11 y - FullTerm beta 0 S A10 y -\n      FullTerm beta 0 S A01 y + FullTerm beta 0 S A y)"
+      }
+    ]
+  }
+}
