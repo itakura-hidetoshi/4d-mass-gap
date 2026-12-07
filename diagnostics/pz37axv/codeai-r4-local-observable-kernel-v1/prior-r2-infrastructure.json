@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "source": "GitHub MCP run metadata, PR changed files and exact workflow source",
+  "run_id": 47827462099,
+  "head": "c68eac8f12318bdadae9570aca245d82f86a7f61",
+  "workflow_path": ".github/workflows/pz37axv-codeai-r2-local-observable-kernel-v1.yml",
+  "workflow_blob": "e5928a27e05adb37ed17d924fb540d0d687dd7a3",
+  "check_suite_id": 129301291744,
+  "run_status": "completed",
+  "conclusion": "failure",
+  "job_count": 0,
+  "artifact_count": 0,
+  "referenced_workflows": [],
+  "observed_caller_line": "    uses: ./.github/workflows/lean-warm-sandbox-reusable-axv-codeai-r1-local-observable-kernel-v1.yml",
+  "expected_reusable_path": ".github/workflows/lean-warm-sandbox-reusable-axv-codeai-r2-local-observable-kernel-v1.yml",
+  "classification": "workflow-definition failure before runner; missing reusable workflow path observed in caller; exact GitHub parser diagnostic unavailable",
+  "unobserved_declarations": 31,
+  "candidate_blob": "e1801ae56eeea1fdc3eecbdecd7695fde73a043c"
+}
