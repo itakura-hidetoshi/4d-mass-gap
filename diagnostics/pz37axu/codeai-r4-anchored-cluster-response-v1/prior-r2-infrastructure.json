@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "scope": "GitHub MCP decoded log excerpt; not a ZIP or Lean observation",
+  "run_id": 47816459161,
+  "job_id": 146619871387,
+  "head": "3adcf60aa8d48dcc4df02219b2d5a42808d1a2b8",
+  "run_conclusion": "failure",
+  "log_split_lines": 529,
+  "artifact_count": 0,
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Restore immutable diagnostic inputs without replay",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "Bind pack and source pins",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Verify saved R1 terminal full-source evidence and exact proof repairs",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Restore Lean once",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Restore mathlib once",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Restore exact certified full project",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Verify exact full cache and warm requested imports",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Check exact restored AXT independently certified module",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Evaluate full source before any CodeAI repair; MCP first and direct Lean second",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Inventory restored cache after candidate testing",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "name": "Preserve all candidate and cache evidence",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Run actions/checkout@v6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "selected_log_lines": [
+    {
+      "line": 452,
+      "text": "2026-12-07T12:05:43.2579751Z \u001b[36;1mtest ! -e diagnostics/pz37avl/codeai-r24-full-evaluation-v1\u001b[0m"
+    },
+    {
+      "line": 453,
+      "text": "2026-12-07T12:05:43.2579972Z \u001b[36;1mmkdir -p diagnostics/pz37avl\u001b[0m"
+    },
+    {
+      "line": 454,
+      "text": "2026-12-07T12:05:43.2580314Z \u001b[36;1mcp -a \"_r14_snapshot/diagnostics/pz37avl/codeai-r24-full-evaluation-v1\" \"diagnostics/pz37avl/codeai-r24-full-evaluation-v1\"\u001b[0m"
+    },
+    {
+      "line": 455,
+      "text": "2026-12-07T12:05:43.2580718Z \u001b[36;1mtest -f \"diagnostics/pz37avl/codeai-r24-full-evaluation-v1/pack-r24.json\"\u001b[0m"
+    },
+    {
+      "line": 464,
+      "text": "2026-12-07T12:05:43.2760831Z cp: cannot stat '_r14_snapshot/diagnostics/pz37avl/codeai-r24-full-evaluation-v1': No such file or directory"
+    },
+    {
+      "line": 465,
+      "text": "2026-12-07T12:05:43.2769787Z ##[error]Process completed with exit code 1."
+    },
+    {
+      "line": 482,
+      "text": "2026-12-07T12:05:43.3878246Z ##[warning]No files were found with the provided path: /home/runner/work/_temp/warm-evidence. No artifacts will be uploaded."
+    }
+  ],
+  "source_candidate_blob": "b1c4f942ad8a3da72350c6ed5f400a47c156612c",
+  "failed_workflow_blob": "743e286bdbfb402f7708d12474f4b15a5a82cb61",
+  "expected_fixed_snapshot": "235056b6c2451b6d3a13851c7fe080e6499a6efd",
+  "expected_fixed_adapter_blob": "721c7e7ceca1c47f25f076ee9730e473157c6bd6",
+  "classification": "infrastructure_before_lean",
+  "unobserved_declarations": 42
+}
