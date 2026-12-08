@@ -1,0 +1,138 @@
+{
+  "head": "52e363b7eecf2b3e70cd73ee920b30e3c4569e1a",
+  "run": 48026510932,
+  "job": 147340523338,
+  "artifact": 16154073903,
+  "bytes": 235403,
+  "digest": "bf88270ebd675b63ca8feb99143e5da46c777b15429d49534a0bd175386c4d9f",
+  "source_sha256": "9a8102f49da7ca6276a76a0f0c4a311cef5aa64b0b6d1fb461666e07e99b27bb",
+  "source_blob": "8ff28c3c7f738053fce07e4b2f9cba1e17606bdc",
+  "source_lines": 382,
+  "terminal_observation": 11,
+  "protected": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_restrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_restrict_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_lift_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_haar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_haar_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_pair_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_projection_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_restrict_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_pair_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_pair_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_kernel_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_kernel_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_projection_patch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_joint_insertion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_information": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "excluded_error_empty_axioms": "MGAP4D.MathlibAnalytic.p4Q2PZ37AYI_kernel_cont",
+  "edits": [
+    {
+      "old": "    (hDE : Disjoint D E) (A : Cfg) : Continuous (RK beta D E A) :=\n  (p4Q2PZ37AXW_genuine_kernel_cont beta D E hDE A).comp\n    (((p4Q2PZ37AYI_lift_cont D).comp continuous_fst).prodMk\n      ((p4Q2PZ37AYI_lift_cont E).comp continuous_snd))\n",
+      "new": "    (hDE : Disjoint D E) (A : Cfg) : Continuous (RK beta D E A) := by\n  have hD : Continuous (fun p : (D → G) × (E → G) => Lift D p.1) :=\n    (p4Q2PZ37AYI_lift_cont D).comp continuous_fst\n  have hE : Continuous (fun p : (D → G) × (E → G) => Lift E p.2) :=\n    (p4Q2PZ37AYI_lift_cont E).comp continuous_snd\n  have hPair : Continuous (fun p : (D → G) × (E → G) => (Lift D p.1,Lift E p.2)) :=\n    hD.prodMk hE\n  have hK : Continuous (fun p : Cfg × Cfg => K beta D E A p.1 p.2) :=\n    p4Q2PZ37AXW_genuine_kernel_cont beta D E hDE A\n  unfold p4Q2PZ37AYI_kernel\n  exact hK.comp hPair\n",
+      "diagnostic_line": 157
+    },
+    {
+      "old": "theorem p4Q2PZ37AYI_projection_patch (D E : Finset (Edge n)) (hDE : Disjoint D E)\n",
+      "new": "omit [NeZero n] in\ntheorem p4Q2PZ37AYI_projection_patch (D E : Finset (Edge n)) (hDE : Disjoint D E)\n",
+      "diagnostic_line": 229
+    }
+  ],
+  "candidate_sha256": "3d8483e3a8645046762825157f3747fd95020fa33174a90b14cbbae429d7bbc7"
+}
