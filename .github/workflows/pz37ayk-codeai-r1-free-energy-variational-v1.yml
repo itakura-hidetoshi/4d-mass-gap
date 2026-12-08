@@ -1,0 +1,124 @@
+name: PZ37AYK CodeAI genuine free energy variational principle R1
+on:
+  pull_request:
+    paths:
+      - "diagnostics/pz37ayk/codeai-r1-free-energy-variational-v1/**"
+      - ".github/workflows/pz37ayk-codeai-r1-free-energy-variational-v1.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pz37ayk-codeai-r1-free-energy-variational-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+      cache_receipt: ${{ steps.baseline.outputs.cache_receipt }}
+    steps:
+      - name: Require published exact AYJ canonical cache by certified no-build relay
+        id: baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_BASE: 40e3b2893fa0bb9681874a2d0733cd38354bd902
+          EXPECTED_RUN: "48060176444"
+          EXPECTED_JOB: "147455950232"
+        run: |
+          python3 - <<'PY'
+          import json, os, re, time, urllib.request, urllib.error, hashlib, io, zipfile
+          root = os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          run_id = int(os.environ["EXPECTED_RUN"])
+          job_id = int(os.environ["EXPECTED_JOB"])
+          base = os.environ["EXPECTED_BASE"]
+          def read(path):
+              req = urllib.request.Request(root + path, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+          for _ in range(90):
+              run = read("/actions/runs/" + str(run_id))
+              assert run["id"] == run_id and run["head_sha"] == base
+              assert run["name"] == "PR Lean Fast Check" and run["event"] == "push"
+              if run["status"] != "completed":
+                  time.sleep(10)
+                  continue
+              assert run["conclusion"] == "success", "AYJ canonical verification did not succeed"
+              jobs = read("/actions/runs/" + str(run_id) + "/jobs")["jobs"]
+              relay = next(j for j in jobs if j["id"] == job_id)
+              assert relay["name"] == "Relay independently certified Lean leaf outputs"
+              assert relay["status"] == "completed" and relay["conclusion"] == "success"
+              for name in (
+                  "Bind exact successful independent PR and verified leaf delta",
+                  "Verify delta and no-build imports without re-elaboration",
+                  "Publish exact merged full cache without a second Lean build",
+                  "Confirm exact merged cache is visible",
+                  "Archive relay receipt"):
+                  assert any(x["name"] == name and x["status"] == "completed" and
+                             x["conclusion"] == "success" for x in relay["steps"]), name
+              artifacts = read("/actions/runs/" + str(run_id) + "/artifacts")["artifacts"]
+              matches = [x for x in artifacts if x["name"] == "lean-certified-merge-relay-v1-receipt" and not x["expired"]]
+              assert len(matches) == 1, "exact relay receipt artifact missing or ambiguous"
+              art = matches[0]
+              assert art["id"] == 16167838170 and art["size_in_bytes"] == 3270
+              assert art["digest"] == "sha256:eb21a418c025536bb64200c7d9be670a66b24bc12dd5b2b0bed68670c877c724"
+              assert re.fullmatch(r"sha256:[0-9a-f]{64}",art["digest"])
+              class NoRedirect(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,req,fp,code,msg,headers,newurl): return None
+              req=urllib.request.Request(root+"/actions/artifacts/"+str(art["id"])+"/zip",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              try:
+                  urllib.request.build_opener(NoRedirect()).open(req,timeout=30)
+                  raise RuntimeError("expected archive redirect")
+              except urllib.error.HTTPError as e:
+                  assert e.code in (301,302,303,307,308)
+                  location=e.headers["Location"]
+              assert location.startswith("https://") and 0<art["size_in_bytes"]<=1048576
+              with urllib.request.urlopen(location,timeout=60) as res:
+                  raw=res.read(art["size_in_bytes"]+1)
+              assert len(raw)==art["size_in_bytes"] and "sha256:"+hashlib.sha256(raw).hexdigest()==art["digest"]
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  assert z.testzip() is None and set(z.namelist())=={"verified-receipt.json","published-receipt.json"}
+                  verified=json.loads(z.read("verified-receipt.json"))
+                  published=json.loads(z.read("published-receipt.json"))
+              assert published["cache_validation"]=="exact_no_build_imports_success"
+              assert hashlib.sha256(raw).hexdigest()=="eb21a418c025536bb64200c7d9be670a66b24bc12dd5b2b0bed68670c877c724"
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  assert hashlib.sha256(z.read("published-receipt.json")).hexdigest()=="b2eb48456cf5ea51f95407d12f7404665e19382130cf8c7aeeca4f959e857467"
+              assert published["binding"]["math_tree"]=="e7957bb19e74b62348282ea432c4a3bd25651afb"
+              assert all(published[k]==v for k,v in verified.items())
+              assert published["merged_commit"]==base and published["pr"]==7593
+              assert published["head"]=="df224eae7de7afa04101df280d194e0779660899" and published["test_merge"]=="5eda16d108a463984fae550619ae85dcf5e12df2"
+              assert published["run_id"]==48057369581 and published["independent_job_id"]==147446258892 and published["artifact_id"]==16166281433
+              assert published["artifact_digest"]=="sha256:8184ec6b7448cfa33650aeaed94641ae2c0cd86a387d5ebd5db9f49ae4ee8a64" and published["binding"]["tree"]=="d78a66be6ba04d55b4cae42bce091c36a3ba6d68"
+              assert len(published["audit"])==34 and all(set(a)=={"Classical.choice","Quot.sound","propext"} for a in published["audit"].values())
+              oleans=[f for f in published["files"] if f["path"].endswith("PZ37AYJ.olean")]
+              assert len(oleans)==1 and oleans[0]["size"]==1011056 and oleans[0]["sha256"]=="addb76e4b932553230080ea34142d0b413a17bea4c78655e49efe9345c03332e"
+              assert art["workflow_run"]["head_sha"] == base and art["workflow_run"]["id"] == run_id
+              receipt = {"run_id":run_id,"head_sha":base,"job_id":job_id,
+                         "conclusion":"success","artifact_id":art["id"],"artifact_digest":art["digest"],
+                         "publication":"certified_no_build_relay"}
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write("cache_receipt=" + json.dumps(receipt, separators=(",",":")) + "\n")
+              print("EXACT_AYJ_CACHE_RECEIPT",json.dumps(receipt,sort_keys=True),flush=True)
+              break
+          else:
+              raise RuntimeError("Infrastructure HOLD: AYJ cache publication not confirmed")
+          PY
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Select exact AYK R1 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37ayk/codeai-r1-free-energy-variational-v1/pack-r1.json" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-ayk-codeai-r1-free-energy-variational-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: 40e3b2893fa0bb9681874a2d0733cd38354bd902
+      cache_receipt: ${{ needs.select.outputs.cache_receipt }}
