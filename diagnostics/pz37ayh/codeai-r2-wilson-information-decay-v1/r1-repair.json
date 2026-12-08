@@ -1,0 +1,60 @@
+{
+  "head": "0c833cd641ed0426a35dc4ca6b780eadbc9c56df",
+  "run": 48015197734,
+  "job": 147302553302,
+  "artifact": 16146779045,
+  "bytes": 231230,
+  "digest": "cd5f902e9cddf4fbccf012335669577fcc437400a9c1cc485a141b147763c862",
+  "source_sha256": "66671a8459873e578d3e20e49c4cd642f39e85a561c07cee8c344cf272b0fc79",
+  "source_blob": "2dec2e0571e0a267514803318793b6084b679131",
+  "source_lines": 261,
+  "protected": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_information": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_log_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_positive_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37AYH_wilson_information": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "edits": [
+    {
+      "old": "      _ = |p-q|*|Real.log (p/q)| := abs_mul _ _\n",
+      "new": "      _ = |p-q| * |Real.log (p/q)| := abs_mul _ _\n",
+      "diagnostic_line": 68
+    },
+    {
+      "old": "  rw [integral_add (hi _ (hp.sub hq)) (hi _ (continuous_const.mul hq)),\n    hsub,integral_const_mul,hq1,mul_one,zero_add] at hhigh\n",
+      "new": "  have hleft : Integrable (fun x : Y => p x-q x) nu := hi _ (hp.sub hq)\n  have hright : Integrable (fun x : Y => c*q x) nu :=\n    hi (fun x : Y => c*q x) (continuous_const.mul hq)\n  rw [integral_add hleft hright,hsub,integral_const_mul,hq1,mul_one,zero_add] at hhigh\n",
+      "diagnostic_line": 101
+    },
+    {
+      "old": "theorem p4Q2PZ37AYH_positive_integral (f : X → ℝ) (hf : Continuous f)\n",
+      "new": "omit [SecondCountableTopology X] in\ntheorem p4Q2PZ37AYH_positive_integral (f : X → ℝ) (hf : Continuous f)\n",
+      "diagnostic_line": 116
+    }
+  ]
+}
