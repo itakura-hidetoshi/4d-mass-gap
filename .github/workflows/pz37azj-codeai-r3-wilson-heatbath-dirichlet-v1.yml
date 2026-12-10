@@ -1,0 +1,142 @@
+name: PZ37AZJ CodeAI genuine Wilson heat-bath Dirichlet balance R3
+on:
+  pull_request:
+    paths:
+      - "diagnostics/pz37azj/codeai-r3-wilson-heatbath-dirichlet-v1/**"
+      - ".github/workflows/pz37azj-codeai-r3-wilson-heatbath-dirichlet-v1.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pz37azj-codeai-r3-wilson-heatbath-dirichlet-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  select:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    outputs:
+      pack: ${{ steps.pack.outputs.pack }}
+      cache_receipt: ${{ steps.baseline.outputs.cache_receipt }}
+    steps:
+      - name: Require published exact AZI canonical cache by certified no-build relay
+        id: baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_BASE: c6e1312352e71ec750bef3f4227c2a058d8983c8
+          EXPECTED_RUN: "48551307068"
+          EXPECTED_JOB: "149168762701"
+        run: |
+          python3 - <<'PY'
+          import json, os, re, time, urllib.request, urllib.error, hashlib, io, zipfile
+          root = os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          run_id = int(os.environ["EXPECTED_RUN"])
+          job_id = int(os.environ["EXPECTED_JOB"])
+          base = os.environ["EXPECTED_BASE"]
+          def read(path):
+              req = urllib.request.Request(root + path, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+          # Exact R1 infrastructure failure; no mathematical observation was made.
+          failed=read("/actions/runs/48552885977")
+          assert failed["head_sha"]=="71ca842cf3d22404cf6834b26227922dd9990737"
+          assert failed["status"]=="completed" and failed["conclusion"]=="failure"
+          fjobs=read("/actions/runs/48552885977/jobs")["jobs"]
+          prior=next(j for j in fjobs if j["id"]==149174274878)
+          assert prior["conclusion"]=="failure"
+          assert any(x["name"]=="Require published exact AZI canonical cache by certified no-build relay" and x["conclusion"]=="failure" for x in prior["steps"])
+          assert any(j["id"]==149174328574 and j["conclusion"]=="skipped" for j in fjobs)
+          old=read("/contents/.github/workflows/pz37azj-codeai-r1-wilson-heatbath-dirichlet-v1.yml?ref=71ca842cf3d22404cf6834b26227922dd9990737")
+          assert old["sha"]=="f7d1d2d70596f54af7a329a1c8daa989c1042f97"
+          import base64
+          oldraw=base64.b64decode(old["content"]).decode()
+          assert 'EXPECTED_RUN: "48551308968"' in oldraw and run_id==48551307068
+          print("AZJ_R1_INFRASTRUCTURE_FAILURE_REPLAY_SUCCESS: invalid predecessor run id; Lean evaluation skipped; same candidate blob",flush=True)
+          for _ in range(90):
+              run = read("/actions/runs/" + str(run_id))
+              assert run["id"] == run_id and run["head_sha"] == base
+              assert run["name"] == "PR Lean Fast Check" and run["event"] == "push"
+              if run["status"] != "completed":
+                  time.sleep(10)
+                  continue
+              assert run["conclusion"] == "success", "AZI canonical verification did not succeed"
+              jobs = read("/actions/runs/" + str(run_id) + "/jobs")["jobs"]
+              relay = next(j for j in jobs if j["id"] == job_id)
+              assert relay["name"] == "Relay independently certified Lean leaf outputs"
+              assert relay["status"] == "completed" and relay["conclusion"] == "success"
+              for name in (
+                  "Bind exact successful independent PR and verified leaf delta",
+                  "Verify delta and no-build imports without re-elaboration",
+                  "Publish exact merged full cache without a second Lean build",
+                  "Confirm exact merged cache is visible",
+                  "Archive relay receipt"):
+                  assert any(x["name"] == name and x["status"] == "completed" and
+                             x["conclusion"] == "success" for x in relay["steps"]), name
+              artifacts = read("/actions/runs/" + str(run_id) + "/artifacts")["artifacts"]
+              matches = [x for x in artifacts if x["name"] == "lean-certified-merge-relay-v1-receipt" and not x["expired"]]
+              assert len(matches) == 1, "exact relay receipt artifact missing or ambiguous"
+              art = matches[0]
+              assert isinstance(art["id"],int) and 0<art["size_in_bytes"]<=1048576
+              assert re.fullmatch(r"sha256:[0-9a-f]{64}",art["digest"])
+              assert art["id"]==16409155051 and art["size_in_bytes"]==3089 and art["digest"]=="sha256:c663275477d37e45627d0f8c9e9014321f076c5c646d43dabceba41543845a04"
+              class NoRedirect(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,req,fp,code,msg,headers,newurl): return None
+              req=urllib.request.Request(root+"/actions/artifacts/"+str(art["id"])+"/zip",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              try:
+                  urllib.request.build_opener(NoRedirect()).open(req,timeout=30)
+                  raise RuntimeError("expected archive redirect")
+              except urllib.error.HTTPError as e:
+                  assert e.code in (301,302,303,307,308)
+                  location=e.headers["Location"]
+              assert location.startswith("https://") and 0<art["size_in_bytes"]<=1048576
+              with urllib.request.urlopen(location,timeout=60) as res:
+                  raw=res.read(art["size_in_bytes"]+1)
+              assert len(raw)==art["size_in_bytes"] and "sha256:"+hashlib.sha256(raw).hexdigest()==art["digest"]
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  assert z.testzip() is None and set(z.namelist())=={"verified-receipt.json","published-receipt.json"}
+                  verified=json.loads(z.read("verified-receipt.json"))
+                  published=json.loads(z.read("published-receipt.json"))
+              assert published["cache_validation"]=="exact_no_build_imports_success"
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  published_sha=hashlib.sha256(z.read("published-receipt.json")).hexdigest()
+                  verified_sha=hashlib.sha256(z.read("verified-receipt.json")).hexdigest()
+              assert published_sha=="771e57add0be68477d2730b806b1a37f6a5f0e5b66bb10ce40f11d9b16ba8d60" and verified_sha=="09331912dd11ed9486ef24ce2308b4f91ca17db1a3365958d4833c8a91350e73"
+              assert published["binding"]["math_tree"]=="abd9afc440d732c813dc44bb7465c801bd3104d3"
+              assert all(published[k]==v for k,v in verified.items())
+              assert published["merged_commit"]==base and published["pr"]==7672
+              assert published["head"]=="384bc1f3f4c339b65932da80bae03e3c2ac5fae1" and published["test_merge"]=="05d1f4cce7c3cba342739e43804a84f6d2aa3af6"
+              assert published["run_id"]==48548811795 and published["independent_job_id"]==149159993234 and published["artifact_id"]==16407988024
+              assert published["artifact_digest"]=="sha256:5f230dde94d3d1cb5c25158bdfaf086869e1ebd8061724d349d7ff8eab7e0920" and published["binding"]["tree"]=="0e976fab1b9fa37ee581074951efa887b264e3e5"
+              assert len(published["audit"])==9 and all(set(a)=={"Classical.choice","Quot.sound","propext"} for a in published["audit"].values())
+              oleans=[f for f in published["files"] if f["path"].endswith("PZ37AZI.olean")]
+              assert len(oleans)==1 and oleans[0]["size"]==610472 and oleans[0]["sha256"]=="d4649c8d58d226e2d7106037cdb3ffefb150c1e51c6415c9c6eaf7bc41006db6"
+              assert art["workflow_run"]["head_sha"] == base and art["workflow_run"]["id"] == run_id
+              receipt = {"run_id":run_id,"head_sha":base,"job_id":job_id,
+                         "conclusion":"success","artifact_id":art["id"],"artifact_digest":art["digest"],
+                         "artifact_bytes":art["size_in_bytes"],"published_receipt_sha256":published_sha,
+                         "verified_receipt_sha256":verified_sha,
+                         "publication":"certified_no_build_relay"}
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  out.write("cache_receipt=" + json.dumps(receipt, separators=(",",":")) + "\n")
+              print("EXACT_AZI_CACHE_RECEIPT",json.dumps(receipt,sort_keys=True),flush=True)
+              break
+          else:
+              raise RuntimeError("Infrastructure HOLD: AZI cache publication not confirmed")
+          PY
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Select exact AZJ R3 pack
+        id: pack
+        run: echo "pack=diagnostics/pz37azj/codeai-r3-wilson-heatbath-dirichlet-v1/pack-r3.json" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: select
+    uses: ./.github/workflows/lean-warm-sandbox-reusable-azj-codeai-r3-wilson-heatbath-dirichlet-v1.yml
+    with:
+      pack: ${{ needs.select.outputs.pack }}
+      source_head: ${{ github.event.pull_request.head.sha || github.sha }}
+      baseline_commit: c6e1312352e71ec750bef3f4227c2a058d8983c8
+      cache_receipt: ${{ needs.select.outputs.cache_receipt }}
