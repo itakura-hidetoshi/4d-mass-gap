@@ -1,0 +1,2 @@
+# AZY R1 — genuine Wilson conditional entropy dissipation
+Canonical parent 9714f56fc8ebcda24011d00c638710a872894916; AZX exact published cache and historical full evidence replay required. Actual AZF refresh on AYY fixed-exterior measures; AZJ generator. All 17 declarations evaluated by full real Lean MCP before direct Lean. Positive lower bound and continuous density; no AT, MLSI, all-L2 semigroup Markov claim or physical mass gap. Preserve all historical failures, no hypothesis edits, no theorem header changes. Diagnostic only; never merge.
