@@ -1,0 +1,3 @@
+# AZU R2 — root type repair only
+R1 failed actual real Lean MCP (72 errors, 17 warnings, 232/232 terminal); two rejected local trials had ill-typed goals containing sorry. R2 changes only the local H notation to take the explicit Measure Cfg argument. Preserve all 19 statements, imports, proof text and definitions except the equivalent local type notation. Replay actual R1 archive and exact fixed parent audit, protect two observed standard axiom sets, reject local trial authorization from ill-typed goals. No proof success claimed.
+R1 run 48779701157 job 149964706886, full 16521263347, compact 16521306782. R2 seed 783468fa14c9d95cd67271a1b46ddd2118a7240a. Parent remains ba55ec9c545c86603b652c206ac1d64ea7172d8e.
