@@ -1,0 +1,1 @@
+Static preflight only; original seed retained. Avoid reliance on an unconfirmed exponent-antitonicity lemma name: explicitly prove t^n <= 1 for 0<=t<1 by induction, factor t^(2^k) using k<=2^k, then multiply by the nonnegative coefficient. All 13 declaration targets unchanged. No actual Lean evaluation yet.
