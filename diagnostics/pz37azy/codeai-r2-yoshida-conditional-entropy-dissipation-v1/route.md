@@ -1,0 +1,2 @@
+# AZY R2 — typed pointwise arithmetic repair
+R1 actual full-source diagnostic at 109, 164, 167. Preserve all 17 headers, definitions and 13 observed standard axiom sets. At blockEntropy_nonneg specify the pointwise integrand in the typed integral inequality; at blockDissipation_ge specify the pointwise scalar inequality before integral_mono and type the resulting integral inequality. No changes to assumptions or conclusions. No local tactic result is promoted. Re-evaluate R1 exact archives and original parent history before full real MCP, then direct Lean.
