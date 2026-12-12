@@ -1,0 +1,3 @@
+# BAD R2 — Genuine Wilson L2 Local Entropy Dissipation
+
+Diagnostic only; never merge. Exact BAC canonical c5096910e601f528c92bc70db90a3723eb073beb. Replays R1 full actual evidence (44/44 bytes, 15 exact standard axiom sets), one direct pointwise zero function application obstruction and five dependent obstructions. Unique proof-only edit: after rewriting the pair difference, explicitly use symmetry of the a.e. zero representative equality. Exact 21 declaration contract, all hypotheses, definitions, imports, all axiom audits and goals retained. Candidate 8036c8a17a8a37fba8cb82d42c241a516c061df0, 353 lines. Real Lean MCP first, direct Lean second; independent runner only after Sandbox GREEN. No approximate tensorization, MLSI or physical continuum gap asserted.
