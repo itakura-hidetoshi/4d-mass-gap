@@ -89,7 +89,7 @@ with archive("BAF-full.zip",full["artifact"],full["bytes"],full["digest"],parent
      archive("BAF-compact.zip",parent["artifact"],parent["bytes"],parent["digest"],parent["run"],parent["head"],retain=False) as s, \
      archive("BAF-independent.zip",ci["independent_artifact"],823240,ci["independent_digest"].split(":")[1],ci["independent_run"],ci["formal_head"],retain=False) as d, \
      archive("BAF-publication.zip",rt["artifact_id"],rt["artifact_bytes"],rt["artifact_digest"].split(":")[1],ci["run_id"],ci["head_sha"],retain=False) as p, \
-     archive("BAF-independent-log.zip",16604618599,216839,"e7a6700e8b5bc0362bd60254b8f8374332e51445baf378dbaa2541447e18422a",ci["independent_run"],ci["formal_head"],retain=False) as log:
+     archive("BAF-independent-log.zip",16614830608,217538,"3fa235adc068c7ce4c869c8b51e1f2bf15ee1b52635af35552806ee748097abc",ci["independent_run"],ci["formal_head"],retain=False) as log:
     checked=exact_index(f,s,53,53)
     assert sha(s.read("full-evidence-index.json"))=="ea126f1c54bb6a4247b5ded39b3547d01897d660d647037ec607de435124b183"
     pub=j(p,"published-receipt.json"); verified=j(p,"verified-receipt.json"); independent=j(d,"receipt.json")
