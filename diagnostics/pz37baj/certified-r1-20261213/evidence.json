@@ -1,0 +1,522 @@
+{
+  "canonical_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+  "canonical_head_at_observation": "b84f459b3727951d83052b608a4383e6b7b415eb",
+  "canonical_source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.lean",
+  "formal_pr": 7750,
+  "git_binding": {
+    "common_math_tree": "2b40c9df65e742fdbcb02ec6d4ac291b53b803ff",
+    "common_tree": "f7afbde29e4b080a1b15104df281bde15b1430f9",
+    "formal_head": "188a9ec779134fc51938d75b024d9c31dea55c7d",
+    "merge_method": "merge",
+    "merged_commit": "b84f459b3727951d83052b608a4383e6b7b415eb",
+    "parents": [
+      "af3f19c4b8074895bff61d6563e87a2179aef29f",
+      "188a9ec779134fc51938d75b024d9c31dea55c7d"
+    ],
+    "source_equal_across_sandbox_formal_and_canonical": true,
+    "test_merge": "e3041ec6065632d5986810e1faaa67a568edac91"
+  },
+  "independent": {
+    "artifacts": [
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627681623/zip",
+        "created_at": "2026-12-12T16:52:30Z",
+        "digest": "sha256:095ffb2c5bbfa7a6824be51740776687dc75cbc2c72f6a952d29449524966a19",
+        "expired": false,
+        "expires_at": "2027-03-12T16:47:19Z",
+        "id": 16627681623,
+        "name": "lean-fast-check-log",
+        "size_in_bytes": 218217,
+        "updated_at": "2026-12-12T16:52:30Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627681623",
+        "workflow_run": {
+          "head_branch": "formal/pz37baj-genuine-wilson-conditional-mean-entropy-contrast-v5-r1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "188a9ec779134fc51938d75b024d9c31dea55c7d",
+          "id": 48999682862,
+          "repository_id": 1234470827
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626834815/zip",
+        "created_at": "2026-12-12T16:52:31Z",
+        "digest": "sha256:956bf75d35c272863713368e926e330ab7907e1fcaea9c7eac2a4edbb32a570a",
+        "expired": false,
+        "expires_at": "2026-12-26T16:52:30Z",
+        "id": 16626834815,
+        "name": "lean-certified-leaf-delta-v1-48999682862-1",
+        "size_in_bytes": 542296,
+        "updated_at": "2026-12-12T16:52:31Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626834815",
+        "workflow_run": {
+          "head_branch": "formal/pz37baj-genuine-wilson-conditional-mean-entropy-contrast-v5-r1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "188a9ec779134fc51938d75b024d9c31dea55c7d",
+          "id": 48999682862,
+          "repository_id": 1234470827
+        }
+      }
+    ],
+    "axiom_equality_verified": true,
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "2b40c9df65e742fdbcb02ec6d4ac291b53b803ff",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "f7afbde29e4b080a1b15104df281bde15b1430f9"
+    },
+    "canonical_base": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+    "declarations": 6,
+    "files": [
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c",
+        "sha256": "7f4ee466ee5488cf0fa1fb526713298edef3659c49501d37021c34bc3ac26763",
+        "size": 864201
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c.hash",
+        "sha256": "43fca1388ed19f3497a817a36776183c7779dcb11e1da22c41ad6acd151df653",
+        "size": 16
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.setup.json",
+        "sha256": "33c3a496af6707b5c2fab9249d4114f0094a834afc3fbc3270ea385a80f4ec4b",
+        "size": 6059959
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean",
+        "sha256": "896d9dc4e528f6adf289cd893da62c2f33b3f6773a6a40dee9edf2874e585c9c",
+        "size": 38314
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean.hash",
+        "sha256": "5a21a0487f731f738ee0931d7cdbd2a741c79ca309e7ef37f4012229102a1bc6",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean",
+        "sha256": "a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5",
+        "size": 892504
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean.hash",
+        "sha256": "171dfea27dc7984c5de61fc813ce05e3f8a85e286608120a17fc8a2c761bcb1a",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.trace",
+        "sha256": "89ffe9f3f4e6a7fbe49eec4addf50b1aaf2151873c398ddb6077ebd312b29760",
+        "size": 5372
+      }
+    ],
+    "formally_merged": false,
+    "head": "188a9ec779134fc51938d75b024d9c31dea55c7d",
+    "independent_ci_success": true,
+    "independent_log_bytes": 3517051,
+    "independent_olean_bytes": 892504,
+    "independent_olean_sha256": "a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5",
+    "independent_runner_id": 1000449248,
+    "independent_runner_verified": true,
+    "job_id": 150713162783,
+    "log_sha256": "de5a0f7eef89ab9032be82c34cb6ee73dffcedfbb05dc389813f0b264ac76447",
+    "new_errors": 0,
+    "new_warnings": 0,
+    "olean_byte_equality_required": false,
+    "receipt_sha256": "4862411edfe0b4a14250669f6ad7d835afb0006003cfda3e4c19c6595035df1d",
+    "run_id": 48999682862,
+    "sandbox_olean_bytes": 900416,
+    "sandbox_runner_id": 1000449247,
+    "schema": "BAJ_R1_INDEPENDENT_ACTUAL_ARTIFACT_AUDIT_V1",
+    "sorryAx": 0,
+    "source_blob": "89225ec8aa70079a771f214b65f4171c07ca379b",
+    "source_sha256": "215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039",
+    "test_merge": "e3041ec6065632d5986810e1faaa67a568edac91",
+    "verified_delta_files": 8
+  },
+  "independent_log_excerpt": {
+    "axiom_rows": [
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "full_log_bytes": 3517051,
+    "full_log_sha256": "de5a0f7eef89ab9032be82c34cb6ee73dffcedfbb05dc389813f0b264ac76447",
+    "scope": "Only the six BAJ axiom rows; the full log was separately audited"
+  },
+  "merged_at_utc": "2026-12-12T17:00:01Z",
+  "next_unverified_stage": {
+    "goal": "Control the three-point cross term by entropy Young bounds and joint mean contrast; retain the observable-change contribution for actual Wilson refresh.",
+    "stage": "BAK",
+    "status": "CANDIDATE_NOT_CERTIFIED_IN_THIS_RECORD"
+  },
+  "observed_at_utc": "2026-12-12 17:06:51 UTC",
+  "publication": {
+    "artifact": {
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627658608/zip",
+      "created_at": "2026-12-12T17:06:19Z",
+      "digest": "sha256:c1137ec416cca88db9c82511ff7db2095ab3635c1816e3f214dc2604a1d1122c",
+      "expired": false,
+      "expires_at": "2027-01-11T17:06:19Z",
+      "id": 16627658608,
+      "name": "lean-certified-merge-relay-v1-receipt",
+      "size_in_bytes": 2969,
+      "updated_at": "2026-12-12T17:06:19Z",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627658608",
+      "workflow_run": {
+        "head_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+        "head_repository_id": 1234470827,
+        "head_sha": "b84f459b3727951d83052b608a4383e6b7b415eb",
+        "id": 49000967014,
+        "repository_id": 1234470827
+      }
+    },
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "2b40c9df65e742fdbcb02ec6d4ac291b53b803ff",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "f7afbde29e4b080a1b15104df281bde15b1430f9"
+    },
+    "cache_validation": "exact_no_build_imports_success",
+    "canonical_publication_success": true,
+    "declarations": 6,
+    "formal_head": "188a9ec779134fc51938d75b024d9c31dea55c7d",
+    "fresh_lean_build_performed_at_publication": false,
+    "independent_delta_reused": true,
+    "independent_olean_bytes": 892504,
+    "independent_olean_sha256": "a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5",
+    "job_id": 150717395098,
+    "merged_commit": "b84f459b3727951d83052b608a4383e6b7b415eb",
+    "merged_tree_matches_independent": true,
+    "pr": 7750,
+    "published_receipt_sha256": "66242d19c791870bef2bfada35760e71771eefc408be1b41f22e097c2f4d8f63",
+    "run_id": 49000967014,
+    "schema": "BAJ_R1_CANONICAL_PUBLICATION_ACTUAL_ARTIFACT_AUDIT_V1",
+    "source_blob": "89225ec8aa70079a771f214b65f4171c07ca379b",
+    "source_sha256": "215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039",
+    "test_merge": "e3041ec6065632d5986810e1faaa67a568edac91",
+    "verified_receipt_sha256": "6b8ec528237b44a45953079c6b5634e2305a4f3cc5620dcf74acadf9005af7fe"
+  },
+  "raw_text_evidence": [
+    {
+      "bytes": 2412,
+      "content": "{\n  \"accounted_declarations\": 6,\n  \"all_diagnostics\": [],\n  \"complete\": true,\n  \"expected_declarations\": 6,\n  \"last_audit_line\": 127,\n  \"observed_scope\": [\n    1,\n    127\n  ],\n  \"origin\": \"real_lean_mcp\",\n  \"partial\": false,\n  \"proof_authority\": false,\n  \"rows\": [\n    {\n      \"audit_line\": 122,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 40,\n      \"diagnostics\": [],\n      \"end_line\": 47,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 123,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 48,\n      \"diagnostics\": [],\n      \"end_line\": 53,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 124,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 54,\n      \"diagnostics\": [],\n      \"end_line\": 63,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 125,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 64,\n      \"diagnostics\": [],\n      \"end_line\": 86,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 126,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 87,\n      \"diagnostics\": [],\n      \"end_line\": 97,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 127,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 98,\n      \"diagnostics\": [],\n      \"end_line\": 121,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    }\n  ],\n  \"source_lines\": 127,\n  \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n  \"still_elaborating_lines\": null,\n  \"terminal\": true\n}\n",
+      "path": "sandbox/full-source-evaluation.json",
+      "sha256": "f255ee581920a21287aa06682edc768ea01a57d8c2ff554f170f98f9ca93ea83"
+    },
+    {
+      "bytes": 2355,
+      "content": "{\n  \"accounted_declarations\": 6,\n  \"all_diagnostics\": [],\n  \"complete\": true,\n  \"expected_declarations\": 6,\n  \"last_audit_line\": 127,\n  \"observed_scope\": [\n    1,\n    127\n  ],\n  \"origin\": \"direct_lean\",\n  \"proof_authority\": false,\n  \"rows\": [\n    {\n      \"audit_line\": 122,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 40,\n      \"diagnostics\": [],\n      \"end_line\": 47,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 123,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 48,\n      \"diagnostics\": [],\n      \"end_line\": 53,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 124,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 54,\n      \"diagnostics\": [],\n      \"end_line\": 63,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 125,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 64,\n      \"diagnostics\": [],\n      \"end_line\": 86,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 126,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 87,\n      \"diagnostics\": [],\n      \"end_line\": 97,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 127,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 98,\n      \"diagnostics\": [],\n      \"end_line\": 121,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    }\n  ],\n  \"source_lines\": 127,\n  \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n  \"terminal\": true\n}\n",
+      "path": "sandbox/direct-full-source-evaluation.json",
+      "sha256": "17668cab49406e61a6f783558aee12f85e143e92c049dd4d748df5d48b1c1850"
+    },
+    {
+      "bytes": 3790,
+      "content": "{\n  \"id\": 3,\n  \"jsonrpc\": \"2.0\",\n  \"result\": {\n    \"content\": [\n      {\n        \"text\": \"{\\n  \\\"partial\\\": false,\\n  \\\"still_elaborating_lines\\\": null,\\n  \\\"success\\\": true,\\n  \\\"timed_out\\\": false,\\n  \\\"items\\\": [\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 122,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 123,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 124,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 125,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 126,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 127,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    }\\n  ],\\n  \\\"failed_dependencies\\\": []\\n}\",\n        \"type\": \"text\"\n      }\n    ],\n    \"isError\": false,\n    \"structuredContent\": {\n      \"result\": {\n        \"failed_dependencies\": [],\n        \"items\": [\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 122,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 123,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 124,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 125,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 126,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 127,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          }\n        ],\n        \"partial\": false,\n        \"still_elaborating_lines\": null,\n        \"success\": true,\n        \"timed_out\": false\n      }\n    }\n  }\n}\n",
+      "path": "sandbox/mcp-observation-1.json",
+      "sha256": "a0b0b646e44a48a15fd5e814019d78844a4ff60822297a471594a7ee27d7a8b2"
+    },
+    {
+      "bytes": 698,
+      "content": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "path": "sandbox/direct.log",
+      "sha256": "c980d382eb11dfc880cb90234fbbe0273042c318a3ba8588fe8575de54cfaaa0"
+    },
+    {
+      "bytes": 8984,
+      "content": "{\n  \"blob\": \"89225ec8aa70079a771f214b65f4171c07ca379b\",\n  \"candidate\": \"BAJR1A0\",\n  \"complete\": true,\n  \"direct_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"direct_called\": true,\n  \"direct_diagnostics\": [],\n  \"direct_full_source_evaluation\": {\n    \"accounted_declarations\": 6,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 6,\n    \"last_audit_line\": 127,\n    \"observed_scope\": [\n      1,\n      127\n    ],\n    \"origin\": \"direct_lean\",\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 122,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 40,\n        \"diagnostics\": [],\n        \"end_line\": 47,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 123,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 48,\n        \"diagnostics\": [],\n        \"end_line\": 53,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 124,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 54,\n        \"diagnostics\": [],\n        \"end_line\": 63,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 125,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 64,\n        \"diagnostics\": [],\n        \"end_line\": 86,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 126,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 87,\n        \"diagnostics\": [],\n        \"end_line\": 97,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 127,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 98,\n        \"diagnostics\": [],\n        \"end_line\": 121,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 127,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"terminal\": true\n  },\n  \"direct_gate\": \"SUCCESS\",\n  \"direct_log_sha256\": \"c980d382eb11dfc880cb90234fbbe0273042c318a3ba8588fe8575de54cfaaa0\",\n  \"direct_seconds\": 10.039,\n  \"exit_code\": 0,\n  \"full_source_evaluation\": {\n    \"accounted_declarations\": 6,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 6,\n    \"last_audit_line\": 127,\n    \"observed_scope\": [\n      1,\n      127\n    ],\n    \"origin\": \"real_lean_mcp\",\n    \"partial\": false,\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 122,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 40,\n        \"diagnostics\": [],\n        \"end_line\": 47,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 123,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 48,\n        \"diagnostics\": [],\n        \"end_line\": 53,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 124,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 54,\n        \"diagnostics\": [],\n        \"end_line\": 63,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 125,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 64,\n        \"diagnostics\": [],\n        \"end_line\": 86,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 126,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 87,\n        \"diagnostics\": [],\n        \"end_line\": 97,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 127,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 98,\n        \"diagnostics\": [],\n        \"end_line\": 121,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 127,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"still_elaborating_lines\": null,\n    \"terminal\": true\n  },\n  \"gate_order\": [\n    \"real_lean_mcp\",\n    \"direct_lean\",\n    \"output\"\n  ],\n  \"group\": \"BAJ\",\n  \"independent_ci_success\": false,\n  \"mcp_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"mcp_called\": true,\n  \"mcp_diagnostics\": [],\n  \"mcp_gate\": \"SUCCESS\",\n  \"mcp_observation\": {\n    \"errors\": [],\n    \"partial\": false,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"success\": true\n  },\n  \"mcp_seconds\": 26.694,\n  \"memory_promoted\": false,\n  \"sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n  \"source_head\": \"23e59184d9b27113ee23cb73abe0a7e1463a1d5d\",\n  \"source_promoted\": false,\n  \"status\": \"DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY\"\n}\n",
+      "path": "sandbox/green-receipt.json",
+      "sha256": "164a3910ecdb56c4b43b4cc8687489aadc74bb404bea12a744ce0ee1c28b2cef"
+    },
+    {
+      "bytes": 8970,
+      "content": "{\n  \"blob\": \"89225ec8aa70079a771f214b65f4171c07ca379b\",\n  \"candidate\": \"BAJR1A0\",\n  \"complete\": true,\n  \"direct_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"direct_called\": true,\n  \"direct_diagnostics\": [],\n  \"direct_full_source_evaluation\": {\n    \"accounted_declarations\": 6,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 6,\n    \"last_audit_line\": 127,\n    \"observed_scope\": [\n      1,\n      127\n    ],\n    \"origin\": \"direct_lean\",\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 122,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 40,\n        \"diagnostics\": [],\n        \"end_line\": 47,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 123,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 48,\n        \"diagnostics\": [],\n        \"end_line\": 53,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 124,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 54,\n        \"diagnostics\": [],\n        \"end_line\": 63,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 125,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 64,\n        \"diagnostics\": [],\n        \"end_line\": 86,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 126,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 87,\n        \"diagnostics\": [],\n        \"end_line\": 97,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 127,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 98,\n        \"diagnostics\": [],\n        \"end_line\": 121,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 127,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"terminal\": true\n  },\n  \"direct_gate\": \"SUCCESS\",\n  \"direct_log_sha256\": \"c980d382eb11dfc880cb90234fbbe0273042c318a3ba8588fe8575de54cfaaa0\",\n  \"direct_seconds\": 10.039,\n  \"exit_code\": 0,\n  \"full_source_evaluation\": {\n    \"accounted_declarations\": 6,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 6,\n    \"last_audit_line\": 127,\n    \"observed_scope\": [\n      1,\n      127\n    ],\n    \"origin\": \"real_lean_mcp\",\n    \"partial\": false,\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 122,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 40,\n        \"diagnostics\": [],\n        \"end_line\": 47,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 123,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 48,\n        \"diagnostics\": [],\n        \"end_line\": 53,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 124,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 54,\n        \"diagnostics\": [],\n        \"end_line\": 63,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 125,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 64,\n        \"diagnostics\": [],\n        \"end_line\": 86,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 126,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 87,\n        \"diagnostics\": [],\n        \"end_line\": 97,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 127,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 98,\n        \"diagnostics\": [],\n        \"end_line\": 121,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 127,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"still_elaborating_lines\": null,\n    \"terminal\": true\n  },\n  \"gate_order\": [\n    \"real_lean_mcp\",\n    \"direct_lean\"\n  ],\n  \"group\": \"BAJ\",\n  \"independent_ci_success\": false,\n  \"mcp_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"mcp_called\": true,\n  \"mcp_diagnostics\": [],\n  \"mcp_gate\": \"SUCCESS\",\n  \"mcp_observation\": {\n    \"errors\": [],\n    \"partial\": false,\n    \"source_sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n    \"success\": true\n  },\n  \"mcp_seconds\": 26.694,\n  \"memory_promoted\": false,\n  \"sha256\": \"215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039\",\n  \"source_head\": \"23e59184d9b27113ee23cb73abe0a7e1463a1d5d\",\n  \"source_promoted\": false,\n  \"status\": \"DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY\"\n}\n",
+      "path": "sandbox/candidate-receipt.json",
+      "sha256": "601a93eedba0c602a86247dddfcbf7e081cd14c2796c322cdaabf354450642a2"
+    },
+    {
+      "bytes": 5961,
+      "content": "{\n  \"axiom_count\": 10,\n  \"canonical\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"compact_files_verified\": 59,\n  \"full_index_verified\": 59,\n  \"full_original_repeated_in_output\": false,\n  \"historical_actual_archives_rechecked\": true,\n  \"historical_receipts\": {\n    \"azo-r1-repair-replay.json\": \"58e0ca8f2f995469a3f7e3640fc5840e1d27e50e14d22c758a8d844ac6f5057b\",\n    \"azp-parent-replay.json\": \"f2d5a9c8dffdb9f1c99030f60cb89704d05ffe12f2e9ebdb5f1ee1aee22e3621\",\n    \"azq-parent-replay.json\": \"eb7775b7b99e074c05fbf0b7b454260b08f8bbb2184e640b8b973594f57b6df7\",\n    \"azq-r1-repair-replay.json\": \"05e5a3e3a00fce066033dedbf707b18179830eb501aca4fe69b6bcd511460558\",\n    \"azr-parent-replay.json\": \"2b5334084ae3d45946f4396d0ae7d82a19279a8dfd5d9dca37713bd2c92a1031\",\n    \"azr-r1-decoder-replay.json\": \"653c3d60431b83ead8671afb6e252dbf365d5d334fe0517e7e13667957def4c6\",\n    \"azr-r1-infrastructure-replay.json\": \"68f3071c9791153de7082ec027e5c4144fb97ced23203a63322566f5a89bb827\",\n    \"azs-parent-replay.json\": \"a1678e89e227c35d5bad60961b2061bffc4111078661b332aa0ab17ede34eb5b\",\n    \"azt-parent-replay.json\": \"005dbd8184c11c58e4c77a7d02cec4f1d01ac079147810fcad5888d1dc1e0f1e\",\n    \"azu-parent-replay.json\": \"89bd65a1824ffdfe6d2c60facf34b78566370c9c8f4905cb957d7b1f87279b0d\",\n    \"azu-r1-repair-replay.json\": \"6b703029638944fe86593f72e70f812a64a71b6487b7f7886cc6e48b596ac71f\",\n    \"azv-parent-replay.json\": \"50c1fa78a4c126235ca7d8a206d100e09f9cfc1c15a4d7c72c525074e1a1f61c\",\n    \"azv-r1-failure-replay.json\": \"66cbb1f15bec5159b58931a0246532bc092fe3729bb1ddce0009cf6fea125ec3\",\n    \"azw-parent-replay.json\": \"3f716446fcb636d5dec5abb6a8ded9f606647540740a016e8b6e03093de6f904\",\n    \"azw-r1-infrastructure-replay.json\": \"3ae586b1d99457ad9be6a25651d38a0ae08c5bdfe6bd05dae064102c04db5f5b\",\n    \"azw-r2-failure-replay.json\": \"c1e9c07669f535ab63cf1557e01b06f72baefe502bc5e361fa90841f993fc9e6\",\n    \"azw-r3-failure-replay.json\": \"db4dcc682976870077fbfbf1d3f511084dca17d833dfcf202564600641dfa3a1\",\n    \"azx-parent-replay.json\": \"1e64ab4e6f5ca299ebf5924c62e8930947ffab34b9be4055c880690b5810ef76\",\n    \"azx-r1-failure-replay.json\": \"c8605af60806ee95ff724c598a0b07c7502d0acde8cda29d5b949a991cc1e511\",\n    \"azy-parent-replay.json\": \"0ec48dc6ee8e1cbe8370b59297fb279021ce4b187debcb2b0e76c2416ecb1365\",\n    \"azy-r1-failure-replay.json\": \"dc2514fe27c5b27716919c31f346b509d5635e1324988f44cc2a988856923f2e\",\n    \"azy-r2-failure-replay.json\": \"69506cb669849b6b0e333f4e91e7f796753cbeaca0e2a979af45452e6a139e37\",\n    \"azz-parent-replay.json\": \"479100aa7fd24855cf60cb345369ecdf591f0612a0fb5531bff64662fe88e721\",\n    \"baa-parent-replay.json\": \"aa4016ac3c12f21aa3c770cbdd3375539c907cea3a2a54a647ecc036b4c84676\",\n    \"baa-r1-failure-replay.json\": \"520478392cd1bed99c8ed38f2dda89498030e1419bfd4851a8d57017f74e124f\",\n    \"bab-parent-replay.json\": \"a36ddc5df1537c949bd92875e1e6525a15c19c8b2adf125326be9b77973a9505\",\n    \"bab-r1-failure-replay.json\": \"e1a833c90075d0fdc13ea6a1aa677a1dbe6742d3a380269787c79dd052b1431b\",\n    \"bac-parent-replay.json\": \"25bb685b6d93d41070e6441a675ed17b77163609ee2508d186217bb8df235f03\",\n    \"bad-parent-replay.json\": \"9e0a5807e8d975dcc9f6bae9c6af1fc893f9e6dd6695a215216a105a9dbfb554\",\n    \"bad-r1-failure-replay.json\": \"92517134cc98844bfefec46ee87e8a919e3cc866a5ac2dbd62498379b43aa327\",\n    \"bae-parent-replay.json\": \"8aeb4ca7dbaa53cc85932d8379064535f7e2c143917d6c67d04d73a488e1ba15\",\n    \"bae-r1-failure-replay.json\": \"be80833499764646641d6c2e9307904a80560e54d382ac471f7db263c9c3665c\",\n    \"baf-parent-replay.json\": \"f01950903c07bb192cdee12a8a3e20e9385ad8460e9a340a7e84a8b8f5e43ee7\",\n    \"baf-r1-failure-replay.json\": \"00f4566ff979fe08b4049d4500b232753126cffe0d4ac60fc35d96215ff2e2d3\",\n    \"baf-r2-failure-replay.json\": \"5aaeb7fcdec3c9606cb1c0862ef88ff2209b8c8c6b99137dc940f93716cc768a\",\n    \"bag-parent-replay.json\": \"2dc13aa705da1d1779ae0cfffc94b711ae981e158ebf2bcb14fabfff31c63308\",\n    \"bag-r1-infrastructure-replay.json\": \"365c87e471621efc3aa7d9fb8b6dc08f65ad682e2c9b9ca81ea0a5cf49b99c25\",\n    \"bah-parent-replay.json\": \"556e879c60462c76efff474ff970b9227cdc03ad69250358cb6dab77134d7689\",\n    \"bah-r1-failure-replay.json\": \"a45cd21d34718bc90dcebadf82f1fab730e58d5e19f28a0bb4d38fac84963a2b\",\n    \"bai-r1-failure-replay.json\": \"34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464\"\n  },\n  \"independent_digest\": \"sha256:1d3005aef28023b57737220383006ddf06070dfafdef7c945a061aac5c2ff079\",\n  \"parent_axioms\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"sandbox_digest\": \"6c34f6a2b822d42af5da6d66c86871bca22c1b4b1b913463ed6e1107ea868965\",\n  \"source_blob\": \"0b3e611bfba334aa79c7df3219be6c39cb6e68f8\",\n  \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n  \"verified_files\": 8\n}\n",
+      "path": "sandbox/bai-parent-replay.json",
+      "sha256": "406538888193bd213e7ab746cf4cc28ec0f39e1ffc1fb4076f296aea43c9cec1"
+    },
+    {
+      "bytes": 3822,
+      "content": "{\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"2b40c9df65e742fdbcb02ec6d4ac291b53b803ff\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"f7afbde29e4b080a1b15104df281bde15b1430f9\"\n  },\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c\",\n      \"sha256\": \"7f4ee466ee5488cf0fa1fb526713298edef3659c49501d37021c34bc3ac26763\",\n      \"size\": 864201\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c.hash\",\n      \"sha256\": \"43fca1388ed19f3497a817a36776183c7779dcb11e1da22c41ad6acd151df653\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.setup.json\",\n      \"sha256\": \"33c3a496af6707b5c2fab9249d4114f0094a834afc3fbc3270ea385a80f4ec4b\",\n      \"size\": 6059959\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean\",\n      \"sha256\": \"896d9dc4e528f6adf289cd893da62c2f33b3f6773a6a40dee9edf2874e585c9c\",\n      \"size\": 38314\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean.hash\",\n      \"sha256\": \"5a21a0487f731f738ee0931d7cdbd2a741c79ca309e7ef37f4012229102a1bc6\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean\",\n      \"sha256\": \"a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5\",\n      \"size\": 892504\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean.hash\",\n      \"sha256\": \"171dfea27dc7984c5de61fc813ce05e3f8a85e286608120a17fc8a2c761bcb1a\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.trace\",\n      \"sha256\": \"89ffe9f3f4e6a7fbe49eec4addf50b1aaf2151873c398ddb6077ebd312b29760\",\n      \"size\": 5372\n    }\n  ],\n  \"head\": \"188a9ec779134fc51938d75b024d9c31dea55c7d\",\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.lean\"\n  ],\n  \"pr\": 7750,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48999682862,\n  \"schema\": 1,\n  \"test_merge\": \"e3041ec6065632d5986810e1faaa67a568edac91\"\n}\n",
+      "path": "independent/receipt.json",
+      "sha256": "4862411edfe0b4a14250669f6ad7d835afb0006003cfda3e4c19c6595035df1d"
+    },
+    {
+      "bytes": 4143,
+      "content": "{\n  \"artifact_digest\": \"sha256:956bf75d35c272863713368e926e330ab7907e1fcaea9c7eac2a4edbb32a570a\",\n  \"artifact_id\": 16626834815,\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"2b40c9df65e742fdbcb02ec6d4ac291b53b803ff\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"f7afbde29e4b080a1b15104df281bde15b1430f9\"\n  },\n  \"cache_base\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"cache_proof_run\": 48996942513,\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c\",\n      \"sha256\": \"7f4ee466ee5488cf0fa1fb526713298edef3659c49501d37021c34bc3ac26763\",\n      \"size\": 864201\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c.hash\",\n      \"sha256\": \"43fca1388ed19f3497a817a36776183c7779dcb11e1da22c41ad6acd151df653\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.setup.json\",\n      \"sha256\": \"33c3a496af6707b5c2fab9249d4114f0094a834afc3fbc3270ea385a80f4ec4b\",\n      \"size\": 6059959\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean\",\n      \"sha256\": \"896d9dc4e528f6adf289cd893da62c2f33b3f6773a6a40dee9edf2874e585c9c\",\n      \"size\": 38314\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean.hash\",\n      \"sha256\": \"5a21a0487f731f738ee0931d7cdbd2a741c79ca309e7ef37f4012229102a1bc6\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean\",\n      \"sha256\": \"a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5\",\n      \"size\": 892504\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean.hash\",\n      \"sha256\": \"171dfea27dc7984c5de61fc813ce05e3f8a85e286608120a17fc8a2c761bcb1a\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.trace\",\n      \"sha256\": \"89ffe9f3f4e6a7fbe49eec4addf50b1aaf2151873c398ddb6077ebd312b29760\",\n      \"size\": 5372\n    }\n  ],\n  \"head\": \"188a9ec779134fc51938d75b024d9c31dea55c7d\",\n  \"independent_job_id\": 150713162783,\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.lean\"\n  ],\n  \"merged_commit\": \"b84f459b3727951d83052b608a4383e6b7b415eb\",\n  \"pr\": 7750,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48999682862,\n  \"schema\": 1,\n  \"test_merge\": \"e3041ec6065632d5986810e1faaa67a568edac91\"\n}\n",
+      "path": "publication/verified-receipt.json",
+      "sha256": "6b8ec528237b44a45953079c6b5634e2305a4f3cc5620dcf74acadf9005af7fe"
+    },
+    {
+      "bytes": 4199,
+      "content": "{\n  \"artifact_digest\": \"sha256:956bf75d35c272863713368e926e330ab7907e1fcaea9c7eac2a4edbb32a570a\",\n  \"artifact_id\": 16626834815,\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"2b40c9df65e742fdbcb02ec6d4ac291b53b803ff\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"f7afbde29e4b080a1b15104df281bde15b1430f9\"\n  },\n  \"cache_base\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"cache_proof_run\": 48996942513,\n  \"cache_validation\": \"exact_no_build_imports_success\",\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c\",\n      \"sha256\": \"7f4ee466ee5488cf0fa1fb526713298edef3659c49501d37021c34bc3ac26763\",\n      \"size\": 864201\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.c.hash\",\n      \"sha256\": \"43fca1388ed19f3497a817a36776183c7779dcb11e1da22c41ad6acd151df653\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.setup.json\",\n      \"sha256\": \"33c3a496af6707b5c2fab9249d4114f0094a834afc3fbc3270ea385a80f4ec4b\",\n      \"size\": 6059959\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean\",\n      \"sha256\": \"896d9dc4e528f6adf289cd893da62c2f33b3f6773a6a40dee9edf2874e585c9c\",\n      \"size\": 38314\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.ilean.hash\",\n      \"sha256\": \"5a21a0487f731f738ee0931d7cdbd2a741c79ca309e7ef37f4012229102a1bc6\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean\",\n      \"sha256\": \"a96cc9457c9640fcddf978ef429348a0f5eaaf479d259c0d0710e5506cbea4b5\",\n      \"size\": 892504\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.olean.hash\",\n      \"sha256\": \"171dfea27dc7984c5de61fc813ce05e3f8a85e286608120a17fc8a2c761bcb1a\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.trace\",\n      \"sha256\": \"89ffe9f3f4e6a7fbe49eec4addf50b1aaf2151873c398ddb6077ebd312b29760\",\n      \"size\": 5372\n    }\n  ],\n  \"head\": \"188a9ec779134fc51938d75b024d9c31dea55c7d\",\n  \"independent_job_id\": 150713162783,\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.lean\"\n  ],\n  \"merged_commit\": \"b84f459b3727951d83052b608a4383e6b7b415eb\",\n  \"pr\": 7750,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48999682862,\n  \"schema\": 1,\n  \"test_merge\": \"e3041ec6065632d5986810e1faaa67a568edac91\"\n}\n",
+      "path": "publication/published-receipt.json",
+      "sha256": "66242d19c791870bef2bfada35760e71771eefc408be1b41f22e097c2f4d8f63"
+    }
+  ],
+  "record_kind": "Append-only observation and provenance; not a new mathematical proof",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "sandbox": {
+    "artifacts": [
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627415894/zip",
+        "created_at": "2026-12-12T16:44:30Z",
+        "digest": "sha256:add838a602ca43b2b8eae3dfff363dc8842e42519109580be2dee672dab81aa6",
+        "expired": false,
+        "expires_at": "2027-01-11T16:44:28Z",
+        "id": 16627415894,
+        "name": "warm-lean-reusable-evidence",
+        "size_in_bytes": 328392,
+        "updated_at": "2026-12-12T16:44:30Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627415894",
+        "workflow_run": {
+          "head_branch": "research/pz37baj-codeai-r1-yoshida-conditional-mean-entropy-contrast-v1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "23e59184d9b27113ee23cb73abe0a7e1463a1d5d",
+          "id": 48998582857,
+          "repository_id": 1234470827
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627218322/zip",
+        "created_at": "2026-12-12T16:44:32Z",
+        "digest": "sha256:26a8b28eac5d83d0a337a0f19e71408112f6d796a92934ef1a7f78fd7e5dbc05",
+        "expired": false,
+        "expires_at": "2027-01-11T16:44:30Z",
+        "id": 16627218322,
+        "name": "baj-r1-compact-audit-evidence",
+        "size_in_bytes": 331255,
+        "updated_at": "2026-12-12T16:44:32Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16627218322",
+        "workflow_run": {
+          "head_branch": "research/pz37baj-codeai-r1-yoshida-conditional-mean-entropy-contrast-v1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "23e59184d9b27113ee23cb73abe0a7e1463a1d5d",
+          "id": 48998582857,
+          "repository_id": 1234470827
+        }
+      }
+    ],
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_quadratic_upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_contrast_three_point": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_fiber_entropy_nonneg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_entropy_exact": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAJ_law_mean_contrast": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "candidate_olean_bytes": 900416,
+    "candidate_olean_sha256": "e01b53fc7947ad319c091596ce37e257a87cf9b2a73330af49e85985725fb73a",
+    "candidate_receipt_sha256": "601a93eedba0c602a86247dddfcbf7e081cd14c2796c322cdaabf354450642a2",
+    "canonical": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+    "compact_files_verified": 56,
+    "declarations": 6,
+    "direct_log_sha256": "c980d382eb11dfc880cb90234fbbe0273042c318a3ba8588fe8575de54cfaaa0",
+    "direct_seconds": 10.039,
+    "elapsed_candidate_seconds": 36.745,
+    "errors": 0,
+    "fixed_pack_blob": "b28ba14e6c4c4a4cfcff2e011b6a3a1a1ab6502f",
+    "fixed_pack_sha256": "81c976e54011495301b583c583ae14e581d7fe0854fa81edda0027ce75cc06c7",
+    "formally_merged": false,
+    "full_files_verified": 56,
+    "gate_order": [
+      "real_lean_mcp",
+      "direct_lean",
+      "output"
+    ],
+    "green_receipt_sha256": "164a3910ecdb56c4b43b4cc8687489aadc74bb404bea12a744ce0ee1c28b2cef",
+    "head": "23e59184d9b27113ee23cb73abe0a7e1463a1d5d",
+    "historical_receipts": {
+      "azo-r1-repair-replay.json": "58e0ca8f2f995469a3f7e3640fc5840e1d27e50e14d22c758a8d844ac6f5057b",
+      "azp-parent-replay.json": "f2d5a9c8dffdb9f1c99030f60cb89704d05ffe12f2e9ebdb5f1ee1aee22e3621",
+      "azq-parent-replay.json": "eb7775b7b99e074c05fbf0b7b454260b08f8bbb2184e640b8b973594f57b6df7",
+      "azq-r1-repair-replay.json": "05e5a3e3a00fce066033dedbf707b18179830eb501aca4fe69b6bcd511460558",
+      "azr-parent-replay.json": "2b5334084ae3d45946f4396d0ae7d82a19279a8dfd5d9dca37713bd2c92a1031",
+      "azr-r1-decoder-replay.json": "653c3d60431b83ead8671afb6e252dbf365d5d334fe0517e7e13667957def4c6",
+      "azr-r1-infrastructure-replay.json": "68f3071c9791153de7082ec027e5c4144fb97ced23203a63322566f5a89bb827",
+      "azs-parent-replay.json": "a1678e89e227c35d5bad60961b2061bffc4111078661b332aa0ab17ede34eb5b",
+      "azt-parent-replay.json": "005dbd8184c11c58e4c77a7d02cec4f1d01ac079147810fcad5888d1dc1e0f1e",
+      "azu-parent-replay.json": "89bd65a1824ffdfe6d2c60facf34b78566370c9c8f4905cb957d7b1f87279b0d",
+      "azu-r1-repair-replay.json": "6b703029638944fe86593f72e70f812a64a71b6487b7f7886cc6e48b596ac71f",
+      "azv-parent-replay.json": "50c1fa78a4c126235ca7d8a206d100e09f9cfc1c15a4d7c72c525074e1a1f61c",
+      "azv-r1-failure-replay.json": "66cbb1f15bec5159b58931a0246532bc092fe3729bb1ddce0009cf6fea125ec3",
+      "azw-parent-replay.json": "3f716446fcb636d5dec5abb6a8ded9f606647540740a016e8b6e03093de6f904",
+      "azw-r1-infrastructure-replay.json": "3ae586b1d99457ad9be6a25651d38a0ae08c5bdfe6bd05dae064102c04db5f5b",
+      "azw-r2-failure-replay.json": "c1e9c07669f535ab63cf1557e01b06f72baefe502bc5e361fa90841f993fc9e6",
+      "azw-r3-failure-replay.json": "db4dcc682976870077fbfbf1d3f511084dca17d833dfcf202564600641dfa3a1",
+      "azx-parent-replay.json": "1e64ab4e6f5ca299ebf5924c62e8930947ffab34b9be4055c880690b5810ef76",
+      "azx-r1-failure-replay.json": "c8605af60806ee95ff724c598a0b07c7502d0acde8cda29d5b949a991cc1e511",
+      "azy-parent-replay.json": "0ec48dc6ee8e1cbe8370b59297fb279021ce4b187debcb2b0e76c2416ecb1365",
+      "azy-r1-failure-replay.json": "dc2514fe27c5b27716919c31f346b509d5635e1324988f44cc2a988856923f2e",
+      "azy-r2-failure-replay.json": "69506cb669849b6b0e333f4e91e7f796753cbeaca0e2a979af45452e6a139e37",
+      "azz-parent-replay.json": "479100aa7fd24855cf60cb345369ecdf591f0612a0fb5531bff64662fe88e721",
+      "baa-parent-replay.json": "aa4016ac3c12f21aa3c770cbdd3375539c907cea3a2a54a647ecc036b4c84676",
+      "baa-r1-failure-replay.json": "520478392cd1bed99c8ed38f2dda89498030e1419bfd4851a8d57017f74e124f",
+      "bab-parent-replay.json": "a36ddc5df1537c949bd92875e1e6525a15c19c8b2adf125326be9b77973a9505",
+      "bab-r1-failure-replay.json": "e1a833c90075d0fdc13ea6a1aa677a1dbe6742d3a380269787c79dd052b1431b",
+      "bac-parent-replay.json": "25bb685b6d93d41070e6441a675ed17b77163609ee2508d186217bb8df235f03",
+      "bad-parent-replay.json": "9e0a5807e8d975dcc9f6bae9c6af1fc893f9e6dd6695a215216a105a9dbfb554",
+      "bad-r1-failure-replay.json": "92517134cc98844bfefec46ee87e8a919e3cc866a5ac2dbd62498379b43aa327",
+      "bae-parent-replay.json": "8aeb4ca7dbaa53cc85932d8379064535f7e2c143917d6c67d04d73a488e1ba15",
+      "bae-r1-failure-replay.json": "be80833499764646641d6c2e9307904a80560e54d382ac471f7db263c9c3665c",
+      "baf-parent-replay.json": "f01950903c07bb192cdee12a8a3e20e9385ad8460e9a340a7e84a8b8f5e43ee7",
+      "baf-r1-failure-replay.json": "00f4566ff979fe08b4049d4500b232753126cffe0d4ac60fc35d96215ff2e2d3",
+      "baf-r2-failure-replay.json": "5aaeb7fcdec3c9606cb1c0862ef88ff2209b8c8c6b99137dc940f93716cc768a",
+      "bag-parent-replay.json": "2dc13aa705da1d1779ae0cfffc94b711ae981e158ebf2bcb14fabfff31c63308",
+      "bag-r1-infrastructure-replay.json": "365c87e471621efc3aa7d9fb8b6dc08f65ad682e2c9b9ca81ea0a5cf49b99c25",
+      "bah-parent-replay.json": "556e879c60462c76efff474ff970b9227cdc03ad69250358cb6dab77134d7689",
+      "bah-r1-failure-replay.json": "a45cd21d34718bc90dcebadf82f1fab730e58d5e19f28a0bb4d38fac84963a2b",
+      "bai-parent-replay.json": "406538888193bd213e7ab746cf4cc28ec0f39e1ffc1fb4076f296aea43c9cec1",
+      "bai-r1-failure-replay.json": "34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464"
+    },
+    "historical_receipts_pinned_and_verified": 40,
+    "independent_ci_success": false,
+    "index_sha256": "63a18b5d7515ea5c47c7a88344d7172218a7f5e2d909f4e8270d12e37f854434",
+    "job_id": 150709642519,
+    "mcp_calls": 1,
+    "mcp_observations": 1,
+    "mcp_seconds": 26.694,
+    "parent_replay_sha256": "406538888193bd213e7ab746cf4cc28ec0f39e1ffc1fb4076f296aea43c9cec1",
+    "run_id": 48998582857,
+    "runner_id": 1000449247,
+    "schema": "BAJ_R1_SANDBOX_ACTUAL_ARTIFACT_AUDIT_V1",
+    "sorryAx": 0,
+    "source_blob": "89225ec8aa70079a771f214b65f4171c07ca379b",
+    "source_lines": 127,
+    "source_sha256": "215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039",
+    "warnings": 0
+  },
+  "schema": "BAJ_R1_MERGED_PUBLISHED_EVIDENCE_V1",
+  "source_blob": "89225ec8aa70079a771f214b65f4171c07ca379b",
+  "source_links": {
+    "canonical_source": "https://github.com/itakura-hidetoshi/4d-mass-gap/blob/b84f459b3727951d83052b608a4383e6b7b415eb/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalMeanEntropyContrastV5_PZ37BAJ.lean",
+    "formal_pr": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7750",
+    "independent": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48999682862",
+    "publication": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49000967014",
+    "sandbox": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48998582857"
+  },
+  "source_sha256": "215e5f82a70cb4eef3b6f09ec98dafddabc0741568956710d90348fa5302d039",
+  "verification_scope": {
+    "axiom_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 6,
+    "errors": 0,
+    "mathematical_scope": "Actual finite Wilson fibre laws, fixed exterior context and one-edge variation where required; positive continuous observable with positive lower bound. Mean-contrast coefficient 2*(Alpha-1)^2 does not contain an observable upper/lower-bound ratio.",
+    "not_proved": [
+      "general two-refresh entropy propagation",
+      "density-ratio-independent approximate tensorization",
+      "general volume-uniform MLSI",
+      "continuum Yang-Mills mass gap"
+    ],
+    "olean_bytes_equality_required": false,
+    "sorryAx": 0,
+    "warnings": 0
+  }
+}
