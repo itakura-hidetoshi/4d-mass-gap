@@ -1,0 +1,601 @@
+{
+  "canonical_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+  "canonical_head_at_observation": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+  "canonical_source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.lean",
+  "formal_pr": 7748,
+  "git_binding": {
+    "common_math_tree": "d79fb9d97245ba1a69cb3559eacedf18983541c4",
+    "common_tree": "b144c5ff6f895484fd7401eea9252b51005a529a",
+    "formal_head": "0a7a8b4446e15d254ad69eae5ef4417cda002d15",
+    "merge_method": "merge",
+    "merged_commit": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+    "parents": [
+      "b5b32a57f9a5de22008b80c410b805b3019fcd64",
+      "0a7a8b4446e15d254ad69eae5ef4417cda002d15"
+    ],
+    "source_equal_across_sandbox_formal_and_canonical": true,
+    "test_merge": "6342eb832154862fd11d65e5a5a8e1edf6a84478"
+  },
+  "independent": {
+    "artifacts": [
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626071548/zip",
+        "created_at": "2026-12-12T16:17:50Z",
+        "digest": "sha256:30c9dc1d5a2eab13fba74643c7db263cba1b7d1a089c1337f84c30d0196b01c1",
+        "expired": false,
+        "expires_at": "2027-03-12T16:13:32Z",
+        "id": 16626071548,
+        "name": "lean-fast-check-log",
+        "size_in_bytes": 217710,
+        "updated_at": "2026-12-12T16:17:50Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626071548",
+        "workflow_run": {
+          "head_branch": "formal/pz37bai-genuine-wilson-conditional-refresh-entropy-transport-v5-r2-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "0a7a8b4446e15d254ad69eae5ef4417cda002d15",
+          "id": 48996188661,
+          "repository_id": 1234470827
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625394053/zip",
+        "created_at": "2026-12-12T16:17:52Z",
+        "digest": "sha256:1d3005aef28023b57737220383006ddf06070dfafdef7c945a061aac5c2ff079",
+        "expired": false,
+        "expires_at": "2026-12-26T16:17:51Z",
+        "id": 16625394053,
+        "name": "lean-certified-leaf-delta-v1-48996188661-1",
+        "size_in_bytes": 605733,
+        "updated_at": "2026-12-12T16:17:52Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625394053",
+        "workflow_run": {
+          "head_branch": "formal/pz37bai-genuine-wilson-conditional-refresh-entropy-transport-v5-r2-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "0a7a8b4446e15d254ad69eae5ef4417cda002d15",
+          "id": 48996188661,
+          "repository_id": 1234470827
+        }
+      }
+    ],
+    "axiom_equality_verified": true,
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "d79fb9d97245ba1a69cb3559eacedf18983541c4",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "b144c5ff6f895484fd7401eea9252b51005a529a"
+    },
+    "canonical_base": "b5b32a57f9a5de22008b80c410b805b3019fcd64",
+    "declarations": 10,
+    "files": [
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c",
+        "sha256": "117bb0875c6193cc6dc3f230e9f5c7c20df7c0af64ca599efc502c6b5486f48b",
+        "size": 881189
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c.hash",
+        "sha256": "33eca84f01a201623f02e390b8329b57b9ebb0131d6ecd2b1382f39c01b95278",
+        "size": 16
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.setup.json",
+        "sha256": "37a8fc35babc6add53ec0262eb32ec7284c67803df7250f022cee0b502197134",
+        "size": 6059652
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean",
+        "sha256": "7433b61ca07d029f0ef20fcca7f8a8ee589a540b16cfe7ea1ea2dac095db1226",
+        "size": 61022
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean.hash",
+        "sha256": "486fe6b12b516a8c233a866c4c2b1a7b5cef33d52cca9d0394afae73c9616b31",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean",
+        "sha256": "44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1",
+        "size": 1068880
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean.hash",
+        "sha256": "9393401a59a867ac27ec4a7e4122d7a9a3dc900847a2ec4566d2887f64cd2545",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.trace",
+        "sha256": "e5959b3c4b82859d407d3d05b5fcf1da7216d2cea240f683b0f3c8db31e8f91f",
+        "size": 6518
+      }
+    ],
+    "formally_merged": false,
+    "head": "0a7a8b4446e15d254ad69eae5ef4417cda002d15",
+    "independent_ci_success": true,
+    "independent_olean_bytes": 1068880,
+    "independent_olean_sha256": "44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1",
+    "independent_runner_id": 1000449240,
+    "independent_runner_verified": true,
+    "job_id": 150701839421,
+    "log_sha256": "8a92c5c62feeaf617ce8cbb6f076ffd410aeb048d82754eb9a1342df48085471",
+    "new_errors": 0,
+    "new_warnings": 0,
+    "olean_byte_equality_required": false,
+    "receipt_sha256": "eb1f6e62b8cb75ed4123301a4ddaa4803621e8b87fd2f8ab35e15963488b2700",
+    "run_id": 48996188661,
+    "sandbox_olean_bytes": 1076568,
+    "sandbox_runner_id": 1000449237,
+    "schema": "BAI_R2_INDEPENDENT_ACTUAL_ARTIFACT_AUDIT_V1",
+    "sorryAx": 0,
+    "source_blob": "0b3e611bfba334aa79c7df3219be6c39cb6e68f8",
+    "source_sha256": "e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff",
+    "test_merge": "6342eb832154862fd11d65e5a5a8e1edf6a84478",
+    "verified_delta_files": 8
+  },
+  "independent_log_excerpt": {
+    "axiom_rows": [
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "full_log_bytes": 3515444,
+    "full_log_sha256": "8a92c5c62feeaf617ce8cbb6f076ffd410aeb048d82754eb9a1342df48085471",
+    "scope": "Only the ten BAI axiom rows; the full log was separately audited"
+  },
+  "merged_at_utc": "2026-12-12T16:20:44Z",
+  "next_unproved_candidate": {
+    "remaining_obstruction": "Observable-change entropy and the cross term in the three-point entropy identity still require control.",
+    "statement": "For the same positive fibre observable, Contrast(m_U,m_V) <= 2*(Alpha-1)^2*Ent_LawV(g).",
+    "status": "UNVERIFIED_RESEARCH_CANDIDATE"
+  },
+  "observed_at_utc": "2026-12-12 16:27:24 UTC",
+  "publication": {
+    "artifact": {
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626950829/zip",
+      "created_at": "2026-12-12T16:25:47Z",
+      "digest": "sha256:834cd8265191a155d74283c286d4290dec51667ed10ccb50c62a09b4d6c0b7a6",
+      "expired": false,
+      "expires_at": "2027-01-11T16:25:42Z",
+      "id": 16626950829,
+      "name": "lean-certified-merge-relay-v1-receipt",
+      "size_in_bytes": 3027,
+      "updated_at": "2026-12-12T16:25:47Z",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16626950829",
+      "workflow_run": {
+        "head_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+        "head_repository_id": 1234470827,
+        "head_sha": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+        "id": 48996942513,
+        "repository_id": 1234470827
+      }
+    },
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "d79fb9d97245ba1a69cb3559eacedf18983541c4",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "b144c5ff6f895484fd7401eea9252b51005a529a"
+    },
+    "cache_validation": "exact_no_build_imports_success",
+    "canonical_publication_success": true,
+    "declarations": 10,
+    "formal_head": "0a7a8b4446e15d254ad69eae5ef4417cda002d15",
+    "fresh_lean_build_performed_at_publication": false,
+    "independent_delta_reused": true,
+    "independent_olean_bytes": 1068880,
+    "independent_olean_sha256": "44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1",
+    "job_id": 150704287556,
+    "merged_commit": "af3f19c4b8074895bff61d6563e87a2179aef29f",
+    "merged_tree_matches_independent": true,
+    "pr": 7748,
+    "published_receipt_sha256": "f7b17ecd7c7d7989e3aeaf9bf9b4f5b1dc68fc4cfdc89dabcc7ee770be654dec",
+    "run_id": 48996942513,
+    "schema": "BAI_R2_CANONICAL_PUBLICATION_ACTUAL_ARTIFACT_AUDIT_V1",
+    "source_blob": "0b3e611bfba334aa79c7df3219be6c39cb6e68f8",
+    "source_sha256": "e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff",
+    "test_merge": "6342eb832154862fd11d65e5a5a8e1edf6a84478",
+    "verified_receipt_sha256": "feee5c40c262bd4b02fd9de2b29f204dab5a868b22cf86234af51653f8d738e8"
+  },
+  "raw_text_evidence": [
+    {
+      "bytes": 11204,
+      "content": "{\n  \"accounted_declarations\": 10,\n  \"all_diagnostics\": [\n    {\n      \"column\": 46,\n      \"lean_tags\": null,\n      \"line\": 249,\n      \"message\": \"Application type mismatch: The argument\\n  h\\nhas type\\n  |∫ (x : ↥{e} → ↥G), (fun x => g (Patch {e} V x)) x ∂Law beta {e} U - R beta {e} g V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nbut is expected to have type\\n  |∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nin the application\\n  add_le_add abs_integral_le_integral_abs h\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"error\"\n    },\n    {\n      \"column\": 3,\n      \"lean_tags\": null,\n      \"line\": 47,\n      \"message\": \"Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\\n\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"warning\"\n    },\n    {\n      \"column\": 11,\n      \"lean_tags\": null,\n      \"line\": 82,\n      \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"warning\"\n    },\n    {\n      \"column\": 11,\n      \"lean_tags\": null,\n      \"line\": 82,\n      \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"warning\"\n    },\n    {\n      \"column\": 7,\n      \"lean_tags\": null,\n      \"line\": 148,\n      \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"warning\"\n    },\n    {\n      \"column\": 7,\n      \"lean_tags\": null,\n      \"line\": 148,\n      \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"warning\"\n    },\n    {\n      \"column\": 11,\n      \"lean_tags\": null,\n      \"line\": 199,\n      \"message\": \"Tactic `rewrite` failed: Did not find an occurrence of the pattern\\n  |?a * ?b|\\nin the target expression\\n  (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\\n\\nbeta : ℝ\\nS : Finset IE\\nA U V : IE → ↥G\\ne f : IE\\nhU : Ext S A U\\nhV : Ext S A V\\nhUV : ∀ (j : IE), j ≠ f → U j = V j\\ng : (↥{e} → ↥G) → ℝ\\nhg : Continuous g\\na : ℝ\\nha : 0 < a\\nhlo : ∀ (x : ↥{e} → ↥G), a ≤ g x\\nm : ℝ := ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nc : ℝ := Alpha beta S A e f - 1\\nk : (↥{e} → ↥G) → ℝ := fun x => g x - m\\nq : (↥{e} → ↥G) → ℝ := Ratio beta e U V\\nhc : 0 ≤ c\\nhk : Continuous k\\nhq : Continuous q\\nhi : Integrable k (Law beta {e} V)\\nhj : Integrable (fun x => q x * k x) (Law beta {e} V)\\nhsub :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), q x * k x ∂Law beta {e} V - ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} V\\nhe : ∀ (W : IE → ↥G), ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} W = ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} W - m\\nhcenter :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nhab : Integrable (fun x => |(q x - 1) * k x|) (Law beta {e} V)\\nx : ↥{e} → ↥G\\n⊢ (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\",\n      \"origin\": \"real_lean_mcp\",\n      \"severity\": \"error\"\n    }\n  ],\n  \"complete\": true,\n  \"expected_declarations\": 10,\n  \"last_audit_line\": 263,\n  \"observed_scope\": [\n    1,\n    263\n  ],\n  \"origin\": \"real_lean_mcp\",\n  \"partial\": false,\n  \"proof_authority\": false,\n  \"rows\": [\n    {\n      \"audit_line\": 254,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 42,\n      \"diagnostics\": [\n        {\n          \"column\": 3,\n          \"lean_tags\": null,\n          \"line\": 47,\n          \"message\": \"Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\\n\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"warning\"\n        }\n      ],\n      \"end_line\": 48,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n      \"status\": \"DIAGNOSTIC_PRESENT\"\n    },\n    {\n      \"audit_line\": 255,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 49,\n      \"diagnostics\": [\n        {\n          \"column\": 11,\n          \"lean_tags\": null,\n          \"line\": 82,\n          \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"warning\"\n        },\n        {\n          \"column\": 11,\n          \"lean_tags\": null,\n          \"line\": 82,\n          \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"warning\"\n        }\n      ],\n      \"end_line\": 96,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n      \"status\": \"DIAGNOSTIC_PRESENT\"\n    },\n    {\n      \"audit_line\": 256,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 97,\n      \"diagnostics\": [],\n      \"end_line\": 105,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 257,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 106,\n      \"diagnostics\": [],\n      \"end_line\": 112,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 258,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 113,\n      \"diagnostics\": [],\n      \"end_line\": 137,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 259,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 138,\n      \"diagnostics\": [\n        {\n          \"column\": 7,\n          \"lean_tags\": null,\n          \"line\": 148,\n          \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"warning\"\n        },\n        {\n          \"column\": 7,\n          \"lean_tags\": null,\n          \"line\": 148,\n          \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"warning\"\n        }\n      ],\n      \"end_line\": 149,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n      \"status\": \"DIAGNOSTIC_PRESENT\"\n    },\n    {\n      \"audit_line\": 260,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\",\n        \"sorryAx\"\n      ],\n      \"declaration_line\": 150,\n      \"diagnostics\": [\n        {\n          \"column\": 11,\n          \"lean_tags\": null,\n          \"line\": 199,\n          \"message\": \"Tactic `rewrite` failed: Did not find an occurrence of the pattern\\n  |?a * ?b|\\nin the target expression\\n  (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\\n\\nbeta : ℝ\\nS : Finset IE\\nA U V : IE → ↥G\\ne f : IE\\nhU : Ext S A U\\nhV : Ext S A V\\nhUV : ∀ (j : IE), j ≠ f → U j = V j\\ng : (↥{e} → ↥G) → ℝ\\nhg : Continuous g\\na : ℝ\\nha : 0 < a\\nhlo : ∀ (x : ↥{e} → ↥G), a ≤ g x\\nm : ℝ := ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nc : ℝ := Alpha beta S A e f - 1\\nk : (↥{e} → ↥G) → ℝ := fun x => g x - m\\nq : (↥{e} → ↥G) → ℝ := Ratio beta e U V\\nhc : 0 ≤ c\\nhk : Continuous k\\nhq : Continuous q\\nhi : Integrable k (Law beta {e} V)\\nhj : Integrable (fun x => q x * k x) (Law beta {e} V)\\nhsub :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), q x * k x ∂Law beta {e} V - ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} V\\nhe : ∀ (W : IE → ↥G), ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} W = ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} W - m\\nhcenter :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nhab : Integrable (fun x => |(q x - 1) * k x|) (Law beta {e} V)\\nx : ↥{e} → ↥G\\n⊢ (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"error\"\n        }\n      ],\n      \"end_line\": 205,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n      \"status\": \"AXIOM_OBSTRUCTION\"\n    },\n    {\n      \"audit_line\": 261,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 206,\n      \"diagnostics\": [],\n      \"end_line\": 213,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 262,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 214,\n      \"diagnostics\": [],\n      \"end_line\": 229,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 263,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\",\n        \"sorryAx\"\n      ],\n      \"declaration_line\": 230,\n      \"diagnostics\": [\n        {\n          \"column\": 46,\n          \"lean_tags\": null,\n          \"line\": 249,\n          \"message\": \"Application type mismatch: The argument\\n  h\\nhas type\\n  |∫ (x : ↥{e} → ↥G), (fun x => g (Patch {e} V x)) x ∂Law beta {e} U - R beta {e} g V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nbut is expected to have type\\n  |∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nin the application\\n  add_le_add abs_integral_le_integral_abs h\",\n          \"origin\": \"real_lean_mcp\",\n          \"severity\": \"error\"\n        }\n      ],\n      \"end_line\": 253,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\",\n      \"status\": \"AXIOM_OBSTRUCTION\"\n    }\n  ],\n  \"source_lines\": 263,\n  \"source_sha256\": \"ae0064fc9236fd556d21a19daa85ab35b4dbf42573bd6d8091d43777494f8953\",\n  \"still_elaborating_lines\": null,\n  \"terminal\": true\n}\n",
+      "path": "r1/full-source-evaluation.json",
+      "sha256": "d461e709b9693301d151c320227777743c20ef86729d0cd43ee78fd270d8de4e"
+    },
+    {
+      "bytes": 13213,
+      "content": "{\n  \"id\": 3,\n  \"jsonrpc\": \"2.0\",\n  \"result\": {\n    \"content\": [\n      {\n        \"text\": \"{\\n  \\\"partial\\\": false,\\n  \\\"still_elaborating_lines\\\": null,\\n  \\\"success\\\": false,\\n  \\\"timed_out\\\": false,\\n  \\\"items\\\": [\\n    {\\n      \\\"severity\\\": \\\"error\\\",\\n      \\\"message\\\": \\\"Application type mismatch: The argument\\\\n  h\\\\nhas type\\\\n  |∫ (x : ↥{e} → ↥G), (fun x => g (Patch {e} V x)) x ∂Law beta {e} U - R beta {e} g V| ≤\\\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\\\nbut is expected to have type\\\\n  |∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} V| ≤\\\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\\\nin the application\\\\n  add_le_add abs_integral_le_integral_abs h\\\",\\n      \\\"line\\\": 249,\\n      \\\"column\\\": 46,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 254,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 255,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 256,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 257,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 258,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 259,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext,\\\\n sorryAx,\\\\n Classical.choice,\\\\n Quot.sound]\\\",\\n      \\\"line\\\": 260,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 261,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 262,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext,\\\\n sorryAx,\\\\n Classical.choice,\\\\n Quot.sound]\\\",\\n      \\\"line\\\": 263,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"warning\\\",\\n      \\\"message\\\": \\\"Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\\\\n\\\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\\\",\\n      \\\"line\\\": 47,\\n      \\\"column\\\": 3,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"warning\\\",\\n      \\\"message\\\": \\\"this tactic is never executed\\\\n\\\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\\\",\\n      \\\"line\\\": 82,\\n      \\\"column\\\": 11,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"warning\\\",\\n      \\\"message\\\": \\\"'ring' tactic does nothing\\\\n\\\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\\",\\n      \\\"line\\\": 82,\\n      \\\"column\\\": 11,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"warning\\\",\\n      \\\"message\\\": \\\"this tactic is never executed\\\\n\\\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\\\",\\n      \\\"line\\\": 148,\\n      \\\"column\\\": 7,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"warning\\\",\\n      \\\"message\\\": \\\"'ring' tactic does nothing\\\\n\\\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\\",\\n      \\\"line\\\": 148,\\n      \\\"column\\\": 7,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"error\\\",\\n      \\\"message\\\": \\\"Tactic `rewrite` failed: Did not find an occurrence of the pattern\\\\n  |?a * ?b|\\\\nin the target expression\\\\n  (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\\\\n\\\\nbeta : ℝ\\\\nS : Finset IE\\\\nA U V : IE → ↥G\\\\ne f : IE\\\\nhU : Ext S A U\\\\nhV : Ext S A V\\\\nhUV : ∀ (j : IE), j ≠ f → U j = V j\\\\ng : (↥{e} → ↥G) → ℝ\\\\nhg : Continuous g\\\\na : ℝ\\\\nha : 0 < a\\\\nhlo : ∀ (x : ↥{e} → ↥G), a ≤ g x\\\\nm : ℝ := ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\\\nc : ℝ := Alpha beta S A e f - 1\\\\nk : (↥{e} → ↥G) → ℝ := fun x => g x - m\\\\nq : (↥{e} → ↥G) → ℝ := Ratio beta e U V\\\\nhc : 0 ≤ c\\\\nhk : Continuous k\\\\nhq : Continuous q\\\\nhi : Integrable k (Law beta {e} V)\\\\nhj : Integrable (fun x => q x * k x) (Law beta {e} V)\\\\nhsub :\\\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\\\n    ∫ (x : ↥{e} → ↥G), q x * k x ∂Law beta {e} V - ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} V\\\\nhe : ∀ (W : IE → ↥G), ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} W = ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} W - m\\\\nhcenter :\\\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\\\n    ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\\\nhab : Integrable (fun x => |(q x - 1) * k x|) (Law beta {e} V)\\\\nx : ↥{e} → ↥G\\\\n⊢ (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\\\",\\n      \\\"line\\\": 199,\\n      \\\"column\\\": 11,\\n      \\\"lean_tags\\\": null\\n    }\\n  ],\\n  \\\"failed_dependencies\\\": []\\n}\",\n        \"type\": \"text\"\n      }\n    ],\n    \"isError\": false,\n    \"structuredContent\": {\n      \"result\": {\n        \"failed_dependencies\": [],\n        \"items\": [\n          {\n            \"column\": 46,\n            \"lean_tags\": null,\n            \"line\": 249,\n            \"message\": \"Application type mismatch: The argument\\n  h\\nhas type\\n  |∫ (x : ↥{e} → ↥G), (fun x => g (Patch {e} V x)) x ∂Law beta {e} U - R beta {e} g V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nbut is expected to have type\\n  |∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g (Patch {e} V x) ∂Law beta {e} V| ≤\\n    (Alpha beta S A e f - 1) * √(2 * R beta {e} g V * BE beta {e} g V)\\nin the application\\n  add_le_add abs_integral_le_integral_abs h\",\n            \"severity\": \"error\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 254,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 255,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 256,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 257,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 258,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 259,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 260,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext,\\n sorryAx,\\n Classical.choice,\\n Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 261,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 262,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 263,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext,\\n sorryAx,\\n Classical.choice,\\n Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 3,\n            \"lean_tags\": null,\n            \"line\": 47,\n            \"message\": \"Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\\n\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\",\n            \"severity\": \"warning\"\n          },\n          {\n            \"column\": 11,\n            \"lean_tags\": null,\n            \"line\": 82,\n            \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n            \"severity\": \"warning\"\n          },\n          {\n            \"column\": 11,\n            \"lean_tags\": null,\n            \"line\": 82,\n            \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n            \"severity\": \"warning\"\n          },\n          {\n            \"column\": 7,\n            \"lean_tags\": null,\n            \"line\": 148,\n            \"message\": \"this tactic is never executed\\n\\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\",\n            \"severity\": \"warning\"\n          },\n          {\n            \"column\": 7,\n            \"lean_tags\": null,\n            \"line\": 148,\n            \"message\": \"'ring' tactic does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\",\n            \"severity\": \"warning\"\n          },\n          {\n            \"column\": 11,\n            \"lean_tags\": null,\n            \"line\": 199,\n            \"message\": \"Tactic `rewrite` failed: Did not find an occurrence of the pattern\\n  |?a * ?b|\\nin the target expression\\n  (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\\n\\nbeta : ℝ\\nS : Finset IE\\nA U V : IE → ↥G\\ne f : IE\\nhU : Ext S A U\\nhV : Ext S A V\\nhUV : ∀ (j : IE), j ≠ f → U j = V j\\ng : (↥{e} → ↥G) → ℝ\\nhg : Continuous g\\na : ℝ\\nha : 0 < a\\nhlo : ∀ (x : ↥{e} → ↥G), a ≤ g x\\nm : ℝ := ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nc : ℝ := Alpha beta S A e f - 1\\nk : (↥{e} → ↥G) → ℝ := fun x => g x - m\\nq : (↥{e} → ↥G) → ℝ := Ratio beta e U V\\nhc : 0 ≤ c\\nhk : Continuous k\\nhq : Continuous q\\nhi : Integrable k (Law beta {e} V)\\nhj : Integrable (fun x => q x * k x) (Law beta {e} V)\\nhsub :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), q x * k x ∂Law beta {e} V - ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} V\\nhe : ∀ (W : IE → ↥G), ∫ (x : ↥{e} → ↥G), k x ∂Law beta {e} W = ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} W - m\\nhcenter :\\n  ∫ (x : ↥{e} → ↥G), (q x - 1) * k x ∂Law beta {e} V =\\n    ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} U - ∫ (x : ↥{e} → ↥G), g x ∂Law beta {e} V\\nhab : Integrable (fun x => |(q x - 1) * k x|) (Law beta {e} V)\\nx : ↥{e} → ↥G\\n⊢ (fun x => |(q x - 1) * k x|) x ≤ (fun x => c * |k x|) x\",\n            \"severity\": \"error\"\n          }\n        ],\n        \"partial\": false,\n        \"still_elaborating_lines\": null,\n        \"success\": false,\n        \"timed_out\": false\n      }\n    }\n  }\n}\n",
+      "path": "r1/mcp-observation-1.json",
+      "sha256": "f6f5618bd112dfde4556d2d37b17b4948e05c45a7bf63ff0f90f8853b36d8101"
+    },
+    {
+      "bytes": 1151,
+      "content": "{\n  \"axioms\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"candidate\": \"BAIR1A0\",\n  \"source_sha256\": \"ae0064fc9236fd556d21a19daa85ab35b4dbf42573bd6d8091d43777494f8953\"\n}\n",
+      "path": "r1/observed-axiom-preservation.json",
+      "sha256": "548530d5c7009993f0721a1cc2e880a00c7987713e522db204a32213f6314ebe"
+    },
+    {
+      "bytes": 6322,
+      "content": "{\n  \"canonical\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"compact_digest\": \"c0438be0dbec2f8625bfaf2403ec0f293878b53d3b132471a5ccd9eaf0e0bdfe\",\n  \"compact_files_verified\": 55,\n  \"complete_terminal_real_mcp\": true,\n  \"current_candidate_lean_certified\": false,\n  \"declarations\": 10,\n  \"direct_lean_called\": false,\n  \"errors\": 2,\n  \"failed_axiom_obstructions\": [\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\"\n  ],\n  \"failed_candidate_promoted\": false,\n  \"failed_job\": 150669001735,\n  \"failed_run\": 48985828221,\n  \"failed_sorryAx_rows\": 2,\n  \"full_digest\": \"cb1f69bae8e7f1b06609c22ba530b75871871902e9abaeb378ad66a6a7385091\",\n  \"full_index_verified\": 55,\n  \"head\": \"36612f0e22b10ef0e05ef9789f49c2d0867020bb\",\n  \"historical_actual_archives_rechecked\": true,\n  \"historical_receipts\": {\n    \"azo-r1-repair-replay.json\": \"58e0ca8f2f995469a3f7e3640fc5840e1d27e50e14d22c758a8d844ac6f5057b\",\n    \"azp-parent-replay.json\": \"f2d5a9c8dffdb9f1c99030f60cb89704d05ffe12f2e9ebdb5f1ee1aee22e3621\",\n    \"azq-parent-replay.json\": \"eb7775b7b99e074c05fbf0b7b454260b08f8bbb2184e640b8b973594f57b6df7\",\n    \"azq-r1-repair-replay.json\": \"05e5a3e3a00fce066033dedbf707b18179830eb501aca4fe69b6bcd511460558\",\n    \"azr-parent-replay.json\": \"2b5334084ae3d45946f4396d0ae7d82a19279a8dfd5d9dca37713bd2c92a1031\",\n    \"azr-r1-decoder-replay.json\": \"653c3d60431b83ead8671afb6e252dbf365d5d334fe0517e7e13667957def4c6\",\n    \"azr-r1-infrastructure-replay.json\": \"68f3071c9791153de7082ec027e5c4144fb97ced23203a63322566f5a89bb827\",\n    \"azs-parent-replay.json\": \"a1678e89e227c35d5bad60961b2061bffc4111078661b332aa0ab17ede34eb5b\",\n    \"azt-parent-replay.json\": \"005dbd8184c11c58e4c77a7d02cec4f1d01ac079147810fcad5888d1dc1e0f1e\",\n    \"azu-parent-replay.json\": \"89bd65a1824ffdfe6d2c60facf34b78566370c9c8f4905cb957d7b1f87279b0d\",\n    \"azu-r1-repair-replay.json\": \"6b703029638944fe86593f72e70f812a64a71b6487b7f7886cc6e48b596ac71f\",\n    \"azv-parent-replay.json\": \"50c1fa78a4c126235ca7d8a206d100e09f9cfc1c15a4d7c72c525074e1a1f61c\",\n    \"azv-r1-failure-replay.json\": \"66cbb1f15bec5159b58931a0246532bc092fe3729bb1ddce0009cf6fea125ec3\",\n    \"azw-parent-replay.json\": \"3f716446fcb636d5dec5abb6a8ded9f606647540740a016e8b6e03093de6f904\",\n    \"azw-r1-infrastructure-replay.json\": \"3ae586b1d99457ad9be6a25651d38a0ae08c5bdfe6bd05dae064102c04db5f5b\",\n    \"azw-r2-failure-replay.json\": \"c1e9c07669f535ab63cf1557e01b06f72baefe502bc5e361fa90841f993fc9e6\",\n    \"azw-r3-failure-replay.json\": \"db4dcc682976870077fbfbf1d3f511084dca17d833dfcf202564600641dfa3a1\",\n    \"azx-parent-replay.json\": \"1e64ab4e6f5ca299ebf5924c62e8930947ffab34b9be4055c880690b5810ef76\",\n    \"azx-r1-failure-replay.json\": \"c8605af60806ee95ff724c598a0b07c7502d0acde8cda29d5b949a991cc1e511\",\n    \"azy-parent-replay.json\": \"0ec48dc6ee8e1cbe8370b59297fb279021ce4b187debcb2b0e76c2416ecb1365\",\n    \"azy-r1-failure-replay.json\": \"dc2514fe27c5b27716919c31f346b509d5635e1324988f44cc2a988856923f2e\",\n    \"azy-r2-failure-replay.json\": \"69506cb669849b6b0e333f4e91e7f796753cbeaca0e2a979af45452e6a139e37\",\n    \"azz-parent-replay.json\": \"479100aa7fd24855cf60cb345369ecdf591f0612a0fb5531bff64662fe88e721\",\n    \"baa-parent-replay.json\": \"aa4016ac3c12f21aa3c770cbdd3375539c907cea3a2a54a647ecc036b4c84676\",\n    \"baa-r1-failure-replay.json\": \"520478392cd1bed99c8ed38f2dda89498030e1419bfd4851a8d57017f74e124f\",\n    \"bab-parent-replay.json\": \"a36ddc5df1537c949bd92875e1e6525a15c19c8b2adf125326be9b77973a9505\",\n    \"bab-r1-failure-replay.json\": \"e1a833c90075d0fdc13ea6a1aa677a1dbe6742d3a380269787c79dd052b1431b\",\n    \"bac-parent-replay.json\": \"25bb685b6d93d41070e6441a675ed17b77163609ee2508d186217bb8df235f03\",\n    \"bad-parent-replay.json\": \"9e0a5807e8d975dcc9f6bae9c6af1fc893f9e6dd6695a215216a105a9dbfb554\",\n    \"bad-r1-failure-replay.json\": \"92517134cc98844bfefec46ee87e8a919e3cc866a5ac2dbd62498379b43aa327\",\n    \"bae-parent-replay.json\": \"8aeb4ca7dbaa53cc85932d8379064535f7e2c143917d6c67d04d73a488e1ba15\",\n    \"bae-r1-failure-replay.json\": \"be80833499764646641d6c2e9307904a80560e54d382ac471f7db263c9c3665c\",\n    \"baf-parent-replay.json\": \"f01950903c07bb192cdee12a8a3e20e9385ad8460e9a340a7e84a8b8f5e43ee7\",\n    \"baf-r1-failure-replay.json\": \"00f4566ff979fe08b4049d4500b232753126cffe0d4ac60fc35d96215ff2e2d3\",\n    \"baf-r2-failure-replay.json\": \"5aaeb7fcdec3c9606cb1c0862ef88ff2209b8c8c6b99137dc940f93716cc768a\",\n    \"bag-parent-replay.json\": \"2dc13aa705da1d1779ae0cfffc94b711ae981e158ebf2bcb14fabfff31c63308\",\n    \"bag-r1-infrastructure-replay.json\": \"365c87e471621efc3aa7d9fb8b6dc08f65ad682e2c9b9ca81ea0a5cf49b99c25\",\n    \"bah-parent-replay.json\": \"556e879c60462c76efff474ff970b9227cdc03ad69250358cb6dab77134d7689\",\n    \"bah-r1-failure-replay.json\": \"a45cd21d34718bc90dcebadf82f1fab730e58d5e19f28a0bb4d38fac84963a2b\"\n  },\n  \"new_source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n  \"proof_only_repairs\": 5,\n  \"protected_axioms\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"repaired_source_blob\": \"0b3e611bfba334aa79c7df3219be6c39cb6e68f8\",\n  \"repaired_source_lines\": 263,\n  \"schema\": \"BAI_R1_FAILURE_REPLAY_V1\",\n  \"source_blob\": \"abbbf160a1fa8df58f6a7edfcdaf73864a416772\",\n  \"source_lines\": 263,\n  \"source_sha256\": \"ae0064fc9236fd556d21a19daa85ab35b4dbf42573bd6d8091d43777494f8953\",\n  \"theorem_contract_preserved\": true,\n  \"warnings\": 5\n}\n",
+      "path": "r2/bai-r1-failure-replay.json",
+      "sha256": "34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464"
+    },
+    {
+      "bytes": 3700,
+      "content": "{\n  \"accounted_declarations\": 10,\n  \"all_diagnostics\": [],\n  \"complete\": true,\n  \"expected_declarations\": 10,\n  \"last_audit_line\": 263,\n  \"observed_scope\": [\n    1,\n    263\n  ],\n  \"origin\": \"real_lean_mcp\",\n  \"partial\": false,\n  \"proof_authority\": false,\n  \"rows\": [\n    {\n      \"audit_line\": 254,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 42,\n      \"diagnostics\": [],\n      \"end_line\": 48,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 255,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 49,\n      \"diagnostics\": [],\n      \"end_line\": 95,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 256,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 96,\n      \"diagnostics\": [],\n      \"end_line\": 104,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 257,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 105,\n      \"diagnostics\": [],\n      \"end_line\": 111,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 258,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 112,\n      \"diagnostics\": [],\n      \"end_line\": 136,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 259,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 137,\n      \"diagnostics\": [],\n      \"end_line\": 147,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 260,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 148,\n      \"diagnostics\": [],\n      \"end_line\": 204,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 261,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 205,\n      \"diagnostics\": [],\n      \"end_line\": 212,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 262,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 213,\n      \"diagnostics\": [],\n      \"end_line\": 228,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 263,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 229,\n      \"diagnostics\": [],\n      \"end_line\": 253,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    }\n  ],\n  \"source_lines\": 263,\n  \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n  \"still_elaborating_lines\": null,\n  \"terminal\": true\n}\n",
+      "path": "r2/full-source-evaluation.json",
+      "sha256": "8be2ff083fb90108f3e367542ad58f0291e89c26e7f4c7d87927c4d2b39ee100"
+    },
+    {
+      "bytes": 3643,
+      "content": "{\n  \"accounted_declarations\": 10,\n  \"all_diagnostics\": [],\n  \"complete\": true,\n  \"expected_declarations\": 10,\n  \"last_audit_line\": 263,\n  \"observed_scope\": [\n    1,\n    263\n  ],\n  \"origin\": \"direct_lean\",\n  \"proof_authority\": false,\n  \"rows\": [\n    {\n      \"audit_line\": 254,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 42,\n      \"diagnostics\": [],\n      \"end_line\": 48,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 255,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 49,\n      \"diagnostics\": [],\n      \"end_line\": 95,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 256,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 96,\n      \"diagnostics\": [],\n      \"end_line\": 104,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 257,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 105,\n      \"diagnostics\": [],\n      \"end_line\": 111,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 258,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 112,\n      \"diagnostics\": [],\n      \"end_line\": 136,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 259,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 137,\n      \"diagnostics\": [],\n      \"end_line\": 147,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 260,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 148,\n      \"diagnostics\": [],\n      \"end_line\": 204,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 261,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 205,\n      \"diagnostics\": [],\n      \"end_line\": 212,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 262,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 213,\n      \"diagnostics\": [],\n      \"end_line\": 228,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    },\n    {\n      \"audit_line\": 263,\n      \"axioms\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"declaration_line\": 229,\n      \"diagnostics\": [],\n      \"end_line\": 253,\n      \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\",\n      \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n    }\n  ],\n  \"source_lines\": 263,\n  \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n  \"terminal\": true\n}\n",
+      "path": "r2/direct-full-source-evaluation.json",
+      "sha256": "f788c95dfadd343fd400dae16880d240d326045edc700c8d82ce296fae8abb62"
+    },
+    {
+      "bytes": 5850,
+      "content": "{\n  \"id\": 3,\n  \"jsonrpc\": \"2.0\",\n  \"result\": {\n    \"content\": [\n      {\n        \"text\": \"{\\n  \\\"partial\\\": false,\\n  \\\"still_elaborating_lines\\\": null,\\n  \\\"success\\\": true,\\n  \\\"timed_out\\\": false,\\n  \\\"items\\\": [\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 254,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 255,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 256,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 257,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 258,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 259,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 260,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 261,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 262,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    },\\n    {\\n      \\\"severity\\\": \\\"info\\\",\\n      \\\"message\\\": \\\"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\\\",\\n      \\\"line\\\": 263,\\n      \\\"column\\\": 1,\\n      \\\"lean_tags\\\": null\\n    }\\n  ],\\n  \\\"failed_dependencies\\\": []\\n}\",\n        \"type\": \"text\"\n      }\n    ],\n    \"isError\": false,\n    \"structuredContent\": {\n      \"result\": {\n        \"failed_dependencies\": [],\n        \"items\": [\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 254,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 255,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 256,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 257,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 258,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 259,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 260,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 261,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 262,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          },\n          {\n            \"column\": 1,\n            \"lean_tags\": null,\n            \"line\": 263,\n            \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n            \"severity\": \"info\"\n          }\n        ],\n        \"partial\": false,\n        \"still_elaborating_lines\": null,\n        \"success\": true,\n        \"timed_out\": false\n      }\n    }\n  }\n}\n",
+      "path": "r2/mcp-observation-1.json",
+      "sha256": "60a6d837c2724fed8ef3d6877ce64c14f2b40d27708a3229fe187c0e95399cec"
+    },
+    {
+      "bytes": 1118,
+      "content": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "path": "r2/direct.log",
+      "sha256": "771ae86688d0beb467b2f4fa39afbe30dbd57fa755166541be04ccfdaec69602"
+    },
+    {
+      "bytes": 13248,
+      "content": "{\n  \"blob\": \"0b3e611bfba334aa79c7df3219be6c39cb6e68f8\",\n  \"candidate\": \"BAIR2A0\",\n  \"complete\": true,\n  \"direct_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"direct_called\": true,\n  \"direct_diagnostics\": [],\n  \"direct_full_source_evaluation\": {\n    \"accounted_declarations\": 10,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 10,\n    \"last_audit_line\": 263,\n    \"observed_scope\": [\n      1,\n      263\n    ],\n    \"origin\": \"direct_lean\",\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 254,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 42,\n        \"diagnostics\": [],\n        \"end_line\": 48,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 255,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 49,\n        \"diagnostics\": [],\n        \"end_line\": 95,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 256,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 96,\n        \"diagnostics\": [],\n        \"end_line\": 104,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 257,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 105,\n        \"diagnostics\": [],\n        \"end_line\": 111,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 258,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 112,\n        \"diagnostics\": [],\n        \"end_line\": 136,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 259,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 137,\n        \"diagnostics\": [],\n        \"end_line\": 147,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 260,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 148,\n        \"diagnostics\": [],\n        \"end_line\": 204,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 261,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 205,\n        \"diagnostics\": [],\n        \"end_line\": 212,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 262,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 213,\n        \"diagnostics\": [],\n        \"end_line\": 228,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 263,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 229,\n        \"diagnostics\": [],\n        \"end_line\": 253,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 263,\n    \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n    \"terminal\": true\n  },\n  \"direct_gate\": \"SUCCESS\",\n  \"direct_log_sha256\": \"771ae86688d0beb467b2f4fa39afbe30dbd57fa755166541be04ccfdaec69602\",\n  \"direct_seconds\": 11.757,\n  \"exit_code\": 0,\n  \"full_source_evaluation\": {\n    \"accounted_declarations\": 10,\n    \"all_diagnostics\": [],\n    \"complete\": true,\n    \"expected_declarations\": 10,\n    \"last_audit_line\": 263,\n    \"observed_scope\": [\n      1,\n      263\n    ],\n    \"origin\": \"real_lean_mcp\",\n    \"partial\": false,\n    \"proof_authority\": false,\n    \"rows\": [\n      {\n        \"audit_line\": 254,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 42,\n        \"diagnostics\": [],\n        \"end_line\": 48,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 255,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 49,\n        \"diagnostics\": [],\n        \"end_line\": 95,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 256,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 96,\n        \"diagnostics\": [],\n        \"end_line\": 104,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 257,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 105,\n        \"diagnostics\": [],\n        \"end_line\": 111,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 258,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 112,\n        \"diagnostics\": [],\n        \"end_line\": 136,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 259,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 137,\n        \"diagnostics\": [],\n        \"end_line\": 147,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 260,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 148,\n        \"diagnostics\": [],\n        \"end_line\": 204,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 261,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 205,\n        \"diagnostics\": [],\n        \"end_line\": 212,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 262,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 213,\n        \"diagnostics\": [],\n        \"end_line\": 228,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      },\n      {\n        \"audit_line\": 263,\n        \"axioms\": [\n          \"Classical.choice\",\n          \"Quot.sound\",\n          \"propext\"\n        ],\n        \"declaration_line\": 229,\n        \"diagnostics\": [],\n        \"end_line\": 253,\n        \"name\": \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\",\n        \"status\": \"AXIOM_OBSERVED_STANDARD_ONLY\"\n      }\n    ],\n    \"source_lines\": 263,\n    \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n    \"still_elaborating_lines\": null,\n    \"terminal\": true\n  },\n  \"gate_order\": [\n    \"real_lean_mcp\",\n    \"direct_lean\",\n    \"output\"\n  ],\n  \"group\": \"BAI\",\n  \"independent_ci_success\": false,\n  \"mcp_audit\": {\n    \"audited_declarations\": [\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\",\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\"\n    ],\n    \"axioms\": {\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ],\n      \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n        \"Classical.choice\",\n        \"Quot.sound\",\n        \"propext\"\n      ]\n    },\n    \"error_count\": 0,\n    \"sorryAx\": false,\n    \"warning_count\": 0\n  },\n  \"mcp_called\": true,\n  \"mcp_diagnostics\": [],\n  \"mcp_gate\": \"SUCCESS\",\n  \"mcp_observation\": {\n    \"errors\": [],\n    \"partial\": false,\n    \"source_sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n    \"success\": true\n  },\n  \"mcp_seconds\": 30.247,\n  \"memory_promoted\": false,\n  \"sha256\": \"e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff\",\n  \"source_head\": \"2acecf70d295e6cfeb3f955df02b0caeff4a292f\",\n  \"source_promoted\": false,\n  \"status\": \"DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY\"\n}\n",
+      "path": "r2/green-receipt.json",
+      "sha256": "254c5a0fd3cc34d78e0a6da9286df848546c859b0c9788e6fb1eeab8f2c2dd6d"
+    },
+    {
+      "bytes": 4347,
+      "content": "{\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"d79fb9d97245ba1a69cb3559eacedf18983541c4\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"b144c5ff6f895484fd7401eea9252b51005a529a\"\n  },\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c\",\n      \"sha256\": \"117bb0875c6193cc6dc3f230e9f5c7c20df7c0af64ca599efc502c6b5486f48b\",\n      \"size\": 881189\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c.hash\",\n      \"sha256\": \"33eca84f01a201623f02e390b8329b57b9ebb0131d6ecd2b1382f39c01b95278\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.setup.json\",\n      \"sha256\": \"37a8fc35babc6add53ec0262eb32ec7284c67803df7250f022cee0b502197134\",\n      \"size\": 6059652\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean\",\n      \"sha256\": \"7433b61ca07d029f0ef20fcca7f8a8ee589a540b16cfe7ea1ea2dac095db1226\",\n      \"size\": 61022\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean.hash\",\n      \"sha256\": \"486fe6b12b516a8c233a866c4c2b1a7b5cef33d52cca9d0394afae73c9616b31\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean\",\n      \"sha256\": \"44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1\",\n      \"size\": 1068880\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean.hash\",\n      \"sha256\": \"9393401a59a867ac27ec4a7e4122d7a9a3dc900847a2ec4566d2887f64cd2545\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.trace\",\n      \"sha256\": \"e5959b3c4b82859d407d3d05b5fcf1da7216d2cea240f683b0f3c8db31e8f91f\",\n      \"size\": 6518\n    }\n  ],\n  \"head\": \"0a7a8b4446e15d254ad69eae5ef4417cda002d15\",\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.lean\"\n  ],\n  \"pr\": 7748,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48996188661,\n  \"schema\": 1,\n  \"test_merge\": \"6342eb832154862fd11d65e5a5a8e1edf6a84478\"\n}\n",
+      "path": "independent/receipt.json",
+      "sha256": "eb1f6e62b8cb75ed4123301a4ddaa4803621e8b87fd2f8ab35e15963488b2700"
+    },
+    {
+      "bytes": 4668,
+      "content": "{\n  \"artifact_digest\": \"sha256:1d3005aef28023b57737220383006ddf06070dfafdef7c945a061aac5c2ff079\",\n  \"artifact_id\": 16625394053,\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"d79fb9d97245ba1a69cb3559eacedf18983541c4\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"b144c5ff6f895484fd7401eea9252b51005a529a\"\n  },\n  \"cache_base\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"cache_proof_run\": 48982820609,\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c\",\n      \"sha256\": \"117bb0875c6193cc6dc3f230e9f5c7c20df7c0af64ca599efc502c6b5486f48b\",\n      \"size\": 881189\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c.hash\",\n      \"sha256\": \"33eca84f01a201623f02e390b8329b57b9ebb0131d6ecd2b1382f39c01b95278\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.setup.json\",\n      \"sha256\": \"37a8fc35babc6add53ec0262eb32ec7284c67803df7250f022cee0b502197134\",\n      \"size\": 6059652\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean\",\n      \"sha256\": \"7433b61ca07d029f0ef20fcca7f8a8ee589a540b16cfe7ea1ea2dac095db1226\",\n      \"size\": 61022\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean.hash\",\n      \"sha256\": \"486fe6b12b516a8c233a866c4c2b1a7b5cef33d52cca9d0394afae73c9616b31\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean\",\n      \"sha256\": \"44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1\",\n      \"size\": 1068880\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean.hash\",\n      \"sha256\": \"9393401a59a867ac27ec4a7e4122d7a9a3dc900847a2ec4566d2887f64cd2545\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.trace\",\n      \"sha256\": \"e5959b3c4b82859d407d3d05b5fcf1da7216d2cea240f683b0f3c8db31e8f91f\",\n      \"size\": 6518\n    }\n  ],\n  \"head\": \"0a7a8b4446e15d254ad69eae5ef4417cda002d15\",\n  \"independent_job_id\": 150701839421,\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.lean\"\n  ],\n  \"merged_commit\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"pr\": 7748,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48996188661,\n  \"schema\": 1,\n  \"test_merge\": \"6342eb832154862fd11d65e5a5a8e1edf6a84478\"\n}\n",
+      "path": "publication/verified-receipt.json",
+      "sha256": "feee5c40c262bd4b02fd9de2b29f204dab5a868b22cf86234af51653f8d738e8"
+    },
+    {
+      "bytes": 4724,
+      "content": "{\n  \"artifact_digest\": \"sha256:1d3005aef28023b57737220383006ddf06070dfafdef7c945a061aac5c2ff079\",\n  \"artifact_id\": 16625394053,\n  \"attempt\": 1,\n  \"audit\": {\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl\": [\n      \"Classical.choice\",\n      \"Quot.sound\",\n      \"propext\"\n    ]\n  },\n  \"base\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"binding\": {\n    \"cache_version\": \"1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c\",\n    \"math_tree\": \"d79fb9d97245ba1a69cb3559eacedf18983541c4\",\n    \"pins\": {\n      \"lake-manifest.json\": \"01260678b674ab241e753563e913c7ce9c6ba659\",\n      \"lakefile.lean\": \"22126bb16f47cf92042d6166dd7b0daddd2ca1b3\",\n      \"lean-toolchain\": \"6c7e31fffe3e03be3e0d7021acd9cd848e44db26\"\n    },\n    \"root_lean\": \"036b534e283b84ef3d9ffb6d45f311213f5b4ecf\",\n    \"tree\": \"b144c5ff6f895484fd7401eea9252b51005a529a\"\n  },\n  \"cache_base\": \"b5b32a57f9a5de22008b80c410b805b3019fcd64\",\n  \"cache_proof_run\": 48982820609,\n  \"cache_validation\": \"exact_no_build_imports_success\",\n  \"files\": [\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c\",\n      \"sha256\": \"117bb0875c6193cc6dc3f230e9f5c7c20df7c0af64ca599efc502c6b5486f48b\",\n      \"size\": 881189\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.c.hash\",\n      \"sha256\": \"33eca84f01a201623f02e390b8329b57b9ebb0131d6ecd2b1382f39c01b95278\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.setup.json\",\n      \"sha256\": \"37a8fc35babc6add53ec0262eb32ec7284c67803df7250f022cee0b502197134\",\n      \"size\": 6059652\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean\",\n      \"sha256\": \"7433b61ca07d029f0ef20fcca7f8a8ee589a540b16cfe7ea1ea2dac095db1226\",\n      \"size\": 61022\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.ilean.hash\",\n      \"sha256\": \"486fe6b12b516a8c233a866c4c2b1a7b5cef33d52cca9d0394afae73c9616b31\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean\",\n      \"sha256\": \"44b5d3d0d3e49e2c72996443131a77a35f388dbd8178084d20e7f4f602f80bd1\",\n      \"size\": 1068880\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.olean.hash\",\n      \"sha256\": \"9393401a59a867ac27ec4a7e4122d7a9a3dc900847a2ec4566d2887f64cd2545\",\n      \"size\": 16\n    },\n    {\n      \"path\": \"lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.trace\",\n      \"sha256\": \"e5959b3c4b82859d407d3d05b5fcf1da7216d2cea240f683b0f3c8db31e8f91f\",\n      \"size\": 6518\n    }\n  ],\n  \"head\": \"0a7a8b4446e15d254ad69eae5ef4417cda002d15\",\n  \"independent_job_id\": 150701839421,\n  \"leaves\": [\n    \"MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.lean\"\n  ],\n  \"merged_commit\": \"af3f19c4b8074895bff61d6563e87a2179aef29f\",\n  \"pr\": 7748,\n  \"repository\": \"itakura-hidetoshi/4d-mass-gap\",\n  \"run_id\": 48996188661,\n  \"schema\": 1,\n  \"test_merge\": \"6342eb832154862fd11d65e5a5a8e1edf6a84478\"\n}\n",
+      "path": "publication/published-receipt.json",
+      "sha256": "f7b17ecd7c7d7989e3aeaf9bf9b4f5b1dc68fc4cfdc89dabcc7ee770be654dec"
+    }
+  ],
+  "record_kind": "Append-only observation and provenance; not a new mathematical proof",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "sandbox": {
+    "artifacts": [
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625164088/zip",
+        "created_at": "2026-12-12T16:12:34Z",
+        "digest": "sha256:6c34f6a2b822d42af5da6d66c86871bca22c1b4b1b913463ed6e1107ea868965",
+        "expired": false,
+        "expires_at": "2027-01-11T16:12:33Z",
+        "id": 16625164088,
+        "name": "bai-r2-compact-audit-evidence",
+        "size_in_bytes": 417334,
+        "updated_at": "2026-12-12T16:12:34Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625164088",
+        "workflow_run": {
+          "head_branch": "research/pz37bai-codeai-r2-yoshida-conditional-refresh-entropy-transport-v1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "2acecf70d295e6cfeb3f955df02b0caeff4a292f",
+          "id": 48995295530,
+          "repository_id": 1234470827
+        }
+      },
+      {
+        "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625049132/zip",
+        "created_at": "2026-12-12T16:12:33Z",
+        "digest": "sha256:2e6b21b2dab29c3efd9f7755e53d883270950097344912bc49bf84070ccc1efe",
+        "expired": false,
+        "expires_at": "2027-01-11T16:12:31Z",
+        "id": 16625049132,
+        "name": "warm-lean-reusable-evidence",
+        "size_in_bytes": 414290,
+        "updated_at": "2026-12-12T16:12:33Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16625049132",
+        "workflow_run": {
+          "head_branch": "research/pz37bai-codeai-r2-yoshida-conditional-refresh-entropy-transport-v1-20261213",
+          "head_repository_id": 1234470827,
+          "head_sha": "2acecf70d295e6cfeb3f955df02b0caeff4a292f",
+          "id": 48995295530,
+          "repository_id": 1234470827
+        }
+      }
+    ],
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_density_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_fiber_pinsker": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_mean_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_law_transport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_center_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_ratio_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_decompose": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_difference_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_refresh_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAI_scaled_kl": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "candidate_olean_bytes": 1076568,
+    "candidate_olean_sha256": "c6c99a4583d1099a9b1d7b1a0e00d2844583d29cb604f6c2ef2533eb4c8f452c",
+    "candidate_receipt_sha256": "450e8b7debfe5ff881af6e7dcd8962ff4ebfdf92714e21d23718603bd708f118",
+    "canonical": "b5b32a57f9a5de22008b80c410b805b3019fcd64",
+    "compact_files_verified": 59,
+    "declarations": 10,
+    "direct_seconds": 11.757,
+    "elapsed_candidate_seconds": 42.018,
+    "errors": 0,
+    "failure_replay_sha256": "34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464",
+    "formally_merged": false,
+    "full_files_verified": 59,
+    "gate_order": [
+      "real_lean_mcp",
+      "direct_lean",
+      "output"
+    ],
+    "green_receipt_sha256": "254c5a0fd3cc34d78e0a6da9286df848546c859b0c9788e6fb1eeab8f2c2dd6d",
+    "head": "2acecf70d295e6cfeb3f955df02b0caeff4a292f",
+    "historical_receipts": {
+      "azo-r1-repair-replay.json": "58e0ca8f2f995469a3f7e3640fc5840e1d27e50e14d22c758a8d844ac6f5057b",
+      "azp-parent-replay.json": "f2d5a9c8dffdb9f1c99030f60cb89704d05ffe12f2e9ebdb5f1ee1aee22e3621",
+      "azq-parent-replay.json": "eb7775b7b99e074c05fbf0b7b454260b08f8bbb2184e640b8b973594f57b6df7",
+      "azq-r1-repair-replay.json": "05e5a3e3a00fce066033dedbf707b18179830eb501aca4fe69b6bcd511460558",
+      "azr-parent-replay.json": "2b5334084ae3d45946f4396d0ae7d82a19279a8dfd5d9dca37713bd2c92a1031",
+      "azr-r1-decoder-replay.json": "653c3d60431b83ead8671afb6e252dbf365d5d334fe0517e7e13667957def4c6",
+      "azr-r1-infrastructure-replay.json": "68f3071c9791153de7082ec027e5c4144fb97ced23203a63322566f5a89bb827",
+      "azs-parent-replay.json": "a1678e89e227c35d5bad60961b2061bffc4111078661b332aa0ab17ede34eb5b",
+      "azt-parent-replay.json": "005dbd8184c11c58e4c77a7d02cec4f1d01ac079147810fcad5888d1dc1e0f1e",
+      "azu-parent-replay.json": "89bd65a1824ffdfe6d2c60facf34b78566370c9c8f4905cb957d7b1f87279b0d",
+      "azu-r1-repair-replay.json": "6b703029638944fe86593f72e70f812a64a71b6487b7f7886cc6e48b596ac71f",
+      "azv-parent-replay.json": "50c1fa78a4c126235ca7d8a206d100e09f9cfc1c15a4d7c72c525074e1a1f61c",
+      "azv-r1-failure-replay.json": "66cbb1f15bec5159b58931a0246532bc092fe3729bb1ddce0009cf6fea125ec3",
+      "azw-parent-replay.json": "3f716446fcb636d5dec5abb6a8ded9f606647540740a016e8b6e03093de6f904",
+      "azw-r1-infrastructure-replay.json": "3ae586b1d99457ad9be6a25651d38a0ae08c5bdfe6bd05dae064102c04db5f5b",
+      "azw-r2-failure-replay.json": "c1e9c07669f535ab63cf1557e01b06f72baefe502bc5e361fa90841f993fc9e6",
+      "azw-r3-failure-replay.json": "db4dcc682976870077fbfbf1d3f511084dca17d833dfcf202564600641dfa3a1",
+      "azx-parent-replay.json": "1e64ab4e6f5ca299ebf5924c62e8930947ffab34b9be4055c880690b5810ef76",
+      "azx-r1-failure-replay.json": "c8605af60806ee95ff724c598a0b07c7502d0acde8cda29d5b949a991cc1e511",
+      "azy-parent-replay.json": "0ec48dc6ee8e1cbe8370b59297fb279021ce4b187debcb2b0e76c2416ecb1365",
+      "azy-r1-failure-replay.json": "dc2514fe27c5b27716919c31f346b509d5635e1324988f44cc2a988856923f2e",
+      "azy-r2-failure-replay.json": "69506cb669849b6b0e333f4e91e7f796753cbeaca0e2a979af45452e6a139e37",
+      "azz-parent-replay.json": "479100aa7fd24855cf60cb345369ecdf591f0612a0fb5531bff64662fe88e721",
+      "baa-parent-replay.json": "aa4016ac3c12f21aa3c770cbdd3375539c907cea3a2a54a647ecc036b4c84676",
+      "baa-r1-failure-replay.json": "520478392cd1bed99c8ed38f2dda89498030e1419bfd4851a8d57017f74e124f",
+      "bab-parent-replay.json": "a36ddc5df1537c949bd92875e1e6525a15c19c8b2adf125326be9b77973a9505",
+      "bab-r1-failure-replay.json": "e1a833c90075d0fdc13ea6a1aa677a1dbe6742d3a380269787c79dd052b1431b",
+      "bac-parent-replay.json": "25bb685b6d93d41070e6441a675ed17b77163609ee2508d186217bb8df235f03",
+      "bad-parent-replay.json": "9e0a5807e8d975dcc9f6bae9c6af1fc893f9e6dd6695a215216a105a9dbfb554",
+      "bad-r1-failure-replay.json": "92517134cc98844bfefec46ee87e8a919e3cc866a5ac2dbd62498379b43aa327",
+      "bae-parent-replay.json": "8aeb4ca7dbaa53cc85932d8379064535f7e2c143917d6c67d04d73a488e1ba15",
+      "bae-r1-failure-replay.json": "be80833499764646641d6c2e9307904a80560e54d382ac471f7db263c9c3665c",
+      "baf-parent-replay.json": "f01950903c07bb192cdee12a8a3e20e9385ad8460e9a340a7e84a8b8f5e43ee7",
+      "baf-r1-failure-replay.json": "00f4566ff979fe08b4049d4500b232753126cffe0d4ac60fc35d96215ff2e2d3",
+      "baf-r2-failure-replay.json": "5aaeb7fcdec3c9606cb1c0862ef88ff2209b8c8c6b99137dc940f93716cc768a",
+      "bag-parent-replay.json": "2dc13aa705da1d1779ae0cfffc94b711ae981e158ebf2bcb14fabfff31c63308",
+      "bag-r1-infrastructure-replay.json": "365c87e471621efc3aa7d9fb8b6dc08f65ad682e2c9b9ca81ea0a5cf49b99c25",
+      "bah-parent-replay.json": "556e879c60462c76efff474ff970b9227cdc03ad69250358cb6dab77134d7689",
+      "bah-r1-failure-replay.json": "a45cd21d34718bc90dcebadf82f1fab730e58d5e19f28a0bb4d38fac84963a2b",
+      "bai-r1-failure-replay.json": "34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464"
+    },
+    "independent_ci_success": false,
+    "index_sha256": "a63fb38b6cf8b746bffcd3557e33222fbf307eb16e2e575c08017888dd6de3d2",
+    "job_id": 150698988786,
+    "mcp_calls": 1,
+    "mcp_observations": 1,
+    "mcp_seconds": 30.247,
+    "run_id": 48995295530,
+    "schema": "BAI_R2_SANDBOX_ACTUAL_ARTIFACT_AUDIT_V1",
+    "sorryAx": 0,
+    "source_blob": "0b3e611bfba334aa79c7df3219be6c39cb6e68f8",
+    "source_lines": 263,
+    "source_sha256": "e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff",
+    "warnings": 0
+  },
+  "schema": "BAI_R2_MERGED_PUBLISHED_EVIDENCE_V1",
+  "source_blob": "0b3e611bfba334aa79c7df3219be6c39cb6e68f8",
+  "source_links": {
+    "canonical_source": "https://github.com/itakura-hidetoshi/4d-mass-gap/blob/af3f19c4b8074895bff61d6563e87a2179aef29f/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI.lean",
+    "formal_pr": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7748",
+    "independent": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48996188661",
+    "publication": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48996942513",
+    "r1_failure": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48985828221",
+    "r2_sandbox": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/48995295530"
+  },
+  "source_sha256": "e106687574ef7af296c27962d65fa91136ceaddb8b0565a3d5106b252b33a9ff",
+  "verification_scope": {
+    "axiom_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": 10,
+    "errors": 0,
+    "five_repairs_only_in_proof_bodies": true,
+    "mathematical_scope": "Finite exterior context, configurations agreeing off one edge, positive continuous observable with a positive lower bound; actual density-ratio coefficient need not be small.",
+    "module_identity_differs_between_sandbox_and_formal_olean": true,
+    "no_linter_disabling": true,
+    "no_new_axioms": true,
+    "no_statement_weakening": true,
+    "not_proved": [
+      "two-refresh entropy propagation for general observables",
+      "density-ratio-independent approximate tensorization",
+      "general volume-uniform MLSI",
+      "continuum Yang-Mills mass gap"
+    ],
+    "observed_module_identity_examples": {
+      "formal": "_aux_MGAP4D_MathlibAnalytic_PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalRefreshEntropyTransportV5_PZ37BAI",
+      "sandbox": "_aux_codeai_candidates_BAINativeR2_BAIR2A0_Candidate"
+    },
+    "olean_bytes_equality_required": false,
+    "sorryAx": 0,
+    "warnings": 0
+  }
+}
