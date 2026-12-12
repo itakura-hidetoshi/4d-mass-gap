@@ -1,0 +1,3 @@
+# BAB R2 — Genuine Wilson Heat-Bath Entropy Convergence
+
+Diagnostic only; never merge. Replays exact R1 two actual full-source observations and preserves 11 observed standard axiom sets; 46/46 full and compact bytes, same canonical BAA parent. Repairs only pointwise Lp subtraction/scalar multiplication, explicit Lp.memLp and Lp.aestronglyMeasurable, pointwise integral-add equality, diagnosed linter warnings. Exact 18 declaration contract, coefficient 1/(2a), hypotheses, imports and all axiom audits unchanged. Candidate 2ae44d6f89629a9ac19e12ff719f5e67b051dbf4, 357 lines. Real Lean MCP before direct Lean; independent CI only after GREEN.
