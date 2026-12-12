@@ -1,0 +1,4 @@
+# PZ37BAL R1: refined Wilson refresh entropy contrast
+
+Candidate only. Fixed BAK R2 canonical parent a80e5b976d059cfb7262b330238980ba05c0f456, formal PR #7753, publication 49005352065.
+Use k>=0 and n=k+1. Prove the integer-power quadratic remainder by induction, the refined scalar entropy triangle inequality, the law two-observable estimate and the actual refresh estimate. The observable-change coefficient is 1+1/(k+1); the law-error coefficient is (k+2)*Alpha^k*(Alpha-1)^2. Positivity, continuity, common exterior and one-edge change remain explicit. The full actual BAK evidence, 43 historical receipts, and R1 failure replay are rechecked before candidate evaluation. The fixed evaluator uses terminal full-source real Lean MCP, direct Lean, then output, exact standard axiom sets and 0/0/0. This diagnostic branch is not to be merged. No two-refresh entropy propagation, approximate tensorization, MLSI, or continuum mass gap is certified.
