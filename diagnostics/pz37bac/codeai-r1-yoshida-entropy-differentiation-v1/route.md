@@ -1,0 +1,3 @@
+# BAC R1 — Genuine Wilson Heat-Bath Entropy Differentiation
+
+Diagnostic only; never merge. Exact BAB canonical 8047a51a5fec040d3880521bac889c813d6cf769; actual parent and 26 historical receipts re-evaluated including BAB R1 failure. 16 declarations, 254 lines, candidate f2848b27cb3dcc11502aa3e62b298b596cf198a0. Genuine bounded positive order interval of L2, log density in L2, relative Frechet derivative from BAB quadratic remainder, mass cancellation and actual logarithmic generator integral. HasDerivWithinAt for t >= 0; HasDerivAt for t > 0. No strong coupling needed for this candidate, no positivity of dissipation, AT, MLSI or physical gap asserted. Exact declarations, standard axiom audit and MCP-first full source gate. Independent runner only after Sandbox GREEN.
