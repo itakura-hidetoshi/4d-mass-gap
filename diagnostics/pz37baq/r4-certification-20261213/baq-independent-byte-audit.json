@@ -1,0 +1,94 @@
+{
+  "schema": "BAQ_R4_INDEPENDENT_BYTE_AUDIT_V1",
+  "canonical_base": "4e8eaa79d050992ec6ede4572b3055d16e611661",
+  "head": "54ea0815504f19577b542131a616203492400be7",
+  "test_merge": "3332d9372208ef35c1d16435180f72a6d6a5b5fb",
+  "tree": "45aeeed347a60d5b0c74c11bc72385cf34d99d01",
+  "math_tree": "1b0ef06538d10492da71a4695d5814155ecb56d9",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonRandomRefreshPathEntropyMixingV5_PZ37BAQ.lean",
+  "source_blob": "11b74b68ee8ad74197b58be80b8e8752e5ac97a5",
+  "source_sha256": "e1a4a2db9cef905d8e4a8ba31ef78a5163763780d401dd75f2589a28e1a0baef",
+  "sandbox": {
+    "head": "094aae0ac94620815df243071f974046a8172aea",
+    "run": 49083464806,
+    "job": 150983522265,
+    "runner_id": 1000449421,
+    "worker_id": "47e04f64-0af4-4cf5-bd53-b9afde9c7d39",
+    "full": {
+      "id": 16663806518,
+      "bytes": 469728,
+      "digest": "e0da5039e03b91b0b336b055ee5132181866dfd0f4053f6710d898a1db337002"
+    },
+    "compact": {
+      "id": 16664000652,
+      "bytes": 473637,
+      "digest": "156a69d8110330cf587350be612b64749b1a20d59fa088bd4db80669506792ee"
+    },
+    "indexed_files_verified": 79,
+    "compact_files": 80,
+    "mcp_seconds": 35.569,
+    "direct_seconds": 10.312
+  },
+  "independent": {
+    "run": 49084256217,
+    "job": 150985956084,
+    "runner_id": 1000449439,
+    "worker_id": "53474056-9979-4bc6-8fe8-84b094729eb9",
+    "completed_at": "2026-12-13T08:00:25Z",
+    "artifact": {
+      "id": 16664055929,
+      "bytes": 631937,
+      "digest": "cd05455f61f4ee47c5e2e099e204037f2dc22fc5360868cd7cb755f19e086b78"
+    },
+    "log_artifact": {
+      "id": 16663966710,
+      "bytes": 218540,
+      "digest": "f90683e2d9a19f55f1c0d6c84a72cafffdbfb96a750137ec52e44fc4b674a59d"
+    },
+    "receipt_sha256": "787773c3f25dcce6e65ea2791ac93b5cff5642e08d1de654f23db44a435c582d",
+    "log_sha256": "2258182e817cccef656532f34098760b68db3c189d865734bca30ac94a55a244",
+    "delta_files_verified": 8,
+    "olean_bytes": 1180144,
+    "olean_sha256": "ea4b74b1c6e360126328597144c000fc3f176b92cfe52428458e10a829454792"
+  },
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_step_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_step_entropy_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_path_local_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_path_entropy_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_path_entropy_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAQ_path_finite_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "source_and_test_merge_tree_equal": true,
+  "independent_runner_distinct": true,
+  "zip_sha256_crc_verified": true,
+  "local_lean_rerun": false,
+  "merge_eligible": true
+}
