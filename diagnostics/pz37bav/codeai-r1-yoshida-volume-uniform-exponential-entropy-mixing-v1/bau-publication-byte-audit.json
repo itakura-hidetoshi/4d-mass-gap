@@ -1,0 +1,65 @@
+{
+  "schema": "BAU_R4_PUBLICATION_BYTE_AUDIT_V1",
+  "canonical": "768333fcd68664ea13dc927e11254eaddb3d5b5a",
+  "tree": "9ba6b3d7eea9cfd5c3575cd642d4af6acb85bbab",
+  "math_tree": "b5490f713ac53ed99c39ec5b44a28d7e9e2d7f53",
+  "publication": {
+    "run_id": 49173813720,
+    "head_sha": "768333fcd68664ea13dc927e11254eaddb3d5b5a",
+    "job_id": 151270569980,
+    "conclusion": "success",
+    "artifact_id": 16700858825,
+    "artifact_digest": "sha256:b1b78d7b22e62b16eaa56479d9a2ca1702ce19f549ff3376040c163da3981400",
+    "artifact_bytes": 2941,
+    "published_receipt_sha256": "1eac5724aeca7beb6411198237f3be1c1962140dc85ac8d387d3b5ce96bc8d1f",
+    "verified_receipt_sha256": "8e9e4da361692742dc10dad05d1e7cf6c50d27dbb8d762983fe4e106b60c27ee",
+    "publication": "certified_no_build_relay"
+  },
+  "independent_receipt_sha256": "1a1c32628143380436a3dfc420cc9c1eb98395b5f1db4b1d2725b40c4893c9fd",
+  "archives_verified": 5,
+  "sandbox_index_files": 88,
+  "historical_receipts": 67,
+  "extra_receipts": 4,
+  "independent_leaf_files": 8,
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_clamp_abs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_entropy_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_core_tensorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_tensorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_time_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "cache_validation": "exact_no_build_imports_success",
+  "local_lean_rerun": false,
+  "worker_ids_not_rechecked_locally": true,
+  "scope": "Current turn local ZIP byte, SHA-256, CRC, index, source blob, historical receipt, independent leaf and publication receipt checks; no new Lean run."
+}
