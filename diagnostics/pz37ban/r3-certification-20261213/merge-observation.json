@@ -1,0 +1,16 @@
+{
+  "schema": "BAN_FORMAL_MERGE_OBSERVATION_V1",
+  "pr": 7763,
+  "merge_method": "merge",
+  "canonical": "b4a4781278184126bd5496471321ed64f36cae82",
+  "parents": [
+    "6e0834e6b491063290c9e63439928b30fc4c941b",
+    "280a40367f4feb08399d3e3b922af75e26d45a7d"
+  ],
+  "tree": "9e10fe181ae44bff63ba2df35ac1f5f38723bdea",
+  "test_merge": "168e623f6c73c6e53cee07af92cded1537f4bc6d",
+  "source_test_merged_tree_equal": true,
+  "merged_at": "2026-12-13T02:47:02Z",
+  "publication_run": 49058134725,
+  "publication_status": "in_progress"
+}

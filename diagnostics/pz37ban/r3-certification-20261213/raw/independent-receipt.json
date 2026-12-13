@@ -1,0 +1,98 @@
+{
+  "attempt": 1,
+  "audit": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_finite_sum_absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_inactive_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_integrated_two_refresh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_local_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_self_refresh_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_summed_refresh_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "base": "6e0834e6b491063290c9e63439928b30fc4c941b",
+  "binding": {
+    "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+    "math_tree": "b2c09d282e84d8bc2a48500f05b8017a5a89787e",
+    "pins": {
+      "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+      "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+      "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+    },
+    "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "tree": "9e10fe181ae44bff63ba2df35ac1f5f38723bdea"
+  },
+  "files": [
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.c",
+      "sha256": "b8e49aebb51201643acee911c627a0417b59c8d6b4ee85ac1f49a341b3ac83bf",
+      "size": 944530
+    },
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.c.hash",
+      "sha256": "2a950929ac53b485362e98e07c76caab07d864e0aa3d04032834c8d747c4f8f1",
+      "size": 16
+    },
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.setup.json",
+      "sha256": "709821e6aa0fe061842260f4b61032cdc002bfee0b63cfb7af65993cba883af1",
+      "size": 6061111
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.ilean",
+      "sha256": "2a7c619b85b68bd5bd9921b3f521b88b16a8d72720a3b71fe3bd0ae5cdfc2724",
+      "size": 55471
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.ilean.hash",
+      "sha256": "2ce3991eb2d257d70f9d2dc95fbf2c9b93fb54e1cc95a703d79240286d0934eb",
+      "size": 16
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.olean",
+      "sha256": "c80ddfb668714a96fb4f7b46a966bd5bbe0a9e4e16f8268e02f90e956e8bcd0e",
+      "size": 1088920
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.olean.hash",
+      "sha256": "73cbefa10ee7bef80fe615a1f60bbe33a51d1fd0782b62d1d01bab9cba789450",
+      "size": 16
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.trace",
+      "sha256": "43805ccebc8fce37ee62110d1d29e29e88b61ab7e099941c9c1749bc2deebb85",
+      "size": 5296
+    }
+  ],
+  "head": "280a40367f4feb08399d3e3b922af75e26d45a7d",
+  "leaves": [
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean"
+  ],
+  "pr": 7763,
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "run_id": 49057270768,
+  "schema": 1,
+  "test_merge": "168e623f6c73c6e53cee07af92cded1537f4bc6d"
+}

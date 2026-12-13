@@ -1,0 +1,8 @@
+ℹ [11908/11908] Built MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN (31s)
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:236:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_local_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:237:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_integrated_two_refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:238:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_self_refresh_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:239:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_inactive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:240:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_finite_sum_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonIntegratedEntropyPropagationV5_PZ37BAN.lean:241:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_summed_refresh_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11908 jobs).
