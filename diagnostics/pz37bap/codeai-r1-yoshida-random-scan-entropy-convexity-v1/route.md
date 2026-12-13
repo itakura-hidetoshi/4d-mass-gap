@@ -1,0 +1,3 @@
+# BAP R1 — Genuine Wilson Random-Scan Entropy Convexity
+
+Uncertified candidate. Use the exact BAO published parent. Derive a finite positive log-sum inequality using AZY_log_tangent, then integrated entropy convexity for genuine conditional measures and normalized random scan. Establish continuity, preservation of the positive lower bound, Gibbs mean invariance, and local entropy contraction 1-7/(20|S|) under the existing strong-coupling condition. No iteration or MLSI claim. Retain all 52 historical replay receipts and reexecute BAO parent/failure audits on original immutable pack. Strict real MCP first, direct Lean second, standard axioms only; no promotion or formal CI before Sandbox GREEN. Diagnostic only; never merge.
