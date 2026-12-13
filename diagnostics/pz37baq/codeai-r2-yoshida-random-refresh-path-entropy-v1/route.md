@@ -1,0 +1,3 @@
+# BAQ R2 — missing historical parent directory infrastructure repair
+
+R1 failed before BAP parent replay and before Lean evaluation at step 32, because diagnostics/pz37bap was absent. Add only mkdir -p diagnostics/pz37bap before exact historical copy. Preserve the R1 candidate byte-for-byte, all six theorem statements, all parent audit scripts, 56 historical receipts and two parent byte-audit files. Reobserve R1 actual job log and both archived fixed head/pack files, check exact restored historical pack and candidate, then run original BAP parent replay and strict real MCP followed by direct Lean. Energy–entropy competition and Yoshida-type mixing remain primary. No formal promotion, terminal convergence, MLSI or physical mass-gap claim. Diagnostic only, never merge.
