@@ -1,0 +1,3 @@
+# BAR R2 — exact pre-proof infrastructure repair
+
+R1 failed before BAQ R2 historical root restoration at step 39: missing diagnostics/pz37baq parent directory. Create the directory immediately before the first BAQ history copy. Preserve all eight theorem statements and candidate bytes, original BAQ parent audit bytes, pinned toolchain and 62 historical receipts. Bind exact BAR R1 job/log, full and compact archive hashes/CRC, both saved files and the single added workflow line; re-evaluate all original parent and history evidence, then real Lean MCP and direct Lean. No proof evaluation occurred in R1. Diagnostic only; never merge. Energy–entropy competition and Yoshida-type mixing remain primary.
