@@ -1,0 +1,5 @@
+# BAM R2 — Genuine Wilson Two-Refresh Entropy Propagation
+
+The fixed BAL canonical base is c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4. The R1 complete terminal Lean MCP observation has one type error at line 214 and no warnings. R2 changes only that proof line, from `add_le_add_right (mul_le_mul_of_nonneg_left h2 hL) _` to `add_le_add (mul_le_mul_of_nonneg_left h2 hL) le_rfl`. The four theorem statements, hypotheses, coefficients, source length, toolchain, resource limits, and standard-axiom gate remain fixed.
+
+Before evaluating R2, the audit retrieves the exact failed R1 archives, verifies ZIP size/SHA-256/CRC and every indexed byte, decodes the raw complete MCP observation, preserves the three standard-only declarations, records the failed final declaration with its observed sorryAx, and checks the single proof edit and all theorem headers. It also re-executes the original BAL ancestor audits and checks all 46 R1 historical receipts byte-for-byte. The failed R1 source is never promoted. Real Lean MCP must pass before direct Lean; separate-runner independent CI remains gated on Sandbox GREEN.
