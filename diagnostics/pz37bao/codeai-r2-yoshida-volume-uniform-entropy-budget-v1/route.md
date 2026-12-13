@@ -1,0 +1,3 @@
+# BAO R2 — exact cast and exponent normalization repair
+
+R1 real terminal MCP: one direct error at line 111, zero warnings, three clean declarations. The real coercion of natural 35 plus 2 is propositionally 37, not definitionally equal. Prove it and the natural exponent equality using norm_num; rewrite, then retain the original change and all remaining proofs. No mathematical statements or parameters change. Replay R1 archives and all 50 original historical receipts; retain the three previously observed clean axiom sets and the strict MCP-first/direct-second gate. Diagnostic only; never merge.
