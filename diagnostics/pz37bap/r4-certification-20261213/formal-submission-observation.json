@@ -1,0 +1,32 @@
+{
+  "schema": "BAP_R4_FORMAL_SUBMISSION_OBSERVATION_V1",
+  "canonical": "6e45ff8769eb0a118d9628cf591ed34b04054c7e",
+  "canonical_tree": "152f868dbbe6490c03ba7a65d24e51d8f36b6fef",
+  "sandbox": {
+    "pr": 7770,
+    "run": 49074612836,
+    "job": 150955664083,
+    "runner": 1000449389,
+    "status": "success",
+    "head": "6d0a846f0a55f761c57b93ffad64f9cd7366589d",
+    "full_artifact": 16660415079,
+    "compact_artifact": 16660061320
+  },
+  "formal": {
+    "pr": 7771,
+    "head": "e4677888dfe6fe32b05055f0b4a83d07fc74b8fd",
+    "tree": "19aa1515279ddb16f05bc763b1134df6784999dd",
+    "source_blob": "96095f5107fa781c24e2dff94451d719130a2e37",
+    "run": 49076708918,
+    "run_status": "in_progress",
+    "files_added": 1,
+    "lines_added": 261,
+    "independent_ci_success": false
+  },
+  "saved_archive_audit": {
+    "script_blob": "0babd12f9d51844c966c2b5c550d4a661e8af51d",
+    "receipt_blob": "7d0c8fc0c4a432adc86c549b927ec004660d9ff7",
+    "local_execution_succeeded": true,
+    "local_lean_reexecuted": false
+  }
+}
