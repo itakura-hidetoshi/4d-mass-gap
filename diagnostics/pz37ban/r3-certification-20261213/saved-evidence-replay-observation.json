@@ -1,0 +1,45 @@
+{
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_finite_sum_absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_inactive_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_integrated_two_refresh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_local_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_self_refresh_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_summed_refresh_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compact_files": 69,
+  "errors": 0,
+  "full_files": 68,
+  "history_receipts": 50,
+  "independent_files": 8,
+  "live_github_reobserved": false,
+  "live_lean_reexecuted": false,
+  "sorryAx": 0,
+  "source_sha256": "e23bc68a5f436e93b6a0b3a18acbe0df80429093b47dc9ebdb6297c61f88e67a",
+  "status": "VERIFIED_SAVED_BAN_SANDBOX_AND_INDEPENDENT_EVIDENCE",
+  "warnings": 0
+}
