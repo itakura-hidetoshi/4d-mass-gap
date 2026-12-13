@@ -1,0 +1,52 @@
+{
+  "id": 3,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n  \"partial\": false,\n  \"still_elaborating_lines\": null,\n  \"success\": true,\n  \"timed_out\": false,\n  \"items\": [\n    {\n      \"severity\": \"info\",\n      \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n      \"line\": 294,\n      \"column\": 1,\n      \"lean_tags\": null\n    },\n    {\n      \"severity\": \"info\",\n      \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n      \"line\": 295,\n      \"column\": 1,\n      \"lean_tags\": null\n    },\n    {\n      \"severity\": \"info\",\n      \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n      \"line\": 296,\n      \"column\": 1,\n      \"lean_tags\": null\n    },\n    {\n      \"severity\": \"info\",\n      \"message\": \"'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]\",\n      \"line\": 297,\n      \"column\": 1,\n      \"lean_tags\": null\n    }\n  ],\n  \"failed_dependencies\": []\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "result": {
+        "failed_dependencies": [],
+        "items": [
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 294,
+            "message": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont' depends on axioms: [propext, Classical.choice, Quot.sound]",
+            "severity": "info"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 295,
+            "message": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+            "severity": "info"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 296,
+            "message": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average' depends on axioms: [propext, Classical.choice, Quot.sound]",
+            "severity": "info"
+          },
+          {
+            "column": 1,
+            "lean_tags": null,
+            "line": 297,
+            "message": "'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+            "severity": "info"
+          }
+        ],
+        "partial": false,
+        "still_elaborating_lines": null,
+        "success": true,
+        "timed_out": false
+      }
+    }
+  }
+}

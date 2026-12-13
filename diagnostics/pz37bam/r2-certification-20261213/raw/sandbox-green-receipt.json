@@ -1,0 +1,241 @@
+{
+  "blob": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+  "candidate": "BAMR2A0",
+  "complete": true,
+  "direct_audit": {
+    "audited_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy"
+    ],
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "error_count": 0,
+    "sorryAx": false,
+    "warning_count": 0
+  },
+  "direct_called": true,
+  "direct_diagnostics": [],
+  "direct_full_source_evaluation": {
+    "accounted_declarations": 4,
+    "all_diagnostics": [],
+    "complete": true,
+    "expected_declarations": 4,
+    "last_audit_line": 297,
+    "observed_scope": [
+      1,
+      297
+    ],
+    "origin": "direct_lean",
+    "proof_authority": false,
+    "rows": [
+      {
+        "audit_line": 294,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 39,
+        "diagnostics": [],
+        "end_line": 46,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 295,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 47,
+        "diagnostics": [],
+        "end_line": 55,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 296,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 56,
+        "diagnostics": [],
+        "end_line": 104,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 297,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 105,
+        "diagnostics": [],
+        "end_line": 293,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      }
+    ],
+    "source_lines": 297,
+    "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+    "terminal": true
+  },
+  "direct_gate": "SUCCESS",
+  "direct_log_sha256": "43d9dd8b7aadf53956d076f7ea8b1504d1d3dde1f487dbdc3333067c5fe27fe7",
+  "direct_seconds": 18.368,
+  "exit_code": 0,
+  "full_source_evaluation": {
+    "accounted_declarations": 4,
+    "all_diagnostics": [],
+    "complete": true,
+    "expected_declarations": 4,
+    "last_audit_line": 297,
+    "observed_scope": [
+      1,
+      297
+    ],
+    "origin": "real_lean_mcp",
+    "partial": false,
+    "proof_authority": false,
+    "rows": [
+      {
+        "audit_line": 294,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 39,
+        "diagnostics": [],
+        "end_line": 46,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 295,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 47,
+        "diagnostics": [],
+        "end_line": 55,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 296,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 56,
+        "diagnostics": [],
+        "end_line": 104,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      },
+      {
+        "audit_line": 297,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "declaration_line": 105,
+        "diagnostics": [],
+        "end_line": 293,
+        "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy",
+        "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+      }
+    ],
+    "source_lines": 297,
+    "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+    "still_elaborating_lines": null,
+    "terminal": true
+  },
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "group": "BAM",
+  "independent_ci_success": false,
+  "mcp_audit": {
+    "audited_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy"
+    ],
+    "axioms": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "error_count": 0,
+    "sorryAx": false,
+    "warning_count": 0
+  },
+  "mcp_called": true,
+  "mcp_diagnostics": [],
+  "mcp_gate": "SUCCESS",
+  "mcp_observation": {
+    "errors": [],
+    "partial": false,
+    "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+    "success": true
+  },
+  "mcp_seconds": 38.199,
+  "memory_promoted": false,
+  "sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+  "source_head": "9c3179c8e9cfdfabd0befd7abd00d0c569bb7728",
+  "source_promoted": false,
+  "status": "DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY"
+}

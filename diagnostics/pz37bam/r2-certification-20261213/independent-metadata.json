@@ -1,0 +1,1634 @@
+{
+  "artifacts": {
+    "delta": {
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649575914/zip",
+      "created_at": "2026-12-13T01:20:44Z",
+      "digest": "sha256:9811c842acfb91c771d63d8db8b8b94d39986e13e1d303c1d6d556408a73ea0b",
+      "expired": false,
+      "expires_at": "2026-12-27T01:20:44Z",
+      "id": 16649575914,
+      "name": "lean-certified-leaf-delta-v1-49050178798-1",
+      "size_in_bytes": 573414,
+      "updated_at": "2026-12-13T01:20:44Z",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649575914",
+      "workflow_run": {
+        "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+        "head_repository_id": 1234470827,
+        "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+        "id": 49050178798,
+        "repository_id": 1234470827
+      }
+    },
+    "log": {
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649102060/zip",
+      "created_at": "2026-12-13T01:20:43Z",
+      "digest": "sha256:594039922bb038faf69f6d3887815ff8b6ebbc934b62407d0b529c629c424887",
+      "expired": false,
+      "expires_at": "2027-03-13T01:16:18Z",
+      "id": 16649102060,
+      "name": "lean-fast-check-log",
+      "size_in_bytes": 218280,
+      "updated_at": "2026-12-13T01:20:43Z",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649102060",
+      "workflow_run": {
+        "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+        "head_repository_id": 1234470827,
+        "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+        "id": 49050178798,
+        "repository_id": 1234470827
+      }
+    }
+  },
+  "base_commit": {
+    "author": {
+      "date": "2026-12-12T23:43:05Z",
+      "email": "hidetoshi.itakura@gmail.com",
+      "name": "Hidetoshi Itakura"
+    },
+    "committer": {
+      "date": "2026-12-12T23:43:05Z",
+      "email": "noreply@github.com",
+      "name": "GitHub"
+    },
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+    "message": "Merge pull request #7756: PZ37BAL genuine Wilson refined refresh entropy\n\nPZ37BAL: genuine Wilson refined refresh entropy contrast with arbitrary integer coefficient",
+    "node_id": "C_kwDOSZSHq9oAKGMzNDkxZmI4NDQwYWQ0NzE1YTBmOWNhMWUzY2Q0Y2NmNjdmZTk5ZTQ",
+    "parents": [
+      {
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/a80e5b976d059cfb7262b330238980ba05c0f456",
+        "sha": "a80e5b976d059cfb7262b330238980ba05c0f456",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/a80e5b976d059cfb7262b330238980ba05c0f456"
+      },
+      {
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/c4b94187be85c84c25d0fc91fdd248c2a6b8833a",
+        "sha": "c4b94187be85c84c25d0fc91fdd248c2a6b8833a",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/c4b94187be85c84c25d0fc91fdd248c2a6b8833a"
+      }
+    ],
+    "sha": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+    "tree": {
+      "sha": "c27c1774dfbdd497dd404bab9ef5858045c99c06",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/c27c1774dfbdd497dd404bab9ef5858045c99c06"
+    },
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+    "verification": {
+      "payload": "tree c27c1774dfbdd497dd404bab9ef5858045c99c06\nparent a80e5b976d059cfb7262b330238980ba05c0f456\nparent c4b94187be85c84c25d0fc91fdd248c2a6b8833a\nauthor Hidetoshi Itakura <hidetoshi.itakura@gmail.com> 1797118985 +0900\ncommitter GitHub <noreply@github.com> 1797118985 +0900\n\nMerge pull request #7756: PZ37BAL genuine Wilson refined refresh entropy\n\nPZ37BAL: genuine Wilson refined refresh entropy contrast with arbitrary integer coefficient",
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrHdwJCRC1aQ7uu5UhlAAA+z4QAJU+ZwpH0LEtseOgXY7qoVYB\nyYV9KQ7I7R2eyNmNxGevtL8Ox7IqPwuObrMwG40iysGbY9wecgVeGzQkdXT1PYKn\nGdQN7yQoOJtasAg3CTBm9j9/dIpiRW3mHRZ7vyYvWOeGViEbQ5Jw1o7zPbPkrbJB\nvzHIWagNJTlJEL0qntnrId2y5uqrKTdgCHcDzTNvmvT41lrZLJIACQtw1NGNEVp2\nZofwYsZs7cx/S1l0M9z8MQz1XSsdHJ3BfI6kzozZU7GtWJBQlo1ZMx6MCAK8JpaB\nEuVwGIUZ0mrIymiaSpXXD75UfIE9FVG05BoUMBPrG5/vqRaNNrgwgj11xlL32Vdv\nJC0GIdMN9ShspvnA+Cq97ZICb0tmYZDshHoqUuEN095VWlIQEeB2IrbS1IgeAeLl\nK63cFShWpkGMojW1SC1IMpMP+ns7/t7DsrXWWTUqDtiMiykX1D5Yo5KxcculdTk4\nb7pVZ1iIZhOiYWDrYEp9PIZV4KzdsLr0KQDG6OTzYhzTrBX5r3lkxwJO9VwwuNOG\n/FKM40Cdo4E3iwALXatavHkq7/n/IeqM84/Af3PgjkY7etbspCE9aejH1AP4opN0\nZZZqpMjKfOUt0q6nqIVlJvzOmxpC0yzTCB0JF8e6YjUXlVcfNAkdbZHtDweMEZT6\ntVmjIoV1jPMCA1FfSpzg\n=4Nqs\n-----END PGP SIGNATURE-----\n",
+      "verified": true,
+      "verified_at": "2026-12-12T23:43:06Z"
+    }
+  },
+  "formal_commit": {
+    "author": {
+      "date": "2026-12-13T01:15:50Z",
+      "email": "hidetoshi.itakura@gmail.com",
+      "name": "Hidetoshi Itakura"
+    },
+    "committer": {
+      "date": "2026-12-13T01:15:50Z",
+      "email": "hidetoshi.itakura@gmail.com",
+      "name": "Hidetoshi Itakura"
+    },
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/914f87d779e91efbaddcac0ab406227d1335084d",
+    "message": "PZ37BAM: genuine Wilson two-refresh entropy propagation from certified BAM R2",
+    "node_id": "C_kwDOSZSHq9oAKDkxNGY4N2Q3NzllOTFlZmJhZGRjYWMwYWI0MDYyMjdkMTMzNTA4NGQ",
+    "parents": [
+      {
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+        "sha": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4"
+      }
+    ],
+    "sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+    "tree": {
+      "sha": "c7ac1645130b2607b0c8716623d4385d470be869",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/c7ac1645130b2607b0c8716623d4385d470be869"
+    },
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/914f87d779e91efbaddcac0ab406227d1335084d",
+    "verification": {
+      "payload": null,
+      "reason": "unsigned",
+      "signature": null,
+      "verified": false,
+      "verified_at": null
+    }
+  },
+  "formal_tree": {
+    "sha": "c7ac1645130b2607b0c8716623d4385d470be869",
+    "tree": [
+      {
+        "mode": "040000",
+        "path": ".github",
+        "sha": "7317cded6f094203d3271b41ba5642c1ebb22930",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/7317cded6f094203d3271b41ba5642c1ebb22930"
+      },
+      {
+        "mode": "100644",
+        "path": ".gitignore",
+        "sha": "e79e3d3e60486f0106a417ce196520155c386440",
+        "size": 313,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/e79e3d3e60486f0106a417ce196520155c386440"
+      },
+      {
+        "mode": "100644",
+        "path": "CITATION.cff",
+        "sha": "e7892f31e2bc4d8fc4e917c5c88e689737f6784b",
+        "size": 931,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/e7892f31e2bc4d8fc4e917c5c88e689737f6784b"
+      },
+      {
+        "mode": "100644",
+        "path": "CONTRIBUTING.md",
+        "sha": "ccec6af934ca8642976b499db9ece4f242415d53",
+        "size": 1206,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/ccec6af934ca8642976b499db9ece4f242415d53"
+      },
+      {
+        "mode": "100644",
+        "path": "EXTERNAL_AUDIT_PACKET.md",
+        "sha": "60a59224694fcdffb001e7f49d83858d4c08b862",
+        "size": 9961,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/60a59224694fcdffb001e7f49d83858d4c08b862"
+      },
+      {
+        "mode": "100644",
+        "path": "EXTERNAL_REVIEW_CHECKLIST.md",
+        "sha": "af66757b9ccfdac6ee0eae9cc26539d54eef3a0f",
+        "size": 21887,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/af66757b9ccfdac6ee0eae9cc26539d54eef3a0f"
+      },
+      {
+        "mode": "100644",
+        "path": "INDEPENDENT_REPLAY.md",
+        "sha": "d611fc884262e7a298044119d897e807575cb220",
+        "size": 7657,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/d611fc884262e7a298044119d897e807575cb220"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "37eba2668d580d935d5a78e0474190d7da7d3a40",
+        "size": 445,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/37eba2668d580d935d5a78e0474190d7da7d3a40"
+      },
+      {
+        "mode": "100644",
+        "path": "MGAP4D.lean",
+        "sha": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+        "size": 7750,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/036b534e283b84ef3d9ffb6d45f311213f5b4ecf"
+      },
+      {
+        "mode": "040000",
+        "path": "MGAP4D",
+        "sha": "3569cab60a9f3ff6e505c0b1d98cce084ef13f5b",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/3569cab60a9f3ff6e505c0b1d98cce084ef13f5b"
+      },
+      {
+        "mode": "100644",
+        "path": "PHYSICAL_REALIZATION_BOUNDARY.md",
+        "sha": "e2dbaba9a0715e040eecf73efad901dd8fed4bbf",
+        "size": 4708,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/e2dbaba9a0715e040eecf73efad901dd8fed4bbf"
+      },
+      {
+        "mode": "100644",
+        "path": "R2_CURRENT_ROUTE.md",
+        "sha": "a6e0e7fa0586f5ada20d520bcb535f9953ce15bc",
+        "size": 3940,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/a6e0e7fa0586f5ada20d520bcb535f9953ce15bc"
+      },
+      {
+        "mode": "100644",
+        "path": "R2_PHYSICAL_SPECTRAL_PROMOTION_AUDIT_CHECKLIST.md",
+        "sha": "60bab98c4b255ae7df18d82dd81967d032ee17de",
+        "size": 4846,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/60bab98c4b255ae7df18d82dd81967d032ee17de"
+      },
+      {
+        "mode": "100644",
+        "path": "README.md",
+        "sha": "b7ed873e220b136fd82dbe89fba6bd10640cdd03",
+        "size": 867807,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/b7ed873e220b136fd82dbe89fba6bd10640cdd03"
+      },
+      {
+        "mode": "100644",
+        "path": "ROADMAP.md",
+        "sha": "d5bbd49a7d79b36fe78d45f076eefb6c09cb0c29",
+        "size": 855620,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/d5bbd49a7d79b36fe78d45f076eefb6c09cb0c29"
+      },
+      {
+        "mode": "100644",
+        "path": "SECURITY.md",
+        "sha": "034e848032092eaf8ef96eac731b6ed5961987f3",
+        "size": 619,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/034e848032092eaf8ef96eac731b6ed5961987f3"
+      },
+      {
+        "mode": "100644",
+        "path": "THEOREM_INDEX.md",
+        "sha": "430ef1cf7aa1d6d0236a0373d1a8d25338739177",
+        "size": 18009,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/430ef1cf7aa1d6d0236a0373d1a8d25338739177"
+      },
+      {
+        "mode": "040000",
+        "path": "docs",
+        "sha": "df332f5c16073d7edb51d88f234ad0b3cedaf641",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/df332f5c16073d7edb51d88f234ad0b3cedaf641"
+      },
+      {
+        "mode": "100644",
+        "path": "lake-manifest.json",
+        "sha": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "size": 3172,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/01260678b674ab241e753563e913c7ce9c6ba659"
+      },
+      {
+        "mode": "100644",
+        "path": "lakefile.lean",
+        "sha": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "size": 285,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/22126bb16f47cf92042d6166dd7b0daddd2ca1b3"
+      },
+      {
+        "mode": "100644",
+        "path": "lean-toolchain",
+        "sha": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+        "size": 29,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      {
+        "mode": "040000",
+        "path": "maps",
+        "sha": "91d319965c5d5eb6c08bb76330a0d864601eab3a",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/91d319965c5d5eb6c08bb76330a0d864601eab3a"
+      },
+      {
+        "mode": "040000",
+        "path": "scripts",
+        "sha": "6bbe7c7df74ca556953c4ed241d15f3d273630e6",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/6bbe7c7df74ca556953c4ed241d15f3d273630e6"
+      },
+      {
+        "mode": "040000",
+        "path": "tests",
+        "sha": "82bc8a7662e247ad1db5bba8ec9bf036330d9557",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/82bc8a7662e247ad1db5bba8ec9bf036330d9557"
+      }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/c7ac1645130b2607b0c8716623d4385d470be869"
+  },
+  "github_tree": {
+    "sha": "7317cded6f094203d3271b41ba5642c1ebb22930",
+    "tree": [
+      {
+        "mode": "100644",
+        "path": "lean-cache-version",
+        "sha": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+        "size": 22,
+        "type": "blob",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs/1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c"
+      },
+      {
+        "mode": "040000",
+        "path": "workflows",
+        "sha": "629f48b141135fe72b33191fab7b0a9357e8ffb6",
+        "type": "tree",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/629f48b141135fe72b33191fab7b0a9357e8ffb6"
+      }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/7317cded6f094203d3271b41ba5642c1ebb22930"
+  },
+  "jobs": [
+    {
+      "check_run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-runs/150877119647",
+      "completed_at": "2026-12-13T01:21:47Z",
+      "conclusion": "success",
+      "created_at": "2026-12-13T01:16:18Z",
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/job/150877119647",
+      "id": 150877119647,
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "name": "Changed Lean fast check",
+      "node_id": "CR_kwDOSZSHq88AAAAjIPoknw",
+      "run_attempt": 1,
+      "run_id": 49050178798,
+      "run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000449313,
+      "runner_name": "GitHub Actions 1000449313",
+      "started_at": "2026-12-13T01:16:20Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-13T01:16:22Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-12-13T01:16:21Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:42Z",
+          "conclusion": "success",
+          "name": "Checkout repository",
+          "number": 2,
+          "started_at": "2026-12-13T01:16:22Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:44Z",
+          "conclusion": "success",
+          "name": "Preflight changed Lean static audit",
+          "number": 3,
+          "started_at": "2026-12-13T01:16:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:46Z",
+          "conclusion": "success",
+          "name": "Test changed-Lean dependency routing",
+          "number": 4,
+          "started_at": "2026-12-13T01:16:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:46Z",
+          "conclusion": "success",
+          "name": "Detect whether Lake is required",
+          "number": 5,
+          "started_at": "2026-12-13T01:16:46Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:46Z",
+          "conclusion": "skipped",
+          "name": "Run static-only changed check",
+          "number": 6,
+          "started_at": "2026-12-13T01:16:46Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:16:55Z",
+          "conclusion": "success",
+          "name": "Cache elan toolchain",
+          "number": 7,
+          "started_at": "2026-12-13T01:16:46Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:17:25Z",
+          "conclusion": "success",
+          "name": "Restore pinned Lean dependency cache",
+          "number": 8,
+          "started_at": "2026-12-13T01:16:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:27Z",
+          "conclusion": "success",
+          "name": "Restore MGAP4D project olean cache",
+          "number": 9,
+          "started_at": "2026-12-13T01:17:25Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:27Z",
+          "conclusion": "skipped",
+          "name": "Restore legacy monolithic Lake cache for migration",
+          "number": 10,
+          "started_at": "2026-12-13T01:18:27Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:27Z",
+          "conclusion": "success",
+          "name": "Restore the exact checkout's pinned manifest",
+          "number": 11,
+          "started_at": "2026-12-13T01:18:27Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:27Z",
+          "conclusion": "success",
+          "name": "Install elan and Lean toolchain",
+          "number": 12,
+          "started_at": "2026-12-13T01:18:27Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:27Z",
+          "conclusion": "success",
+          "name": "Show Lean and Lake versions",
+          "number": 13,
+          "started_at": "2026-12-13T01:18:27Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:28Z",
+          "conclusion": "success",
+          "name": "Report restored project oleans and runner memory",
+          "number": 14,
+          "started_at": "2026-12-13T01:18:27Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:28Z",
+          "conclusion": "skipped",
+          "name": "Warm pinned dependency cache",
+          "number": 15,
+          "started_at": "2026-12-13T01:18:28Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:28Z",
+          "conclusion": "skipped",
+          "name": "Kernel-check changed finite incidence geometry",
+          "number": 16,
+          "started_at": "2026-12-13T01:18:28Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:18:28Z",
+          "conclusion": "skipped",
+          "name": "Early elaboration of new PZ37O leaves",
+          "number": 17,
+          "started_at": "2026-12-13T01:18:28Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:42Z",
+          "conclusion": "success",
+          "name": "Run changed Lean fast check",
+          "number": 18,
+          "started_at": "2026-12-13T01:18:28Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:43Z",
+          "conclusion": "success",
+          "name": "Upload Lean fast-check diagnostics",
+          "number": 19,
+          "started_at": "2026-12-13T01:20:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:43Z",
+          "conclusion": "success",
+          "name": "Prepare independently checked added-leaf delta",
+          "number": 20,
+          "started_at": "2026-12-13T01:20:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:44Z",
+          "conclusion": "success",
+          "name": "Publish certified added-leaf delta",
+          "number": 21,
+          "started_at": "2026-12-13T01:20:43Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:44Z",
+          "conclusion": "success",
+          "name": "Check Lake cache is saveable",
+          "number": 22,
+          "started_at": "2026-12-13T01:20:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:20:44Z",
+          "conclusion": "skipped",
+          "name": "Save pinned Lean dependency cache",
+          "number": 23,
+          "started_at": "2026-12-13T01:20:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:45Z",
+          "conclusion": "success",
+          "name": "Save MGAP4D project olean cache for same-repository PR retries",
+          "number": 24,
+          "started_at": "2026-12-13T01:20:44Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:45Z",
+          "conclusion": "skipped",
+          "name": "Save MGAP4D project olean cache from trusted branches",
+          "number": 25,
+          "started_at": "2026-12-13T01:21:45Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:45Z",
+          "conclusion": "success",
+          "name": "Post Cache elan toolchain",
+          "number": 49,
+          "started_at": "2026-12-13T01:21:45Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:45Z",
+          "conclusion": "success",
+          "name": "Post Checkout repository",
+          "number": 50,
+          "started_at": "2026-12-13T01:21:45Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:46Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 51,
+          "started_at": "2026-12-13T01:21:46Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/jobs/150877119647",
+      "workflow_name": "PR Lean Fast Check"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-runs/150877120944",
+      "completed_at": "2026-12-13T01:16:18Z",
+      "conclusion": "skipped",
+      "created_at": "2026-12-13T01:16:19Z",
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/job/150877120944",
+      "id": 150877120944,
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "name": "Relay independently certified Lean leaf outputs",
+      "node_id": "CR_kwDOSZSHq88AAAAjIPopsA",
+      "run_attempt": 1,
+      "run_id": 49050178798,
+      "run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+      "runner_group_id": null,
+      "runner_group_name": null,
+      "runner_id": null,
+      "runner_name": null,
+      "started_at": "2026-12-13T01:16:19Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/jobs/150877120944",
+      "workflow_name": "PR Lean Fast Check"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-runs/150878719377",
+      "completed_at": "2026-12-13T01:21:52Z",
+      "conclusion": "success",
+      "created_at": "2026-12-13T01:21:47Z",
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/job/150878719377",
+      "id": 150878719377,
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "name": "Retain latest same-PR project oleans",
+      "node_id": "CR_kwDOSZSHq88AAAAjIRKNkQ",
+      "run_attempt": 1,
+      "run_id": 49050178798,
+      "run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000449314,
+      "runner_name": "GitHub Actions 1000449314",
+      "started_at": "2026-12-13T01:21:49Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-13T01:21:50Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-12-13T01:21:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:51Z",
+          "conclusion": "success",
+          "name": "Inspect and prune only obsolete MGAP4D project caches of this PR",
+          "number": 2,
+          "started_at": "2026-12-13T01:21:50Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:51Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "started_at": "2026-12-13T01:21:51Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/jobs/150878719377",
+      "workflow_name": "PR Lean Fast Check"
+    },
+    {
+      "check_run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-runs/150878719407",
+      "completed_at": "2026-12-13T01:21:51Z",
+      "conclusion": "success",
+      "created_at": "2026-12-13T01:21:47Z",
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/job/150878719407",
+      "id": 150878719407,
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "name": "Publish MCP CI completion receipt",
+      "node_id": "CR_kwDOSZSHq88AAAAjIRKNrw",
+      "run_attempt": 1,
+      "run_id": 49050178798,
+      "run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions",
+      "runner_id": 1000449315,
+      "runner_name": "GitHub Actions 1000449315",
+      "started_at": "2026-12-13T01:21:48Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-13T01:21:49Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-12-13T01:21:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:50Z",
+          "conclusion": "success",
+          "name": "Publish exact-head commit status receipt",
+          "number": 2,
+          "started_at": "2026-12-13T01:21:49Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-13T01:21:50Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "started_at": "2026-12-13T01:21:50Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/jobs/150878719407",
+      "workflow_name": "PR Lean Fast Check"
+    }
+  ],
+  "lean_job": {
+    "check_run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-runs/150877119647",
+    "completed_at": "2026-12-13T01:21:47Z",
+    "conclusion": "success",
+    "created_at": "2026-12-13T01:16:18Z",
+    "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+    "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/job/150877119647",
+    "id": 150877119647,
+    "labels": [
+      "ubuntu-22.04"
+    ],
+    "name": "Changed Lean fast check",
+    "node_id": "CR_kwDOSZSHq88AAAAjIPoknw",
+    "run_attempt": 1,
+    "run_id": 49050178798,
+    "run_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions",
+    "runner_id": 1000449313,
+    "runner_name": "GitHub Actions 1000449313",
+    "started_at": "2026-12-13T01:16:20Z",
+    "status": "completed",
+    "steps": [
+      {
+        "completed_at": "2026-12-13T01:16:22Z",
+        "conclusion": "success",
+        "name": "Set up job",
+        "number": 1,
+        "started_at": "2026-12-13T01:16:21Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:42Z",
+        "conclusion": "success",
+        "name": "Checkout repository",
+        "number": 2,
+        "started_at": "2026-12-13T01:16:22Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:44Z",
+        "conclusion": "success",
+        "name": "Preflight changed Lean static audit",
+        "number": 3,
+        "started_at": "2026-12-13T01:16:42Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:46Z",
+        "conclusion": "success",
+        "name": "Test changed-Lean dependency routing",
+        "number": 4,
+        "started_at": "2026-12-13T01:16:44Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:46Z",
+        "conclusion": "success",
+        "name": "Detect whether Lake is required",
+        "number": 5,
+        "started_at": "2026-12-13T01:16:46Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:46Z",
+        "conclusion": "skipped",
+        "name": "Run static-only changed check",
+        "number": 6,
+        "started_at": "2026-12-13T01:16:46Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:16:55Z",
+        "conclusion": "success",
+        "name": "Cache elan toolchain",
+        "number": 7,
+        "started_at": "2026-12-13T01:16:46Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:17:25Z",
+        "conclusion": "success",
+        "name": "Restore pinned Lean dependency cache",
+        "number": 8,
+        "started_at": "2026-12-13T01:16:55Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:27Z",
+        "conclusion": "success",
+        "name": "Restore MGAP4D project olean cache",
+        "number": 9,
+        "started_at": "2026-12-13T01:17:25Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:27Z",
+        "conclusion": "skipped",
+        "name": "Restore legacy monolithic Lake cache for migration",
+        "number": 10,
+        "started_at": "2026-12-13T01:18:27Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:27Z",
+        "conclusion": "success",
+        "name": "Restore the exact checkout's pinned manifest",
+        "number": 11,
+        "started_at": "2026-12-13T01:18:27Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:27Z",
+        "conclusion": "success",
+        "name": "Install elan and Lean toolchain",
+        "number": 12,
+        "started_at": "2026-12-13T01:18:27Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:27Z",
+        "conclusion": "success",
+        "name": "Show Lean and Lake versions",
+        "number": 13,
+        "started_at": "2026-12-13T01:18:27Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:28Z",
+        "conclusion": "success",
+        "name": "Report restored project oleans and runner memory",
+        "number": 14,
+        "started_at": "2026-12-13T01:18:27Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:28Z",
+        "conclusion": "skipped",
+        "name": "Warm pinned dependency cache",
+        "number": 15,
+        "started_at": "2026-12-13T01:18:28Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:28Z",
+        "conclusion": "skipped",
+        "name": "Kernel-check changed finite incidence geometry",
+        "number": 16,
+        "started_at": "2026-12-13T01:18:28Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:18:28Z",
+        "conclusion": "skipped",
+        "name": "Early elaboration of new PZ37O leaves",
+        "number": 17,
+        "started_at": "2026-12-13T01:18:28Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:42Z",
+        "conclusion": "success",
+        "name": "Run changed Lean fast check",
+        "number": 18,
+        "started_at": "2026-12-13T01:18:28Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:43Z",
+        "conclusion": "success",
+        "name": "Upload Lean fast-check diagnostics",
+        "number": 19,
+        "started_at": "2026-12-13T01:20:42Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:43Z",
+        "conclusion": "success",
+        "name": "Prepare independently checked added-leaf delta",
+        "number": 20,
+        "started_at": "2026-12-13T01:20:43Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:44Z",
+        "conclusion": "success",
+        "name": "Publish certified added-leaf delta",
+        "number": 21,
+        "started_at": "2026-12-13T01:20:43Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:44Z",
+        "conclusion": "success",
+        "name": "Check Lake cache is saveable",
+        "number": 22,
+        "started_at": "2026-12-13T01:20:44Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:20:44Z",
+        "conclusion": "skipped",
+        "name": "Save pinned Lean dependency cache",
+        "number": 23,
+        "started_at": "2026-12-13T01:20:44Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:21:45Z",
+        "conclusion": "success",
+        "name": "Save MGAP4D project olean cache for same-repository PR retries",
+        "number": 24,
+        "started_at": "2026-12-13T01:20:44Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:21:45Z",
+        "conclusion": "skipped",
+        "name": "Save MGAP4D project olean cache from trusted branches",
+        "number": 25,
+        "started_at": "2026-12-13T01:21:45Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:21:45Z",
+        "conclusion": "success",
+        "name": "Post Cache elan toolchain",
+        "number": 49,
+        "started_at": "2026-12-13T01:21:45Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:21:45Z",
+        "conclusion": "success",
+        "name": "Post Checkout repository",
+        "number": 50,
+        "started_at": "2026-12-13T01:21:45Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:21:46Z",
+        "conclusion": "success",
+        "name": "Complete job",
+        "number": 51,
+        "started_at": "2026-12-13T01:21:46Z",
+        "status": "completed"
+      }
+    ],
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/jobs/150877119647",
+    "workflow_name": "PR Lean Fast Check"
+  },
+  "pr": {
+    "_links": {
+      "comments": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/7759/comments"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759/commits"
+      },
+      "html": {
+        "href": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7759"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/7759"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/comments{/number}"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759/comments"
+      },
+      "self": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/914f87d779e91efbaddcac0ab406227d1335084d"
+      }
+    },
+    "active_lock_reason": null,
+    "additions": 297,
+    "assignee": null,
+    "assignees": [],
+    "author_association": "OWNER",
+    "auto_merge": null,
+    "base": {
+      "label": "itakura-hidetoshi:formal/real-hilbert-uniform-coercive-strong-limit",
+      "ref": "formal/real-hilbert-uniform-coercive-strong-limit",
+      "repo": {
+        "allow_forking": true,
+        "archive_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/{archive_format}{/ref}",
+        "archived": false,
+        "assignees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/branches{/branch}",
+        "clone_url": "https://github.com/itakura-hidetoshi/4d-mass-gap.git",
+        "collaborators_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/comments{/number}",
+        "commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contributors",
+        "created_at": "2026-05-10T08:16:34Z",
+        "default_branch": "main",
+        "deployments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/deployments",
+        "description": "4d mass gap lean",
+        "disabled": false,
+        "downloads_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/downloads",
+        "events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/events",
+        "fork": false,
+        "forks": 0,
+        "forks_count": 0,
+        "forks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/forks",
+        "full_name": "itakura-hidetoshi/4d-mass-gap",
+        "git_commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/tags{/sha}",
+        "git_url": "git://github.com/itakura-hidetoshi/4d-mass-gap.git",
+        "has_discussions": false,
+        "has_downloads": false,
+        "has_issues": true,
+        "has_pages": false,
+        "has_projects": true,
+        "has_pull_requests": true,
+        "has_wiki": true,
+        "homepage": null,
+        "hooks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/hooks",
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+        "id": 1234470827,
+        "is_template": false,
+        "issue_comment_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues{/number}",
+        "keys_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/labels{/name}",
+        "language": "Lean",
+        "languages_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/languages",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "node_id": "MDc6TGljZW5zZTA=",
+          "spdx_id": "NOASSERTION",
+          "url": null
+        },
+        "merges_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/merges",
+        "milestones_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/milestones{/number}",
+        "mirror_url": null,
+        "name": "4d-mass-gap",
+        "node_id": "R_kgDOSZSHqw",
+        "notifications_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/notifications{?since,all,participating}",
+        "open_issues": 2189,
+        "open_issues_count": 2189,
+        "owner": {
+          "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+          "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+          "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+          "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+          "gravatar_id": "",
+          "html_url": "https://github.com/itakura-hidetoshi",
+          "id": 216274897,
+          "login": "itakura-hidetoshi",
+          "node_id": "U_kgDODOQX0Q",
+          "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+          "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+          "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+          "site_admin": false,
+          "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+          "type": "User",
+          "url": "https://api.github.com/users/itakura-hidetoshi",
+          "user_view_type": "public"
+        },
+        "private": false,
+        "pull_request_creation_policy": "all",
+        "pulls_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls{/number}",
+        "pushed_at": "2026-12-13T01:16:30Z",
+        "releases_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/releases{/id}",
+        "size": 59399,
+        "ssh_url": "git@github.com:itakura-hidetoshi/4d-mass-gap.git",
+        "stargazers_count": 2,
+        "stargazers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/stargazers",
+        "statuses_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscribers",
+        "subscription_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscription",
+        "svn_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+        "tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/tags",
+        "teams_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/teams",
+        "topics": [],
+        "trees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees{/sha}",
+        "updated_at": "2026-11-12T11:50:53Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap",
+        "visibility": "public",
+        "watchers": 2,
+        "watchers_count": 2,
+        "web_commit_signoff_required": false
+      },
+      "sha": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+      "user": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+        "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+        "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/itakura-hidetoshi",
+        "id": 216274897,
+        "login": "itakura-hidetoshi",
+        "node_id": "U_kgDODOQX0Q",
+        "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+        "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+        "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/itakura-hidetoshi",
+        "user_view_type": "public"
+      }
+    },
+    "body": "## Mathematical result\n\nFor distinct edges e,f in a fixed finite region and a continuous observable with a strictly positive lower bound, BAM proves a genuine Wilson two-refresh local entropy propagation bound. Its coefficients use the actual conditional-law influence envelopes and do not depend on the observable's upper/lower ratio. The four declarations prove continuity of an averaged observable, preservation of a lower bound, entropy convexity under averaging, and the final two-refresh bound. Approximate tensorization and MLSI are subsequent tasks.\n\n## Certified source and prior failure\n\nThe only source change is the added 297-line Lean leaf, identical byte-for-byte to R2 GREEN/BAM.lean.\n- Source blob: `19c3b6e7e27fdf21538d13c558ce738d34f823bc`.\n- Source SHA-256: `93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f`.\n- Fixed BAL base: `c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4`.\n- R2 diagnostic head: `9c3179c8e9cfdfabd0befd7abd00d0c569bb7728`; diagnostic PR #7758.\n- R1 terminal failure was one proof-line type mismatch; R2 preserves all four theorem headers and coefficients and replays its exact saved evidence.\n\n## Sandbox GREEN and saved-evidence audit\n\n[Sandbox run 49049106641](https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49049106641) completed successfully before this formal submission.\n- Job 150873662880; runner 1000449310.\n- Real Lean MCP 38.199s, one complete terminal observation of all 297 lines and 4 declarations.\n- Direct Lean 18.368s; all 4 declarations independently re-elaborated within this Sandbox.\n- Each declaration has exactly Classical.choice, Quot.sound, propext. Errors / warnings / sorryAx: 0 / 0 / 0.\n- All 62 full evidence files and 63 compact files pass ZIP CRC, archive SHA-256, index, and cross-archive byte checks.\n- Full artifact 16649590095, 381988 bytes, SHA-256 `e98a6e8b2cc53f3bcac63f196b8f743ab6c50c8f5d095699052ca22f7f2f654f`.\n- Compact artifact 16649485510, 385112 bytes, SHA-256 `06295eccb0f7f3f08d8e83851a73dd327aff45c77eab0a6abbb03113d7af468a`.\n- 46 historical replay receipts and the R1 failure replay receipt match their pinned bytes.\n\n## Independent certification and merge gate\n\nThis formal PR starts the existing separate-runner Lake CI only after Sandbox GREEN. Independent certification is pending at submission. Merge requires its actual logs and leaf delta audit, a runner ID different from 1000449310, exact standard axiom equality for all four declarations, and identical source/test-merge/full Git trees. Merge method must be merge, followed by certified no-build canonical cache publication.\n",
+    "changed_files": 1,
+    "closed_at": null,
+    "comments": 0,
+    "comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/7759/comments",
+    "commits": 1,
+    "commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759/commits",
+    "created_at": "2026-12-13T01:16:14Z",
+    "deletions": 0,
+    "diff_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7759.diff",
+    "draft": false,
+    "head": {
+      "label": "itakura-hidetoshi:formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "ref": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "repo": {
+        "allow_forking": true,
+        "archive_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/{archive_format}{/ref}",
+        "archived": false,
+        "assignees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/branches{/branch}",
+        "clone_url": "https://github.com/itakura-hidetoshi/4d-mass-gap.git",
+        "collaborators_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/comments{/number}",
+        "commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contributors",
+        "created_at": "2026-05-10T08:16:34Z",
+        "default_branch": "main",
+        "deployments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/deployments",
+        "description": "4d mass gap lean",
+        "disabled": false,
+        "downloads_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/downloads",
+        "events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/events",
+        "fork": false,
+        "forks": 0,
+        "forks_count": 0,
+        "forks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/forks",
+        "full_name": "itakura-hidetoshi/4d-mass-gap",
+        "git_commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/tags{/sha}",
+        "git_url": "git://github.com/itakura-hidetoshi/4d-mass-gap.git",
+        "has_discussions": false,
+        "has_downloads": false,
+        "has_issues": true,
+        "has_pages": false,
+        "has_projects": true,
+        "has_pull_requests": true,
+        "has_wiki": true,
+        "homepage": null,
+        "hooks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/hooks",
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+        "id": 1234470827,
+        "is_template": false,
+        "issue_comment_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues{/number}",
+        "keys_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/labels{/name}",
+        "language": "Lean",
+        "languages_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/languages",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "node_id": "MDc6TGljZW5zZTA=",
+          "spdx_id": "NOASSERTION",
+          "url": null
+        },
+        "merges_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/merges",
+        "milestones_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/milestones{/number}",
+        "mirror_url": null,
+        "name": "4d-mass-gap",
+        "node_id": "R_kgDOSZSHqw",
+        "notifications_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/notifications{?since,all,participating}",
+        "open_issues": 2189,
+        "open_issues_count": 2189,
+        "owner": {
+          "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+          "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+          "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+          "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+          "gravatar_id": "",
+          "html_url": "https://github.com/itakura-hidetoshi",
+          "id": 216274897,
+          "login": "itakura-hidetoshi",
+          "node_id": "U_kgDODOQX0Q",
+          "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+          "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+          "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+          "site_admin": false,
+          "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+          "type": "User",
+          "url": "https://api.github.com/users/itakura-hidetoshi",
+          "user_view_type": "public"
+        },
+        "private": false,
+        "pull_request_creation_policy": "all",
+        "pulls_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls{/number}",
+        "pushed_at": "2026-12-13T01:16:30Z",
+        "releases_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/releases{/id}",
+        "size": 59399,
+        "ssh_url": "git@github.com:itakura-hidetoshi/4d-mass-gap.git",
+        "stargazers_count": 2,
+        "stargazers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/stargazers",
+        "statuses_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscribers",
+        "subscription_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscription",
+        "svn_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+        "tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/tags",
+        "teams_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/teams",
+        "topics": [],
+        "trees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees{/sha}",
+        "updated_at": "2026-11-12T11:50:53Z",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap",
+        "visibility": "public",
+        "watchers": 2,
+        "watchers_count": 2,
+        "web_commit_signoff_required": false
+      },
+      "sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "user": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+        "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+        "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/itakura-hidetoshi",
+        "id": 216274897,
+        "login": "itakura-hidetoshi",
+        "node_id": "U_kgDODOQX0Q",
+        "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+        "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+        "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/itakura-hidetoshi",
+        "user_view_type": "public"
+      }
+    },
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7759",
+    "id": 5799279463,
+    "issue_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/7759",
+    "labels": [],
+    "locked": false,
+    "maintainer_can_modify": false,
+    "merge_commit_sha": "de1a9e906e297bb0317f0503ba91eab13553353d",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "merged": false,
+    "merged_at": null,
+    "merged_by": null,
+    "milestone": null,
+    "node_id": "PR_kwDOSZSHq88AAAABWan7Zw",
+    "number": 7759,
+    "patch_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/pull/7759.patch",
+    "rebaseable": true,
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "review_comment_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/comments{/number}",
+    "review_comments": 0,
+    "review_comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759/comments",
+    "state": "open",
+    "statuses_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/914f87d779e91efbaddcac0ab406227d1335084d",
+    "title": "PZ37BAM genuine Wilson two-refresh entropy propagation",
+    "updated_at": "2026-12-13T01:16:14Z",
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759",
+    "user": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+      "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+      "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+      "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+      "gravatar_id": "",
+      "html_url": "https://github.com/itakura-hidetoshi",
+      "id": 216274897,
+      "login": "itakura-hidetoshi",
+      "node_id": "U_kgDODOQX0Q",
+      "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+      "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+      "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+      "site_admin": false,
+      "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+      "type": "User",
+      "url": "https://api.github.com/users/itakura-hidetoshi",
+      "user_view_type": "public"
+    }
+  },
+  "pr_files": [
+    {
+      "additions": 297,
+      "blob_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/blob/914f87d779e91efbaddcac0ab406227d1335084d/MGAP4D%2FMathlibAnalytic%2FPhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean",
+      "changes": 297,
+      "contents_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contents/MGAP4D%2FMathlibAnalytic%2FPhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean?ref=914f87d779e91efbaddcac0ab406227d1335084d",
+      "deletions": 0,
+      "filename": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean",
+      "patch": "@@ -0,0 +1,297 @@\n+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonRefinedRefreshEntropyV5_PZ37BAL\n+import Mathlib.Tactic\n+\n+/-! Two-refresh entropy propagation via a fixed product reference law.\n+The two conditional laws are compared only at the corresponding one-edge\n+changes. The observable is positive and continuous, with a positive lower\n+bound. The coefficient does not involve the observable's upper/lower ratio.\n+This candidate does not assert approximate tensorization or MLSI. -/\n+namespace MGAP4D.MathlibAnalytic\n+open MeasureTheory ProbabilityTheory Filter Set\n+open scoped Classical BigOperators Topology ENNReal ProbabilityTheory\n+noncomputable section\n+set_option autoImplicit false\n+set_option maxHeartbeats 18000000\n+set_option synthInstance.maxHeartbeats 600000\n+set_option maxRecDepth 6000\n+\n+local notation \"G\" => Matrix.specialUnitaryGroup (Fin 2) \u2102\n+local notation \"IE\" => IntegerHypercubicEdge\n+local notation \"Cfg\" => (IE \u2192 G)\n+local notation \"Patch\" => p4Q2PZ37AYF_patch\n+local notation \"Law\" => p4Q2PZ37AYT_law\n+local notation \"Alpha\" => p4Q2PZ37AZZ_alpha\n+local notation \"Ext\" => p4Q2PZ37AZZ_exterior\n+local notation \"Phi\" => p4Q2PZ37AZY_phi\n+local notation \"BE\" => p4Q2PZ37AZY_blockEntropy\n+local notation \"R\" => p4Q2PZ37AZF_refresh\n+local notation \"Contrast\" => (fun (x m : \u211d) => Phi x - Phi m - (1+Real.log m)*(x-m))\n+local notation \"FEnt\" => (fun (D : Finset IE) (mu : Measure (D \u2192 G)) (g : (D \u2192 G) \u2192 \u211d) =>\n+  (\u222b x, Phi (g x) \u2202mu) - Phi (\u222b x, g x \u2202mu))\n+local instance : IsTopologicalGroup G := specialUnitaryGroupIsTopologicalGroup 2\n+local instance : CompactSpace G := specialUnitaryGroupCompactSpace 2\n+local instance : SecondCountableTopology G := specialUnitaryGroupSecondCountableTopology 2\n+local instance : MeasurableSpace G := specialUnitaryGroupMeasurableSpace 2\n+local instance : BorelSpace G := specialUnitaryGroupBorelSpace 2\n+local instance bamLawProbability (beta : \u211d) (D : Finset IE) (A : Cfg) :\n+    IsProbabilityMeasure (Law beta D A) := p4Q2PZ37AYT_law_probability beta D A\n+\n+theorem p4Q2PZ37BAM_mean_cont (D E : Finset IE) (nu : Measure (E \u2192 G))\n+    [IsProbabilityMeasure nu] (F : (D \u2192 G) \u2192 (E \u2192 G) \u2192 \u211d)\n+    (hF : Continuous (fun p : (D \u2192 G) \u00d7 (E \u2192 G) => F p.1 p.2)) :\n+    Continuous (fun t => \u222b x, F t x \u2202nu) := by\n+  have h := continuous_parametric_integral_of_continuous (\u03bc := nu) (f := F) hF\n+    (isCompact_univ : IsCompact (Set.univ : Set (E \u2192 G)))\n+  simpa only [setIntegral_univ] using h\n+\n+theorem p4Q2PZ37BAM_mean_lower (D : Finset IE) (mu : Measure (D \u2192 G))\n+    [IsProbabilityMeasure mu] (g : (D \u2192 G) \u2192 \u211d) (hg : Continuous g)\n+    (a : \u211d) (hlo : \u2200 x, a \u2264 g x) : a \u2264 \u222b x, g x \u2202mu := by\n+  have hi : Integrable g mu :=\n+    hg.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)\n+  calc\n+    a = \u222b _ : D \u2192 G, a \u2202mu := by simp\n+    _ \u2264 _ := integral_mono (integrable_const a) hi hlo\n+\n+theorem p4Q2PZ37BAM_entropy_average (D E : Finset IE) (mu : Measure (D \u2192 G))\n+    (nu : Measure (E \u2192 G)) [IsProbabilityMeasure mu] [IsProbabilityMeasure nu]\n+    (F : (D \u2192 G) \u2192 (E \u2192 G) \u2192 \u211d)\n+    (hF : Continuous (fun p : (D \u2192 G) \u00d7 (E \u2192 G) => F p.1 p.2))\n+    (a : \u211d) (ha : 0 < a) (hlo : \u2200 t x, a \u2264 F t x) :\n+    FEnt D mu (fun t => \u222b x, F t x \u2202nu) \u2264\n+      \u222b x, FEnt D mu (fun t => F t x) \u2202nu := by\n+  let M : (D \u2192 G) \u2192 \u211d := fun t => \u222b x, F t x \u2202nu\n+  let N : (E \u2192 G) \u2192 \u211d := fun x => \u222b t, F t x \u2202mu\n+  have hc1 (t : D \u2192 G) : Continuous (F t) :=\n+    hF.comp (continuous_const.prodMk continuous_id)\n+  have hc2 (x : E \u2192 G) : Continuous (fun t => F t x) :=\n+    hF.comp (continuous_id.prodMk continuous_const)\n+  have hm : Continuous M := p4Q2PZ37BAM_mean_cont D E nu F hF\n+  have hfs : Continuous (fun p : (E \u2192 G) \u00d7 (D \u2192 G) => F p.2 p.1) :=\n+    hF.comp (continuous_snd.prodMk continuous_fst)\n+  have hn : Continuous N := p4Q2PZ37BAM_mean_cont E D mu (fun x t => F t x) hfs\n+  have hnlo (x : E \u2192 G) : a \u2264 N x :=\n+    p4Q2PZ37BAM_mean_lower D mu (fun t => F t x) (hc2 x) a (fun t => hlo t x)\n+  have hswap : (\u222b t, M t \u2202mu) = \u222b x, N x \u2202nu :=\n+    integral_integral_swap_of_hasCompactSupport (f := F) (\u03bc := mu) (\u03bd := nu)\n+      hF (HasCompactSupport.of_compactSpace _)\n+  let Q : (D \u2192 G) \u2192 (E \u2192 G) \u2192 \u211d := fun t x => Contrast (F t x) (N x)\n+  have hn' : Continuous (fun p : (D \u2192 G) \u00d7 (E \u2192 G) => N p.2) :=\n+    hn.comp continuous_snd\n+  have hQ : Continuous (fun p : (D \u2192 G) \u00d7 (E \u2192 G) => Q p.1 p.2) :=\n+    ((Real.continuous_mul_log.comp hF).sub (Real.continuous_mul_log.comp hn')).sub\n+      ((continuous_const.add (hn'.log (fun p => (ha.trans_le (hnlo p.2)).ne'))).mul\n+        (hF.sub hn'))\n+  have hI := p4Q2PZ37BAM_mean_cont D E nu Q hQ\n+  change FEnt D mu M \u2264 _\n+  calc\n+    _ = \u222b t, Contrast (M t) (\u222b x, N x \u2202nu) \u2202mu := by\n+      rw [\u2190 hswap, p4Q2PZ37BAH_entropy_at_mean D mu M hm]\n+    _ \u2264 \u222b t, (\u222b x, Q t x \u2202nu) \u2202mu := by\n+      apply integral_mono\n+        ((p4Q2PZ37BAH_contrast_cont D M hm _).integrable_of_hasCompactSupport\n+          (HasCompactSupport.of_compactSpace _))\n+        (hI.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))\n+      intro t\n+      exact p4Q2PZ37BAK_contrast_joint_mean E nu (F t) N (hc1 t) hn a ha (hlo t) hnlo\n+    _ = \u222b x, (\u222b t, Q t x \u2202mu) \u2202nu :=\n+      integral_integral_swap_of_hasCompactSupport (f := Q) (\u03bc := mu) (\u03bd := nu)\n+        hQ (HasCompactSupport.of_compactSpace _)\n+    _ = _ := by\n+      apply integral_congr_ae\n+      filter_upwards [] with x\n+      exact p4Q2PZ37BAH_entropy_at_mean D mu (fun t => F t x) (hc2 x)\n+\n+theorem p4Q2PZ37BAM_two_refresh_entropy (k : \u2115) (beta : \u211d) (S : Finset IE)\n+    (A U : Cfg) (e f : IE) (he : e \u2208 S) (hf : f \u2208 S) (hef : e \u2260 f)\n+    (hU : Ext S A U) (g : Cfg \u2192 \u211d) (hg : Continuous g)\n+    (a : \u211d) (ha : 0 < a) (hlo : \u2200 W, a \u2264 g W) :\n+    BE beta {f} (R beta {e} g) U \u2264\n+      (1+1/((k:\u211d)+1))*Alpha beta S A e f*Alpha beta S A f e*\n+        R beta {e} (BE beta {f} g) U +\n+      ((k:\u211d)+2)*(Alpha beta S A e f)^(k+1)*(Alpha beta S A e f-1)^2*\n+        R beta {f} (BE beta {e} g) U := by\n+  let mu := Law beta {e} U\n+  let nu := Law beta {f} U\n+  let P : (({e} : Finset IE) \u2192 G) \u2192 (({f} : Finset IE) \u2192 G) \u2192 \u211d :=\n+    fun t x => g (Patch {f} (Patch {e} U t) x)\n+  let M : (({e} : Finset IE) \u2192 G) \u2192 \u211d := fun t => \u222b x, P t x \u2202nu\n+  let N : (({f} : Finset IE) \u2192 G) \u2192 \u211d := fun x => \u222b t, P t x \u2202mu\n+  let H : (({f} : Finset IE) \u2192 G) \u2192 \u211d := fun x => R beta {e} g (Patch {f} U x)\n+  let Q : (({e} : Finset IE) \u2192 G) \u2192 (({f} : Finset IE) \u2192 G) \u2192 \u211d :=\n+    fun t x => Contrast (P t x) (M t)\n+  let m := \u222b t, M t \u2202mu\n+  let alpha := Alpha beta S A e f\n+  let b := Alpha beta S A f e\n+  let L : \u211d := 1+1/((k:\u211d)+1)\n+  let C : \u211d := ((k:\u211d)+2)*alpha^k*(alpha-1)^2\n+  let E0 := FEnt {e} mu M\n+  have ha0 : 0 \u2264 alpha := (le_trans zero_le_one (p4Q2PZ37AZZ_alpha_bounds beta S A e f).1)\n+  have hb0 : 0 \u2264 b := (le_trans zero_le_one (p4Q2PZ37AZZ_alpha_bounds beta S A f e).1)\n+  have hL : 0 \u2264 L := by dsimp [L]; positivity\n+  have hC : 0 \u2264 C := by dsimp [C]; positivity\n+  have hp (D : Finset IE) (W : Cfg) : Continuous (Patch D W) :=\n+    (p4Q2PZ37AYF_patch_cont D).comp (continuous_const.prodMk continuous_id)\n+  have hother (d : IE) (y : ({d} : Finset IE) \u2192 G) (j : IE) (hj : j \u2260 d) :\n+      Patch {d} U y j = U j := by\n+    simp [p4Q2PZ37AYF_patch, Finset.mem_singleton, hj]\n+  have hext (d : IE) (hd : d \u2208 S) (y : ({d} : Finset IE) \u2192 G) :\n+      Ext S A (Patch {d} U y) := by\n+    intro j hj\n+    have hjd : j \u2260 d := fun h => hj (h \u25b8 hd)\n+    exact (hother d y j hjd).trans (hU j hj)\n+  have hcomm (t : ({e} : Finset IE) \u2192 G) (x : ({f} : Finset IE) \u2192 G) :\n+      Patch {e} (Patch {f} U x) t = Patch {f} (Patch {e} U t) x := by\n+    funext j\n+    by_cases hje : j = e\n+    \u00b7 subst j\n+      simp [p4Q2PZ37AYF_patch, Finset.mem_singleton, hef]\n+    \u00b7 by_cases hjf : j = f\n+      \u00b7 subst j\n+        simp [p4Q2PZ37AYF_patch, Finset.mem_singleton, Ne.symm hef]\n+      \u00b7 simp [p4Q2PZ37AYF_patch, Finset.mem_singleton, hje, hjf]\n+  have hP : Continuous (fun p : (({e} : Finset IE) \u2192 G) \u00d7\n+      (({f} : Finset IE) \u2192 G) => P p.1 p.2) :=\n+    hg.comp ((p4Q2PZ37AYF_patch_cont {f}).comp\n+      (((hp {e} U).comp continuous_fst).prodMk continuous_snd))\n+  have hP1 (t : ({e} : Finset IE) \u2192 G) : Continuous (P t) :=\n+    hP.comp (continuous_const.prodMk continuous_id)\n+  have hP2 (x : ({f} : Finset IE) \u2192 G) : Continuous (fun t => P t x) :=\n+    hP.comp (continuous_id.prodMk continuous_const)\n+  have hPs : Continuous (fun p : (({f} : Finset IE) \u2192 G) \u00d7\n+      (({e} : Finset IE) \u2192 G) => P p.2 p.1) :=\n+    hP.comp (continuous_snd.prodMk continuous_fst)\n+  have hmcont : Continuous M := p4Q2PZ37BAM_mean_cont {e} {f} nu P hP\n+  have hncont : Continuous N :=\n+    p4Q2PZ37BAM_mean_cont {f} {e} mu (fun x t => P t x) hPs\n+  have hMlo (t : ({e} : Finset IE) \u2192 G) : a \u2264 M t :=\n+    p4Q2PZ37BAM_mean_lower {f} nu (P t) (hP1 t) a (fun x => hlo _)\n+  have hmpos : 0 < m :=\n+    p4Q2PZ37BAH_mean_positive {e} mu M hmcont a ha hMlo\n+  have hM' : Continuous (fun p : (({e} : Finset IE) \u2192 G) \u00d7\n+      (({f} : Finset IE) \u2192 G) => M p.1) := hmcont.comp continuous_fst\n+  have hQ : Continuous (fun p : (({e} : Finset IE) \u2192 G) \u00d7\n+      (({f} : Finset IE) \u2192 G) => Q p.1 p.2) :=\n+    ((Real.continuous_mul_log.comp hP).sub (Real.continuous_mul_log.comp hM')).sub\n+      ((continuous_const.add (hM'.log (fun p => (ha.trans_le (hMlo p.1)).ne'))).mul\n+        (hP.sub hM'))\n+  have hQ1 (t : ({e} : Finset IE) \u2192 G) : Continuous (Q t) :=\n+    hQ.comp (continuous_const.prodMk continuous_id)\n+  have hQ2 (x : ({f} : Finset IE) \u2192 G) : Continuous (fun t => Q t x) :=\n+    hQ.comp (continuous_id.prodMk continuous_const)\n+  have hQpos (t : ({e} : Finset IE) \u2192 G) (x : ({f} : Finset IE) \u2192 G) :\n+      0 \u2264 Q t x := p4Q2PZ37BAH_contrast_nonneg _ _\n+        (ha.trans_le (hlo _)) (ha.trans_le (hMlo t))\n+  have hQs : Continuous (fun p : (({f} : Finset IE) \u2192 G) \u00d7\n+      (({e} : Finset IE) \u2192 G) => Q p.2 p.1) :=\n+    hQ.comp (continuous_snd.prodMk continuous_fst)\n+  have hIQ1 := p4Q2PZ37BAM_mean_cont {e} {f} nu Q hQ\n+  have hIQ2 := p4Q2PZ37BAM_mean_cont {f} {e} mu (fun x t => Q t x) hQs\n+  have hRc := p4Q2PZ37AZF_refresh_cont beta {e} g hg\n+  have hRlo (W : Cfg) : a \u2264 R beta {e} g W :=\n+    p4Q2PZ37AZY_refresh_lower beta {e} g hg a hlo W\n+  have hH : Continuous H := hRc.comp (hp {f} U)\n+  have hHlo (x : ({f} : Finset IE) \u2192 G) : a \u2264 H x := hRlo _\n+  have hRe (x : ({f} : Finset IE) \u2192 G) :\n+      H x = \u222b t, P t x \u2202Law beta {e} (Patch {f} U x) := by\n+    change R beta {e} g (Patch {f} U x) = _\n+    rw [p4Q2PZ37BAI_refresh_fiber beta {e} (Patch {f} U x) g hg]\n+    apply integral_congr_ae\n+    filter_upwards [] with t\n+    change g (Patch {e} (Patch {f} U x) t) = g (Patch {f} (Patch {e} U t) x)\n+    rw [hcomm t x]\n+  have hlocal (x : ({f} : Finset IE) \u2192 G) :\n+      Contrast (H x) m \u2264 (L*alpha)*(\u222b t, Q t x \u2202mu)+C*E0 := by\n+    have h1 := p4Q2PZ37BAL_law_two_observable_refined k beta S A (Patch {f} U x) U e f\n+      (hext f hf x) hU (hother f x) (fun t => P t x) M (hP2 x) hmcont a ha\n+      (fun t => hlo _) hMlo\n+    have h2 := p4Q2PZ37BAH_law_compare_nonneg beta S A (Patch {f} U x) U e f\n+      (hext f hf x) hU (hother f x) (fun t => Q t x) (hQ2 x) (fun t => hQpos t x)\n+    calc\n+      _ = Contrast (\u222b t, P t x \u2202Law beta {e} (Patch {f} U x)) m := by rw [hRe x]\n+      _ \u2264 L*(\u222b t, Q t x \u2202Law beta {e} (Patch {f} U x))+C*E0 := h1\n+      _ \u2264 L*(alpha*(\u222b t, Q t x \u2202mu))+C*E0 :=\n+        add_le_add (mul_le_mul_of_nonneg_left h2 hL) le_rfl\n+      _ = _ := by rw [mul_assoc L alpha]\n+  have hBEf := p4Q2PZ37AZY_blockEntropy_cont beta {f} g hg a ha hlo\n+  have hBEe := p4Q2PZ37AZY_blockEntropy_cont beta {e} g hg a ha hlo\n+  have hfiber (t : ({e} : Finset IE) \u2192 G) :\n+      (\u222b x, Q t x \u2202nu) \u2264 b*BE beta {f} g (Patch {e} U t) := by\n+    have h1 := p4Q2PZ37BAH_fiber_entropy_compare beta S A U (Patch {e} U t) f e\n+      hU (hext e he t) (fun j hj => (hother e t j hj).symm) (P t) (hP1 t) a ha (fun x => hlo _)\n+    rw [p4Q2PZ37BAH_block_entropy_fiber beta {f} (Patch {e} U t) g hg\n+      (fun W => ha.trans_le (hlo W))]\n+    calc\n+      _ = FEnt {f} nu (P t) := p4Q2PZ37BAH_entropy_at_mean {f} nu (P t) (hP1 t)\n+      _ \u2264 _ := h1\n+  have hprimary : (\u222b x, (\u222b t, Q t x \u2202mu) \u2202nu) \u2264\n+      b*R beta {e} (BE beta {f} g) U := by\n+    rw [p4Q2PZ37BAI_refresh_fiber beta {e} U (BE beta {f} g) hBEf]\n+    calc\n+      _ = \u222b t, (\u222b x, Q t x \u2202nu) \u2202mu :=\n+        (integral_integral_swap_of_hasCompactSupport (f := Q) (\u03bc := mu) (\u03bd := nu)\n+          hQ (HasCompactSupport.of_compactSpace _)).symm\n+      _ \u2264 \u222b t, b*BE beta {f} g (Patch {e} U t) \u2202mu :=\n+        integral_mono (hIQ1.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))\n+          (((hBEf.comp (hp {e} U)).const_mul b).integrable_of_hasCompactSupport\n+            (HasCompactSupport.of_compactSpace _)) hfiber\n+      _ = _ := integral_const_mul _ _\n+  have hphi : Continuous (fun p : (({f} : Finset IE) \u2192 G) \u00d7\n+      (({e} : Finset IE) \u2192 G) => Phi (P p.2 p.1)) :=\n+    Real.continuous_mul_log.comp hPs\n+  have hEnt : Continuous (fun x => FEnt {e} mu (fun t => P t x)) :=\n+    (p4Q2PZ37BAM_mean_cont {f} {e} mu (fun x t => Phi (P t x)) hphi).sub\n+      (Real.continuous_mul_log.comp hncont)\n+  have hcrossFiber (x : ({f} : Finset IE) \u2192 G) :\n+      FEnt {e} mu (fun t => P t x) \u2264 alpha*BE beta {e} g (Patch {f} U x) := by\n+    have h1 := p4Q2PZ37BAH_fiber_entropy_compare beta S A U (Patch {f} U x) e f\n+      hU (hext f hf x) (fun j hj => (hother f x j hj).symm) (fun t => P t x) (hP2 x)\n+      a ha (fun t => hlo _)\n+    have heq : (fun t => P t x) = fun t => g (Patch {e} (Patch {f} U x) t) := by\n+      funext t\n+      change g (Patch {f} (Patch {e} U t) x) = g (Patch {e} (Patch {f} U x) t)\n+      rw [hcomm t x]\n+    rw [p4Q2PZ37BAH_block_entropy_fiber beta {e} (Patch {f} U x) g hg\n+      (fun W => ha.trans_le (hlo W)), \u2190 heq]\n+    exact h1\n+  have hcross : E0 \u2264 alpha*R beta {f} (BE beta {e} g) U := by\n+    rw [p4Q2PZ37BAI_refresh_fiber beta {f} U (BE beta {e} g) hBEe]\n+    calc\n+      _ \u2264 \u222b x, FEnt {e} mu (fun t => P t x) \u2202nu :=\n+        p4Q2PZ37BAM_entropy_average {e} {f} mu nu P hP a ha (fun t x => hlo _)\n+      _ \u2264 \u222b x, alpha*BE beta {e} g (Patch {f} U x) \u2202nu :=\n+        integral_mono (hEnt.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))\n+          (((hBEe.comp (hp {f} U)).const_mul alpha).integrable_of_hasCompactSupport\n+            (HasCompactSupport.of_compactSpace _)) hcrossFiber\n+      _ = _ := integral_const_mul _ _\n+  have hI : Integrable (fun x => (L*alpha)*(\u222b t, Q t x \u2202mu)) nu :=\n+    (hIQ2.const_mul (L*alpha)).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)\n+  have hConst : Integrable (fun _ : ({f} : Finset IE) \u2192 G => C*E0) nu := integrable_const _\n+  have hmaj : BE beta {f} (R beta {e} g) U \u2264 \u222b x, Contrast (H x) m \u2202nu := by\n+    rw [p4Q2PZ37BAH_block_entropy_fiber beta {f} U (R beta {e} g) hRc\n+      (fun W => ha.trans_le (hRlo W))]\n+    exact p4Q2PZ37BAH_entropy_le_contrast {f} nu H hH a ha hHlo m hmpos\n+  calc\n+    _ \u2264 \u222b x, Contrast (H x) m \u2202nu := hmaj\n+    _ \u2264 \u222b x, (L*alpha)*(\u222b t, Q t x \u2202mu)+C*E0 \u2202nu :=\n+      integral_mono ((p4Q2PZ37BAH_contrast_cont {f} H hH m).integrable_of_hasCompactSupport\n+        (HasCompactSupport.of_compactSpace _)) (hI.add hConst) hlocal\n+    _ = (L*alpha)*(\u222b x, (\u222b t, Q t x \u2202mu) \u2202nu)+C*E0 := by\n+      rw [integral_add hI hConst, integral_const_mul]\n+      simp\n+    _ \u2264 (L*alpha)*(b*R beta {e} (BE beta {f} g) U)+\n+        C*(alpha*R beta {f} (BE beta {e} g) U) :=\n+      add_le_add (mul_le_mul_of_nonneg_left hprimary (mul_nonneg hL ha0))\n+        (mul_le_mul_of_nonneg_left hcross hC)\n+    _ = _ := by\n+      dsimp only [L,C,alpha,b]\n+      rw [pow_succ]\n+      ring\n+\n+end\n+end MGAP4D.MathlibAnalytic\n+\n+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont\n+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower\n+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average\n+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy",
+      "raw_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/raw/914f87d779e91efbaddcac0ab406227d1335084d/MGAP4D%2FMathlibAnalytic%2FPhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean",
+      "sha": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+      "status": "added"
+    }
+  ],
+  "run": {
+    "actor": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+      "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+      "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+      "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+      "gravatar_id": "",
+      "html_url": "https://github.com/itakura-hidetoshi",
+      "id": 216274897,
+      "login": "itakura-hidetoshi",
+      "node_id": "U_kgDODOQX0Q",
+      "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+      "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+      "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+      "site_admin": false,
+      "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+      "type": "User",
+      "url": "https://api.github.com/users/itakura-hidetoshi",
+      "user_view_type": "public"
+    },
+    "artifacts_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/artifacts",
+    "cancel_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/cancel",
+    "check_suite_id": 132602868538,
+    "check_suite_node_id": "CS_kwDOSZSHq88AAAAe378zOg",
+    "check_suite_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/check-suites/132602868538",
+    "conclusion": "success",
+    "created_at": "2026-12-13T01:16:18Z",
+    "display_title": "PZ37BAM genuine Wilson two-refresh entropy propagation",
+    "event": "pull_request",
+    "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+    "head_commit": {
+      "author": {
+        "email": "hidetoshi.itakura@gmail.com",
+        "name": "Hidetoshi Itakura"
+      },
+      "committer": {
+        "email": "hidetoshi.itakura@gmail.com",
+        "name": "Hidetoshi Itakura"
+      },
+      "id": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "message": "PZ37BAM: genuine Wilson two-refresh entropy propagation from certified BAM R2",
+      "timestamp": "2026-12-13T01:15:50Z",
+      "tree_id": "c7ac1645130b2607b0c8716623d4385d470be869"
+    },
+    "head_repository": {
+      "archive_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/{archive_format}{/ref}",
+      "assignees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/assignees{/user}",
+      "blobs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs{/sha}",
+      "branches_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/branches{/branch}",
+      "collaborators_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/collaborators{/collaborator}",
+      "comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/comments{/number}",
+      "commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/commits{/sha}",
+      "compare_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/compare/{base}...{head}",
+      "contents_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contents/{+path}",
+      "contributors_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contributors",
+      "deployments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/deployments",
+      "description": "4d mass gap lean",
+      "downloads_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/downloads",
+      "events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/events",
+      "fork": false,
+      "forks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/forks",
+      "full_name": "itakura-hidetoshi/4d-mass-gap",
+      "git_commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/refs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/tags{/sha}",
+      "hooks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/hooks",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+      "id": 1234470827,
+      "issue_comment_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/comments{/number}",
+      "issue_events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/events{/number}",
+      "issues_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues{/number}",
+      "keys_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/keys{/key_id}",
+      "labels_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/labels{/name}",
+      "languages_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/languages",
+      "merges_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/merges",
+      "milestones_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/milestones{/number}",
+      "name": "4d-mass-gap",
+      "node_id": "R_kgDOSZSHqw",
+      "notifications_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/notifications{?since,all,participating}",
+      "owner": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+        "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+        "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/itakura-hidetoshi",
+        "id": 216274897,
+        "login": "itakura-hidetoshi",
+        "node_id": "U_kgDODOQX0Q",
+        "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+        "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+        "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/itakura-hidetoshi",
+        "user_view_type": "public"
+      },
+      "private": false,
+      "pulls_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls{/number}",
+      "releases_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/releases{/id}",
+      "stargazers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/stargazers",
+      "statuses_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/{sha}",
+      "subscribers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscribers",
+      "subscription_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscription",
+      "tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/tags",
+      "teams_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/teams",
+      "trees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees{/sha}",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap"
+    },
+    "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+    "id": 49050178798,
+    "jobs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/jobs",
+    "logs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/logs",
+    "name": "PR Lean Fast Check",
+    "node_id": "WFR_kwLOSZSHq88AAAALa55U7g",
+    "path": ".github/workflows/pr-lean-fast-check.yml",
+    "previous_attempt_url": null,
+    "pull_requests": [
+      {
+        "base": {
+          "ref": "formal/real-hilbert-uniform-coercive-strong-limit",
+          "repo": {
+            "id": 1234470827,
+            "name": "4d-mass-gap",
+            "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap"
+          },
+          "sha": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4"
+        },
+        "head": {
+          "ref": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+          "repo": {
+            "id": 1234470827,
+            "name": "4d-mass-gap",
+            "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap"
+          },
+          "sha": "914f87d779e91efbaddcac0ab406227d1335084d"
+        },
+        "id": 5799279463,
+        "number": 7759,
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls/7759"
+      }
+    ],
+    "referenced_workflows": [],
+    "repository": {
+      "archive_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/{archive_format}{/ref}",
+      "assignees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/assignees{/user}",
+      "blobs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/blobs{/sha}",
+      "branches_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/branches{/branch}",
+      "collaborators_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/collaborators{/collaborator}",
+      "comments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/comments{/number}",
+      "commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/commits{/sha}",
+      "compare_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/compare/{base}...{head}",
+      "contents_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contents/{+path}",
+      "contributors_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/contributors",
+      "deployments_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/deployments",
+      "description": "4d mass gap lean",
+      "downloads_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/downloads",
+      "events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/events",
+      "fork": false,
+      "forks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/forks",
+      "full_name": "itakura-hidetoshi/4d-mass-gap",
+      "git_commits_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/refs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/tags{/sha}",
+      "hooks_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/hooks",
+      "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap",
+      "id": 1234470827,
+      "issue_comment_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/comments{/number}",
+      "issue_events_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues/events{/number}",
+      "issues_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/issues{/number}",
+      "keys_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/keys{/key_id}",
+      "labels_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/labels{/name}",
+      "languages_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/languages",
+      "merges_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/merges",
+      "milestones_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/milestones{/number}",
+      "name": "4d-mass-gap",
+      "node_id": "R_kgDOSZSHqw",
+      "notifications_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/notifications{?since,all,participating}",
+      "owner": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+        "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+        "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/itakura-hidetoshi",
+        "id": 216274897,
+        "login": "itakura-hidetoshi",
+        "node_id": "U_kgDODOQX0Q",
+        "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+        "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+        "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/itakura-hidetoshi",
+        "user_view_type": "public"
+      },
+      "private": false,
+      "pulls_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/pulls{/number}",
+      "releases_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/releases{/id}",
+      "stargazers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/stargazers",
+      "statuses_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/statuses/{sha}",
+      "subscribers_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscribers",
+      "subscription_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/subscription",
+      "tags_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/tags",
+      "teams_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/teams",
+      "trees_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees{/sha}",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap"
+    },
+    "rerun_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798/rerun",
+    "run_attempt": 1,
+    "run_number": 20868,
+    "run_started_at": "2026-12-13T01:16:18Z",
+    "status": "completed",
+    "triggering_actor": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/216274897?v=4",
+      "events_url": "https://api.github.com/users/itakura-hidetoshi/events{/privacy}",
+      "followers_url": "https://api.github.com/users/itakura-hidetoshi/followers",
+      "following_url": "https://api.github.com/users/itakura-hidetoshi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/itakura-hidetoshi/gists{/gist_id}",
+      "gravatar_id": "",
+      "html_url": "https://github.com/itakura-hidetoshi",
+      "id": 216274897,
+      "login": "itakura-hidetoshi",
+      "node_id": "U_kgDODOQX0Q",
+      "organizations_url": "https://api.github.com/users/itakura-hidetoshi/orgs",
+      "received_events_url": "https://api.github.com/users/itakura-hidetoshi/received_events",
+      "repos_url": "https://api.github.com/users/itakura-hidetoshi/repos",
+      "site_admin": false,
+      "starred_url": "https://api.github.com/users/itakura-hidetoshi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/itakura-hidetoshi/subscriptions",
+      "type": "User",
+      "url": "https://api.github.com/users/itakura-hidetoshi",
+      "user_view_type": "public"
+    },
+    "updated_at": "2026-12-13T01:21:53Z",
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/runs/49050178798",
+    "workflow_id": 279165291,
+    "workflow_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/workflows/279165291"
+  },
+  "test_merge_commit": {
+    "author": {
+      "date": "2026-12-13T01:16:15Z",
+      "email": "hidetoshi.itakura@gmail.com",
+      "name": "Hidetoshi Itakura"
+    },
+    "committer": {
+      "date": "2026-12-13T01:16:15Z",
+      "email": "noreply@github.com",
+      "name": "GitHub"
+    },
+    "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/de1a9e906e297bb0317f0503ba91eab13553353d",
+    "message": "Merge 914f87d779e91efbaddcac0ab406227d1335084d into c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+    "node_id": "C_kwDOSZSHq9oAKGRlMWE5ZTkwNmUyOTdiYjAzMTdmMDUwM2JhOTFlYWIxMzU1MzM1M2Q",
+    "parents": [
+      {
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+        "sha": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4"
+      },
+      {
+        "html_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/commit/914f87d779e91efbaddcac0ab406227d1335084d",
+        "sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+        "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/914f87d779e91efbaddcac0ab406227d1335084d"
+      }
+    ],
+    "sha": "de1a9e906e297bb0317f0503ba91eab13553353d",
+    "tree": {
+      "sha": "c7ac1645130b2607b0c8716623d4385d470be869",
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/trees/c7ac1645130b2607b0c8716623d4385d470be869"
+    },
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/git/commits/de1a9e906e297bb0317f0503ba91eab13553353d",
+    "verification": {
+      "payload": "tree c7ac1645130b2607b0c8716623d4385d470be869\nparent c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4\nparent 914f87d779e91efbaddcac0ab406227d1335084d\nauthor Hidetoshi Itakura <hidetoshi.itakura@gmail.com> 1797124575 +0900\ncommitter GitHub <noreply@github.com> 1797124575 +0900\n\nMerge 914f87d779e91efbaddcac0ab406227d1335084d into c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4\n",
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrHfHfCRC1aQ7uu5UhlAAAF3cQAIaInPcy5jkvFoB4eRIXN9hM\nJCTtdxelOepwaEJsSCiAQWCobJLoOMhkj8AH+Av7FYj8AwxEEP6ndNbsk1rYzzW7\nVO9y4ZOchlkvhLAMBC7L45ORTDNl1UaA7FGr2Gr+6cQNQTjbQSRgnTeky1sM0xu9\n8tmIV3tdaVgWGZ82Woq2mHG2Gpzmw1ow0y+6xpBDwSuzxKYH4l3qNsHvPcWnHs6/\n9RQaiEsEBlkYgFJDwjCqUghTf+RlBuQKBWYywXglaSyG44OlHgYBlv5SwP5g4a2W\nRgA8N9VO6NqqR6FYX2H1tzgAo17RKy2lT5snHgWCLOaArczE2xFwpABjnF1yQirF\n4yPo2dqa4ZS9nXLwXcCnchQZBX5YxSE09DMlRGY892WL6Lwo0KzxBaqgFHvUp43f\n3waH6Pa/uedKm6U9aUnBj1scdNOlb4KUCpKSI5uBhP0m2VinLZeJdP6cXUr3WRxp\n/saldYtULAmeDqwf6JyIXVY/4iH29PFW1MVcRqpWSzFy/Af3RlJwxoAEEVq7KqYS\npox9ZuweZmKBZ6aoRCzYCJblFVMnbhft3j3gL+DzyasCzBc3vU31FFsQmszyd6FU\nGVVwMCQo+oaj80VXLFe/EQuSFya8+7wuTEg7aRqMChSE1QACidY1Cd8ax42YkY4I\n/dRe69Fpg1W8RrrpocnN\n=2IJo\n-----END PGP SIGNATURE-----\n",
+      "verified": true,
+      "verified_at": "2026-12-13T01:16:16Z"
+    }
+  }
+}

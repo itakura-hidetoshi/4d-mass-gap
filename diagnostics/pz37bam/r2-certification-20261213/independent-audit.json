@@ -1,0 +1,106 @@
+{
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "base": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+  "binding": {
+    "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+    "math_tree": "3569cab60a9f3ff6e505c0b1d98cce084ef13f5b",
+    "pins": {
+      "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+      "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+      "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+    },
+    "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "tree": "c7ac1645130b2607b0c8716623d4385d470be869"
+  },
+  "delta_artifact": {
+    "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649575914/zip",
+    "created_at": "2026-12-13T01:20:44Z",
+    "digest": "sha256:9811c842acfb91c771d63d8db8b8b94d39986e13e1d303c1d6d556408a73ea0b",
+    "expired": false,
+    "expires_at": "2026-12-27T01:20:44Z",
+    "id": 16649575914,
+    "name": "lean-certified-leaf-delta-v1-49050178798-1",
+    "size_in_bytes": 573414,
+    "updated_at": "2026-12-13T01:20:44Z",
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649575914",
+    "workflow_run": {
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_repository_id": 1234470827,
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "id": 49050178798,
+      "repository_id": 1234470827
+    }
+  },
+  "delta_files_verified": 8,
+  "errors": 0,
+  "fresh_target_lake_build": true,
+  "head": "914f87d779e91efbaddcac0ab406227d1335084d",
+  "independent_ci_success": true,
+  "job": 150877119647,
+  "leaf": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean",
+  "log_artifact": {
+    "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649102060/zip",
+    "created_at": "2026-12-13T01:20:43Z",
+    "digest": "sha256:594039922bb038faf69f6d3887815ff8b6ebbc934b62407d0b529c629c424887",
+    "expired": false,
+    "expires_at": "2027-03-13T01:16:18Z",
+    "id": 16649102060,
+    "name": "lean-fast-check-log",
+    "size_in_bytes": 218280,
+    "updated_at": "2026-12-13T01:20:43Z",
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16649102060",
+    "workflow_run": {
+      "head_branch": "formal/pz37bam-genuine-wilson-two-refresh-entropy-20261213",
+      "head_repository_id": 1234470827,
+      "head_sha": "914f87d779e91efbaddcac0ab406227d1335084d",
+      "id": 49050178798,
+      "repository_id": 1234470827
+    }
+  },
+  "log_sha256": "0f27710fef2eb3b3b6d292a0efbf37cbe710f3f1c1d72be5fb15a81b0fbe9037",
+  "memory_promoted": false,
+  "olean": {
+    "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.olean",
+    "sha256": "60e3f612096f5033ac51eeb5bdd8288f2f3caa349b06e17f64119a2b42a4bdb2",
+    "size": 969080
+  },
+  "pr": 7759,
+  "receipt_sha256": "8cb7962be68137880543658188310baa125d35df40028a96373bec237c5b4638",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "run": 49050178798,
+  "runner_id": 1000449313,
+  "sandbox_audit_sha256": "1a8b3bd1c7e50c777d8bb1044784deec740b1ba8e2777ec0bfc9b88b0656cb92",
+  "sandbox_runner_id": 1000449310,
+  "schema": "BAM_R2_INDEPENDENT_SAVED_EVIDENCE_AUDIT_V1",
+  "separate_runner_verified": true,
+  "sorryAx": 0,
+  "source_blob": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+  "source_lines": 297,
+  "source_promoted": false,
+  "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+  "source_test_tree_equal": true,
+  "status": "VERIFIED_INDEPENDENT_CI_EVIDENCE",
+  "test_merge": "de1a9e906e297bb0317f0503ba91eab13553353d",
+  "warnings": 0
+}

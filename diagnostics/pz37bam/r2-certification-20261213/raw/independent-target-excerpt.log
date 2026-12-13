@@ -1,0 +1,6 @@
+ℹ [11907/11907] Built MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM (46s)
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean:294:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean:295:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean:296:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.lean:297:0: 'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11907 jobs).

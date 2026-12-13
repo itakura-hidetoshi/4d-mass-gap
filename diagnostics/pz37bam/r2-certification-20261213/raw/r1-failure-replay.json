@@ -1,0 +1,117 @@
+{
+  "canonical": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+  "compact_digest": "d978689bcc68dd09f3cce014a3b8984542a5197166a598d977507a1b7b2572c1",
+  "compact_files_verified": 57,
+  "complete_terminal_real_mcp": true,
+  "current_candidate_lean_certified": false,
+  "declarations": 4,
+  "direct_lean_called": false,
+  "errors": 1,
+  "failed_axiom_obstructions": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy"
+  ],
+  "failed_candidate_promoted": false,
+  "failed_job": 150868480257,
+  "failed_run": 49047526379,
+  "failed_sorryAx_rows": 1,
+  "full_digest": "0ead7fd2ef9bac83ea13c8419c1676b65cc3e3095c9e225e4c6b74e258a7b67e",
+  "full_index_verified": 57,
+  "head": "0db10fdcbb198f098b13d36b9da6d6327eace2c7",
+  "historical_actual_archives_rechecked": true,
+  "historical_receipts": {
+    "azo-r1-repair-replay.json": "58e0ca8f2f995469a3f7e3640fc5840e1d27e50e14d22c758a8d844ac6f5057b",
+    "azp-parent-replay.json": "f2d5a9c8dffdb9f1c99030f60cb89704d05ffe12f2e9ebdb5f1ee1aee22e3621",
+    "azq-parent-replay.json": "eb7775b7b99e074c05fbf0b7b454260b08f8bbb2184e640b8b973594f57b6df7",
+    "azq-r1-repair-replay.json": "05e5a3e3a00fce066033dedbf707b18179830eb501aca4fe69b6bcd511460558",
+    "azr-parent-replay.json": "2b5334084ae3d45946f4396d0ae7d82a19279a8dfd5d9dca37713bd2c92a1031",
+    "azr-r1-decoder-replay.json": "653c3d60431b83ead8671afb6e252dbf365d5d334fe0517e7e13667957def4c6",
+    "azr-r1-infrastructure-replay.json": "68f3071c9791153de7082ec027e5c4144fb97ced23203a63322566f5a89bb827",
+    "azs-parent-replay.json": "a1678e89e227c35d5bad60961b2061bffc4111078661b332aa0ab17ede34eb5b",
+    "azt-parent-replay.json": "005dbd8184c11c58e4c77a7d02cec4f1d01ac079147810fcad5888d1dc1e0f1e",
+    "azu-parent-replay.json": "89bd65a1824ffdfe6d2c60facf34b78566370c9c8f4905cb957d7b1f87279b0d",
+    "azu-r1-repair-replay.json": "6b703029638944fe86593f72e70f812a64a71b6487b7f7886cc6e48b596ac71f",
+    "azv-parent-replay.json": "50c1fa78a4c126235ca7d8a206d100e09f9cfc1c15a4d7c72c525074e1a1f61c",
+    "azv-r1-failure-replay.json": "66cbb1f15bec5159b58931a0246532bc092fe3729bb1ddce0009cf6fea125ec3",
+    "azw-parent-replay.json": "3f716446fcb636d5dec5abb6a8ded9f606647540740a016e8b6e03093de6f904",
+    "azw-r1-infrastructure-replay.json": "3ae586b1d99457ad9be6a25651d38a0ae08c5bdfe6bd05dae064102c04db5f5b",
+    "azw-r2-failure-replay.json": "c1e9c07669f535ab63cf1557e01b06f72baefe502bc5e361fa90841f993fc9e6",
+    "azw-r3-failure-replay.json": "db4dcc682976870077fbfbf1d3f511084dca17d833dfcf202564600641dfa3a1",
+    "azx-parent-replay.json": "1e64ab4e6f5ca299ebf5924c62e8930947ffab34b9be4055c880690b5810ef76",
+    "azx-r1-failure-replay.json": "c8605af60806ee95ff724c598a0b07c7502d0acde8cda29d5b949a991cc1e511",
+    "azy-parent-replay.json": "0ec48dc6ee8e1cbe8370b59297fb279021ce4b187debcb2b0e76c2416ecb1365",
+    "azy-r1-failure-replay.json": "dc2514fe27c5b27716919c31f346b509d5635e1324988f44cc2a988856923f2e",
+    "azy-r2-failure-replay.json": "69506cb669849b6b0e333f4e91e7f796753cbeaca0e2a979af45452e6a139e37",
+    "azz-parent-replay.json": "479100aa7fd24855cf60cb345369ecdf591f0612a0fb5531bff64662fe88e721",
+    "baa-parent-replay.json": "aa4016ac3c12f21aa3c770cbdd3375539c907cea3a2a54a647ecc036b4c84676",
+    "baa-r1-failure-replay.json": "520478392cd1bed99c8ed38f2dda89498030e1419bfd4851a8d57017f74e124f",
+    "bab-parent-replay.json": "a36ddc5df1537c949bd92875e1e6525a15c19c8b2adf125326be9b77973a9505",
+    "bab-r1-failure-replay.json": "e1a833c90075d0fdc13ea6a1aa677a1dbe6742d3a380269787c79dd052b1431b",
+    "bac-parent-replay.json": "25bb685b6d93d41070e6441a675ed17b77163609ee2508d186217bb8df235f03",
+    "bad-parent-replay.json": "9e0a5807e8d975dcc9f6bae9c6af1fc893f9e6dd6695a215216a105a9dbfb554",
+    "bad-r1-failure-replay.json": "92517134cc98844bfefec46ee87e8a919e3cc866a5ac2dbd62498379b43aa327",
+    "bae-parent-replay.json": "8aeb4ca7dbaa53cc85932d8379064535f7e2c143917d6c67d04d73a488e1ba15",
+    "bae-r1-failure-replay.json": "be80833499764646641d6c2e9307904a80560e54d382ac471f7db263c9c3665c",
+    "baf-parent-replay.json": "f01950903c07bb192cdee12a8a3e20e9385ad8460e9a340a7e84a8b8f5e43ee7",
+    "baf-r1-failure-replay.json": "00f4566ff979fe08b4049d4500b232753126cffe0d4ac60fc35d96215ff2e2d3",
+    "baf-r2-failure-replay.json": "5aaeb7fcdec3c9606cb1c0862ef88ff2209b8c8c6b99137dc940f93716cc768a",
+    "bag-parent-replay.json": "2dc13aa705da1d1779ae0cfffc94b711ae981e158ebf2bcb14fabfff31c63308",
+    "bag-r1-infrastructure-replay.json": "365c87e471621efc3aa7d9fb8b6dc08f65ad682e2c9b9ca81ea0a5cf49b99c25",
+    "bah-parent-replay.json": "556e879c60462c76efff474ff970b9227cdc03ad69250358cb6dab77134d7689",
+    "bah-r1-failure-replay.json": "a45cd21d34718bc90dcebadf82f1fab730e58d5e19f28a0bb4d38fac84963a2b",
+    "bai-parent-replay.json": "406538888193bd213e7ab746cf4cc28ec0f39e1ffc1fb4076f296aea43c9cec1",
+    "bai-r1-failure-replay.json": "34467e34b8be111dc9e9235ea5adea7ef8f2f7f1640f2f848bc04b4ef3913464",
+    "baj-parent-replay.json": "d8634dfaf3619a7156d5e325689dd20925d9bb3f2197c6f9631634c02d15ce51",
+    "bak-parent-replay.json": "3b9d162224484c524c1df2515c62c1a42f1d4c3fa63b5f81bd7ea621cc38a134",
+    "bak-r1-failure-replay.json": "0185709404faf09d65b0b9d942fdac9f1a927a20310a473e60e352dd8ec014cf",
+    "bal-parent-replay.json": "6eb1ccab9332f213956392577482809c914e373895c1fd86c4798dab645297d8",
+    "bal-r1-failure-replay.json": "e3a63a0590e3f57a306ec2ec03a41d21fc7f25675c88491449be6f6bfd0db901"
+  },
+  "new_source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+  "observed_axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ]
+  },
+  "proof_only_repairs": 1,
+  "protected_axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "repaired_source_blob": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+  "schema": "BAM_R1_FAILURE_REPLAY_V1",
+  "source_blob": "f2bf9b6e8792a94b6421c58f972fb1211be226af",
+  "source_sha256": "84a8018028c94cc3d2328b3920d54c71f2d647da8c7a22bdcbed8927074c1772",
+  "theorem_contract_preserved": true,
+  "warnings": 0
+}

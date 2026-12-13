@@ -1,0 +1,4 @@
+'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
