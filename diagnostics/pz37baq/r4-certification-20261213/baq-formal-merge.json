@@ -1,0 +1,15 @@
+{
+  "schema": "BAQ_R4_FORMAL_MERGE_V1",
+  "pr": 7776,
+  "merged_commit": "e9427ff8d7752e273e207f0056fa72743a7810b8",
+  "merged_at": "2026-12-13T08:10:01Z",
+  "base": "4e8eaa79d050992ec6ede4572b3055d16e611661",
+  "head": "54ea0815504f19577b542131a616203492400be7",
+  "test_merge": "3332d9372208ef35c1d16435180f72a6d6a5b5fb",
+  "tree": "45aeeed347a60d5b0c74c11bc72385cf34d99d01",
+  "math_tree": "1b0ef06538d10492da71a4695d5814155ecb56d9",
+  "independent_audit_commit": "0473f0ee4432b0e490e8917f1862477b7623c0b7",
+  "merge_method": "merge",
+  "publication_run": 49085590783,
+  "publication_status": "in_progress_at_observation"
+}
