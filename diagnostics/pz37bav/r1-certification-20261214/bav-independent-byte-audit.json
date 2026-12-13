@@ -1,0 +1,97 @@
+{
+  "schema": "BAV_R1_INDEPENDENT_BYTE_AUDIT_V1",
+  "canonical_base": "768333fcd68664ea13dc927e11254eaddb3d5b5a",
+  "formal_pr": 7791,
+  "head": "52802d27fd98409a7fac79dc61ad3b5fbc0cd67a",
+  "test_merge": "a88188fb2274366f7a6ce998ac1e92118f5a2ea1",
+  "tree": "cdb2860b3e917ef4d364d25c95cea8633dd963b0",
+  "math_tree": "b7f336018347d51b7676bc9c865286b48924d466",
+  "run": 49177979481,
+  "job": 151283848253,
+  "runner_id": 1000449531,
+  "worker_id": "8866949f-da6d-4006-b405-02087f2cdfce",
+  "sandbox_run": 49176455709,
+  "sandbox_job": 151279047743,
+  "sandbox_runner_id": 1000449528,
+  "sandbox_worker_id": "ad55ee3d-2603-4b06-b756-30ffe178567b",
+  "source_blob": "4637fa2ce61b945f21f868522f4cdfb2134a2549",
+  "source_sha256": "20b9eb0178e2818063272008838d04ab02d5904b22fc6ddfb62b1d8f0529187a",
+  "source_bytes": 5131,
+  "source_lines": 97,
+  "pack_blob": "75ea939a4e1bf6931a0dd26b4f345d3cb7a46b1b",
+  "pack_sha256": "efad97d40fbf9a135b29fed3ca42c45b67837fd991281bf656d5d87884a8c2f3",
+  "archives": [
+    {
+      "id": 16703025569,
+      "bytes": 321858,
+      "digest": "8b331fe0607c0368de972ededf1a430ee3e14f8a22e9a27e1f1d9b83b6bb9177",
+      "entries": 89
+    },
+    {
+      "id": 16702013269,
+      "bytes": 326224,
+      "digest": "da0e648772d0d31636d0f54003fcc7f39cc8131f31291274406b48e34e589941",
+      "entries": 90
+    },
+    {
+      "id": 16702308480,
+      "bytes": 441763,
+      "digest": "94ad66c6e6f3b33bc1060946dcb9a57953b1d53afb90ccc53b3cb368b01d47a1",
+      "entries": 9
+    },
+    {
+      "id": 16702717661,
+      "bytes": 218643,
+      "digest": "9de662053c6742e1eb82413e0dac733532f64369a36c65ebf1f868d1a79ce22d",
+      "entries": 1
+    }
+  ],
+  "index_sha256": "8bdf0adc7e65c8eb265745eed32ff150cec5e87b92175a76fc6d1d7a214f5af1",
+  "green_receipt_sha256": "f47b7a5f9ed9c1d1bc3172015eda5b338f7fec3176e73cf7ac01eeac1c9f7cde",
+  "independent_receipt_sha256": "65ab628c876ad96b32877255cc92ff8cb2af0a6cccc49b75e0379d3d05b6e10e",
+  "independent_log_sha256": "87667403da27f5d6a03d240d3a883b695a373a5b287f83e0612de2c7a60e383b",
+  "direct_log_sha256": "6ef7bc903bc072bab923a8ff8313cdc2c3ddaaaa83e9241b6076fa131c2f5db7",
+  "sandbox_olean_bytes": 568656,
+  "sandbox_olean_sha256": "9ba19ecc60be898ec8d3de893ffae5b8453e2f0d977e8d8f4298ce459512d176",
+  "independent_olean_bytes": 562800,
+  "independent_olean_sha256": "1715b641f8a96d475e8f1acaec76d8e89e98b849f4ee3eca5b687903c10b7692",
+  "historical_receipts_verified": 71,
+  "parent_replay_sha256": "6bc277d267d0274a6a18f9c18abf13ed33ba41fc4b5db3f27c5c12791b9200d9",
+  "indexed_files_verified": 89,
+  "compact_files": 90,
+  "independent_leaf_files_verified": 8,
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_weighted_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_interval_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_initial_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "existing_log_warnings": 662,
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "independent_and_sandbox_axioms_match": true,
+  "independent_runner_and_worker_distinct": true,
+  "exact_head_status": "success",
+  "formal_test_merge_source_blob_match": true,
+  "formal_test_merge_tree_match": true,
+  "local_lean_rerun": false,
+  "historical_archives_replayed_by_ci": true,
+  "historical_archives_all_redownloaded_locally": false,
+  "merge_eligible": true,
+  "merge_performed": false,
+  "scope": "Four downloaded archives audited locally with SHA-256, CRC, index and receipt checks; independent leaf and log bound to exact GitHub head/tree; prior historical archive replay is CI evidence, not a new local download of all prior archives."
+}
