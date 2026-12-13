@@ -1,0 +1,5 @@
+# PZ37BAO R1 — Genuine Wilson Volume-Uniform Entropy Propagation Budget
+
+Uncertified candidate. The exact BAN P/Q definitions and its six certified declarations are retained. Fixed canonical b4a4781278184126bd5496471321ed64f36cae82. Candidate blob 6332fc68c4a3c362fb991d61c3c42c7809866371. Strong coupling |beta| <= 1/6912, k=35. Derive incoming <= 3/5 and outgoing <= 1/20 using the AYU count, AZX epsilon symmetry and row bounds, AZZ alpha and entry bounds, and a rational exponential bound. Apply BAN summed_refresh_budget without assuming either numerical budget. Target margin 7/20. No MLSI, approximate tensorization or continuum mass gap is claimed.
+
+The historical BAN pack remains unchanged. Re-execute the original parent and R2 failure replay on their original inputs and compare all 50 receipt byte digests. Re-audit the exact BAN saved certification archives, publication, restored independent olean and pinned mathlib, then real Lean MCP before direct Lean. Strict zero warnings, errors and sorryAx; exactly the standard axiom set on each declaration. No candidate promotion before independent verification. Diagnostic PR only, never merge.
