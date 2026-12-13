@@ -1,0 +1,27 @@
+{
+  "schema": "BAO_R2_FORMAL_SUBMISSION_OBSERVATION_V1",
+  "canonical": "b4a4781278184126bd5496471321ed64f36cae82",
+  "canonical_tree": "9e10fe181ae44bff63ba2df35ac1f5f38723bdea",
+  "sandbox": {
+    "pr": 7765,
+    "run": 49064810274,
+    "job": 150924563339,
+    "runner": 1000449364,
+    "status": "success",
+    "head": "36d059406f6f189a78cee15f060c71ba8cc7138e",
+    "full_artifact": 16655941472,
+    "compact_artifact": 16655662689
+  },
+  "formal": {
+    "pr": 7766,
+    "head": "c81e6fef48a527cba094b79d47ccdbb273128cc9",
+    "tree": "152f868dbbe6490c03ba7a65d24e51d8f36b6fef",
+    "source_blob": "e116d83727680d7511b1f5520c0795919cc6386a",
+    "run": 49068050579,
+    "run_status": "queued",
+    "files_added": 1,
+    "lines_added": 178,
+    "independent_ci_success": false
+  },
+  "saved_archive_audit": "local execution succeeded; all 68 common files and 69 compact files and 52 replay receipts matched; no fresh local Lean execution"
+}

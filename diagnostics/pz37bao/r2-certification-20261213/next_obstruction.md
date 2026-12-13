@@ -1,0 +1,5 @@
+# Next mathematical obstruction after BAO
+
+BAO R2 is Sandbox GREEN; independent CI is not yet certified in this observation. Proceed only after exact independent source/tree/axiom/leaf certification and canonical cache publication.
+
+The next step is genuine random-scan entropy convexity, not MLSI itself. For nonempty finite S and continuous g bounded below by a>0, define T g = (1/|S|) sum_e R_e g, preserving positivity and continuity. Prove joint convexity of the integrated conditional local entropy D_f in g (using the actual conditional Gibbs law, relative entropy convexity or an explicit perspective/log-sum argument; convexity of x log x alone is not sufficient for a difference of two convex terms). Show D(T g) <= (1/|S|) sum_e D(R_e g), then apply BAO to derive D(T g) <= (1-7/(20|S|)) D(g). Verify the exact Lean API before candidate generation. Keep finite-volume strong coupling and positive continuous density assumptions explicit. This is a proposed route, not an established theorem. Subsequent iteration, telescoping, approximate tensorization and MLSI require separate proofs; no continuum claim.
