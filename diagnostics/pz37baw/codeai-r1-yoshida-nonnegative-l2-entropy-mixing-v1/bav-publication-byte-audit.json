@@ -1,0 +1,43 @@
+{
+  "schema": "BAV_R1_PUBLICATION_BYTE_AUDIT_V1",
+  "canonical": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+  "tree": "cdb2860b3e917ef4d364d25c95cea8633dd963b0",
+  "math_tree": "b7f336018347d51b7676bc9c865286b48924d466",
+  "publication": {
+    "run_id": 49178880403,
+    "head_sha": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+    "job_id": 151286749522,
+    "conclusion": "success",
+    "artifact_id": 16703197101,
+    "artifact_digest": "sha256:7a182698bdff9a4a3d7fef2d1c8ab89f7b5e0af2340dd1da42757c611926384c",
+    "artifact_bytes": 2908,
+    "published_receipt_sha256": "8f4b6c932d1714d04e25081e16f96cb94b7185392648399a5047b34842ac3428",
+    "verified_receipt_sha256": "706f7bb6ca458d8310bbd2f214903af4505301eb6a94d3030928798b7dcd4538",
+    "publication": "certified_no_build_relay"
+  },
+  "independent_receipt_sha256": "65ab628c876ad96b32877255cc92ff8cb2af0a6cccc49b75e0379d3d05b6e10e",
+  "archives_verified": 5,
+  "sandbox_index_files": 89,
+  "historical_receipts": 71,
+  "independent_leaf_files": 8,
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_weighted_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_interval_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_initial_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "cache_validation": "exact_no_build_imports_success",
+  "local_lean_rerun": false,
+  "scope": "Current turn local five ZIP byte, SHA-256, CRC, index, source blob, historical receipt, independent leaf and exact publication receipt checks; no new Lean run."
+}
