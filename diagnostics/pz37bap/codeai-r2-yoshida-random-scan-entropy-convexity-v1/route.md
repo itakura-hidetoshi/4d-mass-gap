@@ -1,0 +1,3 @@
+# BAP R2 — exact quotation and sequence repair
+
+Energy–entropy competition and Yoshida-type mixing remain primary. R1 complete real MCP: 20 errors, one warning. The root error is dot notation S.card in the Avg local notation's quotation precheck. Use explicit Finset.card S; replace the warned sequence operator with semicolon. Preserve all ten theorem headers and both prior standard axiom sets (entropy_logratio had a warning). Re-evaluate 52 historical receipts and the exact R1 archives, retain strict MCP-first/direct-second gate, no weakened options. Target genuine random-scan contraction 1-7/(20|S|) at |beta| <= 1/6912; no tensorization or physical mass-gap claim. Diagnostic only, never merge.
