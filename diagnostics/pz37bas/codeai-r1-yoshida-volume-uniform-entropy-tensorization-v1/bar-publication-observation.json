@@ -1,0 +1,24 @@
+{
+  "schema": "BAR_CANONICAL_PUBLICATION_BYTE_OBSERVATION_V1",
+  "canonical": "a3fc7715e6f86d926bf5082c4d4fbc74df5d84d9",
+  "tree": "e89470a1e6a8f268f302107f97ae7466ad14f196",
+  "math_tree": "78378d05823579d8860f218a5fa633c40622e9f7",
+  "run": 49103807452,
+  "job": 151047712343,
+  "artifact": {
+    "id": 16671907939,
+    "bytes": 2990,
+    "digest": "68abf674997b336fcf5380d232cdb5a383640d5c4aa4a7d99e1ad40dbc9de9a9",
+    "verified_sha256": "81981908a1e5cab6f04da8adb92789c0c27d15adc4db1f44ff9a15632c19fb0f",
+    "published_sha256": "efc8b89859a37e703d23f667eeffdd5968e80c9295022d31573ed325ee67df5e"
+  },
+  "independent_artifact": 16669078989,
+  "independent_olean_sha256": "37f41038c53343c6c2029c2b5f2242ac56c0b837c8779a3d9753db79f79202db",
+  "zip_bytes_sha256_crc_verified": true,
+  "publication_cache_validation": "exact_no_build_imports_success",
+  "publication_receipt_files": [
+    "verified-receipt.json",
+    "published-receipt.json"
+  ],
+  "scope": "actual downloaded publication ZIP only; no local Lean rerun"
+}
