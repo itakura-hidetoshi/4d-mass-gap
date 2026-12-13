@@ -1,0 +1,126 @@
+{
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "base": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+  "binding": {
+    "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+    "math_tree": "3569cab60a9f3ff6e505c0b1d98cce084ef13f5b",
+    "pins": {
+      "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+      "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+      "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+    },
+    "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "tree": "c7ac1645130b2607b0c8716623d4385d470be869"
+  },
+  "cache_base": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+  "cache_proof_run": 49041682855,
+  "cache_validation": "exact_no_build_imports_success",
+  "canonical": "6e0834e6b491063290c9e63439928b30fc4c941b",
+  "diagnostic_scope": "independently certified BAM leaf",
+  "errors": 0,
+  "head": "914f87d779e91efbaddcac0ab406227d1335084d",
+  "independent_artifact": 16649575914,
+  "independent_audit_sha256": "d7c4a04df9c966af39d445c1575798581a1e971a092bae835d0ed1c4dbadaaa7",
+  "independent_digest": "sha256:9811c842acfb91c771d63d8db8b8b94d39986e13e1d303c1d6d556408a73ea0b",
+  "independent_job": 150877119647,
+  "independent_run": 49050178798,
+  "leaf_outputs": [
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.c",
+      "sha256": "1d577a698c8a7f8b7581061713003bf09118d2baf72f441e46e9aa92bf7e4cb0",
+      "size": 708565
+    },
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.c.hash",
+      "sha256": "d11fca6901728f101f40c88c1338ebd039d0b47842e04c8334c65b6f38e00c06",
+      "size": 16
+    },
+    {
+      "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.setup.json",
+      "sha256": "d8b7185bacb9eddffbd160ab64f96a1403cdb8464ccabc59b806c08adec37fed",
+      "size": 6060823
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.ilean",
+      "sha256": "8a9dc65f22bdf3c92bc2f74e6216b1b681b1d3b8ad7e897b5c6fbe89b529e195",
+      "size": 61024
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.ilean.hash",
+      "sha256": "0222f6c34ff13f516e558db90d8027991f9655f705e4253701124537283942b2",
+      "size": 16
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.olean",
+      "sha256": "60e3f612096f5033ac51eeb5bdd8288f2f3caa349b06e17f64119a2b42a4bdb2",
+      "size": 969080
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.olean.hash",
+      "sha256": "6c7a2eedce82ba131f1598c155f7e653aea63a564930ccdde4aafc5bb5367d6a",
+      "size": 16
+    },
+    {
+      "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonTwoRefreshEntropyV5_PZ37BAM.trace",
+      "sha256": "fd9df9618bb3f4232a057598cc0ac6d93c7c9853814933c9ea3dbe636276cc0b",
+      "size": 4605
+    }
+  ],
+  "new_lean_build": false,
+  "pr": 7759,
+  "publication_artifact": {
+    "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16648918169/zip",
+    "created_at": "2026-12-13T01:28:32Z",
+    "digest": "sha256:8f50ac8412a3dff83dfbeb045f8f2f04670b342442f51cf479d9b8890ae7c55d",
+    "expired": false,
+    "expires_at": "2027-01-12T01:28:32Z",
+    "id": 16648918169,
+    "name": "lean-certified-merge-relay-v1-receipt",
+    "size_in_bytes": 2880,
+    "updated_at": "2026-12-13T01:28:32Z",
+    "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/16648918169",
+    "workflow_run": {
+      "head_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+      "head_repository_id": 1234470827,
+      "head_sha": "6e0834e6b491063290c9e63439928b30fc4c941b",
+      "id": 49050944836,
+      "repository_id": 1234470827
+    }
+  },
+  "publication_job": 150879624089,
+  "publication_run": 49050944836,
+  "publication_run_updated_at": "2026-12-13T01:28:40Z",
+  "publication_runner_id": 1000449316,
+  "published_receipt_sha256": "63768a0dac3eef9c119e1df62c7f5111ec2aa839b7c08ef1310c53c4d08d1a8b",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "schema": "BAM_CANONICAL_PUBLICATION_SAVED_EVIDENCE_AUDIT_V1",
+  "sorryAx": 0,
+  "source_blob": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+  "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+  "source_test_merged_tree_equal": true,
+  "status": "VERIFIED_MERGED_AND_PUBLISHED",
+  "test_merge": "de1a9e906e297bb0317f0503ba91eab13553353d",
+  "verified_receipt_sha256": "cfecb2203aa5f89a56a80246d74505d9d4cf3ca26cbd766c6a7f117e82b6d7c6",
+  "warnings": 0
+}
