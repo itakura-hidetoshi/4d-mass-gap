@@ -1,0 +1,100 @@
+{
+  "schema": "BAU_R4_SANDBOX_BYTE_AUDIT_V1",
+  "canonical_base": "e273bd25cb1719636416e359ba14f6962d276b36",
+  "canonical_tree": "b6bf63491c666b576b89d20011358976945e42fc",
+  "canonical_math_tree": "27ae0829bd50b9e726ff6d155b0c16ae7834ad5d",
+  "diagnostic_pr": 7788,
+  "head": "bee3d3ea8f0895115b1622e3852f7e068a6524a2",
+  "run": 49169146405,
+  "job": 151255667115,
+  "runner_id": 1000449513,
+  "worker_id": "51f746a2-46b7-49eb-a009-468bfb289ee7",
+  "completed_at": "2026-12-13T22:06:52Z",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonVolumeUniformL2MLSIV5_PZ37BAU.lean",
+  "source_blob": "bf36557c9cb51d72fc00648838230666b9a0acb2",
+  "source_sha256": "e1f5fdb877d061c585622e20596449592ede68ce648f20c588667ad96cf1673c",
+  "source_bytes": 9955,
+  "source_lines": 199,
+  "pack_blob": "1714d68fa9debd277c1076ea29427ce12fc9798d",
+  "pack_sha256": "a70a99646f1548d2eead95f052704f6c2974068e5b05a1c255349c51a451834a",
+  "full": {
+    "id": 16700195316,
+    "bytes": 459369,
+    "digest": "093eea0ab89111f0ca57bdb3a8a8fa9ac056d0aefd36f9e7d75d15af13899533"
+  },
+  "compact": {
+    "id": 16699144986,
+    "bytes": 463695,
+    "digest": "78e0b449e776ee2bbc13ad9182b9591e38a4d9a4e33fb24bafb421c8cbc35c32"
+  },
+  "index_sha256": "49a15645b65ac57df0f6f78f96bc17c096319e772a47d998c995b2c22cc69def",
+  "green_receipt_sha256": "077a383602d37ef3592148525bacda8905da770d8f77230a49d8acc697a03179",
+  "direct_log_sha256": "68f1ae2a3c63424dfecd2c29f7bbdca72d59abf3c0d2014bedd2a432c2dd3873",
+  "indexed_files_verified": 88,
+  "compact_files": 89,
+  "historical_receipts_verified": 67,
+  "historical_extra": {
+    "bat-parent-replay.json": "a15ec5b0b5c71878e04b5c7d13aa97e13b88fc48e66c2d071f3f989e3bc0a452",
+    "bau-r1-infrastructure-replay.json": "21749067bfd7fb6811a1a91533a17057847a42ef5e66b5160d98ab2b286af331",
+    "bau-r2-transport-replay.json": "9ed60e249349f683e9cf376af418906e209c557d9a130dc63b27c84c981584f0",
+    "bau-r3-lean-failure-replay.json": "7adb665af17970bbbe73f7a42452b957f62efd651aca8aefcf4875f683239d92"
+  },
+  "baseline_cache_receipt_sha256": "150814e94365175208cd690504e7657e12f3be55860615877b6f553ccd47fbc4",
+  "mcp_seconds": 20.503,
+  "direct_seconds": 7.958,
+  "elapsed_candidate_seconds": 28.465,
+  "mcp_calls": 1,
+  "olean_bytes": 1008360,
+  "olean_sha256": "6b0120095146364c4984a6343ebd91f287e985261721d90064fba9207c97438b",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_clamp_abs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_entropy_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_core_tensorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_tensorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAU_box_time_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "protected_axioms_verified": 3,
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "local_lean_rerun": false,
+  "independent_ci_success": false,
+  "source_promoted": false
+}
