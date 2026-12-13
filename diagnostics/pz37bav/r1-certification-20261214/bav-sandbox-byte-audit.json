@@ -1,0 +1,77 @@
+{
+  "schema": "BAV_R1_SANDBOX_BYTE_AUDIT_V1",
+  "canonical_base": "768333fcd68664ea13dc927e11254eaddb3d5b5a",
+  "canonical_tree": "9ba6b3d7eea9cfd5c3575cd642d4af6acb85bbab",
+  "canonical_math_tree": "b5490f713ac53ed99c39ec5b44a28d7e9e2d7f53",
+  "diagnostic_pr": 7790,
+  "head": "a277c8058428c96ca2e56107be5e91eb4f1a9da4",
+  "run": 49176455709,
+  "job": 151279047743,
+  "runner_id": 1000449528,
+  "worker_id": "ad55ee3d-2603-4b06-b756-30ffe178567b",
+  "completed_at": "2026-12-13T23:15:53Z",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonVolumeUniformExponentialEntropyMixingV5_PZ37BAV.lean",
+  "source_blob": "4637fa2ce61b945f21f868522f4cdfb2134a2549",
+  "source_sha256": "20b9eb0178e2818063272008838d04ab02d5904b22fc6ddfb62b1d8f0529187a",
+  "source_bytes": 5131,
+  "source_lines": 97,
+  "pack_blob": "75ea939a4e1bf6931a0dd26b4f345d3cb7a46b1b",
+  "pack_sha256": "efad97d40fbf9a135b29fed3ca42c45b67837fd991281bf656d5d87884a8c2f3",
+  "full": {
+    "id": 16703025569,
+    "bytes": 321858,
+    "digest": "8b331fe0607c0368de972ededf1a430ee3e14f8a22e9a27e1f1d9b83b6bb9177"
+  },
+  "compact": {
+    "id": 16702013269,
+    "bytes": 326224,
+    "digest": "da0e648772d0d31636d0f54003fcc7f39cc8131f31291274406b48e34e589941"
+  },
+  "index_sha256": "8bdf0adc7e65c8eb265745eed32ff150cec5e87b92175a76fc6d1d7a214f5af1",
+  "green_receipt_sha256": "f47b7a5f9ed9c1d1bc3172015eda5b338f7fec3176e73cf7ac01eeac1c9f7cde",
+  "direct_log_sha256": "6ef7bc903bc072bab923a8ff8313cdc2c3ddaaaa83e9241b6076fa131c2f5db7",
+  "indexed_files_verified": 89,
+  "compact_files": 90,
+  "historical_receipts_verified": 71,
+  "historical_extra": {
+    "bau-parent-replay.json": "6bc277d267d0274a6a18f9c18abf13ed33ba41fc4b5db3f27c5c12791b9200d9"
+  },
+  "baseline_cache_receipt_sha256": "4ba89973cbd8c58073f62cd3c9fcd6ee01cbefb80893253f824db825ef083e0b",
+  "mcp_seconds": 20.808,
+  "direct_seconds": 7.013,
+  "elapsed_candidate_seconds": 27.826,
+  "mcp_calls": 1,
+  "olean_bytes": 568656,
+  "olean_sha256": "9ba19ecc60be898ec8d3de893ffae5b8453e2f0d977e8d8f4298ce459512d176",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_weighted_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_interval_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAV_initial_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "local_lean_rerun": false,
+  "independent_ci_success": false,
+  "source_promoted": false,
+  "scope": "Current turn byte checks of both BAV archives, 89 indexed files, 71 historical receipt digests, exact source/pack/head and three axiom inventories; parent historical archives replayed by CI, not independently redownloaded in this turn."
+}
