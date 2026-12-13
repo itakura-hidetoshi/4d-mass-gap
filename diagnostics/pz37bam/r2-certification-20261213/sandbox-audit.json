@@ -1,0 +1,80 @@
+{
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_entropy_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_cont": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_mean_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAM_two_refresh_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline_commit": "c3491fb8440ad4715a0f9ca1e3cd4ccf67fe99e4",
+  "candidate_green_source_bytes_equal": true,
+  "candidate_olean_bytes": 976696,
+  "candidate_olean_sha256": "6624413ae11412312b58fef8cc078952700a73e1f722080c02f4a8a9a1fce72b",
+  "candidate_receipt_sha256": "d4a894bfd3e8a4b6953b1aca871ecdbfa61f4c2f5029018876cab4c2fcdc59f8",
+  "compact_artifact": {
+    "bytes": 385112,
+    "id": 16649485510,
+    "name": "bam-r2-compact-audit-evidence",
+    "sha256": "06295eccb0f7f3f08d8e83851a73dd327aff45c77eab0a6abbb03113d7af468a"
+  },
+  "compact_files_verified": 63,
+  "declarations": 4,
+  "direct_complete_terminal": true,
+  "direct_log_sha256": "43d9dd8b7aadf53956d076f7ea8b1504d1d3dde1f487dbdc3333067c5fe27fe7",
+  "direct_seconds": 18.368,
+  "errors": 0,
+  "exact_runtime_baseline_verified": true,
+  "full_artifact": {
+    "bytes": 381988,
+    "id": 16649590095,
+    "name": "warm-lean-reusable-evidence",
+    "sha256": "e98a6e8b2cc53f3bcac63f196b8f743ab6c50c8f5d095699052ca22f7f2f654f"
+  },
+  "full_files_verified": 62,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "green_receipt_sha256": "35133408c9d83406b529d76bac91381cac9379684d88d98038e0d68a70dd14ba",
+  "head": "9c3179c8e9cfdfabd0befd7abd00d0c569bb7728",
+  "historical_archives_reexecuted_in_this_audit": false,
+  "historical_replay_receipts_byte_verified": 46,
+  "independent_ci_success": false,
+  "index_sha256": "b86da67903f790af460e081c03339d09c0d354845703adecbe0aae344df19783",
+  "job": 150873662880,
+  "mcp_calls": 1,
+  "mcp_complete_terminal": true,
+  "mcp_seconds": 38.199,
+  "memory_promoted": false,
+  "nested_zip_crc_verified": 0,
+  "pack_blob": "9abc8092203cd077e0fdc53936399b0360ff3664",
+  "pack_sha256": "5d45961f0a8777d87b590958a691a70b9dd0d729f779d6b2d7b90355c6e43bae",
+  "r1_failure_replay_sha256": "dfba52afb4082859e7a8319ebbeddc38ab348e35c22513edebfc7b032c275bc8",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "run": 49049106641,
+  "runner_id": 1000449310,
+  "schema": "BAM_R2_SAVED_EVIDENCE_AUDIT_V1",
+  "sorryAx": 0,
+  "source_blob": "19c3b6e7e27fdf21538d13c558ce738d34f823bc",
+  "source_lines": 297,
+  "source_promoted": false,
+  "source_sha256": "93876da7f170e829f6b8f7f923fb156297ce4f1c82166e265143703f1886dc8f",
+  "status": "VERIFIED_SANDBOX_EVIDENCE",
+  "warnings": 0
+}
