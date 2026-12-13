@@ -1,0 +1,23 @@
+{
+  "schema": "BAO_R2_PUBLICATION_OBSERVATION_V1",
+  "canonical": "6e45ff8769eb0a118d9628cf591ed34b04054c7e",
+  "tree": "152f868dbbe6490c03ba7a65d24e51d8f36b6fef",
+  "math_tree": "604e4f284a155cc9cc9078aaa44f11c6576fd94c",
+  "pr": 7766,
+  "run": 49069895956,
+  "job": 150940766334,
+  "completed_at": "2026-12-13T05:09:39Z",
+  "artifact": 16657940500,
+  "bytes": 2962,
+  "digest": "08866c5c9c0676c41bf0f740fb33a9d82416cb25087c76353d2e104cd129091f",
+  "verified_receipt_sha256": "14f3aee2056be0a00a4bffc078aa70aec693dfa9af318a6a935054f59f80b389",
+  "published_receipt_sha256": "9fc44b4a524ce81a14f799a908d434c8f1cb0a91dd94af630d1050b23646c5c9",
+  "independent_receipt_fields_preserved": true,
+  "verified_receipt_fields_preserved": true,
+  "leaf_files_reaudited": 8,
+  "archive_sha256_and_crc_verified": true,
+  "cache_validation": "exact_no_build_imports_success",
+  "status": "MERGED_PUBLISHED",
+  "sandbox_and_independent_audits_reexecuted_offline": true,
+  "live_lean_reexecuted": false
+}

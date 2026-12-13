@@ -1,0 +1,3 @@
+# BAP research route after BAO publication
+
+BAO is now formally merged and published. BAP R1 uses the log-sum inequality via the already certified scalar log tangent, the entropy log-ratio integral representation, finite averaging, conditional and integrated local convexity, preservation and stationarity of genuine random scan, and BAO one-step contraction. Require S.Nonempty and continuous g with common positive lower bound. The factor is 1-7/(20|S|) for |beta|<=1/6912. No iteration, approximate tensorization, MLSI or continuum limit is asserted. BAP is a candidate until strict CI certification.
