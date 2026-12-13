@@ -1,0 +1,79 @@
+{
+  "schema": "BAN_R3_SAVED_EVIDENCE_AUDIT_V1",
+  "status": "VERIFIED_SANDBOX_EVIDENCE",
+  "repository": "itakura-hidetoshi/4d-mass-gap",
+  "head": "95cc2536abed380f4edf74144292d8cc3b7575ea",
+  "baseline_commit": "6e0834e6b491063290c9e63439928b30fc4c941b",
+  "run": 49056176239,
+  "job": 150896742748,
+  "runner_id": 1000449327,
+  "source_blob": "60770ff6ce98cc96fa65b379b544b90b83452d59",
+  "source_sha256": "e23bc68a5f436e93b6a0b3a18acbe0df80429093b47dc9ebdb6297c61f88e67a",
+  "source_lines": 241,
+  "declarations": 6,
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_local_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_integrated_two_refresh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_self_refresh_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_inactive_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_finite_sum_absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAN_summed_refresh_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "mcp_seconds": 16.548,
+  "direct_seconds": 6.38,
+  "elapsed_candidate_seconds": 22.931,
+  "full_files_verified": 68,
+  "compact_files_verified": 69,
+  "historical_replay_receipts_verified": 50,
+  "historical_archives_reexecuted_in_ci": true,
+  "historical_archives_reexecuted_locally": false,
+  "full_artifact": {
+    "id": 16652081690,
+    "bytes": 423544,
+    "sha256": "e02cf12ec75d21fa141a9065536fe5cbd3e8ef0c5a809499c0121f4c4eb9737e"
+  },
+  "compact_artifact": {
+    "id": 16651678805,
+    "bytes": 426960,
+    "sha256": "7a627ebe0c1f2b2026828be36285a8bd20f78f12838c335d1e4007fef0fe4a11"
+  },
+  "index_sha256": "8b9939ebf7fda40dfe974b0f714de38e66dc532f53ae2f7cad4b6e509aac6079",
+  "pack_blob": "6a6050f9467c41908c65c426b12960a61139ea33",
+  "pack_sha256": "8ed68bf360fecef595c6316eed2e8f418dc1c16b56834c9f79d409d0437b9bb4",
+  "green_receipt_sha256": "c74cfd1dc4bacf55493709b540a3587802862baf8851ee4fbbddc89faaa399be",
+  "candidate_receipt_sha256": "69925186d917a4d818b8a7d0bdc713ce9396cac0cd04ea4a2c0150a84c596689",
+  "r2_failure_replay_sha256": "6ec5352a8829356d791c7dd33b999acebfb63f265fcbc96e815aa1eb199d756f",
+  "direct_log_sha256": "49c6c4a5bd46fe9daf970a365781dd098e24793b2cd5fb2cc33a57043f51e356",
+  "candidate_olean_bytes": 1096856,
+  "candidate_olean_sha256": "ec827e7eda2289154aeaa1f85f9dea93ceffd008716b7d9f6b6cf4e30b9f7d0d",
+  "independent_ci_success": false,
+  "source_promoted": false,
+  "memory_promoted": false
+}

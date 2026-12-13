@@ -1,0 +1,15 @@
+{
+  "schema": "BAN_FORMAL_SUBMISSION_OBSERVATION_V1",
+  "formal_pr": 7763,
+  "base": "6e0834e6b491063290c9e63439928b30fc4c941b",
+  "formal_head": "280a40367f4feb08399d3e3b922af75e26d45a7d",
+  "test_merge": "168e623f6c73c6e53cee07af92cded1537f4bc6d",
+  "formal_tree": "9e10fe181ae44bff63ba2df35ac1f5f38723bdea",
+  "test_merge_tree": "9e10fe181ae44bff63ba2df35ac1f5f38723bdea",
+  "independent_run": 49057270768,
+  "independent_job": 150900284472,
+  "independent_runner_id": 1000449329,
+  "sandbox_runner_id": 1000449327,
+  "independent_ci_success": false,
+  "formal_merge": false
+}
