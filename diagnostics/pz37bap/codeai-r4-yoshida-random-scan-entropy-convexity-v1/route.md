@@ -1,0 +1,3 @@
+# BAP R4 — warning-only tactic deletion
+
+Energy–entropy competition and Yoshida-type mixing remain primary. R3 had zero Lean errors, all ten standard axiom sets, two warnings at the same ring tactic on line 247. Remove only `<;> ring` after field_simp; do not disable lint. All theorem statements unchanged. Reuse the exact R3 pack and original replay scripts on its original root, then audit R3 full/compact archives (68/69), 55 replay receipts and two parent byte-audit files; bind one exact source deletion. Strict MCP-first/direct-second gate. No formal promotion before independent CI. No tensorization or physical mass-gap claim. Diagnostic only, never merge.
