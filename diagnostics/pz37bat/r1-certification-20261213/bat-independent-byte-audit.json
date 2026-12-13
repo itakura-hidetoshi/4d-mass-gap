@@ -1,0 +1,94 @@
+{
+  "schema": "BAT_R1_INDEPENDENT_BYTE_AUDIT_V1",
+  "canonical_base": "9ee84452d973719d1fe7f69e2fd749db0def7119",
+  "head": "a46a6fa83a77670c903c2be65c52dc921c55aac0",
+  "test_merge": "c998aada17a8274146474ebce60b19b95c00b524",
+  "tree": "b6bf63491c666b576b89d20011358976945e42fc",
+  "math_tree": "27ae0829bd50b9e726ff6d155b0c16ae7834ad5d",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonVolumeUniformMLSIV5_PZ37BAT.lean",
+  "source_blob": "9dd623b1429c25dd25b0b68d3aaa96a5e96b4163",
+  "source_sha256": "a31ee3d4471f529afb66aec01b0e1139155f7a822dc81cfb2b4491609f6ad280",
+  "sandbox": {
+    "head": "8e5a298944182e6cf1fe9da70e5c8a877befc218",
+    "run": 49118215803,
+    "job": 151093338886,
+    "runner_id": 1000449484,
+    "worker_id": "eca803ce-afd7-4dae-ae51-4f64852411f5",
+    "completed_at": "2026-12-13T14:04:27Z",
+    "full": {
+      "id": 16678670606,
+      "bytes": 280374,
+      "digest": "96994e15aa8e551da092a904c91dd6b50c958d3e0617cb4b8e735a40c5468180"
+    },
+    "compact": {
+      "id": 16677819425,
+      "bytes": 284510,
+      "digest": "974285f775fdf77675b93472061e6d1de84528d9bff4454b46ef7efdc41867fe"
+    },
+    "indexed_files_verified": 84,
+    "compact_files": 85,
+    "history_count": 66,
+    "index_sha256": "51e0b5365e1afb0f9ea17b89d092760f3a37521b3073983e5b0f58eb7427dd0f",
+    "green_receipt_sha256": "1618acdf041deec25e86398896c0aeb16e4e9de93aee059c3e6bfbceb2a542b7",
+    "pack_blob": "b4af9f82f0fca1a0f37cb161eb845deb5ed2be62",
+    "pack_sha256": "f3f4806713f1b8be14f3a8fb9503c67b41d241da7688fc25007fda539087827c",
+    "mcp_seconds": 19.28,
+    "direct_seconds": 7.75,
+    "olean_bytes": 489272,
+    "olean_sha256": "777602c5566080baa045c6b079d310d61dd0c8b76347d0ccee87f10402c4349b",
+    "historical_extra": {
+      "bas-parent-replay.json": "6936b802f9db11fbca92097c40c36925ed0023d2bd427c7d52d0aad98c8a6e07"
+    }
+  },
+  "independent": {
+    "run": 49119544620,
+    "job": 151097460387,
+    "runner_id": 1000449489,
+    "worker_id": "578e9e08-6628-4c6d-8f83-1676ce6e8b7e",
+    "completed_at": "2026-12-13T14:14:03Z",
+    "artifact": {
+      "id": 16677784168,
+      "bytes": 412297,
+      "digest": "29fbeb00be3f1f0d911b6d35052f70b39d39765d14bdd8e445bdbca4602b081d"
+    },
+    "log_artifact": {
+      "id": 16678950474,
+      "bytes": 219084,
+      "digest": "a8d4d1259ad8c53eb2d56530610a41c847b0c0432043d83e091177f0ec1701cb"
+    },
+    "receipt_sha256": "22a695fcd41e66c99d727d5001b4236181e9219ad4954937f0f0dd46b5a2e692",
+    "log_sha256": "237dd242163d44334089b93d091faa1e3a289c51988d6e798b243a7b10b4b453",
+    "delta_files_verified": 8,
+    "olean_bytes": 483056,
+    "olean_sha256": "c50d18e83dbdf069d8f6600b3950c505d6f2c581be8c225789e239bfc91adcf5"
+  },
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAT_volume_uniform_mlsi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAT_entropy_dissipation_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAT_generator_entropy_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "warning_scope": "new BAT leaf",
+  "all_independent_log_warning_lines": 662,
+  "all_independent_log_error_lines": 0,
+  "source_and_test_merge_tree_equal": true,
+  "independent_runner_distinct": true,
+  "independent_worker_distinct": true,
+  "zip_sha256_crc_verified": true,
+  "local_lean_rerun": false,
+  "merge_eligible": true
+}
