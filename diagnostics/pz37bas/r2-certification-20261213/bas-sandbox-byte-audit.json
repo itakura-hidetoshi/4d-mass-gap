@@ -1,0 +1,72 @@
+{
+  "schema": "BAS_R2_SANDBOX_BYTE_AUDIT_V1",
+  "canonical_base": "a3fc7715e6f86d926bf5082c4d4fbc74df5d84d9",
+  "canonical_tree": "e89470a1e6a8f268f302107f97ae7466ad14f196",
+  "canonical_math_tree": "78378d05823579d8860f218a5fa633c40622e9f7",
+  "diagnostic_pr": 7781,
+  "head": "b49f5a34f7ebae4400d2362bfec61a6d29944788",
+  "run": 49106762191,
+  "job": 151057125028,
+  "runner_id": 1000449468,
+  "worker_id": "56f3680a-1f4d-4b18-ac6a-633d00bfdded",
+  "completed_at": "2026-12-13T12:09:42Z",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonVolumeUniformApproximateEntropyTensorizationV5_PZ37BAS.lean",
+  "source_blob": "f8f61c433fbbf0603283949ad5e14824b8a59f10",
+  "source_sha256": "989d37ef471547f29f6da4823c33d86f143bfdc00accfc200ed573065825ed62",
+  "source_bytes": 4129,
+  "source_lines": 85,
+  "pack_blob": "94e390efe0926a5519d2b83f674844f5c038eece",
+  "pack_sha256": "f9be6da4f79381620181a20741196871fc9c1d29291dea3ab1ba37cd44de426f",
+  "full": {
+    "id": 16673577445,
+    "bytes": 349145,
+    "digest": "0a4d4d164057a58eaad8b73c78a7cef2abd8f1e672016423a427d41faddbe14b"
+  },
+  "compact": {
+    "id": 16673468052,
+    "bytes": 353233,
+    "digest": "bac342f5d25dfabe7a12373e9a8ccbfe3e740765e4ab7219c34970de0758f9ca"
+  },
+  "index_sha256": "3696b7a6ae7490496798829e84aff3f37c3bf1aa6c6d79a58ad4dc28e955bc3e",
+  "green_receipt_sha256": "5d8f4bce6d6808447b49982659a9a8a3a205166a1ead410c0f33e7c9edcac132",
+  "direct_log_sha256": "c84fc85f4010797540fabf5044ab3b8e3633db4579bc270e4f07ec9e5e6043ec",
+  "indexed_files_verified": 83,
+  "compact_files": 84,
+  "historical_receipts_verified": 64,
+  "historical_extra": {
+    "bar-parent-replay.json": "d38e576b312bc2ba04048b2e6be15fe522319265fabefabba1309a7333185222",
+    "bas-r1-infrastructure-replay.json": "3f5458b6bdbc75faf84a521789c3ede53c44022eb78b37b6ac56e51654ac1dd3"
+  },
+  "baseline_cache_receipt_sha256": "fef03a5844324ea3e589f1b029fd60d307a2eecc43f4dd95efeafcbfcf799cae",
+  "mcp_seconds": 15.909,
+  "direct_seconds": 6.241,
+  "elapsed_candidate_seconds": 22.154,
+  "mcp_calls": 1,
+  "olean_bytes": 796808,
+  "olean_sha256": "576af663d1e907718edeab8dc5b00cd5a17fd3e808a6bb0e2035a663f3186629",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAS_rate_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAS_volume_uniform_entropy_tensorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "local_lean_rerun": false,
+  "independent_ci_success": false,
+  "source_promoted": false
+}
