@@ -1,0 +1,3 @@
+# BAQ R4 — explicit iterate application and sequential coefficient normalization
+
+Diagnostic only, never merge. R3 actual full/compact archives and 74 indexed files rechecked; four rewrite failures on lambda-hidden iterates and one unnecessarySeqFocus warning. Use explicit Function.iterate_succ_apply' and congrFun at the four failed applications, sequential field_simp then ring. Preserve Nat.iterate, all six theorem statements, first two theorem bodies, all original pins and R1/R2/R3 history. R3 runner identity read from actual job in CI (not pre-pinned in ordinary connector metadata). Strict MCP before direct Lean, standard exact axioms, zero diagnostics. No terminal convergence or physical gap claim. Energy–entropy and Yoshida mixing primary.
