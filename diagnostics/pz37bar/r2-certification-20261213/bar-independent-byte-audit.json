@@ -1,0 +1,114 @@
+{
+  "schema": "BAR_R2_INDEPENDENT_BYTE_AUDIT_V1",
+  "canonical_base": "e9427ff8d7752e273e207f0056fa72743a7810b8",
+  "head": "b33511513a5768670fbcd2d0002eafe4614e394f",
+  "test_merge": "8f2f2433b660b7cc7b19d0fd65c64f558109ba7a",
+  "tree": "e89470a1e6a8f268f302107f97ae7466ad14f196",
+  "math_tree": "78378d05823579d8860f218a5fa633c40622e9f7",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonRandomRefreshTerminalEntropyConvergenceV5_PZ37BAR.lean",
+  "source_blob": "f506d2ffad79c162b683d357a019bed23bd8f21d",
+  "source_sha256": "ffd477453e73201287040d384f2da893b0ff78412780021ba7af70ee2d7bd713",
+  "sandbox": {
+    "head": "54c2a1482ed9bad3a4d64ce8b4cfff586dbc8c88",
+    "run": 49086790636,
+    "job": 150994035845,
+    "runner_id": 1000449449,
+    "worker_id": "78f4b50e-f457-4fa7-b252-4aee715792dd",
+    "full": {
+      "id": 16665325051,
+      "bytes": 440177,
+      "digest": "05496cf4c27b42112bac2e0cd895982f5681b3917154f98b967f79eb46d43042"
+    },
+    "compact": {
+      "id": 16665180987,
+      "bytes": 444177,
+      "digest": "66b10e8ee1f115119da3849c35c75dc6cf71019da47aa5738c86198ea5c159f9"
+    },
+    "indexed_files_verified": 81,
+    "compact_files": 82,
+    "history_count": 62,
+    "index_sha256": "ab99422f9b07e2915ff413912da28b17c7c7931b68c4f713b4bfe1949229ffaa",
+    "green_receipt_sha256": "b59264e7f1c16077d4cbe5422f8c665c0fc3c3bfecc970b978472a8c101b3754",
+    "pack_sha256": "c7fba36ae62cba06c1801bade0b175af3038fe50de0ff39f594e758329d05ff3",
+    "mcp_seconds": 32.293,
+    "direct_seconds": 10.87,
+    "olean_bytes": 1039696,
+    "olean_sha256": "35a6a4a5d25f7b25642c8163a9dbc4002257fc27f37e6c7728b114859fde90ed",
+    "historical_extra": {
+      "baq-parent-replay.json": "f1c56a2aa5ec03cca233c91141cd0f8a6d7316945a80ffb7481e8c809f97c037",
+      "bar-r1-infrastructure-replay.json": "c8b4f2a2831a61289d065103635ec24c0a6847a54cab172fb8d2e14ac2d831c8"
+    }
+  },
+  "independent": {
+    "run": 49098336062,
+    "job": 151030438406,
+    "runner_id": 1000449451,
+    "worker_id": "7eb042ad-90ba-463f-ac3a-a98688ce9601",
+    "completed_at": "2026-12-13T10:33:46Z",
+    "artifact": {
+      "id": 16669078989,
+      "bytes": 595375,
+      "digest": "62797b6de5ba83462b4ea1828ac9edb3833a493294327667c882961a29c73984"
+    },
+    "log_artifact": {
+      "id": 16670185015,
+      "bytes": 218848,
+      "digest": "5d9e4d05626478bf6877eec6fc98f8f2cd2f101a321eac00886b78933238f2b6"
+    },
+    "receipt_sha256": "bfd3df47c49a9acf51290005e0b9b2ee5fdf7c609818d96fc7dd9ba47f5acb7f",
+    "log_sha256": "db6885514b50c9fa8281df7ee126d7fc81cef549fbde9c6e7ff5281d56e6b9d6",
+    "delta_files_verified": 8,
+    "olean_bytes": 1033688,
+    "olean_sha256": "37f41038c53343c6c2029c2b5f2242ac56c0b837c8779a3d9753db79f79202db"
+  },
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_rate_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_step_variance_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_step_variance_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_path_variance_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_entropy_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_path_entropy_compare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_path_entropy_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAR_path_entropy_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "source_and_test_merge_tree_equal": true,
+  "independent_runner_distinct": true,
+  "zip_sha256_crc_verified": true,
+  "local_lean_rerun": false,
+  "merge_eligible": true
+}
