@@ -1,0 +1,210 @@
+name: PZ37BAX CodeAI genuine Wilson L1 contraction R2
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths:
+      - 'diagnostics/pz37bax/codeai-r2-yoshida-l1-contraction-v1/**'
+      - '.github/workflows/pz37bax-codeai-r2-yoshida-l1-contraction-v1.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  EXACT_HEAD: ${{ github.event.pull_request.head.sha }}
+  BASE: '4a9ca10b36ce6ee5629752171b246936ef6228b2'
+  PACK: 'diagnostics/pz37bax/codeai-r2-yoshida-l1-contraction-v1/pack-r2.json'
+jobs:
+  warm-sandbox:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'research/pz37bax-r2-yoshida-l1-contraction-20261214' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Bind fixed candidate and canonical tree
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXACT_HEAD"
+          test "$(git rev-parse "$BASE^{tree}")" = '4aa74bb713407727411fe8db8e43aeba609465ec'
+          test "$(git rev-parse HEAD:MGAP4D)" = '8f65470fbd8e7692b3d58adeb7e4c7f14ba68029'
+          mkdir -p "$RUNNER_TEMP/warm-evidence"
+          cp "$PACK" "$RUNNER_TEMP/warm-evidence/fixed-pack.json"
+          printf '%s\n' "$EXACT_HEAD" > "$RUNNER_TEMP/warm-evidence/fixed-head.txt"
+          python3 scripts/lean_warm_sandbox_v1.py --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence" --preflight
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/KuuOS
+          ref: 3c3d4a9127256fff732749fdfddd3118b30e86ab
+          path: _codeai_pinned
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/4d-mass-gap
+          ref: 235056b6c2451b6d3a13851c7fe080e6499a6efd
+          path: _r14_snapshot
+          sparse-checkout: diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          persist-credentials: false
+      - name: Restore exact R14 evaluator
+        run: |
+          set -euo pipefail
+          test "$(git -C _codeai_pinned rev-parse HEAD)" = '3c3d4a9127256fff732749fdfddd3118b30e86ab'
+          test "$(git -C _r14_snapshot rev-parse HEAD)" = '235056b6c2451b6d3a13851c7fe080e6499a6efd'
+          test ! -e diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          mkdir -p diagnostics/pz37avl
+          cp -a _r14_snapshot/diagnostics/pz37avl/codeai-r14-full-evaluation-v1 diagnostics/pz37avl/
+          test "$(git hash-object diagnostics/pz37avl/codeai-r14-full-evaluation-v1/run_codeai.py)" = '721c7e7ceca1c47f25f076ee9730e473157c6bd6'
+          python3 _codeai_pinned/tests/test_kuuos_lean_mcp_repair_loop_v1.py
+      - name: Recheck actual new canonical BAW import evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/warm-evidence"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16738955250/zip" -o "$D/baw-parent.zip"
+          python3 - "$D" <<'PY'
+          import json,hashlib,zipfile,pathlib,sys,os
+          d=pathlib.Path(sys.argv[1]); p=json.load(open(os.environ['PACK'])); c=p['codeai_repair']['baseline_ci']
+          hs=lambda b: hashlib.sha256(b).hexdigest()
+          raw=(d/'baw-parent.zip').read_bytes()
+          assert len(raw)==2822 and hs(raw)==c['zip_sha256']
+          with zipfile.ZipFile(d/'baw-parent.zip') as z:
+              assert z.testzip() is None and len(z.namelist())==8
+              b=z.read('receipt.json'); q=json.loads(b)
+              assert hs(b)==c['receipt_sha256'] and q['base']==p['baseline_commit'] and q['tree']==p['codeai_repair']['baseline_tree']
+              assert q['source_blob']=='980402ff17909032559383db5e8187459521e670'
+              assert q['parent_publish_run']==c['publication_run'] and q['import_no_build'] and q['exact_cache_hits'] and q['olean_unchanged']
+              assert len(q['theorem_axioms'])==7 and all(set(v)=={'Classical.choice','Quot.sound','propext'} for v in q['theorem_axioms'].values())
+              assert q['errors']==q['warnings']==0 and all(hs(z.read(n))==h for n,h in q['files'].items())
+              assert z.read('olean-before.sha256')==z.read('olean-after.sha256')
+              assert z.read('olean-before.sha256').decode().split()[0]==c['expected_olean_sha256']
+              (d/'baw-parent-receipt.json').write_bytes(b)
+          (d/'baw-parent-reobservation.json').write_text(json.dumps({'canonical':p['baseline_commit'],'receipt_sha256':c['receipt_sha256'],'actual_archive_checked':True,'zip_sha256':c['zip_sha256']},indent=2)+'\n')
+          PY
+      - name: Recheck actual R1 partial MCP obstruction archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/warm-evidence"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16743225801/zip" -o "$D/bax-r1-obstruction.zip"
+          python3 - "$D" <<'PY'
+          import json,hashlib,zipfile,pathlib,sys,os
+          d=pathlib.Path(sys.argv[1]); p=json.load(open(os.environ['PACK'])); c=p['codeai_repair']['r1_obstruction']
+          h=lambda b: hashlib.sha256(b).hexdigest()
+          raw=(d/'bax-r1-obstruction.zip').read_bytes()
+          assert len(raw)==c['bytes'] and h(raw)==c['zip_sha256']
+          with zipfile.ZipFile(d/'bax-r1-obstruction.zip') as z:
+              assert z.testzip() is None and len(z.namelist())==28==len(set(z.namelist()))
+              assert h(z.read('fixed-pack.json'))==c['pack_sha256']
+              assert h(z.read('summary.json'))==c['summary_sha256']
+              prefix='BAX/BAXR1A0/'
+              assert h(z.read(prefix+'receipt.json'))==c['receipt_sha256']
+              assert h(z.read(prefix+'Candidate.lean'))==c['candidate_sha256']
+              assert z.read(prefix+'Candidate.lean')==pathlib.Path(p['groups'][0]['candidates'][0]['path']).read_bytes()
+              s=json.loads(z.read('summary.json')); q=s['records'][0]
+              assert s['head']==c['head'] and s['baseline_commit']==p['baseline_commit'] and s['baseline_tree_preserved'] and s['mcp_calls']==16 and not s['winners']
+              assert q['status']=='MCP_OBSTRUCTION' and c['obstruction'] in q['mcp_obstruction'] and q['direct_called'] is False
+              assert q['full_source_evaluation']['accounted_declarations']==0 and q['full_source_evaluation']['terminal'] is False
+              rows=[]
+              for i in range(1,17):
+                  j=json.loads(z.read(prefix+f'mcp-observation-{i}.json'))['result']['structuredContent']['result']
+                  assert j['partial'] is True and j['timed_out'] is True and j['success'] is False and j['still_elaborating_lines']==[[1,126]]
+                  rows.append({'index':i,'items':j['items']})
+              assert any('Built MGAP4D.' in x['message'] for row in rows for x in row['items'])
+              assert not any('Candidate.olean' in n for n in z.namelist())
+          (d/'bax-r1-obstruction-replay.json').write_text(json.dumps({'head':c['head'],'zip_sha256':c['zip_sha256'],'verified':True,'direct_called':False,'mcp_calls':16,'observations':rows},indent=2)+'\n')
+          PY
+      - name: Restore exact Lean
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore exact dependencies
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact canonical project
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: Verify exact cache and actual no-build parent imports
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version
+          python3 - <<'PY'
+          import json,os,subprocess,pathlib,hashlib
+          p=json.load(open(os.environ['PACK'])); d=pathlib.Path(os.environ['RUNNER_TEMP'])/'warm-evidence'
+          cfg=p['codeai_repair']; ml=pathlib.Path('.lake/packages/mathlib')
+          assert subprocess.check_output(['git','-C',str(ml),'rev-parse','HEAD'],text=True).strip()==cfg['mathlib_api']['commit']
+          for n,h in cfg['mathlib_api']['files'].items():
+              b=(ml/n).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==h,n
+          o=pathlib.Path('.lake/build/lib/lean')/(p['imports'][0].replace('.','/')+'.olean')
+          b=o.read_bytes(); assert hashlib.sha256(b).hexdigest()==cfg['baseline_ci']['expected_olean_sha256']
+          probe=d/'BAXImports.lean'
+          probe.write_text(''.join('import '+m+'\n' for m in p['imports']))
+          with (d/'imports.log').open('w') as log: subprocess.run(['lake','env','lean',str(probe)],stdout=log,stderr=subprocess.STDOUT,check=True,timeout=900)
+          assert o.read_bytes()==b
+          PY
+      - name: Complete unchanged canonical dependency build before starting MCP
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/warm-evidence"
+          test "$(git rev-parse HEAD:MGAP4D)" = '8f65470fbd8e7692b3d58adeb7e4c7f14ba68029'
+          test ! -e codeai_candidates
+          # The candidate remains a .lean.txt file under diagnostics. This builds
+          # only the original library, not the candidate or an alternative proof.
+          timeout --kill-after=30s 10800s lake build 2>&1 | tee "$D/canonical-dependency-prebuild.log"
+          git diff --exit-code
+          test ! -e codeai_candidates
+          python3 - "$D" <<'PY'
+          import json,os,sys,pathlib,hashlib,subprocess,re
+          p=json.load(open(os.environ['PACK']));d=pathlib.Path(sys.argv[1]);cfg=p['codeai_repair']
+          log=(d/'canonical-dependency-prebuild.log').read_bytes()
+          assert b'Build completed successfully' in log
+          o=pathlib.Path('.lake/build/lib/lean')/(p['imports'][0].replace('.','/')+'.olean')
+          raw=o.read_bytes()
+          # Bind the parent evidence to the actual warmed bytes, rather than
+          # assuming the cold/partial cache still represents the same proof.
+          before=hashlib.sha256(raw).hexdigest()
+          old=json.loads((d/'baw-parent-receipt.json').read_text())
+          probe=d/'BAWAfterPrebuild.lean'
+          names=sorted(old['theorem_axioms'])
+          probe.write_text('import '+p['imports'][0]+'\n'+''.join('#print axioms '+n+'\n' for n in names))
+          with (d/'baw-after-prebuild.log').open('w') as f:
+              subprocess.run(['lake','env','lean',str(probe)],stdout=f,stderr=subprocess.STDOUT,check=True,timeout=900)
+          s=(d/'baw-after-prebuild.log').read_text()
+          found={n:sorted(x.strip() for x in a.split(',') if x.strip()) for n,a in re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]",s)}
+          assert found=={n:sorted(a) for n,a in old['theorem_axioms'].items()} and not re.search(r'(?im)^.*\b(?:error|warning):',s)
+          assert o.read_bytes()==raw
+          assert before==cfg['baseline_ci']['expected_olean_sha256'],'BAW parent bytes changed; separate re-certification needed'
+          (d/'canonical-dependency-prebuild.json').write_text(json.dumps({'canonical':p['baseline_commit'],'completed':True,'candidate_evaluated':False,'log_sha256':hashlib.sha256(log).hexdigest(),'baw_olean_sha256':before,'baw_axioms':found},indent=2)+'\n')
+          PY
+      - name: Actual Lean MCP full-source evaluation then direct Lean
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check uv
+          python3 'diagnostics/pz37bax/codeai-r2-yoshida-l1-contraction-v1/run_codeai.py' --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence"
+      - name: Preserve full candidate and obstruction evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bax-r2-focused-sandbox-evidence
+          path: ${{ runner.temp }}/warm-evidence
+          if-no-files-found: error
+          retention-days: 30
