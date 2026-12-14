@@ -1,0 +1,79 @@
+{
+  "schema": "BATCH2_R2_POST_CI_BYTE_AUDIT_V1",
+  "scope": "Actual downloaded ZIP bytes rechecked in current conversation, not a new Lean execution",
+  "canonical": "4a9ca10b36ce6ee5629752171b246936ef6228b2",
+  "candidate": "0eb5721e34c3779df3f2b1b1ad9d38ca80a5bd6f",
+  "candidate_tree": "cb8135647d9ff902ff472d3b64a21f3ab2f561a2",
+  "test_merge": "b041a9ffac3ebb7a93cc7c3e7b4c46f00add5d92",
+  "maintenance_pr": 7801,
+  "maintenance_ci": 49272906703,
+  "independent_run": 49281505046,
+  "diagnostic_head": "fb1b8743d06c050d0894ef134c48cc5e91d954ac",
+  "aggregate": {
+    "id": 16748934697,
+    "sha256": "ce73a8f2a2351e259bc81507cd2214841da49cc64fe8f5e644a9c390a22fe0b4",
+    "member_sha256": "68b31fab6e47e906d8c4e669797cbe7f148be0d44adc0a8ea334f391fd7225f8"
+  },
+  "history": {
+    "id": 16748608593,
+    "sha256": "1187a8b9b76ff3fa6e69f81c8d299b6bedb037cbb0db01c6fad8ee50d2e7a3dd",
+    "nested_crc_success": 3
+  },
+  "terminal_archives": [
+    {
+      "index": 0,
+      "id": 16748910865,
+      "sha256": "31d1e392d3e23cebf154b5cf6e85d1de071270bf0b1865ea3aac4ad76e03c363"
+    },
+    {
+      "index": 1,
+      "id": 16749480494,
+      "sha256": "36aaa1c505181823d805ef623d2d832b84cbec80f13c998b67e50848e811e555"
+    },
+    {
+      "index": 2,
+      "id": 16748659065,
+      "sha256": "7784655f1beff71e8ee7c14fc9183a89e1a4ff147a00adb863583e2e09ade9f7"
+    },
+    {
+      "index": 3,
+      "id": 16750000095,
+      "sha256": "313c0288cb164d12a3f0aea368bc57f7d18cd1bc88fe9e82b47143f5a164f784"
+    },
+    {
+      "index": 4,
+      "id": 16750300430,
+      "sha256": "98821916390d950d498401fc715903f62b526999ec6907f53681ad9d3cdf0c9e"
+    },
+    {
+      "index": 5,
+      "id": 16749313077,
+      "sha256": "377c712d77c304ed356a6bcf5120aad69900cc252f814f17d6c735b3bcafe1a4"
+    },
+    {
+      "index": 6,
+      "id": 16748724833,
+      "sha256": "44beed45bd641218406ab9f53c2d3fd7a8e4e1d69f3fcf5163c8517dfde014b0"
+    },
+    {
+      "index": 7,
+      "id": 16749766125,
+      "sha256": "e597b1ee0fc43bed1174ed6a04aed7a00f8058708332b32c784da83125af860e"
+    }
+  ],
+  "verified_terminal_file_hashes": 64,
+  "distinct_runner_names": 8,
+  "declarations": 101,
+  "theorems": 77,
+  "root_only_gate": true,
+  "actual_axiom_changed_declarations": 1,
+  "removed_axiom": "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialDirection_card._native.native_decide.ax_1_1",
+  "added_dependencies": 0,
+  "warning_repair_count": 21,
+  "target_warning_before": 29,
+  "target_warning_after": 8,
+  "lean_log_errors": 0,
+  "lean_log_built_modules": 118,
+  "merge_authorization": "This receipt records evidence; merge is a separate explicit operation.",
+  "note": "Four source references were investigated as possible consumers. Actual historical and R2 inventories report the single root only; do not claim downstream axiom-set removal from source references."
+}
