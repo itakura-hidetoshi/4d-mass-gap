@@ -1,0 +1,85 @@
+{
+  "schema": "BAW_R2_ACTUAL_LEAN_OBSTRUCTION_V1",
+  "head": "f387e77a0f7a2800a75ea50eb1c09d78c2e4ac5c",
+  "run": 49185274939,
+  "job": 151307433504,
+  "runner_id": 1000449569,
+  "worker_id": "bed1bfba-35e6-4bb2-89ca-0c824d4c4fed",
+  "failed_step": 89,
+  "failed_step_name": "Evaluate full source before any CodeAI repair; MCP first and direct Lean second",
+  "candidate_blob": "e74bb37d2f25d16a21d51e6dedc0fffbfec0798f",
+  "candidate_sha256": "207b018ed05b9eacb24c734261e3bc58ef014f27ef65d1079b1f615f6e5340f8",
+  "pack_blob": "db01efd059506feb1a156872d5e77b03e0669f24",
+  "pack_sha256": "f07360c95a3d25d98d20df9c1015f21fcf4948b29680406fdf60f18bbaba3298",
+  "workflow_blob": "f34e5149d68bccc44963e78da33ad8d1d04397d4",
+  "outer_blob": "bad881cac89529186ed34d11a7d8a3563d5e04a7",
+  "runner_blob": "58062fcadbe22ef442a9ffdb4dbd64cc95ead6cc",
+  "r1_audit_blob": "cd4496b734312745aea2e86e6379a751c43c335d",
+  "full": {
+    "id": 16706715657,
+    "bytes": 172814,
+    "digest": "2e09686820dacbc57d458cc02c7839d0d85dd70b07d368beb7d50b751f548aa4"
+  },
+  "compact": {
+    "id": 16705944561,
+    "bytes": 177107,
+    "digest": "2697d200019106e46f5cde41a07c41a5168c1685a786258753e9eb79c15b74f3"
+  },
+  "full_files": 87,
+  "compact_files": 88,
+  "index_sha256": "91f10ccabf40248cded1ba643f3616b507058d69d77d2606abf6e236590fc305",
+  "coverage_sha256": "082bf58e29276ea641fc8757ca2f0fec2011873bf7be74726534f164c666a496",
+  "mcp_sha256": "931a2e28c187c899bdf1ecb4567b22ccf89c64a63e6ca71ed316ffeeb643a0e6",
+  "receipt_sha256": "3e0f30b39750e35da2a9f8a2b80be27cf1f5fcddb87f8848bdb7adb981d77269",
+  "internal_obstruction_sha256": "260c8b15ea53de5b637186f9abc260191789289d1f1fed274d111052b915dba4",
+  "summary_sha256": "ed3d5dbcea98d0709829cef16f56bbab35e9cba8442e7869d9f57244c71b20ad",
+  "history_count": 72,
+  "parent_replay_sha256": "d0229c1062f9c2e84b836f344af00573ae41e7f4c35226dfc09c0a85bf894288",
+  "r1_replay_sha256": "39773e827b5e130c9dfc7825f2ee097c55df9e2a6e9e303c0ed355eecbc8a953",
+  "protected_axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_box_approximation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 1,
+  "warnings": 0,
+  "obstructed_declarations": 3,
+  "direct_called": false,
+  "repair_sites": [
+    {
+      "line": 179,
+      "old": "  simpa only [he, Function.comp_def] using hpot.sub hmean",
+      "new": "  have hfun : (fun n : ℕ => Ent mu (fun U => v n U)) =\n      (fun n : ℕ => Pot mu (v n)-Phi (Mean beta S A (v n))) :=\n    funext fun n => he (v n)\n  change Tendsto (fun n : ℕ => Ent mu (fun U => v n U)) atTop\n    (𝓝 (Ent mu (fun U => u U)))\n  rw [hfun, he u]\n  exact hpot.sub hmean"
+    }
+  ],
+  "repaired_candidate_blob": "980402ff17909032559383db5e8187459521e670",
+  "canonical_base": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+  "canonical_tree": "cdb2860b3e917ef4d364d25c95cea8633dd963b0",
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "indexed_files_verified": 87,
+  "historical_receipts_verified": 72,
+  "r1_axioms_retained": true,
+  "mcp_seconds": 31.063,
+  "local_lean_rerun": false,
+  "proof_authority": false,
+  "source_promoted": false,
+  "scope": "Actual R2 two ZIP byte/CRC/index checks, 72 fixed historical receipt digests and R1 replay bytes, complete terminal MCP coverage. Direct Lean not called. One-site proposed repair untested."
+}

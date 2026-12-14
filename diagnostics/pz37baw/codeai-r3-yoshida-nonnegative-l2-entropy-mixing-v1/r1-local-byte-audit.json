@@ -1,0 +1,96 @@
+{
+  "schema": "BAW_R1_ACTUAL_LEAN_OBSTRUCTION_V1",
+  "head": "cf5f83d625ef20934e8fe96f4c9f115eee09bed8",
+  "run": 49181623305,
+  "job": 151295708410,
+  "runner_id": 1000449550,
+  "worker_id": "36d685b3-77ba-475d-8cf1-644d9ea47cd2",
+  "failed_step": 86,
+  "failed_step_name": "Evaluate full source before any CodeAI repair; MCP first and direct Lean second",
+  "candidate_blob": "d92a5ad002e0f8f7b03631fca4ac624937d6e24a",
+  "candidate_sha256": "2d0bd08fa4d852a8ca9601bf8f1073d6f224aee5c4e90672dcc300b6c4cda64a",
+  "pack_blob": "11139690314ec1cd712bf4d7e132f055d7aef1bf",
+  "pack_sha256": "4e173d96920abfa0d6f88f4513edb79b00a1d74c242b192f0ff42fb59e06af30",
+  "workflow_blob": "5d82815fbaa767ce4a3b78d2079557526ecdfef9",
+  "outer_blob": "37c21b16fe0af0547107b2eacfb2c7a44f0f5e10",
+  "runner_blob": "34615a4daa4e6d5f4582747353f34ef88fbf4f4f",
+  "full": {
+    "id": 16703924104,
+    "bytes": 176802,
+    "digest": "e1ebf400137d60cf587a1eeecbeaed2680f88c6f90109f0e00f1616a5b099885"
+  },
+  "compact": {
+    "id": 16704009024,
+    "bytes": 181058,
+    "digest": "3f61edc68c6394c63ef76187dc23e64c43c2b9a3437637494f0ffc3da417e0d1"
+  },
+  "full_files": 86,
+  "compact_files": 87,
+  "index_sha256": "8908fb254efebf840ab293aa99df31bb4da2b32db0aaa3ccc69028240c5bdd88",
+  "coverage_sha256": "2ba190d2f7bd6bd4aa4f776aac78523212408d0f598d6a8f271e23e517bec2a6",
+  "mcp_sha256": "d91d4ce3e6c4dc4a30ac07a0faf2a0a145225afbbc6db56aff3f98e4a6630b1b",
+  "receipt_sha256": "8723a19204f9dff2876ca9d7b8dab2f60d682bcdbd02a6d149e95cf391778936",
+  "internal_obstruction_sha256": "c0adc245d61657932cfdca5a6f0d73279af2bcb0225e469f40c5e32555c65b0a",
+  "summary_sha256": "00984e3e5d772615f23702c355036f93d123ead8b0275a6c866745a16b4c10c0",
+  "history_count": 72,
+  "parent_replay_sha256": "d0229c1062f9c2e84b836f344af00573ae41e7f4c35226dfc09c0a85bf894288",
+  "protected_axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "errors": 8,
+  "warnings": 2,
+  "obstructed_declarations": 4,
+  "direct_called": false,
+  "repair_sites": [
+    {
+      "line": 77,
+      "old": "      (∀ n, v n ∈ Box mu (((n : ℝ)+1)⁻¹) ((n : ℝ)+1)) ∧",
+      "new": "      (∀ n : ℕ, v n ∈ Box mu (((n : ℝ)+1)⁻¹) ((n : ℝ)+1)) ∧"
+    },
+    {
+      "line": 82,
+      "old": "  have hN (n : ℕ) : 1 ≤ (n : ℝ)+1 := by positivity",
+      "new": "  have hN (n : ℕ) : 1 ≤ (n : ℝ)+1 := by\n    linarith only [Nat.cast_nonneg (α := ℝ) n]"
+    },
+    {
+      "line": 85,
+      "old": "    exact (div_le_iff₀ (hn n)).2 (by simpa using hN n)",
+      "new": "    exact (div_le_iff₀ (hn n)).2 (by rw [one_mul]; exact hN n)"
+    },
+    {
+      "line": 129,
+      "old": "    simpa only [sub_self, zero_pow (by norm_num : (2 : ℕ) ≠ 0)] using\n      (ht.sub tendsto_const_nhds).pow 2",
+      "new": "    have hc : Tendsto (fun _ : ℕ => u U) atTop (𝓝 (u U)) := tendsto_const_nhds\n    simpa only [sub_self, zero_pow (by norm_num : (2 : ℕ) ≠ 0)] using\n      (ht.sub hc).pow 2"
+    },
+    {
+      "line": 164,
+      "old": "      exact h.trans (by nlinarith only [mul_nonneg (sub_nonneg.mpr h2)\n        (add_nonneg hw h1)])",
+      "new": "      have hprod : 0 ≤ (w U-v (ns (ms n)) U)*(w U+v (ns (ms n)) U) :=\n        mul_nonneg (sub_nonneg.mpr h2) (add_nonneg hw h1)\n      apply h.trans\n      nlinarith only [hprod]"
+    }
+  ],
+  "repaired_candidate_blob": "e74bb37d2f25d16a21d51e6dedc0fffbfec0798f",
+  "canonical_base": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+  "canonical_tree": "cdb2860b3e917ef4d364d25c95cea8633dd963b0",
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "indexed_files_verified": 86,
+  "historical_receipts_verified": 72,
+  "local_lean_rerun": false,
+  "proof_authority": false,
+  "source_promoted": false,
+  "scope": "Actual R1 two ZIP byte/CRC/index checks, 72 fixed historical receipt hashes, complete MCP coverage; independent and direct Lean not called for failed candidate; proposed five-site repair untested."
+}
