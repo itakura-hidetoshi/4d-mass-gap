@@ -1,0 +1,118 @@
+{
+  "schema": "LINTER_R3_LOCAL_BYTE_AUDIT_V1",
+  "base": "9f517960d3826a9393ac6805698fc7e54eb2cf32",
+  "candidate": "d5671ff1323754f4cf2029b8108ed73732641e27",
+  "run": 49223638363,
+  "pr": 7799,
+  "terminal_zip_crc_sha256_matches": 6,
+  "success_modules": 20,
+  "success_declarations": 247,
+  "success_theorems": 190,
+  "groups": [
+    {
+      "id": "g0",
+      "job": 151430776112,
+      "worker": "038b17c4-f5c6-4af3-929e-1ac9b03fdc10",
+      "first": 0,
+      "end": 9,
+      "artifact": 16722043205,
+      "bytes": 32215503,
+      "sha256": "1b44b0610709e5971585df5596cb23c1614b19ffbe81e1726de2cc3e00c0a0f8",
+      "files": 30,
+      "declarations": 85,
+      "theorems": 76,
+      "receipt": "f7c7c4a999f9867becbc6dc886a81e1aecedf8f6dcfa49220dfbe9fc87af7277",
+      "inventory": "77f5b2770cd34e580abc9ca7f251f68f2c5efc22f5b1609e7ee89a253329f6cc",
+      "build_log": "6e9e1216452e17c866ddd25166e013ae01a9346201b78fe3c14b5e8b9a242c1a"
+    },
+    {
+      "id": "g1",
+      "job": 151430776521,
+      "worker": "daa6a549-a2b1-4b8d-add2-ccf2cb611ec8",
+      "first": 9,
+      "end": 18,
+      "artifact": 16724139575,
+      "bytes": 4965201,
+      "sha256": "7c483860d10de2410569d7d51970823e16dacf4b97554b227a6596712f2bae24",
+      "files": 30,
+      "declarations": 142,
+      "theorems": 100,
+      "receipt": "81facf875d93428e9656feb39a578d63d0a6a645193a5cd0d80b381da85cd545",
+      "inventory": "c0042ce5a04c28bb066a546e5ec3ee0a3dc9763a756d925065eb150f1e49f353",
+      "build_log": "89b65a0bddd1fdd077f66b133f01b776d215f6902f70b51e345ab381b9d34281"
+    },
+    {
+      "id": "g2",
+      "job": 151430776440,
+      "worker": "5f51d3a4-5105-4125-aa79-362156fb7bb6",
+      "first": 18,
+      "end": 19,
+      "artifact": 16722289507,
+      "bytes": 241600,
+      "sha256": "806fee423fac323b29a5bed76eee90e76d824eee27a09206dab3758e0e7a9770",
+      "files": 18,
+      "declarations": 9,
+      "theorems": 5,
+      "receipt": "d51e9809263e7e728877f3302b139db484c9ca4a99eeeb20be0aa47ca17e5797",
+      "inventory": "1303269f6b1d7b987a87f169e80a1b9c02b636a17cef4bcc2aa94fbc02f29295",
+      "build_log": "5d3a5e161b2ebd02eca1cae7ceffcb5f0f399f16c7a7e815ae2cffc79e68a17b"
+    },
+    {
+      "id": "g3",
+      "job": 151430776473,
+      "worker": "e6d2214f-cff5-402f-ba40-d16334f42de8",
+      "first": 19,
+      "end": 20,
+      "artifact": 16722584470,
+      "bytes": 476976,
+      "sha256": "b30e9cc610c2a34bb7c62ab8cceaef0650c166c007700f7571e3076109026f1a",
+      "files": 18,
+      "declarations": 11,
+      "theorems": 9,
+      "receipt": "944e377590b0b8cec292e06e927b1bfcebfad2024a47ee925b12b4aaad8f1584",
+      "inventory": "dca8b2fdab9e9101ae1f5bc54da9ec502159ddd21fd74986937b472d378776f9",
+      "build_log": "bc49b8cdf8eeab13fc6bc975b6ef6377310e706ef89b676cf06fc0a1088c3ac0"
+    },
+    {
+      "id": "g4",
+      "job": 151430776470,
+      "worker": "5a568bb1-8bbd-40d7-8db1-9e9964fa2539",
+      "first": 20,
+      "end": 21,
+      "artifact": 16723058569,
+      "bytes": 13596,
+      "sha256": "351557b9f644b356fc03a23a2d5eec42bfff4b7a03f85366235e8b77d1f13003",
+      "files": 8,
+      "failure": "base-00 exit 124",
+      "completed_base": []
+    },
+    {
+      "id": "g5",
+      "job": 151430776589,
+      "worker": "f549069e-072c-45d5-8d71-b4641e00a7ea",
+      "first": 21,
+      "end": 24,
+      "artifact": 16723173387,
+      "bytes": 132766,
+      "sha256": "02f649ce6558b566538a1f449569f2aaf780e04f82feb238855a29c74a88873f",
+      "files": 15,
+      "failure": "base-02 exit 124",
+      "completed_base": [
+        {
+          "file": "base-00.json",
+          "index": 21,
+          "declarations": 9,
+          "sha256": "fe98f7036e8d288f6f79367120d528ceb13df06a5f2d2d34df6ef7fb3ff9a414"
+        },
+        {
+          "file": "base-01.json",
+          "index": 22,
+          "declarations": 3,
+          "sha256": "e0608ac7a387a910c4a09f4f01603ddf2dcf01362ef22d09791ab61f70f7081a"
+        }
+      ]
+    }
+  ],
+  "verified": "Local Python streamed ZIP contents, checked SHA-256, all CRCs, exact pins, comparison receipts, identical full baseline/candidate inventory digests, unique public declarations, allowed axiom sets, and partial baseline digests. R3 failure logs show timeout 124 in g4/g5, not mathematical errors. No Lean rerun locally.",
+  "root_cause": "Large repr expansion observed (g0 inventory 343849917 bytes); causal attribution of timeout unconfirmed."
+}
