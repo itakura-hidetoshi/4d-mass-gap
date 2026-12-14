@@ -177,7 +177,7 @@ theorem realHilbertPositiveCompact_topEigenspaceOrthogonalRestriction_norm_lt_on
     linarith [hReqR, hzeroNorm]
   have hex : ∃ u : Fᗮ, R u ≠ 0 := by
     by_contra h
-    push_neg at h
+    push Not at h
     apply hRne
     apply ContinuousLinearMap.ext
     intro u

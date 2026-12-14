@@ -127,7 +127,7 @@ theorem
       (ENNReal.ofReal (Real.exp (16 * beta)))⁻¹ *
         doobCenteredSquaredResidual
           (normalizedCompactHaar (Matrix.specialUnitaryGroup (Fin N) ℂ)) X c :=
-      mul_le_mul_left'
+      mul_le_mul_right
         (doobBestConstantSquaredResidual_le_centered
           (normalizedCompactHaar (Matrix.specialUnitaryGroup (Fin N) ℂ)) X c)
         (ENNReal.ofReal (Real.exp (16 * beta)))⁻¹

@@ -178,7 +178,7 @@ theorem exists_shiftedKernelForm_ne_unshifted_of_operator_ne_identity
       finiteWilsonOSShiftedKernelForm P C.shiftedKernel F G ≠
         P.reflectionData.wilsonOneLayerTransferForm F G := by
   by_contra h
-  push_neg at h
+  push Not at h
   apply hC
   exact (C.shiftedKernelForm_eq_unshiftedReflectionForm_iff).mp h
 

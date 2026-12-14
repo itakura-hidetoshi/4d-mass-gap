@@ -51,10 +51,9 @@ theorem periodicHypercubicEvenPlaquetteReflection_vertices_mem_iff
       periodicHypercubicEvenTimeReflection_shift_spatial,
       periodicHypercubicEvenTimeReflection_shift_time,
       periodicHypercubicShift_unshift,
-      periodicHypercubicUnshift_shift,
       periodicHypercubicEven_shift_unshift_time_comm,
       periodicHypercubicShift_comm,
-      or_assoc, or_left_comm, or_comm]
+      or_left_comm, or_comm]
   · have hnu : nu ≠ 0 := by
       intro h
       subst nu
@@ -72,8 +71,7 @@ theorem periodicHypercubicEvenPlaquetteReflection_vertices_mem_iff
       periodicHypercubicEvenPlaquetteHasTimeDirection,
       hmu, hnu,
       periodicHypercubicEvenTimeReflection_shift_spatial,
-      periodicHypercubicShift_comm,
-      or_assoc, or_left_comm, or_comm]
+      or_comm]
 
 /-- Strict-positive support is transported to strict-positive support of the
 reflected vertex list. -/

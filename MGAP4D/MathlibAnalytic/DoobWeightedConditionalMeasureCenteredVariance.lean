@@ -58,7 +58,7 @@ theorem doobWeightedMeasure_bestConstantSquaredResidual_lower_bound_exact
   calc
     (m / doobWeightMass μ w) * doobBestConstantSquaredResidual μ X ≤
         (m / doobWeightMass μ w) * doobCenteredSquaredResidual μ X c :=
-      mul_le_mul_left'
+      mul_le_mul_right
         (doobBestConstantSquaredResidual_le_centered μ X c)
         (m / doobWeightMass μ w)
     _ ≤ doobCenteredSquaredResidual (doobWeightedMeasure μ w) X c :=
@@ -94,7 +94,7 @@ theorem doobWeightedMeasure_bestConstantSquaredResidual_lower_bound
   calc
     (m / M) * doobBestConstantSquaredResidual μ X ≤
         (m / M) * doobCenteredSquaredResidual μ X c :=
-      mul_le_mul_left'
+      mul_le_mul_right
         (doobBestConstantSquaredResidual_le_centered μ X c) (m / M)
     _ ≤ doobCenteredSquaredResidual (doobWeightedMeasure μ w) X c :=
       doobWeightedMeasure_centeredSquaredResidual_lower_bound

@@ -331,8 +331,8 @@ theorem doobWeightedMeasure_centered_integral_sub_abs_le_crossRatioInfluenceMajo
         hcross x y
       _ ≤ ENNReal.ofReal K * v x * w y := by
         exact
-          mul_le_mul_right'
-            (mul_le_mul_right'
+          mul_le_mul_left
+            (mul_le_mul_left
               (ENNReal.ofReal_le_ofReal (hExpLeK x y))
               (v x))
             (w y)

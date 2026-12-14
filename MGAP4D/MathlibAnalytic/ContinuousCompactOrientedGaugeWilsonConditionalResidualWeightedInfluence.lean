@@ -202,7 +202,7 @@ theorem
       ∂normalizedCompactHaar C.base.Gauge := by
   apply lintegral_mono
   intro g
-  exact mul_le_mul_left'
+  exact mul_le_mul_right
     (continuous_compact_oriented_singleLinkConditionalResidualDensity_sum_le_coefficient_mul_conditionalDensity_sum
       C A B target K hK hRatio g)
     (weight g)

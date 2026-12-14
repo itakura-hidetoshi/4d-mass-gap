@@ -63,7 +63,7 @@ theorem periodicHypercubicEven_finiteInfluenceIterateKernel_ne_zero_imp_influenc
           influence e mid *
             finiteInfluenceIterateKernel influence d mid f ≠ 0 := by
         by_contra hNone
-        push_neg at hNone
+        push Not at hNone
         apply hNe
         change
           (∑ mid : PeriodicHypercubicEvenEdge H,

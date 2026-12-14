@@ -118,14 +118,14 @@ theorem periodicHypercubicEvenPositiveHalfCylinderSpatialCell_supported
     refine ⟨htime, Or.inl ?_⟩
     unfold periodicHypercubicEvenOnPrimaryReflectionPlane
     dsimp [q, periodicHypercubicEvenSpatialSlicePlaquetteAtTime]
-    simpa [hzero]
+    simp [hzero]
   · by_cases hlast : j.1 = H + 1
     · left
       rw [periodicHypercubicEvenSpatialCrossingPlaquette_iff_on_fixedPlane]
       refine ⟨htime, Or.inr ?_⟩
       unfold periodicHypercubicEvenOnAntipodalReflectionPlane
       dsimp [q, periodicHypercubicEvenSpatialSlicePlaquetteAtTime]
-      simpa [hlast]
+      simp [hlast]
     · right
       left
       apply

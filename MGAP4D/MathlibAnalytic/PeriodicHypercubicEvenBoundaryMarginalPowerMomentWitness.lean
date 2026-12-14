@@ -28,7 +28,7 @@ theorem gram_det_ne_zero_exists_inner_sum_ne_zero
     (c : ι → ℝ) (hc : c ≠ 0) :
     ∃ i : ι, inner ℝ (v i) (∑ j : ι, c j • v j) ≠ 0 := by
   by_contra hnone
-  push_neg at hnone
+  push Not at hnone
   have hmul : (Matrix.gram ℝ v) *ᵥ c = 0 := by
     funext i
     simp only [Matrix.mulVec, dotProduct, Matrix.gram_apply]

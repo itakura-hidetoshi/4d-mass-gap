@@ -132,7 +132,7 @@ theorem oneLayerOperator_exists_matrixDefect_ne_zero_of_ne_identity
       finiteWilsonOSOneLayerOperatorMatrixDefect
         P.reflectionData P.oneLayerObservableEmbedding candidate F G ≠ 0 := by
   by_contra h
-  push_neg at h
+  push Not at h
   apply hCandidate
   exact P.oneLayerOperator_eq_identityTransfer_of_matrixDefect_eq_zero
     candidate h

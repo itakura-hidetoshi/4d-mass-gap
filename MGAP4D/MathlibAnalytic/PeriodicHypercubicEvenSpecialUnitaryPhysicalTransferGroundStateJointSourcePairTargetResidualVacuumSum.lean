@@ -337,7 +337,7 @@ theorem
         H N hN beta hbeta target
         (F target) (hF target) (bound target) (hbound target)
   exact hResponse.trans
-    (mul_le_mul_left'
+    (mul_le_mul_right
       hVariance
       (periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabGroundStateJointSourcePairCanonicalTargetLawFixedBackgroundResponseResidualCoefficient
         s beta))

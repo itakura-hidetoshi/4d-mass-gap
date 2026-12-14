@@ -255,7 +255,7 @@ theorem
   exact
     hResponse.trans
       (by
-        simpa [coeff] using (mul_le_mul_left' hRMS coeff))
+        simpa [coeff] using (mul_le_mul_right hRMS coeff))
 
 end
 

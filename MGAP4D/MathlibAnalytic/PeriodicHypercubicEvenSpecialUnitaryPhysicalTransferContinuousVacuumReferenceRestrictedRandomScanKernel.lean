@@ -190,7 +190,7 @@ theorem
   apply Measure.le_iff.2
   intro s hs
   simp only [Measure.smul_apply, Measure.finset_sum_apply, smul_eq_mul]
-  apply mul_le_mul_left'
+  apply mul_le_mul_right
   exact
     Finset.single_le_sum
       (fun e _ =>

@@ -114,7 +114,7 @@ theorem
   filter_upwards [hvar] with left hleft
   refine lintegral_mono_ae ?_
   filter_upwards [hleft] with retained hretained
-  exact mul_le_mul_left'
+  exact mul_le_mul_right
     hretained
     (periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabGroundStateRightJointSplitTargetFiberMass
       H N hN beta hbeta left target retained)

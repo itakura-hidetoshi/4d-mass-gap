@@ -92,7 +92,7 @@ theorem realHilbertPositiveCompact_nonzero_exists_unit_topEigenvector
       R v = ‖R‖ • v := by
   have hex : ∃ u : E, R u ≠ 0 := by
     by_contra h
-    push_neg at h
+    push Not at h
     apply hRne
     apply ContinuousLinearMap.ext
     intro u
