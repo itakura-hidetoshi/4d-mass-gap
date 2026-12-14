@@ -154,7 +154,7 @@ theorem finiteMarkovKernel_comp_measure_minorization
     _ = a * (∫⁻ C : X, b * Rtail C s ∂(Rhead A)) := by
           rw [lintegral_const_mul b (Kernel.measurable_coe Rtail hs)]
     _ ≤ a * (∫⁻ C : X, Ktail C s ∂(Rhead A)) := by
-          exact mul_le_mul_left' hFunction a
+          exact mul_le_mul_right hFunction a
     _ = ∫⁻ C : X, Ktail C s ∂(a • Rhead A) := by
           rw [lintegral_smul_measure]
           rfl

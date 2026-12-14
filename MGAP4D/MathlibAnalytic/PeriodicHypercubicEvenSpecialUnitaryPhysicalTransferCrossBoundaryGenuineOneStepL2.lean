@@ -391,7 +391,7 @@ theorem
       H N hN beta hbeta source target F hF bound hbound
   have hFinal :=
     hIntegrated.trans
-      (mul_le_mul_left'
+      (mul_le_mul_right
         hRHS
         (ENNReal.ofReal
           ((periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabContinuousVacuumReferenceCrossBoundaryContractionCoefficient

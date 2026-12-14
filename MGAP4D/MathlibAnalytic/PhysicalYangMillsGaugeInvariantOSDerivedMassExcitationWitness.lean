@@ -62,7 +62,7 @@ noncomputable def physicalYangMillsExcitationDomainWitness_of_nonzeroExcitation
     (Classical.choose_spec hSeq).2
   have hExists : ∃ n : ℕ, u n ≠ 0 := by
     by_contra hNo
-    push_neg at hNo
+    push Not at hNo
     have huZero : u = fun _ => 0 := by
       funext n
       exact hNo n

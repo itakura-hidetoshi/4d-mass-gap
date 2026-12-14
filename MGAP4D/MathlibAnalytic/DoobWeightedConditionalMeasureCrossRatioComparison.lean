@@ -68,7 +68,7 @@ theorem doobWeightedDensity_le_mul_of_cross_ratio
     doobWeight_mul_mass_le_of_cross_ratio
       μ w v K hKtop hwtop hvtop hcross x
   have hScaled :=
-    mul_le_mul_right' hCrossMass
+    mul_le_mul_left hCrossMass
       ((doobWeightMass μ w)⁻¹ * (doobWeightMass μ v)⁻¹)
   have hWcancel :
       doobWeightMass μ w * (doobWeightMass μ w)⁻¹ = 1 :=

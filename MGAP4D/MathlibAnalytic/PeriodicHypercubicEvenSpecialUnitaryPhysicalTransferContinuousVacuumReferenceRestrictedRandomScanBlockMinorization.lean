@@ -297,7 +297,7 @@ theorem
     intro s hs
     simp only [Measure.smul_apply, smul_eq_mul]
     exact
-      mul_le_mul_left'
+      mul_le_mul_right
         (Measure.le_iff.1 hSweep s hs)
         (q ^ fibers.length)
   calc

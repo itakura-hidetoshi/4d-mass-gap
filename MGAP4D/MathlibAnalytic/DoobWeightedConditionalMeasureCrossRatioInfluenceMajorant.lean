@@ -137,8 +137,8 @@ theorem doobWeightedMeasure_boundedTest_integral_difference_abs_le_crossRatioInf
             ENNReal.ofReal (Real.exp (radius x y)) * v x * w y :=
           hcross x y
         _ ≤ ENNReal.ofReal K * v x * w y := by
-          exact mul_le_mul_right'
-            (mul_le_mul_right'
+          exact mul_le_mul_left
+            (mul_le_mul_left
               (ENNReal.ofReal_le_ofReal (hExpLeK x y))
               (v x))
             (w y)
