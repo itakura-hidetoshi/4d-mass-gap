@@ -111,7 +111,7 @@ theorem
     have hRight :=
       (periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabContinuousVacuumReferencePinFreeResponseControlledPhysicalLeftKernel
         H beta hbeta R hRNonneg).influence_diagonal_zero source
-    simpa [R, hLeft, hRight]
+    simp [R, hLeft, hRight]
   · by_cases hActive :
         target ∈ periodicHypercubicEvenSpatialSliceActiveNeighbors H source
     · have hResidualZero :=

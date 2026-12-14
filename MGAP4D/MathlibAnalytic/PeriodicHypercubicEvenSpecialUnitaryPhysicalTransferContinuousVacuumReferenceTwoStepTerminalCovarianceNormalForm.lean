@@ -81,10 +81,10 @@ theorem
     funext e
     by_cases hTarget : e = target
     · subst e
-      simp [B₂, hne, Ne.symm hne]
+      simp [B₂, hne]
     · by_cases hSource : e = source
       · subst e
-        simp [B₂, hne, Ne.symm hne]
+        simp [B₂, Ne.symm hne]
       · simp [B₂, hTarget, hSource]
   have hCommK :
       Function.update B₂ source k =
@@ -92,10 +92,10 @@ theorem
     funext e
     by_cases hTarget : e = target
     · subst e
-      simp [B₂, hne, Ne.symm hne]
+      simp [B₂, hne]
     · by_cases hSource : e = source
       · subst e
-        simp [B₂, hne, Ne.symm hne]
+        simp [B₂, Ne.symm hne]
       · simp [B₂, hTarget, hSource]
   have hResponse :=
     periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabGroundStateLeftKernelSectionContinuousProbabilityMeasure_twoSource_integral_sub_eq_crossingRatio_covariance_div_expectation
@@ -134,10 +134,10 @@ theorem
     funext e
     by_cases hTarget : e = target
     · subst e
-      simp [B₂, hne, Ne.symm hne]
+      simp [B₂, hne]
     · by_cases hSource : e = source
       · subst e
-        simp [B₂, hne, Ne.symm hne]
+        simp [B₂, Ne.symm hne]
       · simp [B₂, hTarget, hSource]
   have hPos :=
     periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabGroundStateLeftKernelSectionContinuousProbabilityMeasure_crossingRatio_integral_pos

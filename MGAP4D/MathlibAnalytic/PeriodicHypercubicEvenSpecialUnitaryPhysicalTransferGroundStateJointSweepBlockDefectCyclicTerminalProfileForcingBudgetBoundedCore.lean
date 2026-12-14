@@ -162,7 +162,7 @@ theorem
         H N hN beta hbeta color before x0 hStart
   have hMem : source ∈ suffix ++ pre := by
     rw [hCyclicSplit]
-    simp only [List.mem_append, List.mem_cons, eq_self_iff_true, true_or, or_true]
+    simp only [List.mem_append, List.mem_cons, true_or, or_true]
   have hne : source.1 ≠ target.1 :=
     periodicHypercubicEvenFixedSpatialColorLink_cyclicBetweenVisits_source_ne_target
       H color pre suffix target source hSplit hFresh hMem

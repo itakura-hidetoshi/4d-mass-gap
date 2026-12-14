@@ -175,12 +175,12 @@ theorem periodicHypercubicEvenPositiveHalfCylinderSpatialCell_spatialCrossing_if
       unfold periodicHypercubicEvenOnPrimaryReflectionPlane
       dsimp [q, periodicHypercubicEvenSpatialSlicePlaquetteAtTime,
         periodicHypercubicEvenSpatialSliceVertexAtTime]
-      simpa [hzero]
+      simp [hzero]
     · refine ⟨htime, Or.inr ?_⟩
       unfold periodicHypercubicEvenOnAntipodalReflectionPlane
       dsimp [q, periodicHypercubicEvenSpatialSlicePlaquetteAtTime,
         periodicHypercubicEvenSpatialSliceVertexAtTime]
-      simpa [hlast]
+      simp [hlast]
 
 /-- A spatial cylinder cell lies in the strict positive sector exactly on an
 interior spatial slice. -/

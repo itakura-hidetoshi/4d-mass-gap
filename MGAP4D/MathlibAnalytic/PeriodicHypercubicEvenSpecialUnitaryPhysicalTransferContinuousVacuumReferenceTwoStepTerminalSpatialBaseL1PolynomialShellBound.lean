@@ -146,7 +146,7 @@ theorem periodicHypercubicEvenSpatialSliceBaseDisplacementBox_card
   rw [periodicHypercubicEvenSpatialSliceBaseDisplacementBox,
     Fintype.card_piFinset]
   simp_rw [periodicHypercubicEvenSpatialSliceSignedInterval_card]
-  simp [periodicHypercubicEvenSpatialDirection_card]
+  simp
 
 /-- Including the three link orientations gives at most—and in fact exactly—
 three copies of the spatial displacement cube. -/
@@ -156,7 +156,6 @@ theorem periodicHypercubicEvenSpatialSliceLinkBaseDisplacementBox_card
       3 * (2 * r + 1) ^ 3 := by
   classical
   simp [periodicHypercubicEvenSpatialSliceLinkBaseDisplacementBox,
-    periodicHypercubicEvenSpatialDirection_card,
     periodicHypercubicEvenSpatialSliceBaseDisplacementBox_card]
 
 /-- Every one-coordinate signed displacement is bounded by the full periodic

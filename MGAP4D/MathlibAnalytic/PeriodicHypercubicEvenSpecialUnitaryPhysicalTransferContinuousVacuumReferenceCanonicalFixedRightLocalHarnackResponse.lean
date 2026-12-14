@@ -439,10 +439,10 @@ theorem
       funext e
       by_cases heSource : e = source
       · subst e
-        simp [C, hEq, hSourceTarget]
+        simp [C, hSourceTarget]
       · by_cases heTarget : e = target
         · subst e
-          simp [C, heSource, hEq, hSourceTarget]
+          simp [C, heSource]
         · simp [C, heSource, heTarget]
     have hUpdateK :
         Function.update (Function.update B source k) target g₂ =
@@ -450,10 +450,10 @@ theorem
       funext e
       by_cases heSource : e = source
       · subst e
-        simp [C, hEq, hSourceTarget]
+        simp [C, hSourceTarget]
       · by_cases heTarget : e = target
         · subst e
-          simp [C, heSource, hEq, hSourceTarget]
+          simp [C, heSource]
         · simp [C, heSource, heTarget]
     unfold
       periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabContinuousVacuumReferenceFixedRightTargetRatioResponseAbs
