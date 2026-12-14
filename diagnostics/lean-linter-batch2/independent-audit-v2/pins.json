@@ -1,0 +1,89 @@
+{
+  "schema": "LEAN_LINTER_BATCH2_AUDIT_V2",
+  "base": "4a9ca10b36ce6ee5629752171b246936ef6228b2",
+  "base_tree": "4aa74bb713407727411fe8db8e43aeba609465ec",
+  "candidate": "0eb5721e34c3779df3f2b1b1ad9d38ca80a5bd6f",
+  "candidate_tree": "cb8135647d9ff902ff472d3b64a21f3ab2f561a2",
+  "test_merge": "b041a9ffac3ebb7a93cc7c3e7b4c46f00add5d92",
+  "maintenance_pr": 7801,
+  "maintenance_ci": 49272906703,
+  "maintenance_job": 151595496010,
+  "maintenance_worker": "48de0c53-eb49-47ba-80f9-817c4c6609ed",
+  "lean": "v4.30.0-rc2",
+  "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+  "files": [
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenOSPositiveHalfClosureHaarPathTransport.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenPrimaryBoundaryPhysicalFloorRationalScalarPathContinuumOSBilinearForm.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceCanonicalFixedRightLocalHarnackResponse.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceTwoStepTerminalCovarianceNormalForm.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceTwoStepTerminalSpatialBaseL1PolynomialShellBound.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferGroundStateJointCanonicalPinFreeFullEnvelopeRMS.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferGroundStateJointSweepBlockDefectCyclicTerminalProfileForcingBudgetBoundedCore.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPositiveHalfClosureCylinderActionIdentification.lean"
+  ],
+  "pending": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "shard_timeout_seconds": 480,
+  "baseline_publish_run": 49248924991,
+  "baseline_zip": {
+    "id": 16737573019,
+    "sha256": "2eacbf5cbe0f6ae70fc8a6c3e7db045be6c3b7cb13de86a7c705ec6f70a1df35",
+    "log_sha256": "36da707450c3073c37d3b4e0dca7a74220c0c654e1b809a6ac1ba794a12c04e1"
+  },
+  "maintenance_zip": {
+    "id": 16744541294,
+    "sha256": "e2725f3e3aad7092dd75405796fd986c4d74f78f3a214350140bdf173e53eb82",
+    "log_sha256": "aed04edd15160bd056d4c30fedff982ce183c84cc8a99cf975a043448a1e638d"
+  },
+  "changed_before": 29,
+  "changed_after": 8,
+  "target_resolved": 21,
+  "prior_audit_commit": "3439e3c2e4f90ebd91f840266f36cb205b92df45",
+  "prior_audit": {
+    "head": "a1248d0b2f7686628c4290ab003e071f1ca36ac6",
+    "run": 49264345406,
+    "artifact": 16740825542,
+    "sha256": "220dc9dffacde946c824c933ffb193bc8a07a20d2951ed71ad46ef9f7ea3afab",
+    "inventory_sha256": "0d3a824236313a040a87406040b185c05ee767deb31b9a6d6121150a2d516d28"
+  },
+  "expected_counts": [
+    15,
+    18,
+    4,
+    7,
+    18,
+    10,
+    3,
+    26
+  ],
+  "expected_theorems": [
+    14,
+    13,
+    3,
+    5,
+    12,
+    7,
+    2,
+    21
+  ],
+  "axiom_repair": {
+    "index": 4,
+    "root": "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialDirection_card",
+    "forbidden": "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialDirection_card._native.native_decide.ax_1_1",
+    "source_observed_dependent_names": [
+      "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialSliceBaseDisplacementBox_card",
+      "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialSliceLinkBaseDisplacementBox_card",
+      "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpatialSliceBaseL1Shell_card_le_polynomial",
+      "MGAP4D.MathlibAnalytic.periodicHypercubicEvenSpecialUnitaryPhysicalOneSlabContinuousVacuumReferenceTwoStepTerminalRemoteSpatialBaseL1Shell_card_le_polynomial"
+    ],
+    "policy": "Root-only proof edit. Diagnostic observes explicitly source-derived downstream removals of the same axiom; report literal target-only gate separately. Never add even a standard axiom dependency. No authorization to merge from diagnostic alone."
+  }
+}
