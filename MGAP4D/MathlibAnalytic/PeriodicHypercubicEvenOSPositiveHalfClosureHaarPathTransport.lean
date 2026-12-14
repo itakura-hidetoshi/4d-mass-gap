@@ -146,7 +146,7 @@ private theorem periodicHypercubicEvenPositiveHalfClosureIndexEquiv_temporal
         (periodicHypercubicEvenPositiveHalfOpenIndexToPositiveEdge H
           (Sum.inr (i, v))) =
       Sum.inr (i, v) at hopen
-  simpa [periodicHypercubicEvenPositiveHalfClosureIndexEquiv,
+  simp [periodicHypercubicEvenPositiveHalfClosureIndexEquiv,
     periodicHypercubicEvenPositiveHalfClassifiedClosureReassoc,
     periodicHypercubicEvenPositiveHalfCylinderSlabCount, hopen]
 

@@ -20,7 +20,9 @@ local instance spatialBaseL1PolynomialShellSpatialDirectionFintype :
 /-- There are exactly three spatial coordinate directions. -/
 theorem periodicHypercubicEvenSpatialDirection_card :
     Fintype.card PeriodicHypercubicEvenSpatialDirection = 3 := by
-  native_decide
+  classical
+  change Fintype.card {i : Fin 4 // i ≠ 0} = 3
+  norm_num only [Fintype.card_subtype_compl, Fintype.card_subtype_eq, Fintype.card_fin]
 
 private def periodicHypercubicEvenSpatialPolynomialDirectionOne :
     PeriodicHypercubicEvenSpatialDirection :=
@@ -146,7 +148,7 @@ theorem periodicHypercubicEvenSpatialSliceBaseDisplacementBox_card
   rw [periodicHypercubicEvenSpatialSliceBaseDisplacementBox,
     Fintype.card_piFinset]
   simp_rw [periodicHypercubicEvenSpatialSliceSignedInterval_card]
-  simp [periodicHypercubicEvenSpatialDirection_card]
+  simp
 
 /-- Including the three link orientations gives at most—and in fact exactly—
 three copies of the spatial displacement cube. -/
@@ -156,7 +158,6 @@ theorem periodicHypercubicEvenSpatialSliceLinkBaseDisplacementBox_card
       3 * (2 * r + 1) ^ 3 := by
   classical
   simp [periodicHypercubicEvenSpatialSliceLinkBaseDisplacementBox,
-    periodicHypercubicEvenSpatialDirection_card,
     periodicHypercubicEvenSpatialSliceBaseDisplacementBox_card]
 
 /-- Every one-coordinate signed displacement is bounded by the full periodic

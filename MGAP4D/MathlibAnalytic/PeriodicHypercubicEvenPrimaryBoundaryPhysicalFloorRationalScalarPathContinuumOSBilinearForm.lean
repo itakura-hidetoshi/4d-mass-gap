@@ -214,13 +214,13 @@ noncomputable def
             J G))
     (by
       intro F G K
-      simpa only [map_add, add_mul])
+      simp only [map_add, add_mul])
     (by
       intro c F G
       simp [smul_mul_assoc])
     (by
       intro F G K
-      simpa only [map_add, mul_add])
+      simp only [map_add, mul_add])
     (by
       intro c F G
       simp [mul_smul_comm])
