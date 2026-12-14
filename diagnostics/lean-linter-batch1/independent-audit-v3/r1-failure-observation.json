@@ -1,0 +1,26 @@
+{
+  "schema": "LINTER_AUDIT_R1_FAILURE_OBSERVATION",
+  "source_run": 49219962251,
+  "job": 151419072263,
+  "diagnostic_head": "c91700fa606c1bfcb2271eafc20a6a6f80b3ef7a",
+  "base": "9f517960d3826a9393ac6805698fc7e54eb2cf32",
+  "candidate": "d5671ff1323754f4cf2029b8108ed73732641e27",
+  "original_pins_blob": "affb21b54da871ce8e08c8f157a59ecfe99e8845",
+  "terminal_log_lines": [
+    "2026-12-14T05:30:54.4549686Z Worker ID: {63ef5ccb-71c1-480e-b944-bb76a41c462b}",
+    "2026-12-14T05:33:21.7998338Z Lean (version 4.30.0-rc2, x86_64-unknown-linux-gnu, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)",
+    "2026-12-14T05:38:31.3605077Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.",
+    "2026-12-14T05:38:31.3615140Z ##[error]Process completed with exit code 143."
+  ],
+  "baseline_audit_conclusion": "failure",
+  "candidate_rebuild": "skipped",
+  "artifact_count": 0,
+  "observation": "Runner shutdown signal, exit 143. No Lean mathematical error established; underlying shutdown cause undetermined. No R1 ZIP available. R2 changes diagnostic code only.",
+  "baseline_and_maintenance_zip_byte_recheck": {
+    "crc": "both pass",
+    "baseline_sha256": "beef74ccbdfc2caaa879d927d306c1cbff318f276cac0622dc92e141f7d5ee32",
+    "maintenance_sha256": "f3d52786301afe7e9bfeb31030163c5640e34e7f28c40e62a68b74bb0f93803f",
+    "baseline_log_sha256": "18bfcc1d81816fc0997242fd48471412d15717fb22a84deb519dc2331fa7eed4",
+    "maintenance_log_sha256": "52d13401461850d258312cb20b8e3a026107821ccbc91c7561ea7c09dae14d50"
+  }
+}
