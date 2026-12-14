@@ -1,0 +1,101 @@
+{
+  "schema": "BAW_R3_SANDBOX_BYTE_AUDIT_V1",
+  "canonical_base": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+  "canonical_tree": "cdb2860b3e917ef4d364d25c95cea8633dd963b0",
+  "canonical_math_tree": "b7f336018347d51b7676bc9c865286b48924d466",
+  "diagnostic_pr": 7794,
+  "head": "752af9b63774ae91ba5d0fcd42d5139e2ce447c7",
+  "run": 49186971277,
+  "job": 151312901709,
+  "runner_id": 1000449574,
+  "worker_id": "6b299942-9402-41be-8c68-1c5917696103",
+  "completed_at": "2026-12-14T00:57:14Z",
+  "source_path": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.lean",
+  "source_blob": "980402ff17909032559383db5e8187459521e670",
+  "source_sha256": "81f19db1a472ce30a7da2a75b10c599ed7933f64f84ca85940a3111870dfc5d1",
+  "source_bytes": 13046,
+  "source_lines": 262,
+  "pack_blob": "3f00db9c75103562b1358cdd7c7ee8704eadaa57",
+  "pack_sha256": "2798538c6e0c9e65fef123a9b5c878982cc3328b3b3f5e6bc229717d2eff3ccd",
+  "full": {
+    "id": 16707540498,
+    "bytes": 533993,
+    "digest": "99ca73bacb936597f6298eb01e5f8507509f7809e2b16a7c60064814b708cbad"
+  },
+  "compact": {
+    "id": 16706669641,
+    "bytes": 538494,
+    "digest": "41db26eef5e3b6b8cdcda4f0bdd078faa1ab9cb38cfc8c2fce46c8b8cd654b5b"
+  },
+  "index_sha256": "feb127343e794422236f7971734740c0036de008c84dda0e95f312fef7d28603",
+  "green_receipt_sha256": "98642785024bc12f674c413bdd799618dc793fa83afd0237b2c001d915e5de5c",
+  "direct_log_sha256": "436fa96857d5675db5aa3864d5c8298acb230470c00c045101eba466663ea952",
+  "summary_sha256": "bc6792932ac8c3097e4f6024f6dfe30755249538ab416934c036cf7431033097",
+  "indexed_files_verified": 92,
+  "compact_files": 93,
+  "historical_receipts_verified": 72,
+  "historical_extra": {
+    "bav-parent-replay.json": "d0229c1062f9c2e84b836f344af00573ae41e7f4c35226dfc09c0a85bf894288",
+    "baw-r1-lean-failure-replay.json": "39773e827b5e130c9dfc7825f2ee097c55df9e2a6e9e303c0ed355eecbc8a953",
+    "baw-r2-lean-failure-replay.json": "d8289960f7e71ff7cb65f65a10ab37981f55bcd164fadcebb12ca53b34c021e1"
+  },
+  "baseline_cache_receipt_sha256": "5d3da16ebd095242276d16b3019eb39a0d3aacd6b815fcdf273349dee7bc5352",
+  "mcp_seconds": 27.788,
+  "direct_seconds": 10.16,
+  "elapsed_candidate_seconds": 37.953,
+  "mcp_calls": 1,
+  "olean_bytes": 1166032,
+  "olean_sha256": "0011f508ca4f57307ebd8694602a488d1ea36c085a2821e75d48c92378fce892",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_box_approximation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_dominated_entropy_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_interval_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_initial_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "r2_protected_axioms_verified": 4,
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": 0,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "zip_sha256_crc_verified": true,
+  "full_compact_exact_byte_match": true,
+  "local_lean_rerun": false,
+  "independent_ci_success": false,
+  "source_promoted": false,
+  "scope": "Current-turn byte checks of both BAW ZIP archives, 92 indexed files, 72 fixed historical receipt digests and three additional replay receipts, exact candidate and pack Git blobs, exact head and seven saved axiom inventories. Historical archives replayed by Sandbox CI; not independently redownloaded in this turn. Canonical tree pins taken from the fixed pack; current canonical commit independently reobserved via GitHub MCP."
+}
