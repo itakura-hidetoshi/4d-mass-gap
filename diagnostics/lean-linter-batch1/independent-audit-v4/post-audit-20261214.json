@@ -1,0 +1,155 @@
+{
+  "schema": "LEAN_LINTER_BATCH1_R4_POST_AUDIT_V1",
+  "date_jst": "2026-12-14",
+  "scope": "Python reinspection of previously downloaded actual GitHub artifact ZIP bytes in this turn. No new local Lean execution. R3 exact full inventory byte comparison; R4 exact Lean.Expr.equal receipt and file binding. Retain failures, not certified.",
+  "base": "9f517960d3826a9393ac6805698fc7e54eb2cf32",
+  "base_tree": "06e372a08ec9b46ec02b80512d42b8c860cebf68",
+  "candidate": "d5671ff1323754f4cf2029b8108ed73732641e27",
+  "candidate_tree": "4aa74bb713407727411fe8db8e43aeba609465ec",
+  "test_merge": "13fcaf3c00201c5ca6185df938990a87db545665",
+  "maintenance_pr": 7796,
+  "maintenance_ci": 49203492586,
+  "r3_run": 49223638363,
+  "r4_run": 49235075621,
+  "r4_head": "3439e3c2e4f90ebd91f840266f36cb205b92df45",
+  "r4_pins_sha256": "a6ca105ecd4ebb84e3b8f9446794929a3fa32b9d257edf944fc8cfe3bc223372",
+  "aggregate_json_sha256": "6a002a8294caffc6fe34b9dc26932980bbb639566c52631e29cfc9ae853d0617",
+  "zip_crc_sha256_count": 11,
+  "r4_receipt_files_checked": 28,
+  "modules": 24,
+  "declarations": 322,
+  "theorems": 242,
+  "axiom_sets": [
+    {
+      "axioms": [],
+      "count": 6
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "count": 289
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "count": 26
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "count": 1
+    }
+  ],
+  "forbidden_axioms": 0,
+  "duplicate_declarations": 0,
+  "warning_resolved_ci": 33,
+  "groups": [
+    {
+      "group": "g0",
+      "artifact": 16722043205,
+      "bytes": 32215503,
+      "sha256": "1b44b0610709e5971585df5596cb23c1614b19ffbe81e1726de2cc3e00c0a0f8",
+      "receipt_sha256": "f7c7c4a999f9867becbc6dc886a81e1aecedf8f6dcfa49220dfbe9fc87af7277",
+      "modules": 9,
+      "declarations": 85,
+      "theorems": 76
+    },
+    {
+      "group": "g1",
+      "artifact": 16724139575,
+      "bytes": 4965201,
+      "sha256": "7c483860d10de2410569d7d51970823e16dacf4b97554b227a6596712f2bae24",
+      "receipt_sha256": "81facf875d93428e9656feb39a578d63d0a6a645193a5cd0d80b381da85cd545",
+      "modules": 9,
+      "declarations": 142,
+      "theorems": 100
+    },
+    {
+      "group": "g2",
+      "artifact": 16722289507,
+      "bytes": 241600,
+      "sha256": "806fee423fac323b29a5bed76eee90e76d824eee27a09206dab3758e0e7a9770",
+      "receipt_sha256": "d51e9809263e7e728877f3302b139db484c9ca4a99eeeb20be0aa47ca17e5797",
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 5
+    },
+    {
+      "group": "g3",
+      "artifact": 16722584470,
+      "bytes": 476976,
+      "sha256": "b30e9cc610c2a34bb7c62ab8cceaef0650c166c007700f7571e3076109026f1a",
+      "receipt_sha256": "944e377590b0b8cec292e06e927b1bfcebfad2024a47ee925b12b4aaad8f1584",
+      "modules": 1,
+      "declarations": 11,
+      "theorems": 9
+    },
+    {
+      "group": "index20",
+      "artifact": 16726244198,
+      "bytes": 394922,
+      "sha256": "0394d4fa9dfa23994a459aeb7089df0673766267f183573040a558e04e647d80",
+      "receipt_sha256": "bdcacfb740c168ad71437bd0dd8eb0dcb7d20686b823001477dc7fea4eaaad45",
+      "modules": 1,
+      "declarations": 39,
+      "theorems": 28
+    },
+    {
+      "group": "index21",
+      "artifact": 16728253065,
+      "bytes": 149099,
+      "sha256": "e17787621ae73078b68afc7aa7448ce9f43fc695a0c5c6a4175c243f6ba9cad2",
+      "receipt_sha256": "85089c95d53588e600b1fd447633fbd7f437f137a7f62dec9d77991525d92972",
+      "modules": 1,
+      "declarations": 9,
+      "theorems": 6
+    },
+    {
+      "group": "index22",
+      "artifact": 16727912702,
+      "bytes": 119487,
+      "sha256": "55cd8900dfe8a71ffcd0c3ea6077dea82d589f0d7934c08ec10b161f26ae5388",
+      "receipt_sha256": "504a703b9a57dffcf551063b9b064096eeffdaed7bdd9cd7909ddb13e8180716",
+      "modules": 1,
+      "declarations": 3,
+      "theorems": 1
+    },
+    {
+      "group": "index23",
+      "artifact": 16732140526,
+      "bytes": 459171,
+      "sha256": "8af581375c223de2443d8e48761d7b66dd9605899a298933362ed66d8a2463ac",
+      "receipt_sha256": "d031abcb337f79e7947f39a6363e2c0465fb86a388540bde7e1a9d0fe95c368c",
+      "modules": 1,
+      "declarations": 24,
+      "theorems": 17
+    }
+  ],
+  "retained_failures": [
+    {
+      "group": "g4",
+      "artifact": 16723058569,
+      "sha256": "351557b9f644b356fc03a23a2d5eec42bfff4b7a03f85366235e8b77d1f13003",
+      "certified": false
+    },
+    {
+      "group": "g5",
+      "artifact": 16723173387,
+      "sha256": "02f649ce6558b566538a1f449569f2aaf780e04f82feb238855a29c74a88873f",
+      "certified": false
+    }
+  ],
+  "aggregate": {
+    "artifact": 16731476006,
+    "bytes": 1209,
+    "sha256": "1d9d920e7941003140257224a93605cad3a410a03c1ab9008e6ffd89f2dc79ad"
+  },
+  "success": true,
+  "post_merge_cache_publication": "PENDING"
+}
