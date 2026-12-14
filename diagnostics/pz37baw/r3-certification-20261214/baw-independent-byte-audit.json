@@ -1,0 +1,91 @@
+{
+  "schema": "BAW_R3_INDEPENDENT_BYTE_AUDIT_V1",
+  "scope": "Current-turn local byte verification of stored Sandbox full/compact and independent leaf/log ZIPs; GitHub MCP CI, PR, fixed source and comparison observations. No local Lean rerun or historical ZIP redownload. Exact worker IDs independently observed in actual job logs. Legacy warning lines are not BAW warnings.",
+  "pr": 7795,
+  "run": 49195548458,
+  "job": 151340502567,
+  "completion_receipt_job": 151342528570,
+  "conclusion": "success",
+  "sandbox": {
+    "run": 49186971277,
+    "job": 151312901709,
+    "worker_id": "6b299942-9402-41be-8c68-1c5917696103",
+    "full_sha256": "99ca73bacb936597f6298eb01e5f8507509f7809e2b16a7c60064814b708cbad",
+    "compact_sha256": "41db26eef5e3b6b8cdcda4f0bdd078faa1ab9cb38cfc8c2fce46c8b8cd654b5b",
+    "indexed_files_verified": 92,
+    "historical_receipts_verified": 72,
+    "additional_replay_receipts_verified": 3,
+    "r2_protected_axioms_verified": 4
+  },
+  "worker_id": "659847eb-85e1-40e8-b354-b38fcbda7d90",
+  "worker_distinct": true,
+  "base": "d032184ece4a1a947a6193002ee1e1986d6552b3",
+  "head": "8c7107c8d78238e9e11fa49911094c27ff5cd9f2",
+  "test_merge": "384619cd6701e7f8efed9c244eed3e566102f273",
+  "certified_tree": "06e372a08ec9b46ec02b80512d42b8c860cebf68",
+  "certified_math_tree": "ebbdade190da53700d1ce139f51adf3cd2d4a33a",
+  "head_test_merge_changed_files": 0,
+  "source_blob": "980402ff17909032559383db5e8187459521e670",
+  "source_sha256": "81f19db1a472ce30a7da2a75b10c599ed7933f64f84ca85940a3111870dfc5d1",
+  "independent_delta": {
+    "id": 16709578899,
+    "bytes": 645478,
+    "digest": "4f073f7e614be200729e412a07a79dab39c03d861537947d797db2665b588eea",
+    "receipt_sha256": "049026e15da68ba78fe945e3b5501a0ede27a56f39d987a930ab98cb5fb656fe",
+    "files_verified": 8,
+    "olean_bytes": 1158560,
+    "olean_sha256": "e29eb26fdc1ac7b96e5d812a8865fb474e2a546863b497df44314d85b6d4c821"
+  },
+  "independent_log": {
+    "id": 16709449192,
+    "bytes": 219164,
+    "digest": "beef74ccbdfc2caaa879d927d306c1cbff318f276cac0622dc92e141f7d5ee32",
+    "log_sha256": "18bfcc1d81816fc0997242fd48471412d15717fb22a84deb519dc2331fa7eed4",
+    "log_lines": 29930
+  },
+  "zip_sha256_crc_verified": 4,
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_box_approximation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_dominated_entropy_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_interval_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_initial_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sandbox_mcp_direct_independent_axioms_match": true,
+  "errors": 0,
+  "baw_warnings": 0,
+  "other_files_warning_lines": 662,
+  "sorryAx": 0,
+  "local_lean_rerun": false,
+  "merged_at_audit": false
+}
