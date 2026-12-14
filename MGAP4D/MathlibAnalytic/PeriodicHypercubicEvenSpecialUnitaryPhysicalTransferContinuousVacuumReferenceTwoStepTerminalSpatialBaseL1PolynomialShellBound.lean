@@ -20,7 +20,9 @@ local instance spatialBaseL1PolynomialShellSpatialDirectionFintype :
 /-- There are exactly three spatial coordinate directions. -/
 theorem periodicHypercubicEvenSpatialDirection_card :
     Fintype.card PeriodicHypercubicEvenSpatialDirection = 3 := by
-  native_decide
+  classical
+  change Fintype.card {i : Fin 4 // i ≠ 0} = 3
+  norm_num only [Fintype.card_subtype_compl, Fintype.card_subtype_eq, Fintype.card_fin]
 
 private def periodicHypercubicEvenSpatialPolynomialDirectionOne :
     PeriodicHypercubicEvenSpatialDirection :=
