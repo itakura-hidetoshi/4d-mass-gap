@@ -1,0 +1,37 @@
+open Lean Elab Command
+set_option maxHeartbeats 0
+set_option maxRecDepth 10000
+run_cmd do
+  let env ← getEnv
+  let some out ← liftIO (IO.getEnv "AUDIT_OUT") | throwError "AUDIT_OUT missing"
+  let mut rows : Array Json := #[]
+  for m in batchModules do
+    let some mid := env.getModuleIdx? m | throwError "Missing audited module {m}"
+    let data := env.header.moduleData[mid.toNat]!
+    liftIO (IO.println s!"AUDIT_MODULE_START {m} constants={data.constNames.size}")
+    let mut count : Nat := 0
+    for n in data.constNames do
+      if !n.isInternal && !Lean.isPrivateName n &&
+          env.getModuleIdxFor? n == some mid then
+        let some c := env.find? n | throwError "Missing declaration {n}"
+        let axioms ← collectAxioms n
+        let kind : String := match c with
+          | .axiomInfo _ => "axiom"
+          | .defnInfo _ => "def"
+          | .thmInfo _ => "theorem"
+          | .opaqueInfo _ => "opaque"
+          | .quotInfo _ => "quot"
+          | .inductInfo _ => "inductive"
+          | .ctorInfo _ => "ctor"
+          | .recInfo _ => "rec"
+        rows := rows.push (Json.mkObj [
+          ("module", toJson m.toString),
+          ("name", toJson n.toString), ("kind", toJson kind),
+          ("levels", toJson (c.levelParams.map Name.toString)),
+          ("type", toJson (reprStr c.type)),
+          ("axioms", toJson ((axioms.qsort Name.lt).map Name.toString))])
+        count := count + 1
+    unless count > 0 do
+      throwError "No public declarations audited for {m}"
+    liftIO (IO.println s!"AUDIT_MODULE_DONE {m} public={count}")
+  liftIO (IO.FS.writeFile out (Json.compress (toJson rows)))

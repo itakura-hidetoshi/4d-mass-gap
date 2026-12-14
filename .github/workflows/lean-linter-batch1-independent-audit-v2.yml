@@ -1,0 +1,91 @@
+name: Diagnostic linter batch 1 independent audit R2
+on:
+  pull_request:
+    branches:
+      - formal/real-hilbert-uniform-coercive-strong-limit
+    paths:
+      - 'diagnostics/lean-linter-batch1/independent-audit-v2/**'
+      - '.github/workflows/lean-linter-batch1-independent-audit-v2.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  BASE: '9f517960d3826a9393ac6805698fc7e54eb2cf32'
+  CANDIDATE: 'd5671ff1323754f4cf2029b8108ed73732641e27'
+jobs:
+  audit:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/lean-linter-batch1-independent-audit-r2-20261214'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Bind R2 controls and preserve R1 terminal observation
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/linter-audit-control" "$RUNNER_TEMP/linter-audit-evidence"
+          cp 'diagnostics/lean-linter-batch1/independent-audit-v2/audit.py' 'diagnostics/lean-linter-batch1/independent-audit-v2/pins.json' 'diagnostics/lean-linter-batch1/independent-audit-v2/AuditBody.lean.txt' "$RUNNER_TEMP/linter-audit-control/"
+          cp 'diagnostics/lean-linter-batch1/independent-audit-v2/pins.json' 'diagnostics/lean-linter-batch1/independent-audit-v2/r1-failure-observation.json' 'diagnostics/lean-linter-batch1/independent-audit-v2/audit.py' 'diagnostics/lean-linter-batch1/independent-audit-v2/AuditBody.lean.txt' "$RUNNER_TEMP/linter-audit-evidence/"
+          echo "AUDIT_DIR=$RUNNER_TEMP/linter-audit-evidence" >> "$GITHUB_ENV"
+          git checkout --detach "$BASE"
+          test "$(git rev-parse HEAD^{tree})" = '06e372a08ec9b46ec02b80512d42b8c860cebf68'
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore fixed Lean
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore fixed dependencies
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact BAW canonical project cache
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: Audit fixed baseline via module-local bounded shards
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          lean --version
+          python3 "$RUNNER_TEMP/linter-audit-control/audit.py" base
+      - name: Preserve completed baseline before candidate build
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch1-r2-baseline-evidence
+          path: ${{ runner.temp }}/linter-audit-evidence
+          if-no-files-found: error
+          retention-days: 30
+      - name: Rebuild all 24 changed modules and prerequisites independently
+        run: |
+          set -euo pipefail
+          git checkout --detach "$CANDIDATE"
+          python3 "$RUNNER_TEMP/linter-audit-control/audit.py" build
+      - name: Audit rebuilt candidate via module-local bounded shards and compare
+        run: |
+          set -euo pipefail
+          python3 "$RUNNER_TEMP/linter-audit-control/audit.py" candidate
+          python3 "$RUNNER_TEMP/linter-audit-control/audit.py" compare
+      - name: Preserve terminal audit evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch1-independent-audit-v2
+          path: ${{ runner.temp }}/linter-audit-evidence
+          if-no-files-found: error
+          retention-days: 30
