@@ -1,0 +1,121 @@
+{
+  "schema": "BAX_R3_INDEPENDENT_POST_CI_BYTE_AUDIT_V1",
+  "scope": "Downloaded actual ZIP bytes, current conversation SHA-256 and CRC and receipt comparisons, not additional Lean execution",
+  "root": "b191ec3519b0c4f6ecd48b3a1fe70322cd90f4e7",
+  "root_tree": "cb8135647d9ff902ff472d3b64a21f3ab2f561a2",
+  "old_root": "4a9ca10b36ce6ee5629752171b246936ef6228b2",
+  "independent": {
+    "head": "8dbb0c7c4657ca6afa0cef480bd0b469bb06a6a0",
+    "run": 49334657529,
+    "job": 151813006364,
+    "runner": "GitHub Actions 1000449755",
+    "artifact": 16797908573,
+    "bytes": 1017248,
+    "sha256": "953cffd8269c6fddd6e723b91592a8a5c500c9ff469429e0cc56c5c1988477ca",
+    "receipt_sha256": "dabf6ebdccc4a262778eda61a696d978dcbbac9c6bbd52fae3963a9f03e1fea6",
+    "members": 40,
+    "receipt_files_matched": 39,
+    "crc": true
+  },
+  "publication": {
+    "run": 49333990252,
+    "job": 151810980549,
+    "artifact": 16781902987,
+    "bytes": 15441,
+    "sha256": "63aa225e6fd20328911ddad998b76652e5c78efbd4b1d0827ed32abd00fe4543",
+    "log_sha256": "e37f7c8327efcb505fea29563fdef1da9e8c109d59aa349f797cd607cfd842f5",
+    "crc": true,
+    "log_errors": 0,
+    "log_warning_lines": 366,
+    "log_built_MGAP4D_lines": 123,
+    "reported_jobs": 9661
+  },
+  "sandbox": {
+    "run": 49282038147,
+    "job": 151627086611,
+    "runner": "GitHub Actions 1000449721",
+    "artifact": 16766126067,
+    "bytes": 498955,
+    "sha256": "c31a4757f7a6364fb6bf817a48b1db3253fe920e98eae8081966f91301e5c278",
+    "members": 32,
+    "crc": true
+  },
+  "nested_archives": [
+    {
+      "name": "batch2-aggregate.zip",
+      "sha256": "ce73a8f2a2351e259bc81507cd2214841da49cc64fe8f5e644a9c390a22fe0b4",
+      "members": 1,
+      "crc": true
+    },
+    {
+      "name": "baw-parent.zip",
+      "sha256": "50a21e8c74dbcaafa9149c65a13d5f8ed6056541403c1fee8c155c9dd99e7b9c",
+      "members": 8,
+      "crc": true
+    },
+    {
+      "name": "bax-r1-obstruction.zip",
+      "sha256": "28bd7a10f3078bce25bfd8e70a9dc2e45ca289df9b6a075bd27c3a6915a3703d",
+      "members": 28,
+      "crc": true
+    },
+    {
+      "name": "bax-r2-obstruction.zip",
+      "sha256": "7391d2229e202138e2a596f023daa18fd83f7781096b08a6a23d67395d9bc923",
+      "members": 34,
+      "crc": true
+    },
+    {
+      "name": "publication.zip",
+      "sha256": "63aa225e6fd20328911ddad998b76652e5c78efbd4b1d0827ed32abd00fe4543",
+      "members": 1,
+      "crc": true
+    },
+    {
+      "name": "sandbox-r3.zip",
+      "sha256": "c31a4757f7a6364fb6bf817a48b1db3253fe920e98eae8081966f91301e5c278",
+      "members": 32,
+      "crc": true
+    }
+  ],
+  "standalone_publication_and_sandbox_equal_nested": true,
+  "source_blob": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+  "source_sha256": "65ba0b4cb2fdbc15afc37f226b73fb31a395e43259b3b1d2fcdabd7419f6ced1",
+  "source_bytes_equal": true,
+  "gate_order": [
+    "real_lean_mcp",
+    "direct_lean",
+    "output"
+  ],
+  "declarations": 7,
+  "theorems": 5,
+  "definitions": 2,
+  "axiom_sets_equal_old_new_mcp_direct": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": false,
+  "baw_new_root": {
+    "source_blob": "980402ff17909032559383db5e8187459521e670",
+    "theorems": 7,
+    "old_and_new_olean_sha256": "e29eb26fdc1ac7b96e5d812a8865fb474e2a546863b497df44314d85b6d4c821",
+    "fresh_new_root_axioms": true
+  },
+  "candidate_olean_receipt_sha256": "c45b79ef4456cdd6c36b63ba781dc0d1c8b08a43e8c87752089da39371113f4c",
+  "observed_versions": {
+    "lean-lsp-mcp": "0.30.0",
+    "leanclient": "0.13.2",
+    "mcp": "2.0.0"
+  },
+  "timing_seconds": {
+    "mcp": 32.53,
+    "direct": 24.989,
+    "candidate_total": 57.525
+  },
+  "formal_merge_authorized": false,
+  "scope_limits": "L2 input contractive in L1 norm; no extension to all L1 or finite-entropy density yet. Formal PR and leaf publication are separate gates."
+}
