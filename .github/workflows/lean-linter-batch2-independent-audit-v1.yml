@@ -1,0 +1,122 @@
+name: Diagnostic linter batch 2 independent audit R1
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths:
+      - 'diagnostics/lean-linter-batch2/independent-audit-v1/**'
+      - '.github/workflows/lean-linter-batch2-independent-audit-v1.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  BASE: '4a9ca10b36ce6ee5629752171b246936ef6228b2'
+  CANDIDATE: '42a1271f92fa957c3cd2be85d7c2cafb056ce2b9'
+jobs:
+  audit:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/lean-linter-batch2-independent-audit-r1-20261214'
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        index: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      AUDIT_INDEX: ${{ matrix.index }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Bind exact Batch 2 controls and fixed root
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/linter-control" "$RUNNER_TEMP/linter-evidence"
+          cp 'diagnostics/lean-linter-batch2/independent-audit-v1/audit.py' 'diagnostics/lean-linter-batch2/independent-audit-v1/pins.json' 'diagnostics/lean-linter-batch2/independent-audit-v1/AuditBody.lean.txt' 'diagnostics/lean-linter-batch2/independent-audit-v1/TypeCompare.lean.txt' "$RUNNER_TEMP/linter-control/"
+          cp 'diagnostics/lean-linter-batch2/independent-audit-v1/pins.json' 'diagnostics/lean-linter-batch2/independent-audit-v1/audit.py' 'diagnostics/lean-linter-batch2/independent-audit-v1/AuditBody.lean.txt' 'diagnostics/lean-linter-batch2/independent-audit-v1/TypeCompare.lean.txt' "$RUNNER_TEMP/linter-evidence/"
+          echo "AUDIT_DIR=$RUNNER_TEMP/linter-evidence" >> "$GITHUB_ENV"
+          git checkout --detach "$BASE"
+          test "$(git rev-parse HEAD^{tree})" = '4aa74bb713407727411fe8db8e43aeba609465ec'
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore exact Lean
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore exact dependencies
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact post-Batch-1 canonical project cache
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: Audit compact baseline inventory and preserve exact olean
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          lean --version
+          free -h
+          python3 "$RUNNER_TEMP/linter-control/audit.py" base
+      - name: Preserve baseline evidence immediately
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch2-r1-baseline-${{ matrix.index }}
+          path: ${{ runner.temp }}/linter-evidence
+          if-no-files-found: error
+          retention-days: 30
+      - name: Independently rebuild exact candidate module and prerequisites
+        run: |
+          set -euo pipefail
+          git checkout --detach "$CANDIDATE"
+          python3 "$RUNNER_TEMP/linter-control/audit.py" build
+      - name: Audit candidate and compare exact kernel types without text expansion
+        run: |
+          set -euo pipefail
+          python3 "$RUNNER_TEMP/linter-control/audit.py" candidate
+          python3 "$RUNNER_TEMP/linter-control/audit.py" compare
+      - name: Preserve terminal evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch2-r1-terminal-${{ matrix.index }}
+          path: ${{ runner.temp }}/linter-evidence
+          if-no-files-found: error
+          retention-days: 30
+  aggregate:
+    needs: audit
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/lean-linter-batch2-independent-audit-r1-20261214'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: linter-batch2-r1-terminal-*
+          path: ${{ runner.temp }}/linter-aggregate
+          merge-multiple: false
+      - name: Recheck all eight exact declaration audit receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 'diagnostics/lean-linter-batch2/independent-audit-v1/aggregate.py' "$RUNNER_TEMP/linter-aggregate"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch2-r1-aggregate
+          path: ${{ runner.temp }}/linter-aggregate/aggregate.json
+          if-no-files-found: error
+          retention-days: 30

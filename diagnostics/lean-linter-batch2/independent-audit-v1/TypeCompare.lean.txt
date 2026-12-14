@@ -1,0 +1,27 @@
+import Lean
+open Lean Elab Command
+set_option maxHeartbeats 0
+set_option maxRecDepth 10000
+run_cmd do
+  let some root ← liftIO (IO.getEnv "AUDIT_DIR") | throwError "AUDIT_DIR missing"
+  let (oldData, _oldRegion) ← liftIO (Lean.readModuleData (System.FilePath.mk (root ++ "/base.olean")))
+  let (newData, _newRegion) ← liftIO (Lean.readModuleData (System.FilePath.mk (root ++ "/candidate.olean")))
+  unless !oldData.isModule && !newData.isModule do
+    throwError "Expected standalone non-module-system oleans"
+  let publicDecls (d : Lean.ModuleData) :=
+    (d.constants.filter (fun c => !c.name.isInternal && !Lean.isPrivateName c.name)).qsort
+      (fun a b => Name.lt a.name b.name)
+  let bs := publicDecls oldData
+  let cs := publicDecls newData
+  unless bs.size == cs.size && bs.size > 0 do
+    throwError "Public declaration count mismatch"
+  let mut names : Array String := #[]
+  for b in bs, c in cs do
+    unless b.name == c.name && b.levelParams == c.levelParams do
+      throwError "Name or universe mismatch {b.name} {c.name}"
+    unless b.type.equal c.type do
+      throwError "Exact kernel type mismatch {b.name}"
+    names := names.push b.name.toString
+  liftIO (IO.FS.writeFile (root ++ "/exact-type-comparison.json")
+    (Json.compress (Json.mkObj [("names", toJson names), ("count", toJson names.size), ("success", toJson true)])))
+  logInfo m!"Exact structural type comparison: {names.size} declarations"

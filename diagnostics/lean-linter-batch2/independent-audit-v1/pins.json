@@ -1,0 +1,50 @@
+{
+  "schema": "LEAN_LINTER_BATCH2_AUDIT_V1",
+  "base": "4a9ca10b36ce6ee5629752171b246936ef6228b2",
+  "base_tree": "4aa74bb713407727411fe8db8e43aeba609465ec",
+  "candidate": "42a1271f92fa957c3cd2be85d7c2cafb056ce2b9",
+  "candidate_tree": "fc062942fd6459a8cd81142929b0fd27ee32a5ea",
+  "test_merge": "8ac4de612de164a5420becb8ff3da9591edcd1e7",
+  "maintenance_pr": 7801,
+  "maintenance_ci": 49260864009,
+  "maintenance_job": 151554206202,
+  "maintenance_worker": "f760eb16-b2df-43a7-be33-ff011e1c9717",
+  "lean": "v4.30.0-rc2",
+  "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+  "files": [
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenOSPositiveHalfClosureHaarPathTransport.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenPrimaryBoundaryPhysicalFloorRationalScalarPathContinuumOSBilinearForm.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceCanonicalFixedRightLocalHarnackResponse.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceTwoStepTerminalCovarianceNormalForm.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferContinuousVacuumReferenceTwoStepTerminalSpatialBaseL1PolynomialShellBound.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferGroundStateJointCanonicalPinFreeFullEnvelopeRMS.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPhysicalTransferGroundStateJointSweepBlockDefectCyclicTerminalProfileForcingBudgetBoundedCore.lean",
+    "MGAP4D/MathlibAnalytic/PeriodicHypercubicEvenSpecialUnitaryPositiveHalfClosureCylinderActionIdentification.lean"
+  ],
+  "pending": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "shard_timeout_seconds": 480,
+  "baseline_publish_run": 49248924991,
+  "baseline_zip": {
+    "id": 16737573019,
+    "sha256": "2eacbf5cbe0f6ae70fc8a6c3e7db045be6c3b7cb13de86a7c705ec6f70a1df35",
+    "log_sha256": "36da707450c3073c37d3b4e0dca7a74220c0c654e1b809a6ac1ba794a12c04e1"
+  },
+  "maintenance_zip": {
+    "id": 16738217512,
+    "sha256": "6b19b2ccb19249e0396756aebc136899f0c378b34990c9f95c9926cc8737e747",
+    "log_sha256": "2ac736411d7101e32f48268d9244e6b17b24b09aca36b275876b86052b0ecdfd"
+  },
+  "changed_before": 29,
+  "changed_after": 8,
+  "target_resolved": 21,
+  "prior_audit_commit": "3439e3c2e4f90ebd91f840266f36cb205b92df45"
+}
