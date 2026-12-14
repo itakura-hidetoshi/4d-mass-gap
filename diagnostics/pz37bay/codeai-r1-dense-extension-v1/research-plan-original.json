@@ -1,0 +1,66 @@
+{
+  "schema": "BAY_DENSE_EXTENSION_DRAFT_V1",
+  "status": "UNTESTED_CANDIDATE_ONLY",
+  "parent_formal_pr": 7809,
+  "parent_formal_candidate": "0ec3730612fd3547372d06b206acef18649ca351",
+  "parent_formal_tree": "164d1f47e0d235f88ce9828fb8d0837d88a70b99",
+  "parent_bax_blob": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+  "canonical_at_draft": "b191ec3519b0c4f6ecd48b3a1fe70322cd90f4e7",
+  "required_gate": "Do not start Sandbox until formal BAX PR merged and canonical published; bind new actual canonical HEAD/tree/cache and recheck exact BAX source and seven axiom sets.",
+  "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+  "lean": "v4.30.0-rc2",
+  "mcp": "0.30.0",
+  "observed_mathlib": {
+    "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean": {
+      "blob": "96154ab299529646b7fde2144095304885614dba",
+      "apis": [
+        "SimpleFunc.memLp_of_isFiniteMeasure",
+        "Lp.simpleFunc.denseRange",
+        "Lp.simpleFunc.toSimpleFunc_eq_toFun",
+        "denseRange_coeSimpleFuncNonnegToLpNonneg"
+      ]
+    },
+    "Mathlib/Analysis/Normed/Operator/Extend.lean": {
+      "blob": "647e36ecb281b3a81a1404f9dfd9e20fd7b8fe01",
+      "apis": [
+        "LinearMap.extendOfNorm",
+        "LinearMap.extendOfNorm_eq",
+        "LinearMap.norm_extendOfNorm_apply_le",
+        "LinearMap.extendOfNorm_unique"
+      ]
+    },
+    "Mathlib/MeasureTheory/Function/LpOrder.lean": {
+      "blob": "5212b7ef885ea086cbb730c6d013eee10462b658",
+      "apis": [
+        "Lp.coeFn_nonneg",
+        "Lp.coeFn_le",
+        "OrderClosedTopology (Lp E p μ)"
+      ]
+    },
+    "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean": {
+      "blob": "87ab61928e7dcbb769618fa20a5aa1c27774a035",
+      "apis": [
+        "continuous_integral"
+      ]
+    }
+  },
+  "first_stage": {
+    "declarations": 8,
+    "definitions": 2,
+    "theorems": 6,
+    "scope": "Linear dense inclusion L² into L¹, genuine T1 extension for nonnegative time, agreement, contraction, uniqueness. No extra mathematical hypothesis beyond finite measure for inclusion and actual Wilson probability measure for T1."
+  },
+  "next_stage": [
+    "Nonnegative simple function dense range in the nonnegative cone; lift each simple function to L² using finite measure and pointwise nonnegativity; extend positivity by closed order in L¹.",
+    "Mass preservation by equality of continuous integral functionals on the dense image, using BAB_mean_integral and BAB_mean_mass.",
+    "T1(0)=id and T1(s+t)=T1(s)∘T1(t) by uniqueness/equality of continuous maps on the dense inclusion, using BAA_semigroup_zero/add.",
+    "Strong continuity at zero from density, L² strong continuity, finite-measure L²→L¹ continuity and uniform L¹ contraction.",
+    "For nonnegative finite-entropy densities, clip u_n=min(u,n), prove L1 convergence and entropy convergence with Ψ(x)=x log x−x+1, use subsequence a.e. convergence and Fatou on nonnegative integrands; explicitly prove integrability or use lintegral, avoid Bochner default values."
+  ],
+  "no_claims": [
+    "No proof evaluation yet",
+    "No L1 positivity or semigroup law yet",
+    "No finite entropy extension",
+    "No infinite volume, weak coupling or continuum mass gap"
+  ]
+}
