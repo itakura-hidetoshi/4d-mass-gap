@@ -1,0 +1,105 @@
+name: Diagnostic exact canonical BAW import after maintenance batch 1
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths: ['.github/workflows/linter-batch1-canonical-baw-import.yml']
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  BASE: '4a9ca10b36ce6ee5629752171b246936ef6228b2'
+jobs:
+  audit:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/linter-batch1-canonical-baw-import-20261214' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: '4a9ca10b36ce6ee5629752171b246936ef6228b2'
+          persist-credentials: false
+      - name: Bind exact canonical source and tree
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/baw-import"
+          git rev-parse HEAD HEAD^{tree} > "$RUNNER_TEMP/baw-import/root.txt"
+          test "$(git rev-parse HEAD)" = "$BASE"
+          test "$(git rev-parse HEAD^{tree})" = '4aa74bb713407727411fe8db8e43aeba609465ec'
+          test "$(git hash-object 'MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.lean')" = '980402ff17909032559383db5e8187459521e670'
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore exact Lean
+        uses: actions/cache/restore@v5
+        id: elan
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore exact dependencies
+        uses: actions/cache/restore@v5
+        id: deps
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore newly published exact canonical project cache
+        uses: actions/cache/restore@v5
+        id: project
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: No-build actual Lean import and seven theorem axiom audit
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/baw-import"
+          printf 'elan=%s\ndeps=%s\nproject=%s\n' "$ELAN_HIT" "$DEPS_HIT" "$PROJECT_HIT" > "$D/cache-hits.txt"
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          lean --version | tee "$D/lean-version.txt"
+          grep -F '4.30.0-rc2' "$D/lean-version.txt"
+          python3 - <<'PY'
+          import json
+          m=json.load(open('lake-manifest.json'))
+          p=next(p for p in m['packages'] if p['name']=='mathlib')
+          assert p['rev']=='5450b53e5ddc75d46418fabb605edbf36bd0beb6',p
+          PY
+          test -s '.lake/build/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.olean'
+          sha256sum '.lake/build/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.olean' > "$D/olean-before.sha256"
+          cat > "$D/BAWImportAudit.lean" <<'LEAN'
+          import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_box_approximation
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_dominated_entropy_tendsto
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_interval_decay
+          #print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_initial_decay
+          LEAN
+          timeout 240 lake env lean "$D/BAWImportAudit.lean" 2>&1 | tee "$D/lean-import.log"
+          sha256sum '.lake/build/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.olean' > "$D/olean-after.sha256"
+          cmp "$D/olean-before.sha256" "$D/olean-after.sha256"
+          git diff --exit-code
+          python3 - "$D" <<'PY'
+          import sys,pathlib,re,json,hashlib
+          d=pathlib.Path(sys.argv[1])
+          log=(d/'lean-import.log').read_text()
+          names=["MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_phi_bound","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_clip_pointwise","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_box_approximation","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_dominated_entropy_tendsto","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_semigroup_order","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_interval_decay","MGAP4D.MathlibAnalytic.p4Q2PZ37BAW_initial_decay"]
+          found=re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", log)
+          allowed={'Classical.choice','Quot.sound','propext'}
+          assert len(found)==len(names)==7,found
+          result={n:sorted(a.strip() for a in v.split(',') if a.strip()) for n,v in found}
+          assert set(result)==set(names),result
+          assert all(set(v)==allowed for v in result.values()),result
+          assert not re.search(r'(?im)^.*\b(?:error|warning):',log),log
+          receipt={'schema':'CANONICAL_BAW_IMPORT_AUDIT_V1','base':'4a9ca10b36ce6ee5629752171b246936ef6228b2','tree':'4aa74bb713407727411fe8db8e43aeba609465ec','source_blob':'980402ff17909032559383db5e8187459521e670','parent_publish_run':49248924991,'parent_publish_log_artifact':16737573019,'parent_publish_zip_sha256':'2eacbf5cbe0f6ae70fc8a6c3e7db045be6c3b7cb13de86a7c705ec6f70a1df35','parent_publish_log_sha256':'36da707450c3073c37d3b4e0dca7a74220c0c654e1b809a6ac1ba794a12c04e1','exact_cache_hits':True,'import_no_build':True,'olean_unchanged':True,'theorem_axioms':result,'errors':0,'warnings':0,'files':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(d.iterdir()) if p.is_file()}}
+          (d/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          PY
+      - name: Preserve import audit evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: linter-batch1-canonical-baw-import
+          path: ${{ runner.temp }}/baw-import
+          if-no-files-found: error
+          retention-days: 30
