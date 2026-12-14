@@ -1,0 +1,67 @@
+{
+  "schema": "BAX_PUBLICATION_RELAY_OBSTRUCTION_AND_BAY_PREPARATION_V1",
+  "canonical": "7b450308a4b5f9e2afff5c74d608c97de1ef8891",
+  "canonical_tree": "164d1f47e0d235f88ce9828fb8d0837d88a70b99",
+  "publication_run": 49408484663,
+  "relay": {
+    "job": 152076991461,
+    "status": "failure",
+    "failed_step": "Verify delta and no-build imports without re-elaboration",
+    "command": [
+      "lake",
+      "build",
+      "--no-build",
+      "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX"
+    ],
+    "exit_code": 3,
+    "diagnostic": "target is out-of-date and needs to be rebuilt",
+    "artifact": 16816866575,
+    "bytes": 1455,
+    "sha256": "8dc8bac1aab987bea4d935a45c4a3aa759367f7ffdad972d8cae9864761f2548",
+    "crc": true,
+    "member": "verified-receipt.json",
+    "member_sha256": "ff4aa1fdeef6d34ac5fc4bdbc93c9082f9a47f45d4460b80452df3cb9c31c806",
+    "published_receipt_present": false,
+    "scope": "Cache freshness obstruction; precise stale dependency unclassified. Do not bypass no-build gate."
+  },
+  "fallback": {
+    "job": 152079523375,
+    "status_at_observation": "in_progress",
+    "required_publication_step": "Save MGAP4D project olean cache from trusted branches"
+  },
+  "actual_byte_audit": {
+    "formal": {
+      "artifact": 16812635584,
+      "bytes": 463363,
+      "sha256": "a0d6836d9bc7c450625a2dd16564edcaf2a61020d6a3508c355105b6bc3ccbe4",
+      "receipt_sha256": "0c00fdbfbe0d783066f5017ea62332bd49137de148efd9b4579b38a389dca8c4",
+      "crc": true,
+      "member_hashes_matched": 8,
+      "exact_scope": true
+    },
+    "independent": {
+      "artifact": 16797908573,
+      "bytes": 1017248,
+      "sha256": "953cffd8269c6fddd6e723b91592a8a5c500c9ff469429e0cc56c5c1988477ca",
+      "receipt_sha256": "dabf6ebdccc4a262778eda61a696d978dcbbac9c6bbd52fae3963a9f03e1fea6",
+      "crc": true,
+      "member_hashes_matched": 39,
+      "exact_scope": true,
+      "nested_crc_verified": 6,
+      "source_sha256": "65ba0b4cb2fdbc15afc37f226b73fb31a395e43259b3b1d2fcdabd7419f6ced1"
+    }
+  },
+  "prepared": {
+    "head": "98a0dd52eea70591ad09c75eb43c13d9370a23f0",
+    "candidate_blob": "666550ec2c1d09c17d1736383d28338ac37765d2",
+    "pack_blob": "338f9550ae785b68350daa7c168ba92076d78052",
+    "r14_adapter_blob": "7694ec70b0a7f360604f1fca2901dbce48c030d5",
+    "parent_gate_blob": "265291d29a640b6f85a24405d1f50bf1b7460cd8",
+    "workflow_blob": "ab1db84415de9fe6f04c5b93e7adfda2365cbb49",
+    "status": "UNTESTED_WORKFLOW_DRAFT",
+    "final_pack_pending": true,
+    "pr_opened": false,
+    "sandbox_started": false
+  },
+  "next_gate": "Require exact publication completion, actual log ZIP audit, append pack-r1.json with publication run/job/artifact and digests; only then open diagnostic PR. No canonical source mutation."
+}
