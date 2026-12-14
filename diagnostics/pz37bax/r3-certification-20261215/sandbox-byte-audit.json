@@ -1,0 +1,61 @@
+{
+  "schema": "BAX_R3_POST_SANDBOX_BYTE_AUDIT_V1",
+  "root": "4a9ca10b36ce6ee5629752171b246936ef6228b2",
+  "head": "c57ee2963dcb91a0ee3121e33b6e978d6684d33a",
+  "run": 49282038147,
+  "job": 151627086611,
+  "archive": {
+    "id": 16766126067,
+    "bytes": 498955,
+    "sha256": "c31a4757f7a6364fb6bf817a48b1db3253fe920e98eae8081966f91301e5c278",
+    "entries": 32,
+    "crc": true
+  },
+  "files": {
+    "fixed-pack.json": "ece77a98cb8d856c502c175a2b8af598a3718b5ac6d252e5172278fd873d03fa",
+    "summary.json": "366cbcfe0848403c2980eacd90ce8b23230d7f68c75b123efb010b2b12db1416",
+    "GREEN/receipt.json": "fd3e26c7ac8ec5aa9b57fc7668625375858ea35adb75bd1e12e0a03b60d4e5c3",
+    "GREEN/BAX.lean": "65ba0b4cb2fdbc15afc37f226b73fb31a395e43259b3b1d2fcdabd7419f6ced1",
+    "BAX/BAXR3A0/Candidate.olean": "c45b79ef4456cdd6c36b63ba781dc0d1c8b08a43e8c87752089da39371113f4c",
+    "BAX/BAXR3A0/direct.log": "0aa34b119e668f4079951baeb8231627936bc3db954c728cd68fd334da287728",
+    "BAX/BAXR3A0/full-source-evaluation.json": "5d0e3adb15cfe342143e515af276be1a205776f76ddbbd9c6d90b8ebf726d43f",
+    "BAX/BAXR3A0/direct-full-source-evaluation.json": "cb21865a351d0727f22f15f9eda36e1f4a92302de4cc56d3b61eab50c482fb4b",
+    "mcp-import-readiness.json": "1f3668f00a49d534638b86e9253e10e97e10233631bd9b4cd2efcc44968f51d5",
+    "actual-mcp-package-versions.json": "194ec310fbd33acb1d9385ec582d99a7946898d1045996e1f1c0d0b30c5cd879",
+    "canonical-dependency-prebuild.json": "8f1c6152a43b4187fbe51a8dcb51dd0f38ab833f0c13bb133a767781c535b381",
+    "actual-mcp-exec-trace.log": "796ebc35fd13c33e17bcf2e234dd394b310d15df20e986c52f0eeb2e860d1b5d"
+  },
+  "nested_archive_crc_and_sha256_success": 3,
+  "source_blob": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+  "candidate_declarations": 7,
+  "theorems": 5,
+  "definitions": 2,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "sorryAx": false,
+  "mcp_calls": 2,
+  "mcp_client_starts": 1,
+  "import_calls": 1,
+  "candidate_mcp_seconds": 44.855,
+  "direct_lean_seconds": 40.805,
+  "candidate_seconds": 85.668,
+  "explicit_build_jobs": 11917,
+  "lsp_argv": [
+    "lake",
+    "serve",
+    "--",
+    "-Dserver.reportDelayMs=0"
+  ],
+  "versions": {
+    "lean-lsp-mcp": "0.30.0",
+    "leanclient": "0.13.2",
+    "mcp": "2.0.0"
+  },
+  "independent_ci_success": false,
+  "scope": "Old canonical fixed; current candidate only, no L1 extension or physical mass gap."
+}
