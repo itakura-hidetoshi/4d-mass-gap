@@ -1,0 +1,44 @@
+name: PZ37BBC R3 independent archive byte audit R2
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths:
+      - 'diagnostics/pz37bbc/r3-byte-audit-v1/**'
+      - '.github/workflows/pz37bbc-r3-byte-audit-r2-v1.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  byte-audit:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/pz37bbc-r3-byte-audit-r2-20261215' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    env:
+      EXACT_HEAD: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download original independent and Sandbox ZIPs and verify every bound byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/bbc-byte-audit-result"
+          mkdir -p "$D"
+          cp diagnostics/pz37bbc/r3-byte-audit-v1/prior-launch-obstruction.json "$D/prior-launch-obstruction.json"
+          test "$(git hash-object diagnostics/pz37bbc/r3-byte-audit-v1/audit.py)" = '97f35146fa0e7de2f628a843a3e952b86f9c4b79'
+          test "$(git hash-object diagnostics/pz37bbc/r3-byte-audit-v1/observed-log.json)" = '2f256e121f60eee2566038a67aa86b006f451519'
+          trap 'rc=$?; if [ "$rc" -ne 0 ] && [ ! -f "$D/obstruction.json" ]; then printf "{\"success\":false,\"stage\":\"launch\",\"exit_code\":%s}\n" "$rc" > "$D/obstruction.json"; fi' EXIT
+          python3 -m py_compile diagnostics/pz37bbc/r3-byte-audit-v1/audit.py
+          python3 diagnostics/pz37bbc/r3-byte-audit-v1/audit.py "$RUNNER_TEMP/bbc-byte-audit-result"
+      - name: Preserve byte audit or obstruction
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bbc-r3-independent-byte-audit-r2
+          path: ${{ runner.temp }}/bbc-byte-audit-result
+          if-no-files-found: error
+          retention-days: 30

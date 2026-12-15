@@ -1,0 +1,20 @@
+{
+  "schema": "BBC_R3_BYTE_AUDIT_R1_LAUNCH_OBSTRUCTION_V1",
+  "head": "70e8907577b02c29fdc5bcaddec2d6c32b68a158",
+  "run": 49509270301,
+  "job": 152419433030,
+  "workflow_blob": "8cfb1d4cc89179fae5d824a473fbe2845d11a5e6",
+  "audit_blob": "97f35146fa0e7de2f628a843a3e952b86f9c4b79",
+  "observed_log_blob": "2f256e121f60eee2566038a67aa86b006f451519",
+  "failed_path": "diagnostics/diagnostics/pz37bbc/r3-byte-audit-v1/audit.py",
+  "correct_path": "diagnostics/pz37bbc/r3-byte-audit-v1/audit.py",
+  "failure": "FileNotFoundError before audit execution; failure artifact upload also failed because output directory was not created.",
+  "original_independent_ci_success": true,
+  "archive_audit_reached": false,
+  "repair_scope": "workflow path and launch-failure evidence preservation only; audit program and fixed observations unchanged",
+  "log_evidence": [
+    "2026-12-15T09:35:48.3335582Z python3 -m py_compile diagnostics/diagnostics/pz37bbc/r3-byte-audit-v1/audit.py",
+    "2026-12-15T09:35:48.3935341Z [Errno 2] No such file or directory: 'diagnostics/diagnostics/pz37bbc/r3-byte-audit-v1/audit.py'",
+    "2026-12-15T09:35:48.5609599Z ##[error]No files were found with the provided path: /home/runner/work/_temp/bbc-byte-audit-result. No artifacts will be uploaded."
+  ]
+}
