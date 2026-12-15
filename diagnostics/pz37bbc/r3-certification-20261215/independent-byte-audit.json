@@ -1,0 +1,70 @@
+{
+  "all_four_axiom_audits_equal": true,
+  "artifact": 16863475439,
+  "audit_head": "8026de576a01e0bf24768ba7a6611dc679554a0a",
+  "audit_run": "49510052226",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 1642164225,
+  "canonical": "e1bb9ae6ae92af1d9039d16e0028451b1693d1fa",
+  "canonical_tree": "d192cda04adf40a2fc82de10e7c0e3a8efe93705",
+  "declarations": 10,
+  "embedded_sandbox_exact_downloaded_bytes": true,
+  "errors": 0,
+  "formal_integration": false,
+  "historical_failure_receipts_exact": true,
+  "independent_ci_success": true,
+  "independent_head": "dd544d79f6e20fc37b977e1ab5aaf40ff45065ed",
+  "independent_members_crc": 42,
+  "independent_runner": 1000449932,
+  "job": 152408117288,
+  "math_tree": "850af6a4d53b5958a3dd6d0d5eae27c022a442a6",
+  "nested_crc": 5,
+  "old_and_new_green_receipt_roles_checked": true,
+  "parents": {
+    "bba-formal-leaf.zip": {
+      "bytes": 486047,
+      "members_crc": 9,
+      "sha256": "7f6c19cec78377f4055460a13043a70b02ebf9a0b404746afaafaac80fec1f2e"
+    },
+    "bba-independent.zip": {
+      "bytes": 546430438,
+      "members_crc": 35,
+      "sha256": "bbf19544a30073f1de9318c991770a7eae20f06b963fb1d9ffe288becd41d8e8"
+    },
+    "bba-publication.zip": {
+      "bytes": 2905,
+      "members_crc": 2,
+      "sha256": "e660bdb6bf8edc2366de9ee98153a5505064a37373d2a7861503d8a201368454"
+    },
+    "bba-sandbox.zip": {
+      "bytes": 273174008,
+      "members_crc": 31,
+      "sha256": "a96e6b7f1dbc26621825ecd5315fbb9e890c02833ae332b76213d2ed1ae057d7"
+    }
+  },
+  "r1_failure_members_crc": 30,
+  "r2_failure_members_crc": 32,
+  "receipt_hashes_verified": 41,
+  "receipt_sha256": "d56beace303195092d85af3b91fe03a113d3359307d790c674b2f312f6b46127",
+  "run": 49505973326,
+  "sandbox_artifact": 16861318705,
+  "sandbox_job": 152400214435,
+  "sandbox_member_hashes_verified": 38,
+  "sandbox_members_crc": 38,
+  "sandbox_run": 49503668401,
+  "sandbox_runner": 1000449924,
+  "sandbox_zip_sha256": "810b89a94590bc6546c40f0d8f8c56eb9cb8f0b11b08fc9c3e611e84f656f9bb",
+  "schema": "BBC_R3_INDEPENDENT_BYTE_AUDIT_V1",
+  "scope": "Actual separate GitHub Actions run downloaded both original archives, checked byte contents, CRCs and receipts; no fresh Lean evaluation or source promotion.",
+  "shared_nested_exact": 4,
+  "sorryAx": false,
+  "source_blob": "79bd81c9cc35c77d6f71db2d2ea53b7d1709af0f",
+  "source_bytes_match_all_four_and_git": true,
+  "source_sha256": "acfdb64592da598f8f71edc25f4238f5bf67e109064697bc278dff2dfa286fa5",
+  "warnings": 0,
+  "zip_sha256": "6e70245aa05ee5bb11e40c78fb84017cac28e4c6f13ae372f0a1b4c3bcb4d192"
+}
