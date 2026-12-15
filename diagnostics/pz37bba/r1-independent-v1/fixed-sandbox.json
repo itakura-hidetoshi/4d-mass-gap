@@ -1,0 +1,39 @@
+{
+  "schema": "BBA_R1_FIXED_SANDBOX_V1",
+  "root": "3f2db565a48ad3faeed7dc6ca5e0ea301acb495a",
+  "root_tree": "5bc2e1bde1fdd4b3c0b55dd33a5e4b897f2bbf5c",
+  "head": "f84be7f48a6a6c0ec3d6012460077db9926f5cd2",
+  "head_tree": "f456beefa694ceab9560f67c2a7c9a9d42c89bd1",
+  "run": 49477920534,
+  "job": 152313954668,
+  "artifact": 16850565832,
+  "bytes": 273174008,
+  "members": 31,
+  "zip_sha256": "a96e6b7f1dbc26621825ecd5315fbb9e890c02833ae332b76213d2ed1ae057d7",
+  "pack_blob": "b426f50c984e3497f77f6c9d26f3053a038b631d",
+  "pack_sha256": "0b14e777b0cc2b22ed0ffc915eeefd477e11adfbfb96c3a139433f22fa8cdeff",
+  "source_blob": "22747fccb5bf9b037d066bfab862350d1151ce9c",
+  "source_sha256": "7a7d814ff21db648e1d29e3c80c6db5fa40449075044560034d944c24badf8f1",
+  "summary_sha256": "7d60bf34a01b332e0b56077420029160bea46c1b94f783ac54d5963888e2eb42",
+  "receipt_sha256": "861565d51ca8c40bf9ef2586866676e71e88f31d880319341fd9d849719db727",
+  "candidate_receipt_sha256": "bde01179f79d4c9e5f722f0971a3b64cee73eb0b9e1504bce3ba0dee6cf06b8e",
+  "mcp_diagnostics_sha256": "bc0740854dea6a90a43572ee8b0b06fe7eb7c5f3682fdb8c14c3119db2a022f2",
+  "direct_diagnostics_sha256": "b4709053cacbbde8550ad4a5083c5292963c5e3e8035111f51a955b58d2a184d",
+  "direct_log_sha256": "a041136a179cb1242d1da9c16a79437db03fd6928e3eb7cca62a95b7ec967c71",
+  "evaluator_blob": "b67493613c2a4407091d526cea6d22ce5e78076e",
+  "verifier_blob": "06bb33651f4d9a6c73e456bebe80ba7f115d0f5d",
+  "workflow_blob": "4ecabae558d5b8be487ee77f0fb36a3296d6c8e4",
+  "sandbox_workflow": ".github/workflows/pz37bba-r1-strong-continuity-v1.yml",
+  "independent_paths": [
+    ".github/workflows/pz37bba-r1-independent-v1.yml",
+    "diagnostics/pz37bba/r1-independent-v1/fixed-sandbox.json",
+    "diagnostics/pz37bba/r1-independent-v1/independent.py"
+  ],
+  "extra_member_hashes": {
+    "BBA/BBAR1A0/mcp-observation-1.json": "e50173b9345b40ab57699bfdca8e6568deda343b2f91aa069b90c63e6cd96f9d",
+    "draft-root-binding.json": "6f3d41bab0d7baec201835b74e6bd0075390f8fd84b4372cdb448d2cb63d35ee",
+    "parent-history-receipt.json": "69dd93eeef8d312df8fee8c1d46c7c60210efd85c19d816c82c0e644458c9724",
+    "publication-receipt.json": "81111f0d19e876308b0b10ec2ea6c1cc88ac1797353913a9845fe218c25ad68c",
+    "baz-parent-reobservation.json": "8bd9bce1b58918f895f54586f72407c417819296f0c818fd035d286182047e39"
+  }
+}
