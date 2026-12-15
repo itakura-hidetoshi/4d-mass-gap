@@ -1,0 +1,66 @@
+{
+  "all_four_axiom_audits_equal": true,
+  "artifact": 16851044358,
+  "audit_head": "0e6c0b4420334b1b27955efd054347f5d081956f",
+  "audit_run": "49483068887",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 546430438,
+  "canonical": "3f2db565a48ad3faeed7dc6ca5e0ea301acb495a",
+  "canonical_tree": "5bc2e1bde1fdd4b3c0b55dd33a5e4b897f2bbf5c",
+  "declarations": 5,
+  "embedded_sandbox_exact_downloaded_bytes": true,
+  "errors": 0,
+  "formal_integration": false,
+  "independent_ci_success": true,
+  "independent_head": "5cf3608f8318f6ab8a0c0f7a1486c534d0b1838a",
+  "independent_members_crc": 35,
+  "independent_runner": 1000449908,
+  "job": 152322849811,
+  "math_tree": "0b36c25303fa67c7dceffc63588fa350fb40a7fb",
+  "nested_crc": 5,
+  "old_and_new_green_receipt_roles_checked": true,
+  "parents": {
+    "baz-formal-leaf.zip": {
+      "bytes": 464668,
+      "members_crc": 9,
+      "sha256": "eb20b471ef6e4155ff15f785a0ea72564629cd5c83622f8814b660ce3962443b"
+    },
+    "baz-independent.zip": {
+      "bytes": 181468423,
+      "members_crc": 36,
+      "sha256": "06e087ea7d37ba17a87d33154c6f060986b29b000a133d8757a4db55cb8dcf34"
+    },
+    "baz-publication.zip": {
+      "bytes": 2941,
+      "members_crc": 2,
+      "sha256": "5e953dbe48ffad7138127ad94b9aa6d6d42bdedfa13c18c5a520dbc0fecb8393"
+    },
+    "baz-sandbox.zip": {
+      "bytes": 90720519,
+      "members_crc": 32,
+      "sha256": "955581dff8f2de3ba14661312530beb3f91d2248cdf451c01ff69cb5c137ba37"
+    }
+  },
+  "receipt_hashes_verified": 34,
+  "receipt_sha256": "3602b3887699c792a9ed24c79bd8c6265b85c2841fec8a74f8ef3a5d7ec12e88",
+  "run": 49480600232,
+  "sandbox_artifact": 16850565832,
+  "sandbox_job": 152313954668,
+  "sandbox_members_crc": 31,
+  "sandbox_run": 49477920534,
+  "sandbox_runner": 1000449905,
+  "sandbox_zip_sha256": "a96e6b7f1dbc26621825ecd5315fbb9e890c02833ae332b76213d2ed1ae057d7",
+  "schema": "BBA_R1_INDEPENDENT_BYTE_AUDIT_V1",
+  "scope": "Actual separate GitHub Actions run downloaded both original archives, checked byte contents, CRCs and receipts; no fresh Lean evaluation or source promotion.",
+  "shared_nested_exact": 4,
+  "sorryAx": false,
+  "source_blob": "22747fccb5bf9b037d066bfab862350d1151ce9c",
+  "source_bytes_match_all_four_and_git": true,
+  "source_sha256": "7a7d814ff21db648e1d29e3c80c6db5fa40449075044560034d944c24badf8f1",
+  "warnings": 0,
+  "zip_sha256": "bbf19544a30073f1de9318c991770a7eae20f06b963fb1d9ffe288becd41d8e8"
+}
