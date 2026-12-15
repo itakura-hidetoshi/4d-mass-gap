@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "baseline_commit": "dd7e6e4eb969aae5937dcc7ddc8f02d010bd3bc3",
+  "baseline_mgap4d_tree": "3c01b6198046b25db14d08ac0a75bac3da35622f",
+  "baseline_blobs": {
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX.lean": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+    "scripts/lean_warm_sandbox_v1.py": "7feacd43cf95c13227cbe3e621c9c7dc4c9630a3",
+    "scripts/pz37aoi_codeai_candidate_pipeline.py": "ab4b7ee6e135084efd4666d1907c354dac86f229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1DenseExtensionV5_PZ37BAY.lean": "00a9ea8d807b202540cd2f23c3b17cd01414d75d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonFullMarkovHeatBathSemigroupV5_PZ37BAA.lean": "7f15d0edeefa6b1072e9727f06d9ce551ff2cc18",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonHeatBathEntropyConvergenceV5_PZ37BAB.lean": "2ae44d6f89629a9ac19e12ff719f5e67b051dbf4"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1DenseExtensionV5_PZ37BAY",
+    "Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Function.LpOrder",
+    "Mathlib.Topology.DenseEmbedding",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "BAZ",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_inclusion_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_inclusion_integral",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_mass",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_nonnegative",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_order",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_zero",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_add",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_opNorm"
+      ],
+      "candidates": [
+        {
+          "id": "BAZR2A0",
+          "path": "diagnostics/pz37baz/markov-r2-v1/candidate.lean.txt",
+          "blob": "5cdf8169b58949a23e6915860d4bdbed6ffafdfb"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "baseline_tree": "ec879d2036e7b5bc3b61a2695759264c08c738d6",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "canonical": "dd7e6e4eb969aae5937dcc7ddc8f02d010bd3bc3",
+      "head_sha": "dd7e6e4eb969aae5937dcc7ddc8f02d010bd3bc3",
+      "conclusion": "success",
+      "publication_run": 49465123495,
+      "publication_job": 152271559303,
+      "publication_runner": 1000449859,
+      "publication_receipt_job": 152273569645,
+      "publication_artifact": 16844427148,
+      "publication_zip_sha256": "d073529a2705a7a7c165e0126f82733a0296a4b6e4c778cd79694b423937078d",
+      "publication_zip_bytes": 2926,
+      "verified_receipt_sha256": "06ac9eeeaea3ddced985528de12685b5dd156b2b38461c8c015b8aa7628fbbb2",
+      "published_receipt_sha256": "56e9b8eeac49819225ac44eb6b4d84cf1fd52fbfa31b63b57f7583fa0bf6c3e1",
+      "publication_completed_at": "2026-12-15T04:46:55Z",
+      "publication_required_steps": [
+        "Bind exact successful independent PR and verified leaf delta",
+        "Restore exact predecessor full cache",
+        "Verify delta and no-build imports without re-elaboration",
+        "Publish exact merged full cache without a second Lean build",
+        "Confirm exact merged cache is visible",
+        "Archive relay receipt",
+        "Publish exact merge reuse outcome"
+      ]
+    },
+    "parent": {
+      "formal_pr": 7815,
+      "formal_run": 49463969906,
+      "formal_leaf_artifact": 16844830519,
+      "formal_leaf_zip_sha256": "63310031f15aecb6ff7601a2353ef6d056c93371b156253bdadb5ab755727b4a",
+      "formal_leaf_receipt_sha256": "ba96ee451142dc5ad93f01a691daf83697b42369c3eaa05bda73435e698b8d53",
+      "independent_run": 49461130522,
+      "independent_artifact": 16841834444,
+      "independent_zip_sha256": "998f4a9e11c489f3e5800c1777f6a609f8c396415d2194fded1bda49087bac78",
+      "independent_receipt_sha256": "e8b66a7ec11c49b9ca62beeee6ab0262a3a5789df9f3b47f62020be5f8208923",
+      "source_blob": "00a9ea8d807b202540cd2f23c3b17cd01414d75d",
+      "source_sha256": "3520b492931973f5f41ef8fdb09a4d9cab88c0e9339f149de304c87dad7b5c44",
+      "publication_run": 49465123495,
+      "publication_status_at_preparation": "in_progress",
+      "publication_success_required": true,
+      "formal_head": "e50a94627d5ff829ac363ef6e15107b3708d0768",
+      "formal_job": 152267707048,
+      "formal_runner": 1000449854,
+      "test_merge": "eb65235a1ffef6e21c4170918efaf9817087bddb",
+      "prior_root": "7b450308a4b5f9e2afff5c74d608c97de1ef8891",
+      "independent_head": "0ed6767a3426b6504f45ad8216749231a06d507c",
+      "independent_job": 152258180997,
+      "independent_runner": 1000449853,
+      "sandbox_head": "2e06414e215a97dcaa976eea71f0a3b2f84239fc",
+      "sandbox_run": 49453739384,
+      "sandbox_job": 152233384214,
+      "sandbox_runner": 1000449849,
+      "sandbox_artifact": 16838802974,
+      "sandbox_zip_sha256": "e6f40c6f5c1bdce865e3dac3a632093540ad53382b5b2b389f52c38eaba6abff",
+      "sandbox_zip_bytes": 14835622,
+      "formal_leaf_zip_bytes": 510419,
+      "independent_zip_bytes": 29674049,
+      "parent_olean_sha256": "dd2b4c39aa14c9f406b377e52f317deea132fc55662b03fba1929af408a36ca2",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_toL1_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion_apply",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion_dense",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_agrees",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_contract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_unique"
+      ],
+      "expected_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "fresh_root_reobservation_required": true
+    },
+    "mathlib_api": {
+      "commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+      "files": {
+        "Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean": "8680d36fda8b27a0c4969b14c177e4b31257fb0d",
+        "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean": "87ab61928e7dcbb769618fa20a5aa1c27774a035",
+        "Mathlib/MeasureTheory/Function/LpOrder.lean": "5212b7ef885ea086cbb730c6d013eee10462b658",
+        "Mathlib/Topology/DenseEmbedding.lean": "2d9ddbf6a316b9bcb4f80dafbfe68fd63f887778"
+      }
+    },
+    "r14": {
+      "commit": "235056b6c2451b6d3a13851c7fe080e6499a6efd",
+      "evaluator_blob": "721c7e7ceca1c47f25f076ee9730e473157c6bd6"
+    },
+    "internal_gate_order": [
+      "real_lean_mcp",
+      "direct_lean",
+      "output"
+    ],
+    "max_same_source_observations": 16,
+    "max_mcp_calls": 24,
+    "max_wall_seconds": 2400,
+    "max_candidate_evaluations": 1,
+    "explicit_build": {
+      "command": [
+        "lake",
+        "build",
+        "+MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1DenseExtensionV5_PZ37BAY",
+        "+Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp",
+        "+Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "+Mathlib.MeasureTheory.Function.LpOrder",
+        "+Mathlib.Topology.DenseEmbedding",
+        "+Mathlib.Tactic"
+      ],
+      "probe_max_calls": 3,
+      "probe_timeout_s": 120,
+      "mcp_version": "0.30.0",
+      "upstream_tag_commit": "bb176c58a4f895061561685318e92b8db446f1b5",
+      "candidate_budget_unchanged": true
+    },
+    "required_versions": {
+      "lean-lsp-mcp": "0.30.0",
+      "leanclient": "0.13.2",
+      "mcp": "2.0.0"
+    },
+    "scope": "BAZ R2: replay exact R1 terminal failure and complete predecessor pack/source lineage; one beta-reduction/goal exposure step in positivity proof only. Preserve parent archives, statements, imports, pins, budgets and MCP-before-direct gates.",
+    "draft_lineage": {
+      "head": "382536eb24ea12890726d985adcb8b32503cfcda",
+      "path": "diagnostics/pz37bay/l1-markov-followup-v1/candidate-baz.lean.txt",
+      "blob": "dc99a148b579dea37a5e5180ef6da1bdf854342b",
+      "root_bound_head": "81f8c215ce4e5c34efd1409a25113186d2de65b9",
+      "root_bound_blob": "6d6c795472ab268e4a665672f407420462b2c730",
+      "changed_lines": [
+        56,
+        75,
+        105,
+        120,
+        128
+      ]
+    },
+    "r1_obstruction": {
+      "head": "79172faf513bcd504481310c43ed5d1bf37fa3f8",
+      "run": 49468570261,
+      "job": 152282952249,
+      "artifact": 16846542053,
+      "bytes": 45261533,
+      "members": 26,
+      "zip_sha256": "c899b1ecf798a2f4cc15073f202533e7556615091aaa4f6835b8bf7d5d6859ca",
+      "pack_blob": "a6472ff072e85a389154e9ef26e63728940c53c6",
+      "pack_sha256": "d61e7fb59e078fe38802896b52f9c9c682f405192aa7475212d9a7f7afc59613",
+      "source_blob": "6d6c795472ab268e4a665672f407420462b2c730",
+      "source_sha256": "d35d649dc6a728dae2e7bf2cb555533d6b127edc9739a0d5804361d39440ad3a",
+      "summary_sha256": "475c135b9dd25fa81c98ad142ecc8d909fb5e01901cf1a2229885e9e7483dcb7",
+      "receipt_sha256": "e6d5145060dd5ec8dcc51e0cb303a9f6553092daca7a87f3ae194c17926f2429",
+      "diagnostics_sha256": "6ac103c32d9bc0720f33daea61f97696379852a6408b0947468b3f232d25379d",
+      "observation_sha256": "c47236171c0f6384ede024e2fb4cd830d5257a8b22dbfbd197d5cbe1de734ab4",
+      "parent_reobservation_sha256": "75a8eed59aa15334dcf704d93e1f3cb447575c84391ba57cec08044e8a0375e2",
+      "prebuild_log_sha256": "e566f4c68ad95901b1d8804dc821aed3fab27e215dfd2710e30509c57eda10a2",
+      "parent_history_sha256": "a770209c0f181fd0facc0bb0a1fdce7430e84db39441198c4cdcf04ac47e8b9c",
+      "publication_receipt_sha256": "d9ccf0a62f4c512b71c8c527ef72dfa0a589d9c2ca23c57380ddccda427f55c4",
+      "diagnostic_line": 90,
+      "standard_rows": 6,
+      "obstruction_indices": [
+        3,
+        4
+      ],
+      "new_source_blob": "5cdf8169b58949a23e6915860d4bdbed6ffafdfb",
+      "new_source_sha256": "09819828fc8b83f83176226315bdc5327e2c21a80607a83261d043ceebae69ba",
+      "repair": "Insert exactly one `change v U ≤ ‖v U‖` before rewrite at line 90; no other candidate byte change."
+    }
+  },
+  "preparation_status": "R2_EXPLICIT_POINTWISE_GOAL_UNTESTED"
+}
