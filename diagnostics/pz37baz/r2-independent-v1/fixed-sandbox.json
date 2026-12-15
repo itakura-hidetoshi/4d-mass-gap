@@ -1,0 +1,42 @@
+{
+  "schema": "BAZ_R2_FIXED_SANDBOX_V1",
+  "root": "dd7e6e4eb969aae5937dcc7ddc8f02d010bd3bc3",
+  "root_tree": "ec879d2036e7b5bc3b61a2695759264c08c738d6",
+  "head": "21fd890b18d7a39cbc909de045e880bb157a1d1d",
+  "head_tree": "e1db47aa419e7b51282dea2b997972cf7900be67",
+  "run": 49470372832,
+  "job": 152288910272,
+  "runner_id": 1000449888,
+  "runner_name": "GitHub Actions 1000449888",
+  "artifact": 16847132444,
+  "bytes": 90720519,
+  "members": 32,
+  "zip_sha256": "955581dff8f2de3ba14661312530beb3f91d2248cdf451c01ff69cb5c137ba37",
+  "pack_blob": "9dabb663aeb8e1e0858bf67b7422e1b4643b1e99",
+  "pack_sha256": "75ff509ccd8e95ad5e2b5fc3cd43f33ae4b5e420b6ca4ab1592b4aaf00076d93",
+  "source_blob": "5cdf8169b58949a23e6915860d4bdbed6ffafdfb",
+  "source_sha256": "09819828fc8b83f83176226315bdc5327e2c21a80607a83261d043ceebae69ba",
+  "summary_sha256": "47b883f821eded9b3fc93875b566934653a42485166b23c17dc0772aaaac5d85",
+  "receipt_sha256": "3498048a2f1bf6cf477e744c4fc44acbd16c25ba2483165ebd2187a295c0820c",
+  "candidate_receipt_sha256": "d2220b9fa1c6f48514bedab327b0a3272d20d128b18f9b2409b79a859232a0d3",
+  "mcp_diagnostics_sha256": "5f4a296bc1cf5fa0ab106d1c643f13a1ea5b887da4ce8fc3497996b6e8c4b752",
+  "direct_diagnostics_sha256": "5c4472ce6c9a7fbece99b311e679c728fedbeb7ffcbe4c39cf7a49ceb5b1da2b",
+  "direct_log_sha256": "e8ecad55b8a9dea294aba5a2b9441cde032942e003cc0a9caf33f1699e897184",
+  "evaluator_blob": "5bbc1adb5a737d20fbf4275c96fbcb37c57d5f55",
+  "verifier_blob": "e8a8c474599b7068be9d22692bb48ae8b7f95f76",
+  "workflow_blob": "298dda7ba436a555f692a4a024a7ea9d66396065",
+  "sandbox_workflow": ".github/workflows/pz37baz-r2-markov-v1.yml",
+  "independent_paths": [
+    ".github/workflows/pz37baz-r2-independent-v1.yml",
+    "diagnostics/pz37baz/r2-independent-v1/fixed-sandbox.json",
+    "diagnostics/pz37baz/r2-independent-v1/independent.py"
+  ],
+  "extra_member_hashes": {
+    "BAZ/BAZR2A0/mcp-observation-1.json": "a82a03050b9f43719a5c80e928d2290ce6e56c81ddc7fdd5fbaa07172c2c0375",
+    "r1-obstruction-replay.json": "907c2aa241e0d9c663605d64fbd83580c9e5b8f0fec0aaf1270cfdcd777e6c88",
+    "bay-parent-reobservation.json": "75a8eed59aa15334dcf704d93e1f3cb447575c84391ba57cec08044e8a0375e2",
+    "canonical-dependency-prebuild.log": "20a746fd42441a68b52464ec141f780800ac9bec955d6af53f9e5d27f4b3fe9a",
+    "parent-history-receipt.json": "a770209c0f181fd0facc0bb0a1fdce7430e84db39441198c4cdcf04ac47e8b9c",
+    "publication-receipt.json": "d9ccf0a62f4c512b71c8c527ef72dfa0a589d9c2ca23c57380ddccda427f55c4"
+  }
+}
