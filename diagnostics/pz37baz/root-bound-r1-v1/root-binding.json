@@ -1,0 +1,62 @@
+{
+  "schema": "BAZ_R1_CONDITIONAL_ROOT_BINDING_V1",
+  "state": "UNTESTED_CANDIDATE_ONLY",
+  "canonical_root": "dd7e6e4eb969aae5937dcc7ddc8f02d010bd3bc3",
+  "canonical_tree": "ec879d2036e7b5bc3b61a2695759264c08c738d6",
+  "canonical_mgap4d_tree": "3c01b6198046b25db14d08ac0a75bac3da35622f",
+  "parent": {
+    "formal_pr": 7815,
+    "formal_run": 49463969906,
+    "formal_leaf_artifact": 16844830519,
+    "formal_leaf_zip_sha256": "63310031f15aecb6ff7601a2353ef6d056c93371b156253bdadb5ab755727b4a",
+    "formal_leaf_receipt_sha256": "ba96ee451142dc5ad93f01a691daf83697b42369c3eaa05bda73435e698b8d53",
+    "independent_run": 49461130522,
+    "independent_artifact": 16841834444,
+    "independent_zip_sha256": "998f4a9e11c489f3e5800c1777f6a609f8c396415d2194fded1bda49087bac78",
+    "independent_receipt_sha256": "e8b66a7ec11c49b9ca62beeee6ab0262a3a5789df9f3b47f62020be5f8208923",
+    "source_blob": "00a9ea8d807b202540cd2f23c3b17cd01414d75d",
+    "source_sha256": "3520b492931973f5f41ef8fdb09a4d9cab88c0e9339f149de304c87dad7b5c44",
+    "publication_run": 49465123495,
+    "publication_status_at_preparation": "in_progress",
+    "publication_success_required": true
+  },
+  "old_candidate": {
+    "head": "382536eb24ea12890726d985adcb8b32503cfcda",
+    "path": "diagnostics/pz37bay/l1-markov-followup-v1/candidate-baz.lean.txt",
+    "blob": "dc99a148b579dea37a5e5180ef6da1bdf854342b"
+  },
+  "candidate": {
+    "path": "diagnostics/pz37baz/root-bound-r1-v1/candidate.lean.txt",
+    "blob": "6d6c795472ab268e4a665672f407420462b2c730",
+    "changed_lines": [
+      56,
+      75,
+      105,
+      120,
+      128
+    ],
+    "repair": "Replace exactly five ℝ≥0 binders with NNReal; all other candidate bytes retained including original conditional draft comment."
+  },
+  "fixed_mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+  "fixed_codeai": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "fixed_r14": "235056b6c2451b6d3a13851c7fe080e6499a6efd",
+  "api_source_observations": {
+    "Mathlib/MeasureTheory/Function/LpSeminorm/CompareExp.lean": "8680d36fda8b27a0c4969b14c177e4b31257fb0d",
+    "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean": "87ab61928e7dcbb769618fa20a5aa1c27774a035",
+    "Mathlib/MeasureTheory/Function/LpOrder.lean": "5212b7ef885ea086cbb730c6d013eee10462b658",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonFullMarkovHeatBathSemigroupV5_PZ37BAA.lean": "7f15d0edeefa6b1072e9727f06d9ce551ff2cc18",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonHeatBathEntropyConvergenceV5_PZ37BAB.lean": "2ae44d6f89629a9ac19e12ff719f5e67b051dbf4"
+  },
+  "declarations": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_inclusion_norm",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_inclusion_integral",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_mass",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_nonnegative",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_order",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_zero",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_add",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_opNorm"
+  ],
+  "next_gate": "Observe successful exact-root canonical publication and actual archive, bind parent eight declarations and historical independent/leaf evidence, then construct and run Sandbox (real MCP -> direct Lean). No certification or CI triggered here.",
+  "scope": "Finite Wilson measure; mass preservation and L1 contraction imply positivity; then order preservation and semigroup identities via BAY uniqueness. No L1 strong continuity, entropy limit, continuum or mass-gap claim."
+}
