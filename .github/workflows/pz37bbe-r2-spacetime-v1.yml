@@ -52,17 +52,17 @@ jobs:
           repository: itakura-hidetoshi/4d-mass-gap
           ref: 235056b6c2451b6d3a13851c7fe080e6499a6efd
           path: _r14_snapshot
-          sparse-checkout: diagnostics/pz37avl/codeai-r24-full-evaluation-v1
+          sparse-checkout: diagnostics/pz37avl/codeai-r14-full-evaluation-v1
           persist-credentials: false
       - name: Restore pinned R14 evaluator and test fixed CodeAI boundary
         run: |
           set -euo pipefail
           test "$(git -C _codeai_pinned rev-parse HEAD)" = '3c3d4a9127256fff732749fdfddd3118b30e86ab'
           test "$(git -C _r14_snapshot rev-parse HEAD)" = '235056b6c2451b6d3a13851c7fe080e6499a6efd'
-          test ! -e diagnostics/pz37avl/codeai-r24-full-evaluation-v1
+          test ! -e diagnostics/pz37avl/codeai-r14-full-evaluation-v1
           mkdir -p diagnostics/pz37avl
-          cp -a _r14_snapshot/diagnostics/pz37avl/codeai-r24-full-evaluation-v1 diagnostics/pz37avl/
-          test "$(git hash-object diagnostics/pz37avl/codeai-r24-full-evaluation-v1/run_codeai.py)" = '721c7e7ceca1c47f25f076ee9730e473157c6bd6'
+          cp -a _r14_snapshot/diagnostics/pz37avl/codeai-r14-full-evaluation-v1 diagnostics/pz37avl/
+          test "$(git hash-object diagnostics/pz37avl/codeai-r14-full-evaluation-v1/run_codeai.py)" = '721c7e7ceca1c47f25f076ee9730e473157c6bd6'
           python3 _codeai_pinned/tests/test_kuuos_lean_mcp_repair_loop_v1.py
       - name: Restore exact Lean
         id: elan
