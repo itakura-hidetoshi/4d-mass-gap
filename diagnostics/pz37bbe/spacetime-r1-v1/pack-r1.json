@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "baseline_commit": "aeae72d22eb396904543749f8f751643c3f0f348",
+  "baseline_mgap4d_tree": "a767f35dfda40fedf5b5a81802e43e8d6400b6fa",
+  "baseline_blobs": {
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX.lean": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+    "scripts/lean_warm_sandbox_v1.py": "7feacd43cf95c13227cbe3e621c9c7dc4c9630a3",
+    "scripts/pz37aoi_codeai_candidate_pipeline.py": "ab4b7ee6e135084efd4666d1907c354dac86f229",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1DenseExtensionV5_PZ37BAY.lean": "00a9ea8d807b202540cd2f23c3b17cd01414d75d",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonFullMarkovHeatBathSemigroupV5_PZ37BAA.lean": "7f15d0edeefa6b1072e9727f06d9ce551ff2cc18",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonHeatBathEntropyConvergenceV5_PZ37BAB.lean": "2ae44d6f89629a9ac19e12ff719f5e67b051dbf4",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1MarkovStructureV5_PZ37BAZ.lean": "5cdf8169b58949a23e6915860d4bdbed6ffafdfb",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1StrongContinuityV5_PZ37BBA.lean": "22747fccb5bf9b037d066bfab862350d1151ce9c",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonNonnegativeL2EntropyMixingV5_PZ37BAW.lean": "980402ff17909032559383db5e8187459521e670",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1FiniteEntropyMixingV5_PZ37BBC.lean": "79bd81c9cc35c77d6f71db2d2ea53b7d1709af0f",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonYoshidaPinskerEntropyCovarianceV5_PZ37AZL.lean": "87302e920ef6788f78342cf4a4f87a0038a646da",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1PinskerMixingV5_PZ37BBD.lean": "5bd82a92716207e10e7da205432eab74bbafe0d6",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonConditionalExpectationCovarianceDecayV5_PZ37AZF.lean": "a6eb437f5ab889294fd955d61111c08d3b2c78c0",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonGeometricSupportSeparationClusteringV5_PZ37AZG.lean": "94ad35575da97e68941996ccdb03fc186e8a02e9",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonYoshidaVarianceEntropyCovarianceV5_PZ37AZK.lean": "8d154e4f72961c1bfc27272998d3ad4140b76d8c"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1PinskerMixingV5_PZ37BBD",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "BBE",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBE_centered_test",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBE_block_mixing",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBE_ball_mixing"
+      ],
+      "candidates": [
+        {
+          "id": "BBER1A0",
+          "path": "diagnostics/pz37bbe/spacetime-r1-v1/candidate.lean.txt",
+          "blob": "fb2571320b7d9b0e64013080c28be1c590f13bd7"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "baseline_tree": "10333fb5ae6ac450c9517915e06c92b04dba832e",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "canonical": "aeae72d22eb396904543749f8f751643c3f0f348",
+      "head_sha": "aeae72d22eb396904543749f8f751643c3f0f348",
+      "conclusion": "success",
+      "publication_run": 49523799375,
+      "publication_job": 152469955420,
+      "publication_runner": null,
+      "publication_receipt_job": 152472134827,
+      "publication_artifact": 16868769723,
+      "publication_zip_sha256": "dc2f4d680b012e50ec986997e12373f917def08e616ef086ca3f96793fafc455",
+      "publication_zip_bytes": 2870,
+      "verified_receipt_sha256": "d46e8bca6653226dc7d35c7b501a1cc061896e18a2dc641cbd2cc5aedf37e093",
+      "published_receipt_sha256": "8c85391feda3ef7f5b0b2ce29b2508ecaea9c813c50aa0836ecadbb821407cef",
+      "publication_required_steps": [
+        "Bind exact successful independent PR and verified leaf delta",
+        "Restore exact predecessor full cache",
+        "Verify delta and no-build imports without re-elaboration",
+        "Publish exact merged full cache without a second Lean build",
+        "Confirm exact merged cache is visible",
+        "Archive relay receipt",
+        "Publish exact merge reuse outcome"
+      ]
+    },
+    "parent": {
+      "prior_root": "edca8974f858690c5ae72055bc788c6c77abd529",
+      "formal_pr": 7834,
+      "formal_head": "86d27d0570973a226628b3c5e3f8092613154e08",
+      "test_merge": "337277165f3565170272f6390c5cfdd805aade87",
+      "formal_run": 49522321003,
+      "formal_job": 152464783238,
+      "formal_runner": null,
+      "formal_leaf_artifact": 16870281258,
+      "formal_leaf_zip_sha256": "22708457f82e8cda33a2f3bdb456037d391ee14aaa3730180ec5925fb0d9282e",
+      "formal_leaf_zip_bytes": 443932,
+      "formal_leaf_receipt_sha256": "5aea8cfe9148680e2e9a3ab2c332a451e6b697011c679652fb99473d775b575e",
+      "parent_olean_sha256": "094c8871c045468875946621afca1d73b9190e1c1e4f06ed0a9fa265e3b4a859",
+      "expected_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBD_normalized_pinsker",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBD_half_rate",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BBD_L1_decay"
+      ],
+      "source_blob": "5bd82a92716207e10e7da205432eab74bbafe0d6",
+      "source_sha256": "e04185204daa9bb3bd13a271b5c79f71501a91bc756443d324e5a1cb9e55d20d",
+      "independent_receipt_sha256": "99a534ef54fb35e47e1b6a5609aefd34853bcf8010fc1cdb7dc7588d612f4ecd",
+      "sandbox_run": 49517562735,
+      "sandbox_head": "ef1b54dfe94e7f5b086a07cb4b87dd0257fa2be9",
+      "sandbox_artifact": 16868546075,
+      "sandbox_job": 152448139579,
+      "sandbox_runner": 1000449968,
+      "sandbox_zip_sha256": "d8420739e78f6be44e8780ebdf6c161a2cf65c328f60276777c5914085a90701",
+      "sandbox_zip_bytes": 646749,
+      "independent_run": 49519748909,
+      "independent_head": "1610431a222abced95c2731161dbd546509cd6e8",
+      "independent_artifact": 16868334317,
+      "independent_job": 152455792696,
+      "independent_runner": 1000450000,
+      "independent_zip_sha256": "277ce025b651c87b05d8aa0be422fd1e96c3d069e818a1c724ee96caf9532993",
+      "independent_zip_bytes": 1294014
+    },
+    "mathlib_api": {
+      "commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+      "files": {
+        "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean": "3aeb4ace15863cef3af283800c10f7d670c3727c",
+        "Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean": "fe5cea78f36745f7697aff4c6c51bdc4c47afb24",
+        "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean": "c8d4362b2da6aedb4898e9282f6db8a0e408a375",
+        "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean": "9f83e954875fb35ecd2f986cb0f46c9e797675de",
+        "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean": "ec8059a833779bbf661030251270712340d14fca",
+        "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean": "87ab61928e7dcbb769618fa20a5aa1c27774a035",
+        "Mathlib/MeasureTheory/Function/LpSeminorm/Basic.lean": "e0a122dd1bc6d05024bec05b80a03fcd6f390fb6",
+        "Mathlib/Order/LiminfLimsup.lean": "a9a44d8854def5c267f6d97f990a45e18d6c1bc3",
+        "Mathlib/Topology/Order/LiminfLimsup.lean": "9c49301018aa19b06099e0032d3eb72f8242e552",
+        "Mathlib/Data/ENNReal/Real.lean": "571bfd145dcfaa98c9c5c0ecfd9cdf25dac148e1",
+        "Mathlib/Topology/Instances/ENNReal/Lemmas.lean": "40515d13f9fd30e75b4d6391562603004b7bf8ff"
+      }
+    },
+    "r14": {
+      "commit": "235056b6c2451b6d3a13851c7fe080e6499a6efd",
+      "evaluator_blob": "721c7e7ceca1c47f25f076ee9730e473157c6bd6"
+    },
+    "internal_gate_order": [
+      "real_lean_mcp",
+      "direct_lean",
+      "output"
+    ],
+    "max_same_source_observations": 16,
+    "max_mcp_calls": 24,
+    "max_wall_seconds": 2400,
+    "max_candidate_evaluations": 1,
+    "explicit_build": {
+      "command": [
+        "lake",
+        "build",
+        "+MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1PinskerMixingV5_PZ37BBD",
+        "+Mathlib.Tactic"
+      ],
+      "probe_max_calls": 3,
+      "probe_timeout_s": 120,
+      "mcp_version": "0.30.0",
+      "upstream_tag_commit": "bb176c58a4f895061561685318e92b8db446f1b5",
+      "candidate_budget_unchanged": true
+    },
+    "required_versions": {
+      "lean-lsp-mcp": "0.30.0",
+      "leanclient": "0.13.2",
+      "mcp": "2.0.0"
+    },
+    "scope": "Finite-volume heat-bath evolution followed by conditional block refresh, no locality assertion for the evolved density.",
+    "support_declarations": [
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZF_refresh_integrable",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZF_refresh_invariance",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZF_centered_refresh_bound",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZK_boundary_bound_nonneg",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZG_ball_mono",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37AZG_ball_boundary_nonreach",
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BAZ_semigroupL1_mass"
+    ]
+  },
+  "preparation_status": "R1_UNTESTED"
+}
