@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "baseline_commit": "7b450308a4b5f9e2afff5c74d608c97de1ef8891",
+  "baseline_mgap4d_tree": "f8cb1faceb60d1c4252d04afa79f9475d51240e6",
+  "baseline_blobs": {
+    "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26",
+    "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+    "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+    "MGAP4D.lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+    "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX.lean": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+    "scripts/lean_warm_sandbox_v1.py": "7feacd43cf95c13227cbe3e621c9c7dc4c9630a3",
+    "scripts/pz37aoi_codeai_candidate_pipeline.py": "ab4b7ee6e135084efd4666d1907c354dac86f229"
+  },
+  "codeai_pin": "3c3d4a9127256fff732749fdfddd3118b30e86ab",
+  "imports": [
+    "MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX",
+    "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+    "Mathlib.MeasureTheory.Function.LpOrder",
+    "Mathlib.Analysis.Normed.Operator.Extend",
+    "Mathlib.Tactic"
+  ],
+  "groups": [
+    {
+      "id": "BAY",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_toL1_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion_apply",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_inclusion_dense",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_agrees",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_contract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAY_semigroupL1_unique"
+      ],
+      "candidates": [
+        {
+          "id": "BAYR4A0",
+          "path": "diagnostics/pz37bay/codeai-r4-dense-extension-v1/candidate.lean.txt",
+          "blob": "00a9ea8d807b202540cd2f23c3b17cd01414d75d"
+        }
+      ]
+    }
+  ],
+  "codeai_repair": {
+    "baseline_tree": "164d1f47e0d235f88ce9828fb8d0837d88a70b99",
+    "baseline_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+    "baseline_ci": {
+      "head_sha": "7b450308a4b5f9e2afff5c74d608c97de1ef8891",
+      "canonical": "7b450308a4b5f9e2afff5c74d608c97de1ef8891",
+      "publication_run": 49408484663,
+      "publication_relay_job": 152076991461,
+      "conclusion": "success",
+      "required_gate": "Verify exact completed publication, actual archive and seven parent axiom sets again on Sandbox runner before candidate.",
+      "publication_job": 152079523375,
+      "publication_runner": 1000449777,
+      "publication_receipt_job": 152162448866,
+      "publication_artifact": 16828079717,
+      "publication_zip_sha256": "2f2b1dd1f13e82cb53c37886ae778b81b4374b7bd7e8df136a5f7721a9622584",
+      "publication_log_sha256": "dcf81c46d139b2d841208d6f10ceb93c96a36bef1e162387a49097c5f03fad42",
+      "publication_zip_bytes": 229146,
+      "publication_completed_at": "2026-12-15T00:51:33Z",
+      "fallback_rebuild": true,
+      "publication_required_steps": [
+        "Run changed Lean fast check",
+        "Save MGAP4D project olean cache from trusted branches"
+      ]
+    },
+    "parent": {
+      "formal_pr": 7809,
+      "formal_head": "0ec3730612fd3547372d06b206acef18649ca351",
+      "test_merge": "009229abbe9d36a4262b3284d7908d48beb3e6d7",
+      "formal_run": 49370703251,
+      "formal_job": 151942395086,
+      "formal_runner": 1000449759,
+      "formal_leaf_artifact": 16812635584,
+      "formal_leaf_zip_sha256": "a0d6836d9bc7c450625a2dd16564edcaf2a61020d6a3508c355105b6bc3ccbe4",
+      "formal_leaf_receipt_sha256": "0c00fdbfbe0d783066f5017ea62332bd49137de148efd9b4579b38a389dca8c4",
+      "formal_log_artifact": 16811141192,
+      "formal_log_zip_sha256": "bf1ddf294a38b329bc9d75030c76377c2a900d7c00d7a91ce356e3bf7bf43fac",
+      "independent_run": 49334657529,
+      "independent_job": 151813006364,
+      "independent_runner": 1000449755,
+      "independent_artifact": 16797908573,
+      "independent_zip_sha256": "953cffd8269c6fddd6e723b91592a8a5c500c9ff469429e0cc56c5c1988477ca",
+      "independent_receipt_sha256": "dabf6ebdccc4a262778eda61a696d978dcbbac9c6bbd52fae3963a9f03e1fea6",
+      "source_blob": "7d4b3e22fea688a99a810d3d5ce0e7419a97f125",
+      "source_sha256": "65ba0b4cb2fdbc15afc37f226b73fb31a395e43259b3b1d2fcdabd7419f6ced1",
+      "declarations": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_absL2",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_absL2_ae",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_semigroup_abs_domination",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_semigroup_integral_norm_contract",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_toL1",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_toL1_norm",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BAX_semigroup_L1_contract"
+      ],
+      "expected_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "fresh_root_reobservation_required": true
+    },
+    "mathlib_api": {
+      "commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+      "files": {
+        "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean": "96154ab299529646b7fde2144095304885614dba",
+        "Mathlib/Analysis/Normed/Operator/Extend.lean": "647e36ecb281b3a81a1404f9dfd9e20fd7b8fe01",
+        "Mathlib/MeasureTheory/Function/LpOrder.lean": "5212b7ef885ea086cbb730c6d013eee10462b658",
+        "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean": "87ab61928e7dcbb769618fa20a5aa1c27774a035"
+      }
+    },
+    "r14": {
+      "commit": "235056b6c2451b6d3a13851c7fe080e6499a6efd",
+      "evaluator_blob": "721c7e7ceca1c47f25f076ee9730e473157c6bd6"
+    },
+    "internal_gate_order": [
+      "real_lean_mcp",
+      "direct_lean",
+      "output"
+    ],
+    "max_same_source_observations": 16,
+    "max_mcp_calls": 24,
+    "max_wall_seconds": 2400,
+    "max_candidate_evaluations": 1,
+    "explicit_build": {
+      "command": [
+        "lake",
+        "build",
+        "+MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonL1ContractionV5_PZ37BAX",
+        "+Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+        "+Mathlib.MeasureTheory.Function.LpOrder",
+        "+Mathlib.Analysis.Normed.Operator.Extend",
+        "+Mathlib.Tactic"
+      ],
+      "probe_max_calls": 3,
+      "probe_timeout_s": 120,
+      "mcp_version": "0.30.0",
+      "upstream_tag_commit": "bb176c58a4f895061561685318e92b8db446f1b5",
+      "candidate_budget_unchanged": true
+    },
+    "required_versions": {
+      "lean-lsp-mcp": "0.30.0",
+      "leanclient": "0.13.2",
+      "mcp": "2.0.0"
+    },
+    "scope": "BAY R4: replay exact R1/R2/R3 archived failures and full predecessor source/pack lineage; replace recursive ext v at line 129 with explicit LinearMap.ext and intro v. Preserve hF, all statements, other proof bytes, root, environment, parent, imports, declarations, budgets, gate order. Untested candidate.",
+    "r1_obstruction": {
+      "head": "ed652a08ea37810cedd9fe68cb812b28c4544694",
+      "run": 49438919766,
+      "job": 152183002125,
+      "artifact": 16833295857,
+      "bytes": 1705719,
+      "zip_sha256": "fee79ac6daf3928e764096ce4c1b432db6dedfb431fcd8ff20687fb5fef23698",
+      "pack_blob": "0f640a4bbd3fc4ecbd57df9a6fbf4fdd53b7e65a",
+      "pack_sha256": "2c9f545d3ba23effbe44f93960027a49a5acdcdc3146447f6cba3b00bda7f7bd",
+      "verifier_blob": "265291d29a640b6f85a24405d1f50bf1b7460cd8",
+      "receipt_field": "run",
+      "receipt_value": "49334657529",
+      "pack_value": 49334657529,
+      "terminal_error": "RuntimeError: parent independent receipt",
+      "candidate_evaluated": false,
+      "direct_called": false,
+      "repair": "Exact observed schema: receipt run must be canonical decimal string, pack run must be positive integer; compare exact str(integer), preserve original bytes and replay old failure. No weakened artifact, root, source or axiom gate."
+    },
+    "r2_obstruction": {
+      "head": "24b1860ebd8da06f5398ac85cdbddc423ade33ff",
+      "run": 49440789383,
+      "job": 152189399115,
+      "artifact": 16833975978,
+      "bytes": 3652603,
+      "members": 28,
+      "zip_sha256": "1494a7b2f48f0e13b306baf12e5b57ef45d2c5c329f6633639cfca216311fde2",
+      "pack_blob": "92dc4ba39083a2be0d10d3f2c2d8feeb35564ac4",
+      "pack_sha256": "34e866ccfc48ba7400e822ff00216dd4498c0fa062c9c2d1e0d8dbe4b9d86b3c",
+      "candidate_blob": "666550ec2c1d09c17d1736383d28338ac37765d2",
+      "candidate_sha256": "5245f410538194f1d440fbd4f02ea2c74533b7d0d87f5246f373593ead37e76d",
+      "summary_sha256": "7002a09d70586473bdb01f3c16180208f9bf8c1fc09c5b281eca771d8e4c2280",
+      "receipt_sha256": "44549bd721be7318015f2daf07e0ca839fc55386c1c1410230eb9f0d9b3c2f77",
+      "diagnostics_sha256": "5581b29c111e0cb2dfb20063842b8114905300941cc49dd2620dd8ab7059bb1b",
+      "observation_sha256": "6ced483eaabe88455a141a7f3730973f45a71839f527b1534ee0337fabafb5e9",
+      "parent_reobservation_sha256": "985a07db71c5b1c5efbe017da836f410f8aa8ea2ecdb2eb0cd2b37416586089d",
+      "prebuild_log_sha256": "ed5f4702567cfc35d9f7b99de60a684fc3b9a2de1caaf61f7601c3101784ea4d",
+      "r1_replay_sha256": "9038cb408d6b9ac9f4e889656c2b7658aa7c19db7499f388f31bc0066091d993",
+      "new_candidate_blob": "34a0d8f433576f130989961d3b3294ba1c736b1f",
+      "new_candidate_sha256": "97fb85397f15cd0924f773efdb713edd3a504faec3c153f73c6ecdaf8238b2cb",
+      "changed_lines": [
+        63,
+        87,
+        95,
+        106,
+        119
+      ],
+      "diagnostic_lines": [
+        63,
+        87,
+        87,
+        95,
+        95,
+        106,
+        106,
+        119,
+        119
+      ],
+      "declarations": 8,
+      "standard_axiom_rows": 1,
+      "direct_called": false
+    },
+    "r3_obstruction": {
+      "head": "a6f54543ed501322b85af7e57e176c2cf68d8ae2",
+      "run": 49452433760,
+      "job": 152228945550,
+      "artifact": 16839701365,
+      "bytes": 7302061,
+      "members": 30,
+      "zip_sha256": "e23a658010843343c587bf3e68f715f2bb2974c799e5b5fc6437537cc244a0ab",
+      "pack_blob": "0c4b44d2eb5384b2ae680f9ec85cd25529eb95a2",
+      "pack_sha256": "fac2c1714dc18eb504118286b0a110f5c46dd2bd869123888568990c26dd1fc9",
+      "candidate_blob": "34a0d8f433576f130989961d3b3294ba1c736b1f",
+      "candidate_sha256": "97fb85397f15cd0924f773efdb713edd3a504faec3c153f73c6ecdaf8238b2cb",
+      "summary_sha256": "f6b20f61d6499c890437ae7581a99dc7bbe75812ef4c540675267d895d9a524c",
+      "receipt_sha256": "29e06eef13b305d2e482fd52616538794cfd87a64ec8d239c9bd04665d7889a7",
+      "diagnostics_sha256": "84843e769db0fa0f0788553b02f2cd54a724686f1457ed66599d8eb93d3c04db",
+      "observation_sha256": "7eedf6b23dbbb7b006b1f65712791b4f1271926630ccff3a0d8800bdde719800",
+      "parent_reobservation_sha256": "985a07db71c5b1c5efbe017da836f410f8aa8ea2ecdb2eb0cd2b37416586089d",
+      "prebuild_log_sha256": "7f55a3d7f2fc4a14c5c6cfda0ab561b1e0d4d2c3d53e284ea2953e2fa88d0c18",
+      "r2_replay_sha256": "76178e02fd82683fb1810a0bdd6c36581be1637d94214270ea493eaedfeddd9d",
+      "r1_replay_sha256": "9038cb408d6b9ac9f4e889656c2b7658aa7c19db7499f388f31bc0066091d993",
+      "new_candidate_blob": "00a9ea8d807b202540cd2f23c3b17cd01414d75d",
+      "new_candidate_sha256": "3520b492931973f5f41ef8fdb09a4d9cab88c0e9339f149de304c87dad7b5c44",
+      "diagnostic_line": 130,
+      "repair_line": 129,
+      "declarations": 8,
+      "standard_axiom_rows": 7,
+      "direct_called": false
+    }
+  },
+  "preparation_status": "R4_LINEAR_MAP_EXT_REPAIR_UNTESTED",
+  "draft_source": {
+    "head": "d0adb31c93aecc7f0b09fb61f142fdb10edfcf95",
+    "blob": "666550ec2c1d09c17d1736383d28338ac37765d2",
+    "plan_blob": "5fe0915fc3e8e19799a0825ebe663e4e5b47499a"
+  },
+  "publication_byte_audit": {
+    "publication_zip_crc": true,
+    "publication_log_errors": 0,
+    "publication_log_warnings": 608,
+    "publication_reported_jobs": 11918,
+    "publication_built_log_rows": 1660,
+    "bax_warnings": 0,
+    "bax_axioms_match_formal_independent_relay": 7,
+    "formal_delta_member_hashes": 8,
+    "independent_member_hashes": 39,
+    "nested_zip_crc": 6,
+    "relay_failure_preserved": true,
+    "prepared_pack_blob": "338f9550ae785b68350daa7c168ba92076d78052",
+    "evaluator_blob": "7694ec70b0a7f360604f1fca2901dbce48c030d5",
+    "parent_verifier_blob": "265291d29a640b6f85a24405d1f50bf1b7460cd8",
+    "workflow_blob": "ab1db84415de9fe6f04c5b93e7adfda2365cbb49",
+    "r1_evidence_sha256": "fee79ac6daf3928e764096ce4c1b432db6dedfb431fcd8ff20687fb5fef23698"
+  }
+}
