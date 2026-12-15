@@ -1,0 +1,38 @@
+name: PZ37BBA R1 independent archive byte audit
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths:
+      - 'diagnostics/pz37bba/r1-byte-audit-v1/**'
+      - '.github/workflows/pz37bba-r1-byte-audit-v1.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  byte-audit:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/pz37bba-r1-byte-audit-20261215' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    env:
+      EXACT_HEAD: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Download original independent and Sandbox ZIPs and verify every bound byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m py_compile diagnostics/pz37bba/r1-byte-audit-v1/audit.py
+          python3 diagnostics/pz37bba/r1-byte-audit-v1/audit.py "$RUNNER_TEMP/bba-byte-audit-result"
+      - name: Preserve byte audit or obstruction
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bba-r1-independent-byte-audit
+          path: ${{ runner.temp }}/bba-byte-audit-result
+          if-no-files-found: error
+          retention-days: 30
