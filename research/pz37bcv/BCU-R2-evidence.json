@@ -1,0 +1,126 @@
+{
+  "stage": "PZ37BCU_R2",
+  "canonical": "9c513a23434b3a8998b680ccea0410cfe07c99ad",
+  "tree": "d45fb5adb1ab8020649ccf908c810d57b992fbb2",
+  "math_tree": "23a4aa7595f2710550b5452761af9e931b949a6d",
+  "prior_root": "c54220e4b2a404aeaf12a05584c0cb47d33f2e14",
+  "formal_pr": 8016,
+  "test_merge": "356cba0d74446138c799ffca5cee372ac1a0bd2a",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumePlaquetteVarianceCenteredGaugeSectorV5_PZ37BCU.lean",
+  "source_blob": "0a765f08c071de8c55da37ad2177378e579df262",
+  "source_sha256": "44d3888dffadbca827088be8456af35e30647f0a0fbd39f2261ebf85e432e7a6",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_conditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_face": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_haar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCU_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8013,
+    8014,
+    8015
+  ],
+  "archives": {
+    "s1": {
+      "head": "8d26b0967b2b447649162cd82524ef37e1f72db5",
+      "head_tree": "fbd43425ae480f14979e141c56974a3acaf4e79a",
+      "run": 50173557777,
+      "job": 154727662770,
+      "artifact": 17171844851,
+      "bytes": 265611,
+      "zip_sha256": "2b046e0aa377bdb5d23144d0ce9da3db18a303364f310508fd97c28bca2fcef3",
+      "members": 28
+    },
+    "s2": {
+      "head": "1479fe1604a9e2f073fbad044712ae1f2ee52a16",
+      "head_tree": "8fb69e957f03f766d38f5e48e1c48945e3099065",
+      "run": 50175207380,
+      "job": 154733414948,
+      "artifact": 17171949759,
+      "bytes": 1759884,
+      "zip_sha256": "72d3eadefdc63893ec405a5d935098d6f08fe12f5f5dc4a4d4b73ea153eb8d68",
+      "members": 33
+    },
+    "i2": {
+      "head": "d59330714e21c202e868fc0741f8caaf5a8c81e8",
+      "head_tree": "fab2dbc04e8456669876ec119049963f39d0c8a6",
+      "run": 50177172908,
+      "job": 154740230969,
+      "artifact": 17174356447,
+      "bytes": 3496318,
+      "zip_sha256": "875cf6fa9a942403d69e483fdf4e3cee1eb695600508af811322eb0a5f1c5993",
+      "members": 37
+    },
+    "f": {
+      "head": "2d3bef34d15cd47a0bddc75ed348b07134a98b8e",
+      "head_tree": "d45fb5adb1ab8020649ccf908c810d57b992fbb2",
+      "run": 50179125407,
+      "job": 154747060966,
+      "artifact": 17173483791,
+      "bytes": 1887258,
+      "zip_sha256": "dc89a12fa8f1349a88d76dad7e4814fe964ebf75d1649269032ffd616a05e483",
+      "members": 9
+    },
+    "pub2": {
+      "head": "9c513a23434b3a8998b680ccea0410cfe07c99ad",
+      "head_tree": "d45fb5adb1ab8020649ccf908c810d57b992fbb2",
+      "run": 50180822928,
+      "job": 154752924397,
+      "artifact": 17175425454,
+      "bytes": 2959,
+      "zip_sha256": "e2676ede6330834528ecf45938b603575e9d957fca0a5b31ab52c3273994c65d",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451681,
+  "independent_runner": 1000451682,
+  "completion_job": 154755282513,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "1b7c8462e975bad2f354343b50a6186302ad4d431e91c807739e3fd949504805"
+    },
+    "f": {
+      "receipt.json": "630a7ef8ad2cf3f3c5887eacde281f748e765b9c7ed764ecf0644e812554180e"
+    },
+    "pub2": {
+      "published-receipt.json": "38cb3599a4d83603c7a16f391a8b7deb415b1cbbedb7536dea10897b33fd4bd7",
+      "verified-receipt.json": "d9585b45171cf4cca3d5345c776c6b8311afe4e0d392fd7fd10fdda467b6eeca"
+    }
+  },
+  "olean": "383332962632ddf9a70290663bd74e91d91673a569dddac3288f44924b24eeb8",
+  "formal_job": 154747060966,
+  "failure": "R1 Lean MCP errors before direct evaluation. R2 retained 7 theorem statements.",
+  "independent_files": 36,
+  "scope": "Real heat-bath dynamics on the strong-coupling lattice. No physical-time identification."
+}
