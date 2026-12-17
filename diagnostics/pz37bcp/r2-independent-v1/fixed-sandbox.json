@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "root": "2ffa753cf8c8594c66b9c87394c665795ef44632",
+  "root_tree": "cd817e40893be94a1a2d05172acbb9b821c40820",
+  "math_tree": "9dc243689d755f053b425332b4f17ce23ba1ebbd",
+  "head": "1a9000d7e5d06fdd320941312a5bea4e83f8f68f",
+  "head_tree": "89f292349e6e027ff07fa9fab1f12ab8c456a0ce",
+  "run": 50065449847,
+  "job": 154346858135,
+  "artifact": 17123076273,
+  "bytes": 1344072,
+  "zip_sha256": "623f956b569f87581423a0f5cffd6298aebb51f93da73b29675d4dbe4e9cdd92",
+  "source_blob": "52335ee9c93752e1bffaca4bad8e9d7551be075f",
+  "source_sha256": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4",
+  "pack_blob": "62531492dfffeced1f7d45c22c54adcaefffecf8",
+  "sandbox_workflow": ".github/workflows/pz37bcp-r2-path-v1.yml",
+  "workflow_blob": "c469422bb828c51696b3cedd2fc0aa44ccd68918",
+  "script_blobs": {
+    "run_codeai.py": "b6f45cc72051ed4736fc73c09bebc5819e3a5b8d",
+    "verify_parents.py": "080a54fa6c8ca2e3ebc0caaa0a61a4e298896989"
+  },
+  "independent_paths": [
+    ".github/workflows/pz37bcp-r2-independent-v1.yml",
+    "diagnostics/pz37bcp/r2-independent-v1/fixed-sandbox.json",
+    "diagnostics/pz37bcp/r2-independent-v1/independent.py"
+  ],
+  "observed_summary": {
+    "baseline_commit": "2ffa753cf8c8594c66b9c87394c665795ef44632",
+    "baseline_tree_preserved": true,
+    "elapsed_candidate_seconds": 173.398,
+    "head": "1a9000d7e5d06fdd320941312a5bea4e83f8f68f",
+    "independent_ci_success": false,
+    "mcp_calls": 2,
+    "mcp_client_starts": 1,
+    "memory_promoted": false,
+    "records": [
+      {
+        "blob": "52335ee9c93752e1bffaca4bad8e9d7551be075f",
+        "candidate": "BCPR2A0",
+        "complete": true,
+        "direct_audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "direct_called": true,
+        "direct_diagnostics": [],
+        "direct_full_source_evaluation": {
+          "accounted_declarations": 7,
+          "all_diagnostics": [],
+          "complete": true,
+          "expected_declarations": 7,
+          "last_audit_line": 240,
+          "observed_scope": [
+            1,
+            240
+          ],
+          "origin": "direct_lean",
+          "proof_authority": false,
+          "rows": [
+            {
+              "audit_line": 234,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 115,
+              "diagnostics": [],
+              "end_line": 119,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 235,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 120,
+              "diagnostics": [],
+              "end_line": 141,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 236,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 142,
+              "diagnostics": [],
+              "end_line": 161,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 237,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 162,
+              "diagnostics": [],
+              "end_line": 173,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 238,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 174,
+              "diagnostics": [],
+              "end_line": 186,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 239,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 187,
+              "diagnostics": [],
+              "end_line": 208,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 240,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 209,
+              "diagnostics": [],
+              "end_line": 233,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            }
+          ],
+          "source_lines": 240,
+          "source_sha256": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4",
+          "terminal": true
+        },
+        "direct_gate": "SUCCESS",
+        "direct_log_sha256": "2557a232094da2f22713fddb6038f282d477f832ba14c799e6de21e387f22bc9",
+        "direct_seconds": 81.821,
+        "exit_code": 0,
+        "full_source_evaluation": {
+          "accounted_declarations": 7,
+          "all_diagnostics": [],
+          "complete": true,
+          "expected_declarations": 7,
+          "last_audit_line": 240,
+          "observed_scope": [
+            1,
+            240
+          ],
+          "origin": "real_lean_mcp",
+          "partial": false,
+          "proof_authority": false,
+          "rows": [
+            {
+              "audit_line": 234,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 115,
+              "diagnostics": [],
+              "end_line": 119,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 235,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 120,
+              "diagnostics": [],
+              "end_line": 141,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 236,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 142,
+              "diagnostics": [],
+              "end_line": 161,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 237,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 162,
+              "diagnostics": [],
+              "end_line": 173,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 238,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 174,
+              "diagnostics": [],
+              "end_line": 186,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 239,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 187,
+              "diagnostics": [],
+              "end_line": 208,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            },
+            {
+              "audit_line": 240,
+              "axioms": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "declaration_line": 209,
+              "diagnostics": [],
+              "end_line": 233,
+              "name": "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint",
+              "status": "AXIOM_OBSERVED_STANDARD_ONLY"
+            }
+          ],
+          "source_lines": 240,
+          "source_sha256": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4",
+          "still_elaborating_lines": null,
+          "terminal": true
+        },
+        "gate_order": [
+          "real_lean_mcp",
+          "direct_lean",
+          "output"
+        ],
+        "group": "BCP",
+        "independent_ci_success": false,
+        "mcp_audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_average": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_conditional": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_cont": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_finite": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_haar": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_invariant": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BCP_joint": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "mcp_called": true,
+        "mcp_diagnostics": [],
+        "mcp_gate": "SUCCESS",
+        "mcp_observation": {
+          "errors": [],
+          "partial": false,
+          "source_sha256": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4",
+          "success": true
+        },
+        "mcp_seconds": 91.568,
+        "memory_promoted": false,
+        "sha256": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4",
+        "source_head": "1a9000d7e5d06fdd320941312a5bea4e83f8f68f",
+        "source_promoted": false,
+        "status": "DIRECT_AND_REAL_MCP_SUCCESS_CANDIDATE_ONLY"
+      }
+    ],
+    "source_promoted": false,
+    "winners": {
+      "BCP": "051d92f4d98597668bdc9feaa881b30a861f81f7c0935ce2f69f34fc562e86e4"
+    }
+  }
+}
