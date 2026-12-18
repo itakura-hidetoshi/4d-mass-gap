@@ -1,0 +1,126 @@
+{
+  "stage": "PZ37BDB_R2",
+  "canonical": "3804426b321a5cacecef5448a3231190d40eb994",
+  "tree": "f78fa071a4c732ca4711c3b2eef4b48eb7079a84",
+  "math_tree": "201b67143255d27dcc59c5857f9c828de31ad8aa",
+  "prior_root": "75f828d64291bb2b7491f7dade5745c5eb5b1e67",
+  "formal_pr": 8048,
+  "test_merge": "a030aceca4e690698d16a431f8e4c29a8de8f289",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeSignedLatticeSymmetryV5_PZ37BDB.lean",
+  "source_blob": "357b98562fe29ccf0a578fdf4e78ef70d3e92f3d",
+  "source_sha256": "61df974b136c615b5d74fa97b478dcc8ce4e246cb9da5902b7ac1141e91ec338",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_face": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_signedHaar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDB_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8045,
+    8046,
+    8047
+  ],
+  "archives": {
+    "s1": {
+      "head": "78dcb575ac30d4bb87218b1449cfd2bcace53856",
+      "head_tree": "bd0a19ef7f970b07da9388801dafb26e6f1e70cf",
+      "run": 50293818236,
+      "job": 155130380383,
+      "artifact": 17225548985,
+      "bytes": 261885,
+      "zip_sha256": "e768272a1ac3692a5f27d300776e5ca381148f76d2e47d472f7e73a7f1e75b03",
+      "members": 28
+    },
+    "s2": {
+      "head": "02046e3f15295e2c6cd3926c0fb6c72b762ac476",
+      "head_tree": "fcb44ae0b37e8c7c15545b58698c953233a0f643",
+      "run": 50294959680,
+      "job": 155134251792,
+      "artifact": 17226628899,
+      "bytes": 857858,
+      "zip_sha256": "467f48e3ca1587f00ca9db9495aa126a37379e70c739c33bd02241129b11de4f",
+      "members": 34
+    },
+    "i2": {
+      "head": "6b3aa86b96722b5a0baa15245170955065eaaa37",
+      "head_tree": "353e16df44e4ff0a38c5e0fbde39b1a4d831193b",
+      "run": 50296573483,
+      "job": 155139697019,
+      "artifact": 17227516165,
+      "bytes": 1709746,
+      "zip_sha256": "d6a72705d4c5b5357335648315afc5ba8acf7502edaeb55e04b33d0cd1496505",
+      "members": 37
+    },
+    "f": {
+      "head": "3b9e4fbe5fff307a8ade5e290f39735fd3a7f9b8",
+      "head_tree": "f78fa071a4c732ca4711c3b2eef4b48eb7079a84",
+      "run": 50297757025,
+      "job": 155143729628,
+      "artifact": 17227203563,
+      "bytes": 918577,
+      "zip_sha256": "4ab79b598667475ba1e8310842207646f639ccf7fe6a49e6f95fd89ed6e3e0e6",
+      "members": 9
+    },
+    "pub": {
+      "head": "3804426b321a5cacecef5448a3231190d40eb994",
+      "head_tree": "f78fa071a4c732ca4711c3b2eef4b48eb7079a84",
+      "run": 50298940601,
+      "job": 155147736012,
+      "artifact": 17227872142,
+      "bytes": 2941,
+      "zip_sha256": "dfe676979a6645b78c16bf2cb42fe9d059b730341b9ac460f2d776ce0a3be2a9",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452102,
+  "independent_runner": 1000452106,
+  "completion_job": 155150249069,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "ee97206ddd88e144da6a8947c85e70e876212477cd05ca85fa6260d1c813a829"
+    },
+    "f": {
+      "receipt.json": "546835539fcc8a8ebcef2887d46512ba9ba0959584be29b82a5801f88b79f35b"
+    },
+    "pub": {
+      "verified-receipt.json": "3197e52bbb3783d2c8db70a267b7999e8a1a8453204e5398cb039d0090f338df",
+      "published-receipt.json": "00e37c157ab0d0c22c57415e5f02446273a258a0871d94ce0cadcbe019b18d54"
+    }
+  },
+  "olean": "de5afc84499c118afcefeeb064c513e767f0c700d77c55916fcc8bc704aed2cb",
+  "formal_job": 155143729628,
+  "failure": "R1 failed in Lean MCP because the expected edge projection was propagated into congrArg for axis-pair projections. R2 first binds the projections of the axis pair and removes redundant tactic sequencing and an unused simp argument. All seven theorem statements, imports and notation bodies are unchanged.",
+  "independent_files": 36,
+  "scope": "Signed coordinate permutations in four lattice dimensions. Reversing an axis adjusts the stored initial vertex and inverts the SU(2) letter. The Wilson specification is covariant at all real beta with the region and boundary transformed. For |beta| <= 1/6912, the same Gibbs measure as in BDA is invariant. No assertion of reflection positivity, physical transfer or a continuum gap."
+}
