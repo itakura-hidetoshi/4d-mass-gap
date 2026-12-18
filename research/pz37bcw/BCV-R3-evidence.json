@@ -1,0 +1,137 @@
+{
+  "stage": "PZ37BCV_R3",
+  "canonical": "abda2a0b3dff9692e1760ca90eaaa22f3c6552f5",
+  "tree": "ab47ca5334fb89aae582d4245550c32c3901e928",
+  "math_tree": "8cc28c0dd2f4adb0fb440b7b6284392f0125d817",
+  "prior_root": "9c513a23434b3a8998b680ccea0410cfe07c99ad",
+  "formal_pr": 8021,
+  "test_merge": "457abcdb1928a316e0f254f5f75671ba0860c9e5",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeWilsonFibreHaarDensityV5_PZ37BCV.lean",
+  "source_blob": "35b4c8e960ae9c926c56d2cc5913a68d3d9b5a95",
+  "source_sha256": "2fe2564ac13d1d02403b89b21635127af15d8079359497a637fef64637f8b241",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_contract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_fibre": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_orbit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCV_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8017,
+    8018,
+    8019,
+    8020
+  ],
+  "archives": {
+    "s1": {
+      "head": "1ef0a5e28b0925ed26498ffd60a75023c527c98c",
+      "head_tree": "a034f20c9fa880d7e1fdb7321c4253778d667707",
+      "run": 50219352715,
+      "job": 154882848390,
+      "artifact": 17191344449,
+      "bytes": 267314,
+      "zip_sha256": "09483626659251c04de163ece8f12c05516ef04260a06c86e395549f5a387459",
+      "members": 27
+    },
+    "s2": {
+      "head": "b423d305b7637fb93c96932174d0c4a7d1b428a3",
+      "head_tree": "7f49c9d5dd74a4d9515d6dc69e3110d42fc76760",
+      "run": 50220336665,
+      "job": 154886075338,
+      "artifact": 17194080542,
+      "bytes": 271228,
+      "zip_sha256": "ee7376a5cf014d1c430ad89bc384e5252fce4f676623168bc3e4e7be211e7735",
+      "members": 29
+    },
+    "s3": {
+      "head": "81e960029824a94bbbe323543ae73f1e15ce5531",
+      "head_tree": "00fb44f5bc95293d57d6e77039a0a009bbaf4c31",
+      "run": 50221574272,
+      "job": 154890131254,
+      "artifact": 17193298990,
+      "bytes": 2182850,
+      "zip_sha256": "ea3d9fa30b39fb79c5d7767f8d899a153c35abb4c87300324b86c45a6b55d76f",
+      "members": 34
+    },
+    "i3": {
+      "head": "6045907b9bba13ee8117a83ec7c4a16b19828ccd",
+      "head_tree": "feffc1c167eda27b5555a1ffb812d2212b36b7d1",
+      "run": 50223155814,
+      "job": 154895276122,
+      "artifact": 17194253813,
+      "bytes": 4344845,
+      "zip_sha256": "6b662fb6d3f8a128cda5d2c3e6fdfac5a8457c5dd343721347df99869d87ff33",
+      "members": 38
+    },
+    "f": {
+      "head": "1c3d40e2dad665d1aed9b6510a490552102d85c7",
+      "head_tree": "ab47ca5334fb89aae582d4245550c32c3901e928",
+      "run": 50224711610,
+      "job": 154900340107,
+      "artifact": 17194584492,
+      "bytes": 2320501,
+      "zip_sha256": "1841ed5dc53a44a6acbbf0178dcce65e2794b1deba17927fc5f9e550e7cf7ef3",
+      "members": 9
+    },
+    "pub": {
+      "head": "abda2a0b3dff9692e1760ca90eaaa22f3c6552f5",
+      "head_tree": "ab47ca5334fb89aae582d4245550c32c3901e928",
+      "run": 50225837785,
+      "job": 154904014163,
+      "artifact": 17196175693,
+      "bytes": 2927,
+      "zip_sha256": "a61041832da762ac601be8ed7141e617baafed9d714722afe565aa979943c155",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451738,
+  "independent_runner": 1000451745,
+  "completion_job": 154905950104,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "a63c1e2030a094ad2b5215389448946229c9b6bdf8a2f8636c21448eb66e8e81"
+    },
+    "f": {
+      "receipt.json": "7cb11affaf4ecdf96629bb7a8b4f3f374c59e3b2464b806b4cfdfb88f819d7a8"
+    },
+    "pub": {
+      "published-receipt.json": "e30b322124a2a4925c2c982e71a23c72b9a79e804c8073b226725715c00ecccc",
+      "verified-receipt.json": "8c35efe8dcc529c3252eab4cf2322a0414ecda9512a112ad3601b0b7bc67f7e0"
+    }
+  },
+  "olean": "9349b5e8c2dbf1ecbd9ad724269fcfa3f87c34c828a2f5db8b808c7a3c3345e3",
+  "formal_job": 154900340107,
+  "failure": "R1 and R2 notation elaboration errors before direct evaluation. R3 retained 7 theorem statements.",
+  "independent_files": 37,
+  "scope": "Wilson fibre uniform closure and density of continuous invariant observables. Wilson L2 equality requires orbit separation."
+}
