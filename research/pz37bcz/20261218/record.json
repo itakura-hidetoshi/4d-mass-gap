@@ -1,0 +1,126 @@
+{
+  "stage": "PZ37BCZ_R2",
+  "canonical": "5faf43fc68e43be19b40b9c45748b9bef4dab747",
+  "tree": "9f27ee52ef36edf7ecdcf68e9211db6271d814d6",
+  "math_tree": "7ca00d7e9915636d6d3839a896963f7dc57c24d4",
+  "prior_root": "ebda1e8bc2fd4edb2c1a735659ec93deb209250b",
+  "formal_pr": 8039,
+  "test_merge": "bd6fac83bac6b77fd6db9e1a87a0b6ca56cc1162",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeTranslationClusteringV5_PZ37BCZ.lean",
+  "source_blob": "22a1c92043c80f4a3ab6a0a8865e9f4e6cb40911",
+  "source_sha256": "597c87079d6655680c37df30ceb224779ba8ca8e415b5e0f3f310abffe61e888",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_temporal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_wilson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCZ_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8036,
+    8037,
+    8038
+  ],
+  "archives": {
+    "s1": {
+      "head": "f629811891ba5555430501c8da1c07b56c976ba4",
+      "head_tree": "b25e930808f57f53d893928714c777dd637905cd",
+      "run": 50265387664,
+      "job": 155034007579,
+      "artifact": 17211839573,
+      "bytes": 271495,
+      "zip_sha256": "670dff3204744f685e7959d8e99a7f79d9b43dbe7c9b09751e5e3902a2d39b0d",
+      "members": 28
+    },
+    "s2": {
+      "head": "c8b6bad8bd4bfda0c47a1590ba7e207818e5514d",
+      "head_tree": "2b53eb13f71d7ef8d715a69fb5a07cc231f0c996",
+      "run": 50266884987,
+      "job": 155039053682,
+      "artifact": 17213878531,
+      "bytes": 3436362,
+      "zip_sha256": "2bb41a7069becb52fe045146b392735278daaafb3274206a4cad29890b1e70f3",
+      "members": 33
+    },
+    "i2": {
+      "head": "c37fe5552eaebfe1ea90687a7f8b54db7ddc4e44",
+      "head_tree": "5b516c72dfc5b9cdfba0ee5f7b7446dc02015c19",
+      "run": 50268976598,
+      "job": 155046150491,
+      "artifact": 17213999160,
+      "bytes": 6838915,
+      "zip_sha256": "29c444c608b27c72bc4175630385e4238e1c579d171343b433ea83d5bfffdfbf",
+      "members": 37
+    },
+    "f": {
+      "head": "d56980797bdf007a7ee62c52d334f14c3cabd305",
+      "head_tree": "9f27ee52ef36edf7ecdcf68e9211db6271d814d6",
+      "run": 50271051614,
+      "job": 155053231416,
+      "artifact": 17216190371,
+      "bytes": 3614730,
+      "zip_sha256": "05b8167e957f12362b66f6ce752d74059a73ccd80db5cf4fc94a57d07f01386b",
+      "members": 9
+    },
+    "pub": {
+      "head": "5faf43fc68e43be19b40b9c45748b9bef4dab747",
+      "head_tree": "9f27ee52ef36edf7ecdcf68e9211db6271d814d6",
+      "run": 50272580097,
+      "job": 155058395944,
+      "artifact": 17215902371,
+      "bytes": 2949,
+      "zip_sha256": "b0c109b491bfe99294b5195d48f1e7d1d5f938315063fc331862bd6b0ede09a4",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451987,
+  "independent_runner": 1000451990,
+  "completion_job": 155061593183,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "6e25516e3a92c6e2b67f007a5d696625dcd16afe57e7fa310d3d9dee797639bb"
+    },
+    "f": {
+      "receipt.json": "f56bf968c4103ceeb0dbb8ceaad78a4c6082e781b3fa0205fb4c4ac7b17c4547"
+    },
+    "pub": {
+      "verified-receipt.json": "47dc58d44b4c019f69c3e9306dd7c35d0941f9d4aaa9d629e2471b4f3a1c5327",
+      "published-receipt.json": "479b4165a5fd60a70afd67d8369951ac4947b3bdc45712aaaa3b751a15a01c8e"
+    }
+  },
+  "olean": "4d28d57892e09508923f793ae90b1068b9996487d6137f1c885faee8ea087ede",
+  "formal_job": 155053231416,
+  "failure": "R1 failed in Lean MCP at the quotation precheck for the Axis, Width and Est notations. R2 changed only the local quotation precheck scope, retaining every notation body and all seven theorem statements.",
+  "independent_files": 36,
+  "scope": "All natural axial separations, static and heat-bath dynamical connected correlations of finite-support continuous observables and Wilson loops. Strong coupling only. No physical time, area law or continuum conclusion."
+}
