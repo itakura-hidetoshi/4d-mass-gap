@@ -1,0 +1,137 @@
+{
+  "stage": "PZ37BCX_R3",
+  "canonical": "10ab59625f3d2c54d832f265a73ae2e994a2e226",
+  "tree": "4a7af95e6785cf79a52f24ee14a1e3853a549282",
+  "math_tree": "df94ebd6a34e12ef7c0adcbf594ec435448aed70",
+  "prior_root": "0573b56855f52acf98a9953924b7922e3817c9c2",
+  "formal_pr": 8031,
+  "test_merge": "a96ea6e3a136b92e59e27a9ef7461a6cfd758ed7",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeIntegerLatticeTranslationV5_PZ37BCX.lean",
+  "source_blob": "270a284f08d740fc9bc5cfafac1f10a63222a399",
+  "source_sha256": "8da4748bdea66fff8695c9631f7c036a0acd994c9cf6c0fc093573a9b2aeb3cd",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_haar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCX_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8027,
+    8028,
+    8029,
+    8030
+  ],
+  "archives": {
+    "s1": {
+      "head": "295e4bfca91e4c0270c43d4a2521f462540fcf5c",
+      "head_tree": "cdca07e9e06c241d6adcc3a2e2e26ff479beec38",
+      "run": 50243081996,
+      "job": 154960092519,
+      "artifact": 17202054816,
+      "bytes": 268703,
+      "zip_sha256": "8e8710a1b1031c00cb82b6cf910d3af75461a812231a2ce34b567f79342a3123",
+      "members": 29
+    },
+    "s2": {
+      "head": "2ce1d1317734949dc8a24fdd47804457d2538867",
+      "head_tree": "2a87df8aa18e4c534fcdbaa50f49288a8218a5c3",
+      "run": 50244341590,
+      "job": 154964261419,
+      "artifact": 17203163879,
+      "bytes": 264151,
+      "zip_sha256": "97ef50d6196591d0f14719d57f894e8830ef1923cb53b1abc0f15b1fce4cf578",
+      "members": 30
+    },
+    "s3": {
+      "head": "f02f230f0d1717d9b76dcbd13aa4b0d60b222a0d",
+      "head_tree": "1cf919ec56126f78ef18602fd33a4a3e41784c9d",
+      "run": 50245696657,
+      "job": 154968686311,
+      "artifact": 17204546867,
+      "bytes": 1714351,
+      "zip_sha256": "715c2e6b31a6c9ae0940be74eea90ce40d6835cb4b84f65c4a4c1532b4bc74fc",
+      "members": 35
+    },
+    "i3": {
+      "head": "bc154c5c6e6c5e9e6b518bc391310c7ef2ffb6ae",
+      "head_tree": "e9c406a1a630861902f23fcefe1e7fb790566dd1",
+      "run": 50247136356,
+      "job": 154973375970,
+      "artifact": 17204648651,
+      "bytes": 3402795,
+      "zip_sha256": "c275fa7fe6f341a70cdc4b7259bebab9e9507db93ca9a1bffef27716a27d8ad0",
+      "members": 39
+    },
+    "f": {
+      "head": "944c3e4b62508ffc14b66ade0e5a5eab5534c2b2",
+      "head_tree": "4a7af95e6785cf79a52f24ee14a1e3853a549282",
+      "run": 50248741897,
+      "job": 154978660752,
+      "artifact": 17204754450,
+      "bytes": 1865758,
+      "zip_sha256": "85e9ab21f7df1fd0293d7664aa900a21161925f3bf03447bc09c4b9344f26382",
+      "members": 9
+    },
+    "pub": {
+      "head": "10ab59625f3d2c54d832f265a73ae2e994a2e226",
+      "head_tree": "4a7af95e6785cf79a52f24ee14a1e3853a549282",
+      "run": 50249827243,
+      "job": 154982229708,
+      "artifact": 17206725812,
+      "bytes": 2945,
+      "zip_sha256": "e3adb584bb944ede8ca510915e5fca25067ffd4c789c279afa3c04d301f20104",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451856,
+  "independent_runner": 1000451880,
+  "completion_job": 154984504215,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "ffa45b3b7509b7418a93d06805a55c4215be53bd1b7c5fd02873ade673a491a5"
+    },
+    "f": {
+      "receipt.json": "868341d49972aabd30bffaa199991c375b808da8c758176425735c376ef94b45"
+    },
+    "pub": {
+      "published-receipt.json": "72e5a7bf0d747827db08a28c073df0590112738c011396d176eb1a3a46207432",
+      "verified-receipt.json": "740c02e192954b95158779580cfaad586338def7de9c0263f688948bc981008f"
+    }
+  },
+  "olean": "eb7df03bc41d06b1e6783b66306d4274ea9ea2732004281f48b35d63b0975918",
+  "formal_job": 154978660752,
+  "failure": "R1 index notation, projections, boundary axes and integral rewriting. R2 index type notation. Both failed in Lean MCP before direct evaluation. R3 retained 7 theorem statements.",
+  "independent_files": 38,
+  "scope": "Finite translation covariance for arbitrary beta and strong-coupling translation invariance of the BCW measure. No dynamical commutation, OS or continuum conclusion."
+}
