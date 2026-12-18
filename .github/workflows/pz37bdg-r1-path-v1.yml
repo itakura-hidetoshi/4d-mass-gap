@@ -1,0 +1,111 @@
+name: PZ37BDG R1 OS time correlations, vacuum contraction and two-step positivity Sandbox
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths:
+      - 'diagnostics/pz37bdg/path-r1-v1/**'
+      - '.github/workflows/pz37bdg-r1-path-v1.yml'
+permissions:
+  contents: read
+  actions: read
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  EXACT_HEAD: ${{ github.event.pull_request.head.sha }}
+  BASE: '2c5b6e66e889148cb163d2f5f3fade02c47cbaa3'
+  PACK: 'diagnostics/pz37bdg/path-r1-v1/pack-r1.json'
+jobs:
+  sandbox:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'diagnostic/pz37bdg-r1-path-20261219' }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Exact root, fixed candidate and source preflight
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/warm-evidence"
+          mkdir -p "$D"
+          test "$(git rev-parse HEAD)" = "$EXACT_HEAD"
+          test "$(git rev-parse "$BASE^{tree}")" = '9e011f928420f38b266d0006bc7305c5129bcde1'
+          test "$(git rev-parse HEAD:MGAP4D)" = '249db8ccaaf696922e2be0dd0a1cf6242c8fdf5c'
+          git merge-base --is-ancestor "$BASE" HEAD
+          cp "$PACK" "$D/fixed-pack.json"
+          printf '%s\n' "$EXACT_HEAD" > "$D/fixed-head.txt"
+          python3 -m py_compile diagnostics/pz37bdg/path-r1-v1/{run_codeai,verify_parents}.py
+          python3 scripts/lean_warm_sandbox_v1.py --pack "$PACK" --output "$D" --preflight
+      - name: Verify actual canonical publication and historical parent archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 diagnostics/pz37bdg/path-r1-v1/verify_parents.py history "$RUNNER_TEMP/warm-evidence"
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/KuuOS
+          ref: 3c3d4a9127256fff732749fdfddd3118b30e86ab
+          path: _codeai_pinned
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/4d-mass-gap
+          ref: 235056b6c2451b6d3a13851c7fe080e6499a6efd
+          path: _r14_snapshot
+          sparse-checkout: diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          persist-credentials: false
+      - name: Restore pinned R14 evaluator and test fixed CodeAI boundary
+        run: |
+          set -euo pipefail
+          test "$(git -C _codeai_pinned rev-parse HEAD)" = '3c3d4a9127256fff732749fdfddd3118b30e86ab'
+          test "$(git -C _r14_snapshot rev-parse HEAD)" = '235056b6c2451b6d3a13851c7fe080e6499a6efd'
+          test ! -e diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          mkdir -p diagnostics/pz37avl
+          cp -a _r14_snapshot/diagnostics/pz37avl/codeai-r14-full-evaluation-v1 diagnostics/pz37avl/
+          test "$(git hash-object diagnostics/pz37avl/codeai-r14-full-evaluation-v1/run_codeai.py)" = '721c7e7ceca1c47f25f076ee9730e473157c6bd6'
+          python3 _codeai_pinned/tests/test_kuuos_lean_mcp_repair_loop_v1.py
+      - name: Restore exact Lean
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore exact dependencies
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact canonical project
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: Reobserve BDF seven and support fifteen axioms and explicitly build unchanged import targets
+        env:
+          ELAN_HIT: ${{ steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version
+          python3 diagnostics/pz37bdg/path-r1-v1/verify_parents.py prebuild "$RUNNER_TEMP/warm-evidence"
+      - name: Actual same-session Lean MCP full-source observation then direct Lean
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check uv
+          command -v strace
+          strace -f -qq -s 2048 -e trace=execve,execveat,chdir,fchdir -o "$RUNNER_TEMP/warm-evidence/actual-mcp-exec-trace.log" python3 diagnostics/pz37bdg/path-r1-v1/run_codeai.py --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence"
+      - name: Preserve complete Sandbox success or obstruction evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bdg-r1-path-evidence
+          path: ${{ runner.temp }}/warm-evidence
+          if-no-files-found: error
+          retention-days: 30
+
