@@ -1,0 +1,137 @@
+{
+  "stage": "PZ37BDA_R3",
+  "canonical": "75f828d64291bb2b7491f7dade5745c5eb5b1e67",
+  "tree": "26d5c80a6a5a67e289330494b35258d8e32d6f97",
+  "math_tree": "3f362de892f1f0622f69b00fbe32deb2cceb2c42",
+  "prior_root": "5faf43fc68e43be19b40b9c45748b9bef4dab747",
+  "formal_pr": 8044,
+  "test_merge": "6a98d80af4a9c3148e10df5207f9e4ccbc935554",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeTranslationMixingV5_PZ37BDA.lean",
+  "source_blob": "1c887af1534870d68ceecf86f4362e23a3075b7a",
+  "source_sha256": "adbe952647d43aea3d1be12fa232a84e9527ca8e9763948cebd0db255f379717",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_local": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_mixing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDA_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8040,
+    8041,
+    8042,
+    8043
+  ],
+  "archives": {
+    "s1": {
+      "head": "f40b71e682b2adedeee622321be23e755308145a",
+      "head_tree": "f197d875122f0e5b8a63442f37372bcf45efd61c",
+      "run": 50273658638,
+      "job": 155062039272,
+      "artifact": 17215394501,
+      "bytes": 261594,
+      "zip_sha256": "dfc8c535f89c9d40e239ac2c8cc1a638983be328a0e8f98f93b6ee4f4e8bd373",
+      "members": 28
+    },
+    "s2": {
+      "head": "92747bc17801583a6dfa2c0a2391ba539b2c1089",
+      "head_tree": "3d27c960b8cafe07ea36522db32cee953f8d74b8",
+      "run": 50275329472,
+      "job": 155067670551,
+      "artifact": 17218440741,
+      "bytes": 266427,
+      "zip_sha256": "12ee1c121853ee05b99eec9d82e20c29357a875686879c47579612810c03302d",
+      "members": 29
+    },
+    "s3": {
+      "head": "6218553739112159ecfe32846eea29fbd5ac023d",
+      "head_tree": "da860ff63f4cc85410b4296cd8f285fa27a8a63d",
+      "run": 50276937501,
+      "job": 155073140066,
+      "artifact": 17219056162,
+      "bytes": 2676068,
+      "zip_sha256": "1c2a99470d8b4231240bb536567869ba4b2753799f38a92409fee63e813bd18e",
+      "members": 34
+    },
+    "i3": {
+      "head": "787a398e241e31daa4327787ecbd96a4c8a609f4",
+      "head_tree": "7ffe9cdd37269b57f7e2a394d14b678577b9dbc8",
+      "run": 50279028943,
+      "job": 155080250871,
+      "artifact": 17219118407,
+      "bytes": 5324803,
+      "zip_sha256": "79e1053bcc9336c2b69b812dc2f4a168bf6f65b11d98d474e02f0246c0687ccf",
+      "members": 38
+    },
+    "f": {
+      "head": "80ea398fef48761d3753443a136e13d0468296d6",
+      "head_tree": "26d5c80a6a5a67e289330494b35258d8e32d6f97",
+      "run": 50280530253,
+      "job": 155085390159,
+      "artifact": 17220096436,
+      "bytes": 2846932,
+      "zip_sha256": "468a74a4d646e363711fbcab6a81a5c5af61d9f3e5b5b779e4a1acb7342b8ada",
+      "members": 9
+    },
+    "pub": {
+      "head": "75f828d64291bb2b7491f7dade5745c5eb5b1e67",
+      "head_tree": "26d5c80a6a5a67e289330494b35258d8e32d6f97",
+      "run": 50282127175,
+      "job": 155090795658,
+      "artifact": 17220454028,
+      "bytes": 2919,
+      "zip_sha256": "d7cfe4705f1237691dfa9495e9d5d067fd41821aced858999cd2b86570949676",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452032,
+  "independent_runner": 1000452051,
+  "completion_job": 155093700064,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "f129d1e222c53da220b89c2aea56e4427ba15a510854517d289d80789ff9022f"
+    },
+    "f": {
+      "receipt.json": "5dc9dacb3811b89c9c17279e9ce156af4b2ffbd7c25b47f1d6e70429fd523d23"
+    },
+    "pub": {
+      "verified-receipt.json": "7a743ad358b04f6996a89e4c7bd98df297225cea1fd357ded30b2380972b1aab",
+      "published-receipt.json": "1e7a3010253ed43c855d24ccf5155873aadaa360f7d1ba757b5c7fdcb59ac0f5"
+    }
+  },
+  "olean": "c3f6ed873982e359d73f7c072658fc129264661f86dd24181363dc3a129d171f",
+  "formal_job": 155085390159,
+  "failure": "R1 failed during Lean MCP at an unresolved codomain for the constant one in Lp.coeFn_smul. R2 supplies explicit real-valued continuous and L2 types in the proof. All seven theorem statements and local notations are unchanged.\nR2 passed the constant-function step. Lean MCP then could not infer the element in Set.mem_univ _ when showing full measure. R3 names the point U in that proof, with no other changes to the candidate.",
+  "independent_files": 37,
+  "scope": "Strong coupling |beta| <= 1/6912. On each axis, general real L2 translation mixing in both signs by density and isometry. Invariance under a unit step is equivalent to being constant in L2. Measurable events invariant modulo null sets have probability zero or one. Centered gauge correlations converge to zero and fixed vectors vanish. No uniform exponential rate for arbitrary L2 is claimed. No physical transfer operator is identified."
+}
