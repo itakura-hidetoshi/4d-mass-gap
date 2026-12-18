@@ -1,0 +1,51 @@
+{
+  "classes": {
+    "(-1, -1, False)": {
+      "invert_word": false,
+      "rotate_left": 2
+    },
+    "(-1, -1, True)": {
+      "invert_word": true,
+      "rotate_left": 2
+    },
+    "(-1, 1, False)": {
+      "invert_word": true,
+      "rotate_left": 3
+    },
+    "(-1, 1, True)": {
+      "invert_word": false,
+      "rotate_left": 3
+    },
+    "(1, -1, False)": {
+      "invert_word": true,
+      "rotate_left": 1
+    },
+    "(1, -1, True)": {
+      "invert_word": false,
+      "rotate_left": 1
+    },
+    "(1, 1, False)": {
+      "invert_word": false,
+      "rotate_left": 0
+    },
+    "(1, 1, True)": {
+      "invert_word": true,
+      "rotate_left": 0
+    }
+  },
+  "counts": {
+    "cyclic": 1152,
+    "determinant_plus_one": 192,
+    "edge_endpoint_and_roundtrip_checks": 9216,
+    "face_words": 2304,
+    "inverted_then_cyclic": 1152,
+    "signed_permutations": 384,
+    "wrong_time_edges_rejected": 2
+  },
+  "key_order": [
+    "source_axis_i_sign",
+    "source_axis_j_sign",
+    "target_axes_swapped"
+  ],
+  "status": "FINITE_ORIENTATION_CHECK_ONLY"
+}
