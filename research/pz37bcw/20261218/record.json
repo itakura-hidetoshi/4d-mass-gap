@@ -1,0 +1,137 @@
+{
+  "stage": "PZ37BCW_R3",
+  "canonical": "0573b56855f52acf98a9953924b7922e3817c9c2",
+  "tree": "c73b7c9d87fcac4e8f8007c5272469926f055f4f",
+  "math_tree": "4ba1985f300299c5d720be53cff730ff7bb3f06e",
+  "prior_root": "abda2a0b3dff9692e1760ca90eaaa22f3c6552f5",
+  "formal_pr": 8026,
+  "test_merge": "ee9ce681e016de540d8867e2ebd070a6ad7f344c",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumePairedHolonomyOrbitSeparationV5_PZ37BCW.lean",
+  "source_blob": "7f36decf016e6339082635be513ba66b9e413edc",
+  "source_sha256": "071829482736f6f64eb864e3fca65bfdb1d19f31e20d6e7b68c141e0fa67faa6",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_conjugate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_normalize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_paths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCW_twirl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8022,
+    8023,
+    8024,
+    8025
+  ],
+  "archives": {
+    "s1": {
+      "head": "c7c82020027dd1c2ed6b828d0d3a53f2dec018ce",
+      "head_tree": "ce46c602f839bcf887d428050ad330cbe112126c",
+      "run": 50229471009,
+      "job": 154915807273,
+      "artifact": 17196843882,
+      "bytes": 278633,
+      "zip_sha256": "27c460b0c47f5b1e12bf00e79cdfa4ef9fdddf1933a7ea7bd1605b142e6b5ce1",
+      "members": 29
+    },
+    "s2": {
+      "head": "87e9cc36e18ba5f1e91ed2ad443160c9d3e909e6",
+      "head_tree": "deff3e5492bab503d7da12e0a460cf3b2feb9063",
+      "run": 50230811106,
+      "job": 154920113449,
+      "artifact": 17198073618,
+      "bytes": 264067,
+      "zip_sha256": "6500fd0d31e45bd140fb72b93bfe64be82b3f08e4cd48d9b99bf3f333aff6410",
+      "members": 30
+    },
+    "s3": {
+      "head": "a0e88e41f6a6e8f7108fef5ab103559d2697749c",
+      "head_tree": "b2802b9cc0e1efe1616b11ea1078fbd66ae2f8b0",
+      "run": 50232070779,
+      "job": 154924213095,
+      "artifact": 17197209800,
+      "bytes": 2258127,
+      "zip_sha256": "6c1b9d7caa9dadd82f8d86f7544455f9b72c391200c61d558317b59ecbb20fed",
+      "members": 35
+    },
+    "i3": {
+      "head": "d8b42095cbc8d876208bcf9c8a970e963fee72c1",
+      "head_tree": "d4997898f9f3065749846fc80b08b46b676f74a2",
+      "run": 50233591559,
+      "job": 154929156702,
+      "artifact": 17199780300,
+      "bytes": 4484419,
+      "zip_sha256": "008754acb1a4876ef5d380fadaf220bb83ed3d34bf4710119427e059f4dea4a4",
+      "members": 39
+    },
+    "f": {
+      "head": "95622ee376db0b2a77e8e20515e8e427841a7c25",
+      "head_tree": "ab47ca5334fb89aae582d4245550c32c3901e928",
+      "run": 50235130776,
+      "job": 154934203079,
+      "artifact": 17200031516,
+      "bytes": 2400210,
+      "zip_sha256": "ec4c720c957320bf70a595210424b113b04891819b8ffeed58df29586e39fe97",
+      "members": 9
+    },
+    "pub": {
+      "head": "0573b56855f52acf98a9953924b7922e3817c9c2",
+      "head_tree": "c73b7c9d87fcac4e8f8007c5272469926f055f4f",
+      "run": 50242161865,
+      "job": 154957079512,
+      "artifact": 17203135189,
+      "bytes": 2962,
+      "zip_sha256": "f4f3f46846ba6d391d06459a13b9d75039b395b13a9d9365a3aab9f95864afd7",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451793,
+  "independent_runner": 1000451794,
+  "completion_job": 154958794659,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "b4dd500186749252e60304c67175223022d5477bab2b10ac9aa85bb810b27159"
+    },
+    "f": {
+      "receipt.json": "51d339703910e426541fa9bcc653b8ed7d7d54482a34fb0952250ee882975af5"
+    },
+    "pub": {
+      "published-receipt.json": "69c62d8f17a7818e9d76541662c72ec5599e3421eb5cfe9241920cd21860940d",
+      "verified-receipt.json": "71fb4ce00721b38c9b78a47d618c48379ab8842033de8dc541327497abdc5471"
+    }
+  },
+  "olean": "1378b2240a93c5faa5cb53431bb468263e2b37415a281ba44f9e4359fe72b90b",
+  "formal_job": 154934203079,
+  "failure": "R1 matrix, integral and empty-path elaboration. R2 two off-diagonal integral negations. Both failed in Lean MCP before direct evaluation. R3 retained 7 theorem statements.",
+  "independent_files": 38,
+  "scope": "Paired holonomy separation for all configurations and Wilson polynomial L2 density in K on the BCV strong-coupling measure. No OS or continuum conclusion."
+}
