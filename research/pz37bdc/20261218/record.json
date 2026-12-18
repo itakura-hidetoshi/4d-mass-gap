@@ -1,0 +1,126 @@
+{
+  "stage": "PZ37BDC_R2",
+  "canonical": "2ce04c9ad9dd08efba399b3c3cbc2bdd9d378fc9",
+  "tree": "2d935ee06f85ed7cf39b3cf3b65d1bc0611b96a3",
+  "math_tree": "03b2fab69380df9cf49825d6074371a9706dfcd3",
+  "prior_root": "3804426b321a5cacecef5448a3231190d40eb994",
+  "formal_pr": 8052,
+  "test_merge": "13e14392c2e0a3be131bb452b89f0d8ccc5058e5",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeSiteReflectionPositivityV5_PZ37BDC.lean",
+  "source_blob": "d8deabc837c192ad66b44c3c48c5c0dba5d482d3",
+  "source_sha256": "f1cfdd128290133698b64d77157d1e4c396faa9e45617d6f54a91cd3ba43bfe7",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_reflect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_faces": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDC_site": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8049,
+    8050,
+    8051
+  ],
+  "archives": {
+    "s1": {
+      "head": "3102a5f5262e7d9b4f097576a3d3887d41448013",
+      "head_tree": "16a29e2a4c9f61dd2b16a2730b8ec4c0331da1e1",
+      "run": 50300221284,
+      "job": 155152111724,
+      "artifact": 17228319116,
+      "bytes": 261579,
+      "zip_sha256": "bc8c416f9567a8930971cf68bddaf069965c8175fc874577a7c35604d334d70c",
+      "members": 27
+    },
+    "s2": {
+      "head": "5310212975bf97e9cc7acece7a46fce61db19fb6",
+      "head_tree": "16e239ab22b4832722efbc6b29a386d037db047e",
+      "run": 50301520742,
+      "job": 155156447765,
+      "artifact": 17227714123,
+      "bytes": 730410,
+      "zip_sha256": "ae53ab51aec989a042ecde2cd4d97cc61eee86a1a8289c035e0f4c40b3ea5d56",
+      "members": 32
+    },
+    "i2": {
+      "head": "a02ce0572c6998caf9c28d6ec4730a2d11701204",
+      "head_tree": "f1039f2ef57fa15b3974c93ff291053b52d0a366",
+      "run": 50303186447,
+      "job": 155162148314,
+      "artifact": 17230322347,
+      "bytes": 1456381,
+      "zip_sha256": "41ee6b04df4e50d9ef047082c7fa4652bb388182045aed515921af8be7f1e5e7",
+      "members": 36
+    },
+    "f": {
+      "head": "74d58ca91920fb29c4a17698fd9d24945b075289",
+      "head_tree": "2d935ee06f85ed7cf39b3cf3b65d1bc0611b96a3",
+      "run": 50304577024,
+      "job": 155166913565,
+      "artifact": 17229223653,
+      "bytes": 791414,
+      "zip_sha256": "19e56bc65043ccb27a24d49f428d9d2075973155c50a96a5c649055cb64e6a9e",
+      "members": 9
+    },
+    "pub": {
+      "head": "2ce04c9ad9dd08efba399b3c3cbc2bdd9d378fc9",
+      "head_tree": "2d935ee06f85ed7cf39b3cf3b65d1bc0611b96a3",
+      "run": 50305647441,
+      "job": 155170588459,
+      "artifact": 17229483646,
+      "bytes": 2921,
+      "zip_sha256": "274c196db3f82b8c2119a27ef54018f1b0bc8fddccd419bbfe30425b5e127f52",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452120,
+  "independent_runner": 1000452121,
+  "completion_job": 155172732339,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "515be5087361aacd2a57f0bafc753097d9962a144ff8e4860b55276833727c06"
+    },
+    "f": {
+      "receipt.json": "71a8aaa6212c490df79d56ba5847cb3ef05db9f69c256b105eb512bfa2937bb5"
+    },
+    "pub": {
+      "verified-receipt.json": "1301b3d0aa21d2716a010262e76c657d09bab1b77b2674bb20bcb37c5fc34064",
+      "published-receipt.json": "2e1b68a4a0ac492eefc2ed14aa1ec8455f759135b0f622eb830434ddfdb13add"
+    }
+  },
+  "olean": "7b08da9feca0891040e619bedf5681990623e5353616974263a986a9a9afbf60",
+  "formal_job": 155166913565,
+  "failure": "R1 Lean MCP could not infer the ordered axis bound using omega or rewrite a double image under local notation. R2 uses order transitivity and a pointwise proof using involutivity, preserving all statements and notation bodies.",
+  "independent_files": 35,
+  "scope": "Site reflection through the time-zero plane. Finite reflection-stable regions with identity exterior and arbitrary real beta give an exact conditional square identity. At |beta| <= 1/6912 the Gibbs law is reflection positive for real continuous cylinder observables supported on nonnegative initial times including the fixed spatial boundary. No link reflection, OS completion, transfer operator or physical spectral claim."
+}
