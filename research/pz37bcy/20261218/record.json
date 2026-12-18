@@ -1,0 +1,126 @@
+{
+  "stage": "PZ37BCY_R2",
+  "canonical": "ebda1e8bc2fd4edb2c1a735659ec93deb209250b",
+  "tree": "bfedff28e0686efde0f75a537b0917f624e3126c",
+  "math_tree": "5a70b00b13b0e1bf6bf71c556f39ba6a6a34030e",
+  "prior_root": "10ab59625f3d2c54d832f265a73ae2e994a2e226",
+  "formal_pr": 8035,
+  "test_merge": "335b00c915f0bf80c3bfd4f34386f7ca50c89c90",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeHeatBathTranslationCovarianceV5_PZ37BCY.lean",
+  "source_blob": "c277f8f489b73a9946b1f9a09d6f67d55989b3be",
+  "source_sha256": "bf7c782ab52dd56b1df6f8b6101731d86381d9bce787f78d3b0ff4af1232ccea",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_centered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_pull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BCY_refresh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8032,
+    8033,
+    8034
+  ],
+  "archives": {
+    "s1": {
+      "head": "5dc6b454ef45eb9f249356b60c1f290cb7a2b4bb",
+      "head_tree": "6507cf0bdd4ea7a48900bce5cb16077825abd913",
+      "run": 50251088602,
+      "job": 154986356544,
+      "artifact": 17205973622,
+      "bytes": 265315,
+      "zip_sha256": "7ec7dcaab793270bee9a0f299ecff6df8b4c9b4e1ff9a3e6253eef713e68cc3a",
+      "members": 29
+    },
+    "s2": {
+      "head": "4b2ae0caf2a5800130fff16d6c59fca684fb0d4e",
+      "head_tree": "a53c22e03324e1649c185a14c763fba40d17a350",
+      "run": 50252491764,
+      "job": 154991011089,
+      "artifact": 17207816425,
+      "bytes": 2928685,
+      "zip_sha256": "f2a696c189aacc10295b0016723458bf02509d9b9095a95706599ebff6bf72f3",
+      "members": 34
+    },
+    "i2": {
+      "head": "8e57ea0a602d9d67cf8d1edd8950ef7c345f8f44",
+      "head_tree": "ec41abf9f771be8f14ba7f78ad8a0818eedce0b2",
+      "run": 50254099136,
+      "job": 154996282133,
+      "artifact": 17207409529,
+      "bytes": 5820302,
+      "zip_sha256": "dd4793ff1f92bfc73de7b04d57ac9654b29aace38e6398e57982f75c2d390087",
+      "members": 37
+    },
+    "f": {
+      "head": "3f905ea960260001d7b498cb2e1f4e1d955c8a77",
+      "head_tree": "bfedff28e0686efde0f75a537b0917f624e3126c",
+      "run": 50255428404,
+      "job": 155000665513,
+      "artifact": 17207712950,
+      "bytes": 3089445,
+      "zip_sha256": "0bcf097b33a928b2f49155e65c62d0f2f4cca1934c235063b81f5718c81fad60",
+      "members": 9
+    },
+    "pub": {
+      "head": "ebda1e8bc2fd4edb2c1a735659ec93deb209250b",
+      "head_tree": "bfedff28e0686efde0f75a537b0917f624e3126c",
+      "run": 50256778036,
+      "job": 155005223303,
+      "artifact": 17209385678,
+      "bytes": 2949,
+      "zip_sha256": "cd3f222eecb725033f9eaa4916378a08e115c9598a15a02845205653ebcc3e1a",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000451899,
+  "independent_runner": 1000451926,
+  "completion_job": 155007435044,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "7c093ab3601fbe21f79c7a6cd9ff4c92fe2c0effed8940b6b4b7fa1d980bab77"
+    },
+    "f": {
+      "receipt.json": "ba6f0e67c5195ff577f6c7b8157fa914fcf97b4f221ac077484244c78482ca1f"
+    },
+    "pub": {
+      "published-receipt.json": "5a14492972311a134b394628d94340bae87c207667eed6d9b33378dfdac5d792",
+      "verified-receipt.json": "eea0a37fd486273a6745bbe260d0328eb18eea92915e0bf95da633d73704dbe0"
+    }
+  },
+  "olean": "aa38bfb5e70efeaacef0c084fe7dfb5218e5abecb44ea5c45972e0191c97e4b3",
+  "formal_job": 155000665513,
+  "failure": "R1 local projection, measurability and inverse transport failed in Lean MCP. R2 preserved all seven theorem statements.",
+  "independent_files": 36,
+  "scope": "Finite heat-bath translation intertwining and strong-coupling infinite L2 translation covariance with centered gauge membership equivalence. No physical time identification."
+}
