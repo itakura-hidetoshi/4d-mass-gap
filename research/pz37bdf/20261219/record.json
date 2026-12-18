@@ -1,0 +1,169 @@
+{
+  "stage": "BDF R2",
+  "canonical": "2c5b6e66e889148cb163d2f5f3fade02c47cbaa3",
+  "tree": "9e011f928420f38b266d0006bc7305c5129bcde1",
+  "math_tree": "249db8ccaaf696922e2be0dd0a1cf6242c8fdf5c",
+  "prior_root": "0504f30828c83e66c5fd2acb05aa9548fce38668",
+  "formal_pr": 8067,
+  "test_merge": "563d02a1fd80b3cf28f8db8e5f7229f73970b96a",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSelfAdjointTimeTranslationV5_PZ37BDF.lean",
+  "source_blob": "457471a834b332793f8edd819e251fdb23c93c1c",
+  "source_sha256": "d585eb0b05cfc465b0fa81a82872652f128517ad35ca6d0a31af3b6af7445b24",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_adjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_vacuum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8064,
+    8065,
+    8066
+  ],
+  "archives": {
+    "s1": {
+      "head": "ad7900b71d5c1074aee869158055f703e775b1c3",
+      "head_tree": "0c8cbc1eaf875737e3f7ec1d2390c0be55742d5e",
+      "run": 50396930577,
+      "job": 155489214950,
+      "artifact": 17270208273,
+      "bytes": 259264,
+      "zip_sha256": "235e2182db7ae40ab8d9b06d1b1a6f4d6c23fb28403482e0200d1a67dfe4b12c",
+      "runner_id": 1000452248,
+      "members": 29
+    },
+    "s2": {
+      "head": "fd320b2769757fd26799126368e7ae344de77de5",
+      "head_tree": "b26284db5b27fdbc7f96cd5ea57d419be4306371",
+      "run": 50398142101,
+      "job": 155493324472,
+      "artifact": 17271944361,
+      "bytes": 1164095,
+      "zip_sha256": "5839faf2ae188a30e20441399dab30d581ad61360b5ba465becfe51bcec4777f",
+      "runner_id": 1000452250,
+      "members": 34
+    },
+    "i2": {
+      "head": "56e3de032eb8e0a88370916c726a94df4b369da3",
+      "head_tree": "45e854b00e158f695660ec9302acb90d44b027f9",
+      "run": 50399593698,
+      "job": 155498314162,
+      "artifact": 17271468926,
+      "bytes": 2316789,
+      "zip_sha256": "3ee2dd505c73dc0acce0747c191bde3050f300ee19ea9f24ee40b00a6177dd5d",
+      "runner_id": 1000452253,
+      "members": 38
+    },
+    "f": {
+      "head": "2a80a7318bb3630ab41af909e1453baf6a76e80d",
+      "head_tree": "9e011f928420f38b266d0006bc7305c5129bcde1",
+      "run": 50400736811,
+      "job": 155502238029,
+      "artifact": 17272652748,
+      "bytes": 1252189,
+      "zip_sha256": "2cc73c8fc8c375a2a4cb515fef0cc0c50048c5273f0ed19ae51fec7a46ad9612",
+      "runner_id": 1000452255,
+      "members": 9
+    },
+    "pub": {
+      "head": "2c5b6e66e889148cb163d2f5f3fade02c47cbaa3",
+      "head_tree": "9e011f928420f38b266d0006bc7305c5129bcde1",
+      "run": 50401738044,
+      "job": 155505696822,
+      "artifact": 17273681580,
+      "bytes": 2946,
+      "zip_sha256": "8f4ae08e0b0d376b277de1d53e0663ccd059252d10f6ed5d4bc2dfb21562fae3",
+      "runner_id": 1000452263,
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452250,
+  "independent_runner": 1000452253,
+  "completion_job": 155507839773,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "e4c3899168ab6d897c50092961679e0b4063f88da16e3b205550129e98380ed8"
+    },
+    "f": {
+      "receipt.json": "c71465b3cd1d690553b351984311d798a79fdf8e8fc2b7cbb9be644c88c049bb"
+    },
+    "pub": {
+      "verified-receipt.json": "69a55e43e74c08f44603af906a5af59bedb6fc3f5ef29d1b7f65505cc3553235",
+      "published-receipt.json": "5f908dbe7501eda9c2a0ca0ac55f691a90ed4e7a938696e3741ea0e1e243144c"
+    }
+  },
+  "olean": "eca59a9349cb91283799b0cc87abc6ccd2b38e98558516ed1dc612e7ff0d465c",
+  "formal_job": 155502238029,
+  "independent_files": 37,
+  "scope": "Unique self-adjoint OS time translation, invariant vacuum complement and two-step quadratic positivity",
+  "failure": {
+    "1": {
+      "status": "MCP_OBSTRUCTION",
+      "diagnostics": [
+        {
+          "column": 16,
+          "lean_tags": null,
+          "line": 151,
+          "message": "unexpected token 'K'; expected '(', '_' or identifier",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 12,
+          "lean_tags": null,
+          "line": 197,
+          "message": "unexpected token 'K'; expected '(', '_' or identifier",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 219,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_vacuum`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 221,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDF_joint`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ]
+    }
+  }
+}
