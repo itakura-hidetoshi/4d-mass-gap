@@ -1,0 +1,137 @@
+{
+  "stage": "PZ37BDD_R3",
+  "canonical": "386ea4f6e78d0ad1bf94af1d9e45eb1971d2a513",
+  "tree": "2d69124f74b8f6cd843f760e91c74ded9ebf0edf",
+  "math_tree": "e5293a3bab853adab0971bc37765eef1d9d95fb0",
+  "prior_root": "2ce04c9ad9dd08efba399b3c3cbc2bdd9d378fc9",
+  "formal_pr": 8057,
+  "test_merge": "fd1d3327b91b499c57bbaeb75319fa54094168b4",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPositiveQuotientV5_PZ37BDD.lean",
+  "source_blob": "a8246576373a9dad41161b13a289a6b231eacc0a",
+  "source_sha256": "5ba5fb4eebc1677fdc046e1f93bb8698fbd80ea41ecdaedb42710faf9aedc3d6",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_schwarz": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_radical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_spatial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDD_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8053,
+    8054,
+    8055,
+    8056
+  ],
+  "archives": {
+    "s1": {
+      "head": "bb2520dfd79ab60f44cbd8213b7252faac434560",
+      "head_tree": "ea0af7b50d3c659e118a8d12681e58fd8c11c5f0",
+      "run": 50310163617,
+      "job": 155186105428,
+      "artifact": 17234314911,
+      "bytes": 262149,
+      "zip_sha256": "baeba06f7a452da96aaabf7cbca7b6c0b96705317940e0450aba4d4e31b19509",
+      "members": 42
+    },
+    "s2": {
+      "head": "f8e398ab4292e96956a40b5ab0a2f7f81aff9c5f",
+      "head_tree": "fd99358507aea2a61d0bf3e19eebcf1b472ac79f",
+      "run": 50317194739,
+      "job": 155210252171,
+      "artifact": 17234599868,
+      "bytes": 259904,
+      "zip_sha256": "429466849825fc028a019e3c391f8b72cbcec09e89901fa161506905457ffa85",
+      "members": 29
+    },
+    "s3": {
+      "head": "34c615106fa0258d61ae54c4d241b4cc3d81f2fb",
+      "head_tree": "a5ebe2e363928c81dd743ef7d7552704016df532",
+      "run": 50319036583,
+      "job": 155216669416,
+      "artifact": 17238170901,
+      "bytes": 1999579,
+      "zip_sha256": "0224fb2e29d54904da56aa97cdb637c60f7652a9fa987865f9c261d1b92a778a",
+      "members": 33
+    },
+    "i3": {
+      "head": "3fbcca0119c89b2489759365f08117910180d244",
+      "head_tree": "27634e3cc8e6470507c6108349dabd6fc13a02c4",
+      "run": 50320860534,
+      "job": 155223052343,
+      "artifact": 17238163140,
+      "bytes": 3982682,
+      "zip_sha256": "0ff0bb84d2caa2b3a6d011b08ae718facc37424ad1703baf1618fad535486b0d",
+      "members": 37
+    },
+    "f": {
+      "head": "117d7c3713000fcb0bccb625aa464c3932e0f36b",
+      "head_tree": "2d69124f74b8f6cd843f760e91c74ded9ebf0edf",
+      "run": 50322725498,
+      "job": 155229513359,
+      "artifact": 17237398742,
+      "bytes": 2083486,
+      "zip_sha256": "dd8d658acf39d7be08bdac5e2ffa2063b78e91484a3a41497d013195cf8fc6ee",
+      "members": 9
+    },
+    "pub": {
+      "head": "386ea4f6e78d0ad1bf94af1d9e45eb1971d2a513",
+      "head_tree": "2d69124f74b8f6cd843f760e91c74ded9ebf0edf",
+      "run": 50324062188,
+      "job": 155234184247,
+      "artifact": 17240235400,
+      "bytes": 2932,
+      "zip_sha256": "3f4aa038f4c2d8cb42731dc885f5a5ba9c86ba420d6d710821ff66effdda5431",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452178,
+  "independent_runner": 1000452195,
+  "completion_job": 155238268025,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "6911a71a9c28fc0f488f02bca05cf80a5915d7f28d303d57e76a3eaaba0c9a01"
+    },
+    "f": {
+      "receipt.json": "302dd2916123043f7bb3f938efd1ab215c52763ad17a38ace3734e4a2077f8e9"
+    },
+    "pub": {
+      "verified-receipt.json": "9e79f5702177831bfe934427ecdc88c21c9b7b1eb50033f762a90363752ea90e",
+      "published-receipt.json": "601188a04936df5241dcab01342dce8d33ac872c95371f5319942005cf6d9b5b"
+    }
+  },
+  "olean": "e6aa59634f27ad97d1738f0b54fae2906c04b5da969b4d80cc29a836fff7e4d5",
+  "formal_job": 155229513359,
+  "failure": "R1 reached 16 partial observations in the spatial proof, with no terminal diagnostics. Direct evaluation was not called. R2 makes the continuous composition and image explicit and locally tightens the spatial proof heartbeat bound.\nR2 completed with a unification timeout at apply hl. R3 supplies both configurations to the locality lemmas and the centered function to the integral identity, retaining the tighter budget and all statements.",
+  "independent_files": 36,
+  "scope": "Real nonnegative-time local continuous observables. Site OS form, symmetry, positivity, Cauchy-Schwarz, null space and positive definite quotient. No transfer or physical spectral claim."
+}
