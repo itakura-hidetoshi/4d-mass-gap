@@ -1,0 +1,153 @@
+{
+  "stage": "BDO R2",
+  "canonical": "d580a84d7bb9e83e4137f51c9e8cf02b788bcbf1",
+  "tree": "a43e06d06356f066164ccd62af9fcc3350f7d35b",
+  "math_tree": "8088265ec04e7d95dbd2f0a8accfe9b4b913c565",
+  "prior_root": "3e8f1926516ecf5684be8646453c7fffee1c363f",
+  "formal_pr": 8109,
+  "test_merge": "4747da95c99430ebf51e48b99e28fcae00cf6892",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSVacuumDirectSumGapV5_PZ37BDO.lean",
+  "source_blob": "76457a2eca7268fcd9a4ec2b01c27d04fbb9d2ab",
+  "source_sha256": "625a93c5cc5a2f23c2e7dd14c684b269bf4f7f1a4c0155b28b001407b3163e3c",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_adjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_vacuum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDO_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8106,
+    8107,
+    8108
+  ],
+  "archives": {
+    "s1": {
+      "head": "7bd8b7bb72f9a403acf926165677d726cf961355",
+      "head_tree": "c643dd404ffaabb538d25c0d38ccaa14ec7cf6f3",
+      "run": 50463412640,
+      "job": 155707935195,
+      "runner_id": 1000452645,
+      "artifact": 17299553683,
+      "bytes": 269998,
+      "zip_sha256": "cf550a894087bfab59bf002ced136063b8015ac8cb085566bc6d4f20fe3d95d9",
+      "conclusion": "failure",
+      "members": 29
+    },
+    "s2": {
+      "head": "bfdf3ab43b07908f9d7f635b17fe6ef47b67744f",
+      "head_tree": "2d32f1af5bb8e521c4c1ebbc69bc580c26ca3b94",
+      "run": 50464185801,
+      "job": 155710363241,
+      "runner_id": 1000452649,
+      "artifact": 17300412573,
+      "bytes": 2396015,
+      "zip_sha256": "e477cafae461fd2170682c5630e353ec268b605c49526fd55a272e51d1b83faa",
+      "conclusion": "success",
+      "members": 33
+    },
+    "i2": {
+      "head": "1cedb8eac3c6d9f00b382097c9cb9187cebdc576",
+      "head_tree": "dc81bda7bbfae105a46116b4e8c824c0e5047c44",
+      "run": 50465010049,
+      "job": 155712984153,
+      "runner_id": 1000452650,
+      "artifact": 17300553784,
+      "bytes": 4765305,
+      "zip_sha256": "8e5f0f3331e9644c7bb9929423f470c47b7fe441f84a0f7e2b18e8afdfebf0b6",
+      "conclusion": "success",
+      "members": 37
+    },
+    "f": {
+      "head": "50d921ad6d19b0337ed54ff8392be0fc15e11410",
+      "head_tree": "a43e06d06356f066164ccd62af9fcc3350f7d35b",
+      "run": 50465925958,
+      "job": 155715950497,
+      "runner_id": 1000452654,
+      "artifact": 17300961998,
+      "bytes": 2482950,
+      "zip_sha256": "f10715d1d45dbdf15d2e1ae9877d91cfa3c8296717ef27a9b02446d6c2358754",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "d580a84d7bb9e83e4137f51c9e8cf02b788bcbf1",
+      "head_tree": "a43e06d06356f066164ccd62af9fcc3350f7d35b",
+      "run": 50466646629,
+      "job": 155718171903,
+      "runner_id": 1000452657,
+      "artifact": 17300893386,
+      "bytes": 2983,
+      "zip_sha256": "690566e82103e070ace2e9db39820133f532e90e79a182406fc99647774a7099",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452649,
+  "independent_runner": 1000452650,
+  "completion_job": 155719919324,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "39ff277749d83504c9d8b833faa26d13426c0300333ae6b9598c8031c2fe9aa8",
+      "parent-history-receipt.json": "92620d647d9d7f6b39e486e9440d2e6dbba52f762368a8b18f3a012eadcca129",
+      "publication-receipt.json": "955aabbe5d3b6adad058b0209dcb788cfb11ee7ece110aaaa6ab2aea09c9211d",
+      "sandbox-r2-receipt.json": "2e026c48f08627f3207d7a45ef9f006e8c590f1811eb782076a53736fec8b934"
+    },
+    "f": {
+      "receipt.json": "24c2ff8a6899197af22df9f488a5e88f3d80194465bdcd5ab510b09ebf819102"
+    },
+    "pub": {
+      "verified-receipt.json": "22117cb10e919883ee49a92a9d70549494c5c53d9635e08593e01842f97a0d18",
+      "published-receipt.json": "7a5f602f602186115ec9fae7e7ae08009f71821103f6cea48774fe8c2dbea464"
+    }
+  },
+  "olean": "ddceafb5729d4d7c1ba0d92e24a600c0b1d2560625f6b3ff87303d992e7ded06",
+  "formal_job": 155715950497,
+  "independent_files": 36,
+  "scope": "Vacuum direct sum and real spectral gap"
+}
