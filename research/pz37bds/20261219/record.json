@@ -1,0 +1,141 @@
+{
+  "stage": "BDS R3",
+  "canonical": "99babaf782298a6f8f515574dc5a2b61b7ff7845",
+  "tree": "a8a655ba20774e3c808ee5b402188fb819c16c85",
+  "math_tree": "707ea3bb79dcacfa98c05ba1ebd266a94ad6f1ee",
+  "prior_root": "dccc643959dcb92a281440967ba814ba774afebd",
+  "formal_pr": 8131,
+  "test_merge": "71a544ed6c73ee4e6c71506373c2b14867ba37f3",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalComplexificationV5_PZ37BDS.lean",
+  "source_blob": "63ecae701b5b165794300cd9c27909956bf7c55e",
+  "source_sha256": "92134b6a40a2b4772229c889ac4f208c03bac8410902de1f11eacce5ef4e7762",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_complex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_scalar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8127,
+    8128,
+    8129,
+    8130
+  ],
+  "archives": {
+    "s1": {
+      "head": "92e4a3839bfeba58dc1cbc98c09707ddd0e75692",
+      "run": 50494634517,
+      "job": 155804604502,
+      "artifact": 17312533029,
+      "bytes": 268896,
+      "zip_sha256": "5806bb43921e6ae0ef074813329d170a22d6f5227866926d9340408aa8e3cdc9",
+      "conclusion": "failure",
+      "members": 30
+    },
+    "s2": {
+      "head": "2c9e2ce025bddf9c5982e0cf7a4586cde6e7685f",
+      "run": 50495471698,
+      "job": 155807163781,
+      "artifact": 17312544648,
+      "bytes": 264758,
+      "zip_sha256": "0c0947811d73ff11aa9ee44c62f42660179fb983caea0a3b621bc32df951cdf5",
+      "conclusion": "failure",
+      "members": 30
+    },
+    "s3": {
+      "head": "365375a48a85486bb49074430d624a2695253f99",
+      "run": 50496280527,
+      "job": 155809615756,
+      "artifact": 17313098401,
+      "bytes": 4825987,
+      "zip_sha256": "8249f883683f5ef9612ecc057f282ddc7ae2f66ef0a650a273bb3bcf5df6c8a7",
+      "conclusion": "success",
+      "members": 35
+    },
+    "i3": {
+      "head": "b51429bd8a1b79d854dd5af3e76b2163e1bd24dc",
+      "run": 50497347170,
+      "job": 155812828167,
+      "artifact": 17313208615,
+      "bytes": 9599295,
+      "zip_sha256": "17f27687de30a1a2eac6beaf421c488fe7892e6511ea28b88e889bbb4530b7b4",
+      "conclusion": "success",
+      "members": 39
+    },
+    "f": {
+      "head": "4d709daf3c792acb790155675d75523c169edf14",
+      "run": 50498418273,
+      "job": 155816086762,
+      "artifact": 17313219512,
+      "bytes": 4942343,
+      "zip_sha256": "a119bffd248dea4292a632369e4f3a74e2e3d0afbeeafbdb40f592ba3a699401",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "99babaf782298a6f8f515574dc5a2b61b7ff7845",
+      "run": 50499081306,
+      "job": 155818209739,
+      "artifact": 17314535791,
+      "bytes": 2897,
+      "zip_sha256": "a6f1a6fe19004b5a067a1eee47f783fefcd56b4a2d94aaca90f9a6b0d0c625e5",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452840,
+  "independent_runner": 1000452842,
+  "completion_job": 155819509928,
+  "receipt_hashes": {
+    "i3": {
+      "BDS/BDSR3A0/receipt.json": "95b267b956df2d5991fa3c197e4855b2a20e9238699d3a4d3fd49cdd9d47ad02",
+      "GREEN/receipt.json": "3f02207b3c6bcdaf3b063cf44e539ad898db407efe69c44b476cffb8d197f075",
+      "independent-receipt.json": "3fc343bd0559d8f779c5e1d12e2558cf00f19ab72b1a35a41040ad24668e474c",
+      "parent-history-receipt.json": "7b5effd4c26d4d31299d828e32aec2e419fe55f6545d6d31c6eb538167a0e2d9",
+      "publication-receipt.json": "b7c3dbb4bd8060b58d65accf7e97d063c2d6e5cb560c870d1490509b1a800fb7",
+      "sandbox-r3-receipt.json": "95900e5767915726ee471797d0cdf1a9b4f9e0b52f5b6940e6c972f7edd95765"
+    },
+    "f": {
+      "receipt.json": "fa1fa7478c8e2a9ce288c322e51e3467d1b9cc1625ab1eabf4cd8aebdb0f7eb4"
+    },
+    "pub": {
+      "verified-receipt.json": "4939137e2dca2a5c78e7deba9b60459e96480c97bdda3b69b7a53fb2ff80f899",
+      "published-receipt.json": "c1c83897b2b94df93126c83446cf5c809a35660c95f01c384a9bbb28fa39ec9e"
+    }
+  },
+  "olean": "483d88d4a6787ca28b0d5668139e9d8e6187b562a43117be796f52f6789d8888",
+  "formal_job": 155816086762,
+  "independent_files": 38,
+  "scope": [
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_complex",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_inner",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_joint",
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDS_scalar"
+  ],
+  "repairs": [
+    "R1 conjugation rewrite direction, WithLp eta and unused simp argument",
+    "R2 unreachable ring and unnecessary sequencing",
+    "R3 no change to four statements, notation or evaluation budgets"
+  ],
+  "deferred": [
+    "complex Hamiltonian spectrum",
+    "one-step positivity",
+    "continuum limit"
+  ]
+}
