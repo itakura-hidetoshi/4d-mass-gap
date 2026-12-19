@@ -1,0 +1,312 @@
+{
+  "stage": "BDI R2",
+  "canonical": "fb49329426d7ed42f2afece1280026f73107dbe8",
+  "tree": "4d1a97e0bfefe12bc69a1af54a5e8d87d4c3a53f",
+  "math_tree": "da12841f32f948b2f3eca0e9af1ac14803a7792b",
+  "prior_root": "e6dd269c1841d57dfe684e9d282b91a8e22caa2c",
+  "formal_pr": 8080,
+  "test_merge": "c0c2fdd2b57bd5cda717f80eaba40ae18a28d529",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpatialPlaquetteCorrelationV5_PZ37BDI.lean",
+  "source_blob": "af057c1149cccbb7df04aef284e12c105b302bf7",
+  "source_sha256": "a1bfd3ae4a3daac76b5ab4b14eaec3bb5696712330dc865d39864fd2785f8a34",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_collapse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_detect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_dlr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_mixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_spatial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_translate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_vanish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDI_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8077,
+    8078,
+    8079
+  ],
+  "archives": {
+    "s1": {
+      "head": "3577cba9b7c48df6b1f5151eb8676115b3521c38",
+      "head_tree": "7dc5a4b1f56b60d45f7593b4abb8705393ca4d23",
+      "run": 50416575584,
+      "job": 155556018432,
+      "artifact": 17278394888,
+      "bytes": 266876,
+      "zip_sha256": "d3d8ebb25ac7e753844a779b55859b748ce052bacca7de98e4bf7a7f76a50bdb",
+      "runner_id": 1000452367,
+      "members": 28
+    },
+    "s2": {
+      "head": "ab93b965c0308e34027240a3b8f44dac12b28e2b",
+      "head_tree": "11dd585880214637f56be5b5b23f873b078ea088",
+      "run": 50417614695,
+      "job": 155559560342,
+      "artifact": 17280637560,
+      "bytes": 2915073,
+      "zip_sha256": "2c69cda30039447ff214972f5ec3f2543df29b5b398a5942d5644d4f0084e6c5",
+      "runner_id": 1000452369,
+      "members": 33
+    },
+    "i2": {
+      "head": "72a2f1294b4949738178c917c60ee3de4105820d",
+      "head_tree": "836feb066b419e54be64babb8a0681848e63f55a",
+      "run": 50418671850,
+      "job": 155563146583,
+      "artifact": 17281187256,
+      "bytes": 5801591,
+      "zip_sha256": "a26b7a074f6dadab3ac6074250d3987c61d4925cbd0b8a295f17d84e5936d95b",
+      "runner_id": 1000452386,
+      "members": 37
+    },
+    "f": {
+      "head": "76af88c9763526c3afa00556813e0c06169e3a6f",
+      "head_tree": "4d1a97e0bfefe12bc69a1af54a5e8d87d4c3a53f",
+      "run": 50419825584,
+      "job": 155567048418,
+      "artifact": 17281516303,
+      "bytes": 3030328,
+      "zip_sha256": "95d3302e6872c93a2eea0d329d0252e2397cc5c28a9fb3ba66444e562368063e",
+      "runner_id": 1000452389,
+      "members": 9
+    },
+    "pub": {
+      "head": "fb49329426d7ed42f2afece1280026f73107dbe8",
+      "head_tree": "4d1a97e0bfefe12bc69a1af54a5e8d87d4c3a53f",
+      "run": 50420772381,
+      "job": 155570251609,
+      "artifact": 17282210500,
+      "bytes": 3029,
+      "zip_sha256": "369d1e22288ea090291958fc321b4d46a28977310e24f608431e31b6d0facb51",
+      "runner_id": 1000452392,
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452369,
+  "independent_runner": 1000452386,
+  "completion_job": 155571747200,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "5b5aa7444a3c1968c33bd6dc740650dc066295eb239a79672118f5f7b6dcdbf0"
+    },
+    "f": {
+      "receipt.json": "a553f6df8f76ceab8da8bae8e6d85c0f11c766d7d5880bc6af2a597803107304"
+    },
+    "pub": {
+      "verified-receipt.json": "a0a5f75e472e3a6149c8362f8da59a036d5c247d299e286c8d40b8b77393ae96",
+      "published-receipt.json": "c82430d9a7a3bdb14a07cf5a9751ed6cdd46e0787a463d0c13a6bc1bab76ca90"
+    }
+  },
+  "olean": "be7a839c7a396317cd86844f077ed430ed9d3fb672d6200aeba3170a49d34f94",
+  "formal_job": 155567048418,
+  "independent_files": 36,
+  "scope": "Spatial plaquette two-step correlation and zero coupling collapse. Strict positivity conditional on a four-link moment. No unconditional excitation or full Hamiltonian claim.",
+  "failure": {
+    "1": {
+      "status": "MCP_OBSTRUCTION",
+      "diagnostics": [
+        {
+          "column": 26,
+          "lean_tags": null,
+          "line": 130,
+          "message": "no macro or `[quot_precheck]` instance for syntax kind `Lean.Parser.Term.forall` found\n  ∀ (E : Finset IE), p4Q2PZ37AYY_singleKernel b E ∘ₘ μ = μ\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 137,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 139,
+          "message": "unsolved goals\nbeta : ℝ\nμ : Measure (IE → ↥G)\ninst✝ : IsProbabilityMeasure μ\nhi : sorry\nE : Finset IE\nf : (IE → ↥G) → ℝ\nhf : Continuous f\n⊢ Integrable f (⇑(p4Q2PZ37AYY_singleKernel beta E) ∘ₘ μ)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 48,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 138,
+          "message": "unsolved goals\nbeta : ℝ\nμ : Measure (IE → ↥G)\ninst✝ : IsProbabilityMeasure μ\nhi : sorry\nE : Finset IE\nf : (IE → ↥G) → ℝ\nhf : Continuous f\nh : ∫ (U : IE → ↥G), f U ∂⇑(p4Q2PZ37AYY_singleKernel beta E) ∘ₘ μ = ∫ (A : IE → ↥G), p4Q2PZ37AZF_refresh beta E f A ∂μ\n⊢ ∫ (U : IE → ↥G), f U ∂μ = ∫ (U : IE → ↥G), Cond beta E f U ∂μ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 156,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 160,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ∫ (U : IE → ↥G), (f * g) U ∂μ\nin the target expression\n  ∫ (U : IE → ↥G), f U * g U ∂μ = (∫ (U : IE → ↥G), f U ∂μ) * ∫ (U : IE → ↥G), g U ∂μ\n\nμ : Measure (IE → ↥G)\ninst✝ : IsProbabilityMeasure μ\nhi : sorry\nE : Finset IE\nf g : (IE → ↥G) → ℝ\nhf : Continuous f\nhg : Continuous g\nhl : Local E f\nout : ∀ (U : IE → ↥G) (x : ↥E → ↥G), g (Patch E U x) = g U\n⊢ ∫ (U : IE → ↥G), f U * g U ∂μ = (∫ (U : IE → ↥G), f U ∂μ) * ∫ (U : IE → ↥G), g U ∂μ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 197,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 206,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 216,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 253,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 11,
+          "lean_tags": null,
+          "line": 275,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 279,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ∫ (U : IE → ↥G), (g * y) U ∂μ\nin the target expression\n  c * ∫ (U : IE → ↥G), y U ^ 2 ∂μ ≤ ∫ (U : IE → ↥G), g U * y U ∂μ\n\nbeta : ℝ\nμ : Measure (IE → ↥G)\ninst✝ : IsProbabilityMeasure μ\nhi : sorry\nE : Finset IE\ng y : (IE → ↥G) → ℝ\nhg : Continuous g\nhy : Continuous y\nout : ∀ (U : IE → ↥G) (x : ↥E → ↥G), y (Patch E U x) = y U\nc : ℝ\nbound : ∀ (U : IE → ↥G), c * y U ^ 2 ≤ Cond beta E g U * y U\n⊢ c * ∫ (U : IE → ↥G), y U ^ 2 ∂μ ≤ ∫ (U : IE → ↥G), g U * y U ∂μ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 54,
+          "lean_tags": null,
+          "line": 297,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 79,
+          "lean_tags": null,
+          "line": 316,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 335,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 16,
+          "lean_tags": null,
+          "line": 361,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 16,
+          "lean_tags": null,
+          "line": 366,
+          "message": "elaboration function for `_private.codeai_candidates.BDINativeR1.BDIR1A0.Candidate.0.MGAP4D.MathlibAnalytic.termLaw` has not been implemented\n  Law",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ]
+    }
+  }
+}
