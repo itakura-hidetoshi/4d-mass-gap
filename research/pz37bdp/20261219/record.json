@@ -1,0 +1,182 @@
+{
+  "stage": "BDP R3",
+  "canonical": "95eb543d25dc48ac75b6c1f14db59ee55c648137",
+  "tree": "37c1bfa8e1ce3350c3d76812ffa6b6724ade5284",
+  "math_tree": "7dce9ab66c77ec0cec90bd6049f16edf0e5cc0ab",
+  "prior_root": "d580a84d7bb9e83e4137f51c9e8cf02b788bcbf1",
+  "formal_pr": 8114,
+  "test_merge": "b31e88110681333789541c2742283eef9b105862",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalHilbertSemigroupV5_PZ37BDP.lean",
+  "source_blob": "9649cf3635675f1408903944b81f7e1fa76ab0c3",
+  "source_sha256": "4c90881781be899714311fb715c2e8d96c0576a4d586011829c810790f0cd5e1",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_evolution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_scalar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_strong": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDP_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8110,
+    8111,
+    8112,
+    8113
+  ],
+  "archives": {
+    "s1": {
+      "head": "9900f8d32b683eb4d4d678d233e294f41bff0447",
+      "head_tree": "e8cafd63f1a96d0b73b7f73949f5fb45919989fa",
+      "run": 50469361860,
+      "job": 155726621637,
+      "runner_id": 1000452681,
+      "artifact": 17303125213,
+      "bytes": 268719,
+      "zip_sha256": "12ded4eab48d2d966868ad7511fe17c3e8b55d24523282fefe2716edee67c5d8",
+      "conclusion": "failure",
+      "members": 27,
+      "revision": "r1",
+      "source_blob": "be546e55a3c49bccf66986c6a2c931df64d60328"
+    },
+    "s2": {
+      "head": "c03297099126e970be6439a94e0845dc0cc13223",
+      "head_tree": "004688dc5fb98f12abf7b2a0efe9c292a2f75816",
+      "run": 50470127055,
+      "job": 155729051338,
+      "runner_id": 1000452683,
+      "artifact": 17302906559,
+      "bytes": 9817138,
+      "zip_sha256": "954145dd457ab6103a160654146d5b692582a68bdc65f6d9c3087c0546787aec",
+      "conclusion": "failure",
+      "members": 7,
+      "revision": "r2",
+      "source_blob": "9649cf3635675f1408903944b81f7e1fa76ab0c3"
+    },
+    "s3": {
+      "head": "e8277de07d308384ac8e381847a5d34ab5988bbb",
+      "head_tree": "2fcf475be1b6315efa805803163887683f91d960",
+      "run": 50470250320,
+      "job": 155729456944,
+      "runner_id": 1000452684,
+      "artifact": 17302274123,
+      "bytes": 4399393,
+      "zip_sha256": "7e1bf5bc9c5599de424b77e7c876773cec8ed07e6af40a0b4c04e383d5108832",
+      "conclusion": "success",
+      "members": 34,
+      "revision": "r3",
+      "source_blob": "9649cf3635675f1408903944b81f7e1fa76ab0c3"
+    },
+    "i3": {
+      "head": "047b552082dac41af09de547007c18407b771cda",
+      "head_tree": "2cf48e29d0242831feb2b75c2da1479014ffb13b",
+      "run": 50471491349,
+      "job": 155733368387,
+      "runner_id": 1000452688,
+      "artifact": 17304230159,
+      "bytes": 8746936,
+      "zip_sha256": "f5db6342d986502fd0f194356cd0e1593b88b42ac8bd326740f9920a92c619ad",
+      "conclusion": "success",
+      "members": 39
+    },
+    "f": {
+      "head": "2dda163bf8f26bb986d3f200c4f989634eb55fe0",
+      "head_tree": "37c1bfa8e1ce3350c3d76812ffa6b6724ade5284",
+      "run": 50472738388,
+      "job": 155737295828,
+      "runner_id": 1000452694,
+      "artifact": 17303454351,
+      "bytes": 4482712,
+      "zip_sha256": "d01ccc80dea56b250b609e016aaba7904c3daa4e4aa620b3c917376c2ec11033",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "95eb543d25dc48ac75b6c1f14db59ee55c648137",
+      "head_tree": "37c1bfa8e1ce3350c3d76812ffa6b6724ade5284",
+      "run": 50473517918,
+      "job": 155739731647,
+      "runner_id": 1000452697,
+      "artifact": 17304710354,
+      "bytes": 2966,
+      "zip_sha256": "a60cbc77b8a83cd10f864dd10ab02eb931b8e92e5ef4c56f5769818ab6f2e57f",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452684,
+  "independent_runner": 1000452688,
+  "completion_job": 155741223146,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "3d78bd33951cdd1c563664af9be8d2c89a9bf438925422aaa23293f9495fd938",
+      "parent-history-receipt.json": "863e9d0f9780849126fa84d3f92bf23c50f2d4a14e8d700c2a8cd633c4c227c1",
+      "publication-receipt.json": "2e231f7902a022a4200c7fcf3e1635a6a4a872ff5ddbb8473da0540b9d499f01",
+      "sandbox-r3-receipt.json": "d90593aa26b48b77cfd96729fab6ed90197c73da286b3532d5561eef31258a8c"
+    },
+    "f": {
+      "receipt.json": "400985ce77a165f5a229608246d4bdcc616b7d54716061145054a631f6f4888c"
+    },
+    "pub": {
+      "verified-receipt.json": "19f88947df032f3a31474e6bcf163c32a82cc22c0aee44d3687b35e8bd82c57e",
+      "published-receipt.json": "d88ed891aa0e10b26d259c01c1d83118a18a4945227f62aa8ebc7c76d201b305"
+    }
+  },
+  "olean": "dacae635bc38dc9d00ba98452b5c6fb920966112965a860d51d28b452d9911bd",
+  "formal_job": 155737295828,
+  "independent_files": 38,
+  "scope": "Closed physical Hilbert sum, strongly continuous positive contraction semigroup, two-step recovery and exponential decay on the vacuum complement",
+  "repair_notes": [
+    "R1 to R2: unchanged theorem statements. Set.range replaces ambiguous Set coercion. sameRange checked by rfl.",
+    "R2 stopped before Lean. R3 restores original BDO notation check and binds all nested parent archives."
+  ],
+  "deferred": [
+    "generator identification",
+    "one-step positivity",
+    "complex spectrum",
+    "continuum limit"
+  ]
+}
