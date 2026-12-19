@@ -1,0 +1,431 @@
+{
+  "stage": "BDH R3",
+  "canonical": "e6dd269c1841d57dfe684e9d282b91a8e22caa2c",
+  "tree": "fb6397a92aaf0eee51517285875fd2dd20da5838",
+  "math_tree": "667cae6498f976d8bca586f3378f1abcc6e95b79",
+  "prior_root": "512e0229aa51a730ed72ea097b2e5cbb3bcfed9c",
+  "formal_pr": 8076,
+  "test_merge": "20fb2cb9d0a04e546a8faaae79ada31dccb5c820",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSTransferKernelLogDomainV5_PZ37BDH.lean",
+  "source_blob": "ef0aeb6db1d08550f6524b498f6d820ff691748a",
+  "source_sha256": "7a697f06eba9f8ddd8ec2173f578e1af9dd1407975a13bea17998a44e1349517",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_detect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_dissipation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_faithful": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_local": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_orbit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8072,
+    8073,
+    8074,
+    8075
+  ],
+  "archives": {
+    "s1": {
+      "head": "ffe2bfbd9a81118325d7d14206f025b61c837bee",
+      "head_tree": "d40ecbe43dab45222afa2cd30ee7e49588442e6d",
+      "run": 50409606244,
+      "job": 155532405466,
+      "artifact": 17277296010,
+      "bytes": 267155,
+      "zip_sha256": "97ccf87053be8aba7f6b80132a8e8cd3ee04ce3256d36ca49aac14b25451d9ab",
+      "runner_id": 1000452326,
+      "members": 28
+    },
+    "s2": {
+      "head": "75d583ad53eb3ba45a1fb03c431b978ab386535d",
+      "head_tree": "248b0bd75785d6b1fd92b1666bfca5bbcd2aaf19",
+      "run": 50410651345,
+      "job": 155535974069,
+      "artifact": 17275624769,
+      "bytes": 266567,
+      "zip_sha256": "06a2a08d3b69c73cfab8ceea4b8e45332a47e2ca286805ab5c915b691434eb8a",
+      "runner_id": 1000452328,
+      "members": 28
+    },
+    "s3": {
+      "head": "4f1de898fdd519924c3ece2e2653a2f9ebf8158c",
+      "head_tree": "dbc3ffd268c7c4090e839d708603c1f557267041",
+      "run": 50411816498,
+      "job": 155539882611,
+      "artifact": 17277088533,
+      "bytes": 1371629,
+      "zip_sha256": "38a202849d3c2fab1104b34dd50881ef003fda807c2f7d3959642d85f5d4cfa9",
+      "runner_id": 1000452337,
+      "members": 33
+    },
+    "i3": {
+      "head": "b1e950434f4aa92f2f27183cbe88e68a86eb9d94",
+      "head_tree": "4a6f98faa67b02868a595e9538c0ba4436a4ea8e",
+      "run": 50412887146,
+      "job": 155543504725,
+      "artifact": 17277897717,
+      "bytes": 2729058,
+      "zip_sha256": "6fe8f708d297c40ba5659c176f1191381fc0f89adafc42372ba2cd845a01a9b8",
+      "runner_id": 1000452339,
+      "members": 37
+    },
+    "f": {
+      "head": "ea892c412fdcbfe188bf701cbdcb5dbe88df0129",
+      "head_tree": "fb6397a92aaf0eee51517285875fd2dd20da5838",
+      "run": 50413932260,
+      "job": 155547021509,
+      "artifact": 17278551674,
+      "bytes": 1480599,
+      "zip_sha256": "bbc0d56c966b2a4c27f131a1c833e867d93883394972499b0979532e8881aff7",
+      "runner_id": 1000452340,
+      "members": 9
+    },
+    "pub": {
+      "head": "e6dd269c1841d57dfe684e9d282b91a8e22caa2c",
+      "head_tree": "fb6397a92aaf0eee51517285875fd2dd20da5838",
+      "run": 50414834080,
+      "job": 155550061560,
+      "artifact": 17279530799,
+      "bytes": 3048,
+      "zip_sha256": "987fda0f4a3d87696ea7d26d8d045d54f662e6f29d67522223cfd1167c272c26",
+      "runner_id": 1000452360,
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452337,
+  "independent_runner": 1000452339,
+  "completion_job": 155552877773,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "801402cb77fff04ec470bee879cf4de50a3aaada0c99516042eebf07e824236a"
+    },
+    "f": {
+      "receipt.json": "81f1c82ea8f306c0192eb223f322cb90d94dd5bfa7c024924a4716306f5ad182"
+    },
+    "pub": {
+      "verified-receipt.json": "e1f3c9e4fe2cfd6aac3e525e011a58018260815ea766a82b82bd153ba0c281e3",
+      "published-receipt.json": "28f69006c3ec0afbf4e81a999d48c0fb114794db248a80bb1a52841f20bb44a9"
+    }
+  },
+  "olean": "0d90103a1ea91b0c50e691b4e02b2e86a81847cc6a660e631969317a824c54fd",
+  "formal_job": 155547021509,
+  "independent_files": 36,
+  "scope": "Kernel splitting and logarithmic series domain. Conditional criterion via positive two-step centered reflected correlation. No unconditional excitation or full Hamiltonian claim.",
+  "failure": {
+    "1": {
+      "status": "MCP_OBSTRUCTION",
+      "diagnostics": [
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 125,
+          "message": "no macro or `[quot_precheck]` instance for syntax kind `Mathlib.Meta.setBuilder` found\n  {x | Summable (fun n : ℕ => (((n + 1 : ℕ) : ℝ)⁻¹) • (((1 - $P) ^ (n + 1)) x))}\nThis means we cannot eagerly check your notation/quotation for unbound identifiers; you can use `set_option quotPrecheck false` to disable this check.",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 43,
+          "lean_tags": null,
+          "line": 188,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?f * ?g) ?x\nin the target expression\n  ∑ x ∈ Finset.range m, ‖P ((R ^ x) y)‖ ^ 2 + ‖P ((R ^ m) y)‖ * ‖P ((R ^ m) y)‖ ^ 1 + ‖(R ^ (m + 1)) y‖ ^ 2 ≤ ‖y‖ ^ 2\n\ncase succ\nE : Type\ninst✝¹ : NormedAddCommGroup E\ninst✝ : NormedSpace ℝ E\nP : E →L[ℝ] E\nstep : ∀ (x : E), ‖P x‖ ^ 2 + ‖x - P x‖ ^ 2 ≤ ‖x‖ ^ 2\ny : E\nR : E →L[ℝ] E := 1 - P\nm : ℕ\nih : ∑ n ∈ Finset.range m, ‖P ((R ^ n) y)‖ ^ 2 + ‖(R ^ m) y‖ ^ 2 ≤ ‖y‖ ^ 2\n⊢ ∑ x ∈ Finset.range m, ‖P ((R ^ x) y)‖ ^ 2 + ‖P ((R ^ m) y)‖ * ‖P ((R ^ m) y)‖ ^ 1 + ‖(R ^ (m + 1)) y‖ ^ 2 ≤ ‖y‖ ^ 2",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": [
+            "unsolvedGoals"
+          ],
+          "line": 199,
+          "message": "unsolved goals\ncase succ\nE : Type\ninst✝¹ : NormedAddCommGroup E\ninst✝ : NormedSpace ℝ E\nP : E →L[ℝ] E\ny : E\nn : ℕ\nih : ((1 - P) ^ n) (P y) = P (((1 - P) ^ n) y)\n⊢ P (((1 - P) ^ n) y) - P (P (((1 - P) ^ n) y)) = P (↑1 (((1 - P) ^ n) y)) - P (P (((1 - P) ^ n) y))",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 219,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 43,
+          "lean_tags": null,
+          "line": 220,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ n\nbut this term has type\n  ?m.58\n\nNote: Expected a function because this term is being applied to the argument\n  ((B ^ 2) y)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 227,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(P)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 9,
+          "lean_tags": null,
+          "line": 228,
+          "message": "Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\nE : Type\ninst✝² : NormedAddCommGroup E\ninst✝¹ : InnerProductSpace ℝ E\ninst✝ : CompleteSpace E\nP : E →L[ℝ] E\nad : ContinuousLinearMap.adjoint P = P\n⊢ sorry",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 13,
+          "lean_tags": null,
+          "line": 255,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 27,
+          "lean_tags": null,
+          "line": 268,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 338,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 27,
+          "lean_tags": null,
+          "line": 339,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 30,
+          "lean_tags": null,
+          "line": 340,
+          "message": "elaboration function for `_private.codeai_candidates.BDHNativeR1.BDHR1A0.Candidate.0.MGAP4D.MathlibAnalytic.«termLogDomain(_)»` has not been implemented\n  LogDomain(B ^ 2)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ]
+    },
+    "2": {
+      "status": "MCP_OBSTRUCTION",
+      "diagnostics": [
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 220,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.97\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 3,
+          "lean_tags": null,
+          "line": 222,
+          "message": "Type mismatch\n  p4Q2PZ37BDH_weight (fun n => ((1 - P) ^ n) (P y)) ?m.152\nhas type\n  Summable fun n => (↑(n + 1))⁻¹ • ((1 - P) ^ (n + 1)) (P y)\nbut is expected to have type\n  (B ^ 2) y ∈ {x | Summable fun n => (↑(n + 1))⁻¹ • ?m.51}",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 7,
+          "lean_tags": null,
+          "line": 231,
+          "message": "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?v ∈ ?Kᗮ\nin the target expression\n  x ∈ ↑(↑P).kerᗮ\n\nE : Type\ninst✝² : NormedAddCommGroup E\ninst✝¹ : InnerProductSpace ℝ E\ninst✝ : CompleteSpace E\nP : E →L[ℝ] E\nad : ContinuousLinearMap.adjoint P = P\nx : E\nhx : x ∈ {x | Summable fun n => (↑(n + 1))⁻¹ • ((1 - P) ^ (n + 1)) x}\n⊢ x ∈ ↑(↑P).kerᗮ",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 13,
+          "lean_tags": null,
+          "line": 257,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.125\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 47,
+          "lean_tags": null,
+          "line": 259,
+          "message": "Application type mismatch: The argument\n  p4Q2PZ37BDH_orthogonal (B ^ 2) a\nhas type\n  {x | Summable.{0, 0} fun n => (↑(n + 1))⁻¹ • ((1 - B ^ 2) ^ (n + 1)) x} ⊆ ↑(↑(B ^ 2)).kerᗮ\nbut is expected to have type\n  {x | Summable.{u_1, 0} fun n => (↑(n + 1))⁻¹ • ?m.50} ⊆ ↑(↑(B ^ 2)).kerᗮ\nin the application\n  closure_minimal (p4Q2PZ37BDH_orthogonal (B ^ 2) a)",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 27,
+          "lean_tags": null,
+          "line": 270,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.98\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 69,
+          "lean_tags": null,
+          "line": 273,
+          "message": "Application type mismatch: The argument\n  h\nhas type\n  x ∈ {x_1 | Summable.{u_1, 0} fun n => (↑(n + 1))⁻¹ • ?m.55}\nbut is expected to have type\n  ?m.147 ∈ {x | Summable.{0, 0} fun n => (↑(n + 1))⁻¹ • ((1 - B ^ 2) ^ (n + 1)) x}\nin the application\n  p4Q2PZ37BDH_orthogonal (B ^ 2) (p4Q2PZ37BDH_square B ad).left h",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 21,
+          "lean_tags": null,
+          "line": 283,
+          "message": "Unknown identifier `p4Q2PZ37BDH_series`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 340,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.1823\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 27,
+          "lean_tags": null,
+          "line": 341,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.1846\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 30,
+          "lean_tags": null,
+          "line": 342,
+          "message": "Function expected at\n  (1 - B ^ 2) ^ (n✝ + 1)\nbut this term has type\n  ?m.1869\n\nNote: Expected a function because this term is being applied to the argument\n  x✝",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 43,
+          "lean_tags": null,
+          "line": 362,
+          "message": "Unknown identifier `p4Q2PZ37BDH_closure`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 5,
+          "lean_tags": null,
+          "line": 363,
+          "message": "Unknown identifier `p4Q2PZ37BDH_series`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 32,
+          "lean_tags": null,
+          "line": 363,
+          "message": "Unknown identifier `p4Q2PZ37BDH_exists`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 377,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_series`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 379,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_closure`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 380,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_exists`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        },
+        {
+          "column": 15,
+          "lean_tags": null,
+          "line": 383,
+          "message": "Unknown constant `MGAP4D.MathlibAnalytic.p4Q2PZ37BDH_joint`",
+          "origin": "real_lean_mcp",
+          "severity": "error"
+        }
+      ]
+    }
+  }
+}
