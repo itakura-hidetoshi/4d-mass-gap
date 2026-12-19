@@ -1,0 +1,168 @@
+{
+  "stage": "BDT R2",
+  "canonical": "95151404b57ba3b8c63b9f984203ea80c2e6b430",
+  "tree": "facd34edeb2ecba1cf81a60567fbb9b23708ee1c",
+  "math_tree": "07fbc83fb9aa1a20e7a803dfa8585c8e02f3e93b",
+  "prior_root": "99babaf782298a6f8f515574dc5a2b61b7ff7845",
+  "formal_pr": 8135,
+  "test_merge": "b9b3b92b38e0188e98dfd62efc0e13b8f5fa076d",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalComplexHamiltonianGapV5_PZ37BDT.lean",
+  "source_blob": "20ade982ef4d8e259ca1b3e817748ede502908c0",
+  "source_sha256": "9abe37057ab459ff696eed4e54c13a5e8cbe65709e07ffb1323da8b8aea09979",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_adjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_nonreal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDT_vacuum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8132,
+    8133,
+    8134
+  ],
+  "archives": {
+    "s1": {
+      "head": "abeed8d7085e0ab4131e6addad9646eb24d65c70",
+      "run": 50499584031,
+      "job": 155819721648,
+      "artifact": 17314603218,
+      "bytes": 271119,
+      "zip_sha256": "629edae951e329052c90a4efcdfa219a197b428291f2286767d06c119bfc159a",
+      "conclusion": "failure",
+      "members": 29
+    },
+    "s2": {
+      "head": "5f52ac10f92891ff2887052cbd192484f381d959",
+      "run": 50500637784,
+      "job": 155822979515,
+      "artifact": 17315391078,
+      "bytes": 6323791,
+      "zip_sha256": "bbb4252770e32ee94c91b9e4c1b4e2b366762866e0baea4842a2a8842ddc211b",
+      "conclusion": "success",
+      "members": 34
+    },
+    "i2": {
+      "head": "a10cf220f327097b3d406c9efd061424d68b79ec",
+      "run": 50501711789,
+      "job": 155826316204,
+      "artifact": 17316165265,
+      "bytes": 12586621,
+      "zip_sha256": "01e1cae4d5d8643b2ff10bf4cacb30da266f228cb07fa169ba9c0c5ae1f35c53",
+      "conclusion": "success",
+      "members": 38
+    },
+    "f": {
+      "head": "5be38c5f6e29facc1b47a4dc700ab1d64a1b6686",
+      "run": 50503158768,
+      "job": 155830749156,
+      "artifact": 17316415933,
+      "bytes": 6453666,
+      "zip_sha256": "4ea3701ac30b47a0b00c45c229ab0dd557407d967af9afebbced5d50c0f87316",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "95151404b57ba3b8c63b9f984203ea80c2e6b430",
+      "run": 50504123412,
+      "job": 155833721026,
+      "artifact": 17315558938,
+      "bytes": 2974,
+      "zip_sha256": "58b0c5e14ab6e967451f3bb709d82da81371a40e317f2b3b231600e7e9e4ea47",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452873,
+  "independent_runner": 1000452874,
+  "completion_job": 155835415640,
+  "receipt_hashes": {
+    "i2": {
+      "BDT/BDTR2A0/receipt.json": "f6d0bce8d7ea8e24321b834a231ba26276b09adae42ae879e02f56fc49b9c2e6",
+      "GREEN/receipt.json": "7ebb87e9c13e573bb5301e13218448232da2af5d151e23b1983e8ab2435e7e43",
+      "independent-receipt.json": "d86b9860a298de6429bddd928cb849cea88412572e4dba56f82ef833ed8285fe",
+      "parent-history-receipt.json": "ff2a36b2333dad2a7edded4793ad5bdccc2420d3c41bbab4388651b136afd942",
+      "publication-receipt.json": "22294f00b843d8fb5925a4abd3a5a734558d2b50fc9c6bdbbea6fdfd8449c883",
+      "sandbox-r2-receipt.json": "8f67b135d45e8538b63f2b1be2ec5c5b9cd006ae615c5527addc5d2e2383d843"
+    },
+    "f": {
+      "receipt.json": "4c4983330a70e57c19b818a9249b2e470817c4005796eb5ebab3d2216fdd1e25"
+    },
+    "pub": {
+      "verified-receipt.json": "b26dc20cf3919d4bfd195e964f34a83583b1ed14d3d6b4d7f359b1d84dacb234",
+      "published-receipt.json": "d07ed1b225442ff209b9ecb99b7ce714ad01dcfd42f61feccd5bb66be8e41cbe"
+    }
+  },
+  "olean": "39d8262b723380ccaa886becac976c4ff2d63010f9f7dafae43a6ef535fd9d67",
+  "formal_job": 155830749156,
+  "independent_files": 37,
+  "scope": "Complex self-adjoint Hamiltonian in closed graph form. Bounded everywhere-defined complex inverse criterion. Nonzero strong coupling, fixed lattice.",
+  "parent_record": {
+    "commit": "61939c1f37c9de2df889f7cf208ce52cc3205c5f",
+    "sha256": "d8a3e169068c59e7b04ba8e727f333f374a2d431d64ebcbfe0986b231bb93ef2"
+  },
+  "evaluation_seconds": {
+    "sandbox": {
+      "mcp_seconds": 183.85,
+      "direct_seconds": 117.694
+    },
+    "independent": {
+      "mcp_seconds": 222.162,
+      "direct_seconds": 162.599
+    }
+  },
+  "repair_notes": [
+    "R1 dense image API, zero pair membership and zero scalar coercion",
+    "R2 preserved 10 statements and 14 paired quotPrecheck scopes"
+  ],
+  "deferred": [
+    "complex time semigroup identification",
+    "one-step positivity",
+    "continuum limit"
+  ]
+}
