@@ -1,0 +1,209 @@
+{
+  "stage": "BDQ R4",
+  "canonical": "e524ac13f2f7925ab3760dd4f4fe198c488167a5",
+  "tree": "0d23072c58ebb83df0f91b14728faa3eb19e11ac",
+  "math_tree": "fa83db27446bee75d313634dbda2a4b31c5ef7ad",
+  "prior_root": "95eb543d25dc48ac75b6c1f14db59ee55c648137",
+  "formal_pr": 8120,
+  "test_merge": "209c306bca51afc2efe04f91695d9049275bb65c",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalGeneratorDomainV5_PZ37BDQ.lean",
+  "source_blob": "02107fc3d44c5a363275fbfe2317ac0108c3ad9e",
+  "source_sha256": "a98059d02797968944cb256851ba51ccddbfbb824133d4c639d5762a6bd59081",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_calculus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_generator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_orbit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_resolvent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDQ_scalar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8115,
+    8116,
+    8117,
+    8118,
+    8119
+  ],
+  "archives": {
+    "s1": {
+      "head": "1c1996be315222235a53bac5f9f74ca9f288d24e",
+      "head_tree": "ce4b8bc003d278a5133ddabb2b13d8ae77efcca6",
+      "run": 50475015171,
+      "job": 155744368481,
+      "runner_id": 1000452721,
+      "artifact": 17305060779,
+      "bytes": 246259,
+      "zip_sha256": "8e128c107a56824638c4af3981bf2149f8b5f16c82b2ddff054d2c80707e4e11",
+      "conclusion": "failure",
+      "members": 22,
+      "revision": "r1",
+      "source_blob": "f5c24a78bf8e39f827b7b497e7cfe4a8ec0d0402"
+    },
+    "s2": {
+      "head": "8e6a642ab11140441553a89cc21d17ad2022f0b7",
+      "head_tree": "a7b5629876e577280ca025d32f1e0b50e5cb8853",
+      "run": 50475570114,
+      "job": 155746093452,
+      "runner_id": 1000452722,
+      "artifact": 17305506868,
+      "bytes": 274222,
+      "zip_sha256": "6f334d0fc77cbcaab7f69963ac1b055a2f0daebe61ff18a3ff5ace292d18f328",
+      "conclusion": "failure",
+      "members": 33,
+      "revision": "r2",
+      "source_blob": "f5c24a78bf8e39f827b7b497e7cfe4a8ec0d0402"
+    },
+    "s3": {
+      "head": "157c1b8a661ebfc08e32dff371047be1a3ebc04e",
+      "head_tree": "49e17429b12c300fa43b0699aeafe9d7f1f8e83b",
+      "run": 50476852422,
+      "job": 155750081115,
+      "runner_id": 1000452725,
+      "artifact": 17306145962,
+      "bytes": 271081,
+      "zip_sha256": "c4eac7292122f183df8d30d8b3b07993455904ebabdb602948d705964d5e4b3b",
+      "conclusion": "failure",
+      "members": 32,
+      "revision": "r3",
+      "source_blob": "5b1a712af00795206a37d05cb11499b894167d27"
+    },
+    "s4": {
+      "head": "155f06b7225233165d61116db8c316c7e96d503e",
+      "head_tree": "cc090a3dcefc995580f2a77e76df6c528cf18c94",
+      "run": 50477804938,
+      "job": 155753038953,
+      "runner_id": 1000452729,
+      "artifact": 17306820486,
+      "bytes": 5637934,
+      "zip_sha256": "0c344b1d21054aaa99e2b02f988a2deb7ecb155459f1b4b6168a9fa824c6ea54",
+      "conclusion": "success",
+      "members": 38,
+      "revision": "r4",
+      "source_blob": "02107fc3d44c5a363275fbfe2317ac0108c3ad9e"
+    },
+    "i4": {
+      "head": "014f6c47b46a7a201760afbdb98d83bbe5aaae20",
+      "head_tree": "a9cc2235fc4e7a0e6ed58fbeae107998aae91f23",
+      "run": 50479603545,
+      "job": 155758573173,
+      "runner_id": 1000452730,
+      "artifact": 17306604052,
+      "bytes": 11218945,
+      "zip_sha256": "bb889cbbaa49f082620d2618940252ef60da02e0783d3912787916fa31fd4460",
+      "conclusion": "success",
+      "members": 42
+    },
+    "f": {
+      "head": "0435f37e15bbced5156176954151ca34607aa3d6",
+      "head_tree": "0d23072c58ebb83df0f91b14728faa3eb19e11ac",
+      "run": 50481384005,
+      "job": 155763999481,
+      "runner_id": 1000452749,
+      "artifact": 17307437485,
+      "bytes": 5726139,
+      "zip_sha256": "61e1268300a171527816692c74c553bd2d461dae59a39578a3801953e5ea045d",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "e524ac13f2f7925ab3760dd4f4fe198c488167a5",
+      "head_tree": "0d23072c58ebb83df0f91b14728faa3eb19e11ac",
+      "run": 50482293379,
+      "job": 155766773889,
+      "runner_id": 1000452755,
+      "artifact": 17307652123,
+      "bytes": 2988,
+      "zip_sha256": "2ff41324de80f4422791a3ae0c1ef0223b4bd1f788a200c347f8abebc730c741",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452729,
+  "independent_runner": 1000452730,
+  "completion_job": 155767847896,
+  "receipt_hashes": {
+    "i4": {
+      "independent-receipt.json": "0c807c8d1cf77a78686fde55d0807f4d6e6d71aaee7dd0ca5d6df9026c82a90c",
+      "parent-history-receipt.json": "ef09ea6376fd1f3ee8410e678f663b1fa2bd4c76de7669d3bc96c628088e922e",
+      "publication-receipt.json": "994d6c57f949f941d2a8dd8c109c8c25586b2641d5738dfd77a20595f7b1766d",
+      "sandbox-r4-receipt.json": "604a0fa985fa8858f222d500f5ff525ae076451d36caf34d5fe44106b617ebde"
+    },
+    "f": {
+      "receipt.json": "1ded5f79501e327b8d4ff934a4637e8268dd5202dda0c201479d9ed48ea5cd7c"
+    },
+    "pub": {
+      "verified-receipt.json": "1659e910b12b247b37c0f6c96880b13d20202d9c56d08dc70fc1aebe06adffee",
+      "published-receipt.json": "33b33f756435aedfe0ef7f5b4506e666e0ad29752003b69e882c3759ac11efd0"
+    }
+  },
+  "olean": "9d71e30877c30f3efea75dfe5f2c5e69206ed18cb2557319b7aa5a47434ffbbb",
+  "formal_job": 155763999481,
+  "independent_files": 41,
+  "scope": "Generator graph of the physical Euclidean semigroup, exact logarithmic domain, vacuum sum and self-adjointness",
+  "repair_notes": [
+    [
+      "Actual same-session Lean MCP full-source observation then direct Lean"
+    ],
+    [
+      "Actual same-session Lean MCP full-source observation then direct Lean"
+    ],
+    [
+      "Actual same-session Lean MCP full-source observation then direct Lean"
+    ]
+  ],
+  "deferred": [
+    "one-step positivity",
+    "complex spectrum",
+    "continuum limit"
+  ],
+  "repair_details": [
+    "R1: evaluator group was BDP, candidate ID was BDQR1A0. Stopped before candidate evaluation. R2 corrected group and retained source bytes.",
+    "R2: explicit integral expression, measure and component limits required.",
+    "R3: specified map_sub Φ g 1 to rewrite the intended continuous linear map.",
+    "R4: all ten theorem statements and the complete notation preamble match R1. Both ordered evaluations and the distinct runner certification passed."
+  ]
+}
