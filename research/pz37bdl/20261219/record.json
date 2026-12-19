@@ -1,0 +1,153 @@
+{
+  "stage": "BDL R2",
+  "canonical": "cf91054b497514ac86c0dfddfc7ae325f2c9e999",
+  "tree": "ed7e03ca750867c8073bdce039c73f08bdd77b74",
+  "math_tree": "27d7863b0f8e752e29d0f7672ae31481b94868a1",
+  "prior_root": "a0e745d6b959f1a36b357912c48709cb1ee27f7f",
+  "formal_pr": 8096,
+  "test_merge": "b9874b6893a58b622a42c49a036f008988e9c2e7",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSelfAdjointLogHamiltonianV5_PZ37BDL.lean",
+  "source_blob": "cad935eeeb8ff642728ad19bdccbde2d13db2a58",
+  "source_sha256": "7e290fa43de87fbbd966bddac4248c2896d070887df4db6ace01a4cc91215357",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_acute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_commute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_regular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_adjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDL_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8093,
+    8094,
+    8095
+  ],
+  "archives": {
+    "s1": {
+      "head": "23ab2a55de04b5f5d1336598fcd1d99d58f142b7",
+      "head_tree": "e0f18d13feb048327908d7114c50f84332d09400",
+      "run": 50447628739,
+      "job": 155658243711,
+      "runner_id": 1000452552,
+      "artifact": 17293796336,
+      "bytes": 262655,
+      "zip_sha256": "8b47a05eeb39c6fc05ae88e606d7d6e4de1baab6640fed8ec8cc54907bc453b3",
+      "conclusion": "failure",
+      "members": 29
+    },
+    "s2": {
+      "head": "3b4c644762b23387f597a18b5342a114b55a9b9f",
+      "head_tree": "e50963f8ae1f67c99a37746021403058d1a6eb3f",
+      "run": 50448409974,
+      "job": 155660727817,
+      "runner_id": 1000452570,
+      "artifact": 17293353389,
+      "bytes": 2405933,
+      "zip_sha256": "a00d81e93432c5b5c1d90f5f112392862adcb2090d7fb2abffd250afadf92639",
+      "conclusion": "success",
+      "members": 33
+    },
+    "i2": {
+      "head": "c82b8c7a45bd9645c16f3d5c97a956428b2350c6",
+      "head_tree": "59afa7d86679adc49d7d1e4445c52df98ee4c887",
+      "run": 50449376349,
+      "job": 155663767133,
+      "runner_id": 1000452575,
+      "artifact": 17294486198,
+      "bytes": 4791124,
+      "zip_sha256": "f392c9ebe92142c4a7caa0b8d6a9dd586d67661cfecb3804a1f57ee1a4ec4277",
+      "conclusion": "success",
+      "members": 37
+    },
+    "f": {
+      "head": "d5f89c3c06a7baa0fd7b46355aade39acddbbab5",
+      "head_tree": "ed7e03ca750867c8073bdce039c73f08bdd77b74",
+      "run": 50450087987,
+      "job": 155666012521,
+      "runner_id": 1000452578,
+      "artifact": 17294630725,
+      "bytes": 2446243,
+      "zip_sha256": "d8c662e4d930d61d5bd94c254ef6623f841aaf53cec118bbed0c38acfb2e4a11",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "cf91054b497514ac86c0dfddfc7ae325f2c9e999",
+      "head_tree": "ed7e03ca750867c8073bdce039c73f08bdd77b74",
+      "run": 50450688126,
+      "job": 155667896564,
+      "runner_id": 1000452581,
+      "artifact": 17294209765,
+      "bytes": 2971,
+      "zip_sha256": "0093e92368816e69fb0a4a630c60f59f580ebe3e4e1c838b484cf2defaa69f39",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452570,
+  "independent_runner": 1000452575,
+  "completion_job": 155669229630,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "c74ac8469f49a557d35a0ce69b8975feeca327c1f8bf1bafaea9de57d2ac0270",
+      "parent-history-receipt.json": "37bc3ea5dc56ea656a2670027cafcdc78cf0b62d9f307deeb310642b708ca026",
+      "publication-receipt.json": "f3da184c666510f18869856aefbb6799ffac9c9a427963bcf87ec23f77c707a5",
+      "sandbox-r2-receipt.json": "bd3831b5bb5716de0e844247fd0419a263301a4a8164c5456b5b1559b3096966"
+    },
+    "f": {
+      "receipt.json": "a361ceb555829df61d25b6f743627f8050c45e280c51c2fe58af66f94596ff1a"
+    },
+    "pub": {
+      "verified-receipt.json": "496d2ad48157da92220a712431dd882783b9af748dc654c7ffd4898c7f5c8101",
+      "published-receipt.json": "7b200042cb61c11226592a746d11c87309e494bb1599c3123e47984779b452e6"
+    }
+  },
+  "olean": "1f7cce27a2bcf9084a69f57429cb099bafee0784ee0cbc282fcb531d08b2744c",
+  "formal_job": 155666012521,
+  "independent_files": 36,
+  "scope": "Self-adjoint series logarithm and lower real resolvent bound"
+}
