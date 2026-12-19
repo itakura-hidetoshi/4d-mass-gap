@@ -1,0 +1,219 @@
+{
+  "stage": "BDR R4",
+  "canonical": "dccc643959dcb92a281440967ba814ba774afebd",
+  "tree": "b324656bb5d7ee30bdddade16ac85c75d5d7d6f9",
+  "math_tree": "782bdf1a6dcb894c57020ca62e1f80576505c15b",
+  "prior_root": "e524ac13f2f7925ab3760dd4f4fe198c488167a5",
+  "formal_pr": 8126,
+  "test_merge": "110362dccb74d8dc576d120b64f3e458ae5d9479",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalHamiltonianRealGapV5_PZ37BDR.lean",
+  "source_blob": "ca4751205281f9f7932ad8d880209beea797d95f",
+  "source_sha256": "ee007d633954fed114147e53249810e4366752f583f569102c411b2d37e407ad",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_adjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_pull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_push": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDR_vacuum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8121,
+    8122,
+    8123,
+    8124,
+    8125
+  ],
+  "archives": {
+    "s1": {
+      "head": "5338b31e25324cc92f958252a3c679b8a452b5a9",
+      "head_tree": "34b3c478afd5c9f21fb07d0dc0bfd7a32c741210",
+      "run": 50485024312,
+      "job": 155775076783,
+      "runner_id": 1000452763,
+      "artifact": 17308357330,
+      "bytes": 22404024,
+      "zip_sha256": "ea1d8174788026769b252983532d8ea4398ecd653140ad8b9f0a817f5a9a010f",
+      "conclusion": "failure",
+      "members": 6,
+      "revision": "r1",
+      "source_blob": "c372ac99492aeca65c7d6df0e1cbeea4a9e8b1b9"
+    },
+    "s2": {
+      "head": "39eebe7b85f6c67db70761da6ea17bda25e2030b",
+      "head_tree": "0d0fc54eb1c00cd75af32f7683e762eec244ef4b",
+      "run": 50485181249,
+      "job": 155775553710,
+      "runner_id": 1000452764,
+      "artifact": 17309820652,
+      "bytes": 268153,
+      "zip_sha256": "575c6bdbd1351b80e0c232a698f24a17131a18ae1efcf0928161164ccd787491",
+      "conclusion": "failure",
+      "members": 36,
+      "revision": "r2",
+      "source_blob": "c372ac99492aeca65c7d6df0e1cbeea4a9e8b1b9"
+    },
+    "s3": {
+      "head": "79ffd88925c0c09023ed64484e2b100cf8345cb9",
+      "head_tree": "89fbfeca62d5d0f803e3cb6353752081a559dfa3",
+      "run": 50487553706,
+      "job": 155782816405,
+      "runner_id": 1000452768,
+      "artifact": 17309482466,
+      "bytes": 282960,
+      "zip_sha256": "2a14b132f3679bc3e4c92abb7fd104664aa7aed520f39f115ceebab01c34563d",
+      "conclusion": "failure",
+      "members": 31,
+      "revision": "r3",
+      "source_blob": "545e26c35e564242162e6a8c47ca268dc6f430ed"
+    },
+    "s4": {
+      "head": "7e0b1d06f1396941df41d3adc21f6c59877f1405",
+      "head_tree": "12364e3e530b17c03e84a9cc67ba18c6b6d08497",
+      "run": 50488251841,
+      "job": 155784981141,
+      "runner_id": 1000452788,
+      "artifact": 17309708836,
+      "bytes": 4922677,
+      "zip_sha256": "21ff7fc1792be7f2eb8106b7473b99cd65b4cfc1634cc58b77e126827f897438",
+      "conclusion": "success",
+      "members": 37,
+      "revision": "r4",
+      "source_blob": "ca4751205281f9f7932ad8d880209beea797d95f"
+    },
+    "i4": {
+      "head": "cf96bc58721421894be3be5d3e7a66ae855a03ed",
+      "head_tree": "91ff05559173841ad5c230571de3f23ca73dfaf8",
+      "run": 50489188206,
+      "job": 155787847547,
+      "runner_id": 1000452789,
+      "artifact": 17310544493,
+      "bytes": 9798122,
+      "zip_sha256": "db8fc979f50b7d81ee904249cc97a0e47756a4ca03380f46214bb657830ad964",
+      "conclusion": "success",
+      "members": 40
+    },
+    "f": {
+      "head": "6389c753a3527f9c5defe7d52b086285914c2b10",
+      "head_tree": "b324656bb5d7ee30bdddade16ac85c75d5d7d6f9",
+      "run": 50490884967,
+      "job": 155793050574,
+      "runner_id": 1000452810,
+      "artifact": 17311027434,
+      "bytes": 5014176,
+      "zip_sha256": "9ab76f39705d86e20c0e2e5cde27863cd5eefed85e056bc7dc8b6221e4d59d3a",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "dccc643959dcb92a281440967ba814ba774afebd",
+      "head_tree": "b324656bb5d7ee30bdddade16ac85c75d5d7d6f9",
+      "run": 50491687909,
+      "job": 155795491777,
+      "runner_id": 1000452813,
+      "artifact": 17311905344,
+      "bytes": 2959,
+      "zip_sha256": "8d82df0c6d3b212467dd801dd6b01e9909f9d7bd4ded014981248dd18f5572a3",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452788,
+  "independent_runner": 1000452789,
+  "completion_job": 155797274701,
+  "receipt_hashes": {
+    "i4": {
+      "independent-receipt.json": "71a29cc57e964e0835de4fe65f1fae3d455c02896379844f3f82f999317d2a91",
+      "parent-history-receipt.json": "6f82341b07ae7c3444e944e6eb9d29e4eb86f4545ecd802059d8b5724bfeb5e8",
+      "publication-receipt.json": "71208bfe127d1e875f9127bc54f64a690dd594ec22df7b3391610a39f736d0d0",
+      "sandbox-r4-receipt.json": "a4495805cf146dd4c893b2ca7966df0031337c8f0a3cb7cb386d933779e0611f"
+    },
+    "f": {
+      "receipt.json": "c3d493b16f0d7b54ab031744384bbbcca82336ee5e442ea17969d663ccb3fbcf"
+    },
+    "pub": {
+      "verified-receipt.json": "3072ad2a7af256b1b0fb8fc3ec390419f9edb23ff34ad306d3eb59fda3e21f35",
+      "published-receipt.json": "35d93dbf834b53b40c330733134229263b72965e49c3f082aa028e147968f0fe"
+    }
+  },
+  "olean": "c8ac43daea9eb4a4458f6276db37ee8bd372f6819d9515484902f98c21cdce89",
+  "formal_job": 155793050574,
+  "independent_files": 39,
+  "scope": "Hamiltonian graph on closed physical Hilbert space, vacuum and orthogonal energy bound, real resolvent equivalence and spectral gap",
+  "repair_notes": [
+    [
+      "Verify actual canonical publication and historical parent archives"
+    ],
+    [
+      "Actual same-session Lean MCP full-source observation then direct Lean"
+    ],
+    [
+      "Actual same-session Lean MCP full-source observation then direct Lean"
+    ]
+  ],
+  "deferred": [
+    "complex spectrum",
+    "one-step positivity",
+    "continuum limit"
+  ],
+  "repair_details": [
+    "R1 stopped before Lean. The prior publication run is BDP 50473517918, while BDQ 50482293379 is the current baseline publication for BDR. R2 retained the source bytes.",
+    "R2 real MCP passed all ten, direct Lean timed out at the fixed 420s limit.",
+    "R3 changed the joint proof to sequential witness transport but misapplied And.elim.",
+    "R4 uses projections for conjunctions, retaining the same definitions, statements and budgets."
+  ],
+  "evaluation_seconds": {
+    "sandbox": {
+      "mcp_seconds": 127.423,
+      "direct_seconds": 98.626
+    },
+    "independent": {
+      "mcp_seconds": 98.275,
+      "direct_seconds": 81.32
+    }
+  }
+}
