@@ -1,0 +1,161 @@
+{
+  "stage": "BDK R3",
+  "canonical": "a0e745d6b959f1a36b357912c48709cb1ee27f7f",
+  "tree": "3a4749875e594205ebcaa16d314acb400d2c9d94",
+  "math_tree": "f693d4d013f72489fec21bd4861d77f4ace595bc",
+  "prior_root": "cc6d86bf774c121e96843315a16089712270f8c6",
+  "formal_pr": 8092,
+  "test_merge": "e80894a8aba3c94d46af93d5542c454eacf2c601",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalTransferLogSeriesV5_PZ37BDK.lean",
+  "source_blob": "fb5515787dbe98c1858ed1877ed584aa3a5eff8f",
+  "source_sha256": "28458f64a0654ba321dddb4deb42a6a936521d21399b153ce6c61612c09d8388",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_restrict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_symmetry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDK_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8088,
+    8089,
+    8090,
+    8091
+  ],
+  "archives": {
+    "s1": {
+      "head": "5c7529238f387774dd57533fac74d3b86a3273a6",
+      "head_tree": "418cfd8208f4e3c99257824a476a0a9f082465e0",
+      "run": 50443017463,
+      "job": 155643535408,
+      "runner_id": 1000452517,
+      "artifact": 17291532298,
+      "bytes": 273764,
+      "zip_sha256": "1cf57b36a6a7a2bc51384033c0a4f6c81a6efb45018a2982fe3f477f383d5c15",
+      "conclusion": "failure",
+      "members": 30
+    },
+    "s2": {
+      "head": "8e45659f1fffc2e27ae567449619e0895c6d9c70",
+      "head_tree": "05c1aac3b2b99c4f6f02b6b7c8d343b16bb1e21e",
+      "run": 50443746662,
+      "job": 155645876118,
+      "runner_id": 1000452522,
+      "artifact": 17291987515,
+      "bytes": 269307,
+      "zip_sha256": "96359184d531dcb5f6b7720ed62ca9c3859f91b8dec16942d50da0d8400f214b",
+      "conclusion": "failure",
+      "members": 31
+    },
+    "s3": {
+      "head": "aaf2cde72e827833957ecfdd8c321a01e91f1749",
+      "head_tree": "88dc10c0d032fc750d6a54ef9fbf3026226b5349",
+      "run": 50444445608,
+      "job": 155648126573,
+      "runner_id": 1000452523,
+      "artifact": 17292232544,
+      "bytes": 1722053,
+      "zip_sha256": "ad12388a62ae560d83d80153605acbd2ae27abec071f1f265e8dd751a133f78b",
+      "conclusion": "success",
+      "members": 36
+    },
+    "i3": {
+      "head": "d348da369e81328a7bb81e419773730d0e447366",
+      "head_tree": "ca638e16be0b09c126e2661c4f17582bc344982f",
+      "run": 50445288905,
+      "job": 155650823451,
+      "runner_id": 1000452525,
+      "artifact": 17291664181,
+      "bytes": 3423474,
+      "zip_sha256": "8868a23968da938a9cbe63489e7aa125ba22f531f48dc5e96cc7299c2406b351",
+      "conclusion": "success",
+      "members": 40
+    },
+    "f": {
+      "head": "edf6d129349c90de9fb01926c1ad1e95c5fefdc5",
+      "head_tree": "3a4749875e594205ebcaa16d314acb400d2c9d94",
+      "run": 50446215406,
+      "job": 155653782217,
+      "runner_id": 1000452526,
+      "artifact": 17293320439,
+      "bytes": 1757564,
+      "zip_sha256": "ba367e58cdbcfe9213313e20209a29852f9d7f5cbed4d405a4751bccc92cec21",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "a0e745d6b959f1a36b357912c48709cb1ee27f7f",
+      "head_tree": "3a4749875e594205ebcaa16d314acb400d2c9d94",
+      "run": 50447047913,
+      "job": 155656392543,
+      "runner_id": 1000452550,
+      "artifact": 17293495640,
+      "bytes": 2978,
+      "zip_sha256": "9cb2ad5b416adea4a40c08e56c23edac14468d7606bbbda58690accbf9d8deb7",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452523,
+  "independent_runner": 1000452525,
+  "completion_job": 155658010785,
+  "receipt_hashes": {
+    "i3": {
+      "independent-receipt.json": "843bfa08f7dbe6bf1933dba879c9f48110f8b8433a82f300ff05e35000e7d14d",
+      "parent-history-receipt.json": "175d591a15dd5d0eb9ed1703378a4c7def878c64e599e24b0d660b5409fbba1c",
+      "publication-receipt.json": "777a979ae42317e2ae5eaea03f265b50a1e60b985ee6ca2ad80bcbfacef9023f",
+      "sandbox-r3-receipt.json": "66febd480457b7a9f9a2efd2fc289434a345e4ec5840fe6f15d92c18e79eb1fb"
+    },
+    "f": {
+      "receipt.json": "2e01ca53fb0254d235061f10cb206bdeae9313247f1a451740521c46e3bf30f4"
+    },
+    "pub": {
+      "verified-receipt.json": "4637ae20826a59a8d002a765e1799a1649ddf53c0778c4941a7ae5d3cd549c80",
+      "published-receipt.json": "4a5a2ad8050b35f4a68ed731254d58529a254cb89f275210fdd76430f08e6be0"
+    }
+  },
+  "olean": "823216383391ace1135cbaf7eefd46720197435809b10b61bd025e5f08f2fabe",
+  "formal_job": 155653782217,
+  "independent_files": 39,
+  "scope": "Physical transfer restriction and densely defined logarithmic series"
+}
