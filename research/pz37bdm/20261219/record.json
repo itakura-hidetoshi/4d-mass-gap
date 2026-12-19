@@ -1,0 +1,158 @@
+{
+  "stage": "BDM R2",
+  "canonical": "8576e9a0f7ff21d7996ce479d99cfa910b575815",
+  "tree": "bd48f0b04d0055739e222b3e1556e7c6a633956f",
+  "math_tree": "b1feeafb8929e71d0c37cd550e4b40d5fc23628b",
+  "prior_root": "cf91054b497514ac86c0dfddfc7ae325f2c9e999",
+  "formal_pr": 8100,
+  "test_merge": "2b28fab87cbd0bc0f4b29f47e6deb3cfce7f973b",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSRealBernsteinCalculusV5_PZ37BDM.lean",
+  "source_blob": "5d1a96eacf4d2f29d2217ab1eb7232f28acf8bf7",
+  "source_sha256": "7a04e43f4e45fca7640e91104297dcd3aea1f291e606b5e6e192c5aec626d013",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_quad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_sym": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDM_calculus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8097,
+    8098,
+    8099
+  ],
+  "archives": {
+    "s1": {
+      "head": "59907a02c429ab37947b4a814a2ca197edf620ae",
+      "head_tree": "d7aeaf266dfd14324eac57cc00056b20e1f823a6",
+      "run": 50452719169,
+      "job": 155674306932,
+      "runner_id": 1000452588,
+      "artifact": 17294749651,
+      "bytes": 267461,
+      "zip_sha256": "3ae38e34c2a301b869bf9b8b46e61d09a64d5f5b8f9275a6f034bf12e666bf46",
+      "conclusion": "failure",
+      "members": 27
+    },
+    "s2": {
+      "head": "b32f48e439b966f263e8dce7ddc5bc9c81cf9709",
+      "head_tree": "fa74319d79a0c4df6c93adae670d906d522a01d3",
+      "run": 50453697977,
+      "job": 155677409878,
+      "runner_id": 1000452590,
+      "artifact": 17295364284,
+      "bytes": 764019,
+      "zip_sha256": "b5a6b18d7a15ea3c8f1129f934ebeb3c9debed1c1348510a53d668f273a86fc3",
+      "conclusion": "success",
+      "members": 32
+    },
+    "i2": {
+      "head": "cb0df17cc8d17030bf55369fc1a3c155e44d80f1",
+      "head_tree": "6cb37c7afdb683f900abbd7f6e6e283f87b61fbf",
+      "run": 50454503930,
+      "job": 155679940404,
+      "runner_id": 1000452607,
+      "artifact": 17296366802,
+      "bytes": 1522498,
+      "zip_sha256": "d90b1a1f97fe6b1ec85178be41751424bfbbcdea9cb185079478a022ff126aac",
+      "conclusion": "success",
+      "members": 36
+    },
+    "f": {
+      "head": "1541029eff8a0df03feb2b7f8020316ef30d2d68",
+      "head_tree": "bd48f0b04d0055739e222b3e1556e7c6a633956f",
+      "run": 50455328124,
+      "job": 155682484014,
+      "runner_id": 1000452609,
+      "artifact": 17297230240,
+      "bytes": 782586,
+      "zip_sha256": "1725e1632e7d830f938123ee3ef81908a387eec7d2ef9e551b25ebdcf78094d3",
+      "conclusion": "success",
+      "members": 9
+    },
+    "pub": {
+      "head": "8576e9a0f7ff21d7996ce479d99cfa910b575815",
+      "head_tree": "bd48f0b04d0055739e222b3e1556e7c6a633956f",
+      "run": 50455912022,
+      "job": 155684313551,
+      "runner_id": 1000452616,
+      "artifact": 17296522762,
+      "bytes": 2997,
+      "zip_sha256": "5f1132ca7fc277c33c92fad3e74248aec8a4978b9cc6abb70e3e14be625a2840",
+      "conclusion": "success",
+      "members": 2
+    }
+  },
+  "sandbox_runner": 1000452590,
+  "independent_runner": 1000452607,
+  "completion_job": 155685730867,
+  "receipt_hashes": {
+    "i2": {
+      "independent-receipt.json": "44806a126c7ff3b6261bfd66575feb2b4430e5dc9814f6aee05c2a0891acf886",
+      "parent-history-receipt.json": "43ab1e042de2e635b2cd208453625502d6a94210e79d62c1e361267772cafde9",
+      "publication-receipt.json": "3c0e299fc149946cc5bad69fbd950eb95e12d594a1b0b2205023e9450d2bfd8d",
+      "sandbox-r2-receipt.json": "edc3fe58626433539d53b184838406ca0071437241cb6b9978f7d81cc90e0f2d"
+    },
+    "f": {
+      "receipt.json": "f10c19a0a8a1405cc565b3ccb752900d4b3e097edcc7d5b780eba90c60dc9b31"
+    },
+    "pub": {
+      "verified-receipt.json": "cf7a27d1fb74085fdf7f4eab1e57ee736b098124719d50c8f7fa6f988b9bb158",
+      "published-receipt.json": "7a674dc7d566e0602ec203efe9825195016efc3ca10e38673d58ba980fe0696b"
+    }
+  },
+  "olean": "66093034997338dabc3a2cbbe52342fc04a903447c0760367375c85d3c546a5a",
+  "formal_job": 155682484014,
+  "independent_files": 35,
+  "scope": "Real spectral calculus by Bernstein polynomial variance"
+}
