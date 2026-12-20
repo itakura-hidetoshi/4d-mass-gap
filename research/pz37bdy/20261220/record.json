@@ -1,0 +1,224 @@
+{
+  "stage": "BDY R2",
+  "canonical": "11966140a118f1cfe05c6dbd858ca804cd55d3f6",
+  "tree": "3cd342203eb8fdbbee64dde887b9df72dd950752",
+  "math_tree": "8fd51e9501f910f6a3b6a8a16d4a8d074b0d7bc6",
+  "prior_root": "7fb53f478173f3bb96433c3d1f5ce18f458ba0b5",
+  "formal_pr": 8155,
+  "test_merge": "a2953a64a217e77f7d569edf6d5cbe2c978ec237",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalSpatialPlaquetteEffectiveMassV5_PZ37BDY.lean",
+  "source_blob": "81d367303fd73c93428dac2ababe5515834510b4",
+  "source_sha256": "224477c21c9262f7881608c6a6551dd4ac0e04b721a106d9fa9d61b491f51824",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_seed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BDY_signal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8154
+  ],
+  "archive_audit": {
+    "local_recheck": true,
+    "independent_run": "50566167772",
+    "crc": true,
+    "sha256": true
+  },
+  "archives": {
+    "s1": {
+      "run": 50564093204,
+      "job": 156021031299,
+      "head": "e515417a3224a290e62184b35129ef85090f01d8",
+      "head_tree": "425786d1e82a6bfec1290e06036ba8c26023f97f",
+      "artifact": 17340392990,
+      "bytes": 264971,
+      "zip_sha256": "0619d5e86a1010b64bf2a741b55fdaf9317d4f1bbf89555e67d8c399e5bb37f3",
+      "members": 27,
+      "conclusion": "failure"
+    },
+    "s2": {
+      "run": 50565066692,
+      "job": 156024099441,
+      "head": "630b2740b68e2e46f0fec3e1c57aac7724f9bdd8",
+      "head_tree": "56fb1a6ad53d5337abfa06218be3df1293c162d7",
+      "artifact": 17341331577,
+      "bytes": 5107629,
+      "zip_sha256": "e42081fbf5520a8086829b0e804ce18d28d1d3dc2403eb6bd526cdd41da4a972",
+      "members": 32,
+      "conclusion": "success",
+      "runner_id": 1000454045
+    },
+    "i2": {
+      "run": 50566167772,
+      "job": 156027473036,
+      "head": "20e7525f31b7adf1cd711d899b83e964dd328b2e",
+      "head_tree": "db362e1c840ec4358ead7a0acc057ce736d5235e",
+      "artifact": 17342095521,
+      "bytes": 10154434,
+      "zip_sha256": "f6f131c25169c284d16049c6fa83bd39e15347f8cb289e9d4349ba1fbe205bfd",
+      "members": 36,
+      "conclusion": "success",
+      "runner_id": 1000454072
+    },
+    "f": {
+      "run": 50567227175,
+      "job": 156030746413,
+      "head": "ed5551ba02f5a8265584e9998d5cc258a19cb046",
+      "head_tree": "3cd342203eb8fdbbee64dde887b9df72dd950752",
+      "artifact": 17341807052,
+      "bytes": 5393795,
+      "zip_sha256": "fcf7cffbfb86c6baba637c9f07c792455b41e8fbaadbcc10af9096234136aae3",
+      "members": 9,
+      "conclusion": "success"
+    },
+    "pub": {
+      "run": 50567952232,
+      "job": 156032983997,
+      "head": "11966140a118f1cfe05c6dbd858ca804cd55d3f6",
+      "head_tree": "3cd342203eb8fdbbee64dde887b9df72dd950752",
+      "artifact": 17341503763,
+      "bytes": 2962,
+      "zip_sha256": "202a413a4130d96ded389abbb14dc6d314c11c0ac3e5c9ceb6cb2e438b4ff036",
+      "members": 2,
+      "conclusion": "success"
+    }
+  },
+  "sandbox_runner": 1000454045,
+  "independent_runner": 1000454072,
+  "completion_job": 156034467179,
+  "receipt_hashes": {
+    "s1": {
+      "BDY/BDYR1A0/receipt.json": "a6f54e3294fed3f241cd274c1ecbe5350073dd46543220dc84573b49dfa6c4f4",
+      "parent-history-receipt.json": "833bb0862f8b7790795e3020546ac00cab51dc0d373906b51ceead061c45c107",
+      "publication-receipt.json": "820b0c82378816ccec8358a82252669af22458d240ea48d0a2c3ecdd4dba07fb"
+    },
+    "s2": {
+      "BDY/BDYR2A0/receipt.json": "84362114a892a35bfc420baa2168dcf68ec3d255312dea998dded47c530217a0",
+      "GREEN/receipt.json": "7995b1ad4ef819ec46d0bdbda170752b492afe75427c5a783b74a15874a45b43",
+      "bdy-r1-repair.json": "3580afcaaed9158b0936b713cfd952fcf54e8e2c05af67b2968c1be8b85598ec",
+      "parent-history-receipt.json": "833bb0862f8b7790795e3020546ac00cab51dc0d373906b51ceead061c45c107",
+      "publication-receipt.json": "820b0c82378816ccec8358a82252669af22458d240ea48d0a2c3ecdd4dba07fb"
+    },
+    "i2": {
+      "BDY/BDYR2A0/receipt.json": "5deb8f078e213419f478f63483dd6f6c603b19722cf59209a264a7ed8c66f560",
+      "GREEN/receipt.json": "92452140c26b5fdc7005872a99ad63a377962386583bc015ab8ab4097c77210a",
+      "bdy-r1-repair.json": "3580afcaaed9158b0936b713cfd952fcf54e8e2c05af67b2968c1be8b85598ec",
+      "independent-receipt.json": "b0ba0bbf07fa2d81ba8e893d906c5e644ebaf892d304222c49e88e19437f7c3b",
+      "parent-history-receipt.json": "833bb0862f8b7790795e3020546ac00cab51dc0d373906b51ceead061c45c107",
+      "publication-receipt.json": "820b0c82378816ccec8358a82252669af22458d240ea48d0a2c3ecdd4dba07fb",
+      "sandbox-r2-receipt.json": "7995b1ad4ef819ec46d0bdbda170752b492afe75427c5a783b74a15874a45b43"
+    },
+    "f": {
+      "receipt.json": "4f9eb51c9037772adffb3f7edbd09332e2ac589dd87d5fea9c9f32c2bec1b0d8"
+    },
+    "pub": {
+      "verified-receipt.json": "873ded7ded6103cff368e45cdbf15a78b08ffcd93acf65b294ad57b0f3294ea0",
+      "published-receipt.json": "36b21c6c19d9d59b46307851f4f8c9ba6a1c32a69a61c0d0c4d4e0f900502211"
+    }
+  },
+  "olean": "975374cf9bee8d272c09957c1fd9c95b32f7949a84ac871f2959d73497f85814",
+  "formal_job": 156030746413,
+  "independent_files": 35,
+  "scope": "Centered spatial plaquette, positive log-convex even autocorrelations, sharp geometric rate and limiting effective mass in lattice units",
+  "parent_record": {
+    "commit": "1de539f98d23f717ece415fdd93d72bb0be3cf87",
+    "sha256": "c283ebef967e89fc4a7d550a47a963988c65131d646860710934c6b3ba082b80"
+  },
+  "evaluation_seconds": {
+    "sandbox": {
+      "mcp_seconds": 193.64,
+      "direct_seconds": 153.207
+    },
+    "independent": {
+      "mcp_seconds": 161.109,
+      "direct_seconds": 123.115
+    }
+  },
+  "repairs": [
+    {
+      "archive_sha256": "0619d5e86a1010b64bf2a741b55fdaf9317d4f1bbf89555e67d8c399e5bb37f3",
+      "failed_steps": [
+        "Actual same-session Lean MCP full-source observation then direct Lean"
+      ],
+      "files": {
+        "BDXBeforePrebuild.lean": "d3a34b4b38afc74983e6eb716e03ffe3eaa98013b4020ecac9971eb27c15e209",
+        "BDY/BDYR1A0/Candidate.lean": "d1db5cc76209fe8b0277545634ec7af2e524d535ee5892d5a6dd92ad47f38e47",
+        "BDY/BDYR1A0/full-source-evaluation.json": "439cdb65ae343dfddcde106696ada78ba5b58b41518cf430e677ddea539ac60a",
+        "BDY/BDYR1A0/mcp-observation-1.json": "b503312f9e9dda44c858995f09170e98081af39a7462b4477f46f2acf3d61de2",
+        "BDY/BDYR1A0/mcp-observation-2.json": "bf8d2dd885542c0ddbc044c122a7fa68db85e3459c473c621ecc5cdfa79ba04a",
+        "BDY/BDYR1A0/receipt.json": "a6f54e3294fed3f241cd274c1ecbe5350073dd46543220dc84573b49dfa6c4f4",
+        "BDYSupport.lean": "e6603717ffa5b4df8ebc81cef31e584eeaa2c2447bff8b69ea08d42459a6e76f",
+        "MCPImportProbe.lean": "c030b9b2f8c4698dfcd398d2e39250d2e0267b7cbd1128712ab4fbb6430f8d0a",
+        "actual-mcp-exec-trace.log": "1752389f9c6dc0be5e81772f886000d3a1150c05bc5cb217a250c9c2bd3ecf17",
+        "actual-mcp-package-versions.json": "3659877987bff250e08f2e0e564ba25b9f2187707fc308ccc2708526dd5f4b14",
+        "actual-mcp-processes.json": "b6cb0caaa0ea8d7835ca6277a932dd3a4b1b33c77153480e522cbf6d52ba9da7",
+        "bdx-parent-reobservation.json": "d67cd22d0f4d41a63dc7d29917d134fa022eaea3c44c28dfbc44264661f254c5",
+        "bdy-support-reobservation.json": "1fc8308367e02f194a072d4f34048b64162411ac7c2c1b54527551fa69fe4c55",
+        "bdy-support.log": "f13625fe503336921e5288278f055dc90de3fa7556ebe5aa10d2ad2e96df7baa",
+        "canonical-dependency-prebuild.json": "da7d1c91c3d53357c39dc763fce09de357e58302b322fffe5676dca558b370ea",
+        "canonical-dependency-prebuild.log": "db2843aa9b68f6ae55e15b341d1b45110014122a3148c5242230d1ff1495a11d",
+        "fixed-head.txt": "be45a12b4f730534fd494c0efeb96a71408d5d7ed0e198f08b636839809be1f5",
+        "fixed-pack.json": "fbff3398718bc040fa5b2291512928abceafffe0f82ddb17702d2321765f9993",
+        "internal-obstruction.json": "fa41f448efde4fd605873ff429d2ad2c205b07977a64b8b7b6218a2796d1806d",
+        "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+        "mcp-import-readiness.json": "57cbbe77d3bce9f8e4e192d766e1f6eb6b71aa4b03123e4fb41281fb9e64c3b7",
+        "parent-after-prebuild.log": "c630c7575f378e5dc146a8190f2535534d3ce80d970fa67a45e9fc5e0d44ed53",
+        "parent-before-prebuild.log": "c630c7575f378e5dc146a8190f2535534d3ce80d970fa67a45e9fc5e0d44ed53",
+        "parent-history-receipt.json": "833bb0862f8b7790795e3020546ac00cab51dc0d373906b51ceead061c45c107",
+        "publication-receipt.json": "820b0c82378816ccec8358a82252669af22458d240ea48d0a2c3ecdd4dba07fb",
+        "summary.json": "b5b481272f29f324d198c2a5c254dbb49f530a4326ccdb25bda94594bb7a0ff4",
+        "verified-archive-index.json": "55c4202c2786e768908abf4694815de841ddc70baad2bfea48e52cac6f0b503e"
+      },
+      "new_blob": "81d367303fd73c93428dac2ababe5515834510b4",
+      "notation_preserved": true,
+      "old_blob": "383dc2638db2df9a0408b13dcb7ce0d6106f0cc9",
+      "statements_preserved": 8
+    }
+  ],
+  "quotPrecheck_pairs": 20,
+  "cache_validation": "exact_no_build_imports_success",
+  "deferred": [
+    "odd-time physical reconstruction",
+    "area law",
+    "one-step positivity",
+    "continuum limit",
+    "global spectral edge identification",
+    "positive energy eigenstate"
+  ]
+}
