@@ -1,0 +1,339 @@
+{
+  "stage": "BEA R4",
+  "canonical": "8dc37765ef62e7f91f753b3ae2cb65d2feb3ae0b",
+  "tree": "dcae8643c9ecd91bf9565d021b0e200750bb0c55",
+  "math_tree": "27677f71fa080faece17fb3ff4822c76a820f731",
+  "prior_root": "e994b2b15cd94036f8cc940efb1f728c3589185d",
+  "formal_pr": 8159,
+  "test_merge": "e45979a1399cf1b1a5e49ad6df53c1b3526a9f88",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSPhysicalTransferHamiltonianSpectrumV5_PZ37BEA.lean",
+  "source_blob": "dd1fb17ce934888bca9a3a79c4f6b29546df7d63",
+  "source_sha256": "c5706ae31fde2146e353a52ca0ab6e5da07bd0734be341a163ce95626bba7524",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_calculus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_compress": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_graph": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_pole": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_signal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BEA_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "diagnostic_prs": [
+    8158
+  ],
+  "archive_audit": {
+    "local_recheck": true,
+    "independent_run": "50579218087",
+    "crc": true,
+    "sha256": true
+  },
+  "archives": {
+    "s1": {
+      "run": 50574716661,
+      "job": 156054391165,
+      "head": "f3b4934baf9a78334edef163c1fe43ec6d523047",
+      "head_tree": "9e5b3c7bc66b892b84d1eacac1b7dc96fe40f1d9",
+      "artifact": 17344682397,
+      "bytes": 28040244,
+      "zip_sha256": "4e88d054316387fc57da06479f8fbbcd14bb14d8be432810573ea9c12593f5b0",
+      "members": 7,
+      "conclusion": "failure"
+    },
+    "s2": {
+      "run": 50574924619,
+      "job": 156055045816,
+      "head": "aba748e48f378a5b49556b38a38a8f0cdf85ac65",
+      "head_tree": "e9996cc330886df43849ad4b9325f07236f3ebde",
+      "artifact": 17345891157,
+      "bytes": 275646,
+      "zip_sha256": "52c77c98a70b91ca9c6d6675c0bbd208d96a81eab479beff2cacb57eab7335a0",
+      "members": 33,
+      "conclusion": "failure"
+    },
+    "s3": {
+      "run": 50576696895,
+      "job": 156060586747,
+      "head": "811ac6dbb63482fbe82beafe320c645114e3fa0a",
+      "head_tree": "6bec6509a12e817743ecdc93843138448561af1e",
+      "artifact": 17346062920,
+      "bytes": 271725,
+      "zip_sha256": "b9ff91cf8d2e592978188673fbecd09b04205e5f2165f6fbda88e8ee33434bef",
+      "members": 31,
+      "conclusion": "failure"
+    },
+    "s4": {
+      "run": 50577896003,
+      "job": 156064288892,
+      "head": "c5c770e317042e162d34b5f2d8cab102cc54fa6d",
+      "head_tree": "fbc85d20e65efc945248485f0d50cf3635c28785",
+      "artifact": 17346274956,
+      "bytes": 10948574,
+      "zip_sha256": "c91c2c545808b635a898845ced736aa22a253a2ad3ebf90dc56f2c3ecb170e41",
+      "members": 34,
+      "conclusion": "success",
+      "runner_id": 1000454262
+    },
+    "i4": {
+      "run": 50579218087,
+      "job": 156068389238,
+      "head": "e93387f12dd93934eed7812aa98c07186650ef2b",
+      "head_tree": "c2d1318fd60c73f42912407a0f74b08815ecdae5",
+      "artifact": 17347312136,
+      "bytes": 21779859,
+      "zip_sha256": "f91a9a449f28cd63dc407a4790421d3f794d6ad38d4912b07a247a7b18c4cfe3",
+      "members": 38,
+      "conclusion": "success",
+      "runner_id": 1000454297
+    },
+    "f": {
+      "run": 50580144873,
+      "job": 156071269635,
+      "head": "60cce678fbbeb71f1525457f7a2737e8e559ef3d",
+      "head_tree": "dcae8643c9ecd91bf9565d021b0e200750bb0c55",
+      "artifact": 17347317006,
+      "bytes": 11258579,
+      "zip_sha256": "758b6365c3aa636e66ce56e0e793459e56cc1683aeb577555659308a4be62461",
+      "members": 9,
+      "conclusion": "success"
+    },
+    "pub": {
+      "run": 50580894983,
+      "job": 156073611324,
+      "head": "8dc37765ef62e7f91f753b3ae2cb65d2feb3ae0b",
+      "head_tree": "dcae8643c9ecd91bf9565d021b0e200750bb0c55",
+      "artifact": 17348010231,
+      "bytes": 2980,
+      "zip_sha256": "fd7a082244eb5ec03d5a012d88a44e6b3dd271dbc3458d5843b202a5f4210a5a",
+      "members": 2,
+      "conclusion": "success"
+    }
+  },
+  "sandbox_runner": 1000454262,
+  "independent_runner": 1000454297,
+  "completion_job": 156074632578,
+  "receipt_hashes": {
+    "s1": {},
+    "s2": {
+      "BEA/BEAR2A0/receipt.json": "328d10ac00b7f69bf4dd2af5876f298a00ff1abbcdb9227018f90961fae7f9ca",
+      "bea-r1-repair.json": "5e34646e2fef5268bb79f3049cb08b5fe7992aadb528a7e14988fa25b520236a",
+      "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+      "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2"
+    },
+    "s3": {
+      "BEA/BEAR3A0/receipt.json": "7cb0684a3e27fa30596fe5b026a827b3029f54401e21da8e3e10ce282da98db2",
+      "bea-r1-repair.json": "15ed19b9d53a6f1473107915fd5ce9f0b0496ee3042016896174dd8f8487a7a8",
+      "bea-r2-repair.json": "d74e902cd2237ac644ea3da50f62c922488ec9203f90338af0c301df3497de77",
+      "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+      "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2"
+    },
+    "s4": {
+      "BEA/BEAR4A0/receipt.json": "7d069e2cb0bfc7f7f4ecb6358b52e609507cd046cb3446dc958d7e69868e0389",
+      "GREEN/receipt.json": "0e285f8d9ffde276a7a4abda66c0bb07dc257f1652ad33068eae1da0ef9cfde8",
+      "bea-r1-repair.json": "c149f73e03684402a039f9c94d89cd63ab0432c4ad0a06d44321974261cceab8",
+      "bea-r2-repair.json": "7227d24c6013f82d26fc153eebc5d91cf8532663df96b245ba501b336daaa5df",
+      "bea-r3-repair.json": "fb8508417ed68712313709b916cd73d4691409c5acddd93fa06130c0ae437c08",
+      "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+      "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2"
+    },
+    "i4": {
+      "BEA/BEAR4A0/receipt.json": "ddb95446a4baa579e0d5a96ea53b2d8f8b5a7d7122c9ea054fe3ad0b1ae5bf89",
+      "GREEN/receipt.json": "4e80523afc5f38577cd2ec9f5de4123e971a7e1c06bfe4b6a0620ba43930e69c",
+      "bea-r1-repair.json": "c149f73e03684402a039f9c94d89cd63ab0432c4ad0a06d44321974261cceab8",
+      "bea-r2-repair.json": "7227d24c6013f82d26fc153eebc5d91cf8532663df96b245ba501b336daaa5df",
+      "bea-r3-repair.json": "fb8508417ed68712313709b916cd73d4691409c5acddd93fa06130c0ae437c08",
+      "independent-receipt.json": "4ead95bd20c75836e2e073c5a423eb486b7d3de325c0837a153d5035c3bef1b7",
+      "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+      "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2",
+      "sandbox-r4-receipt.json": "0e285f8d9ffde276a7a4abda66c0bb07dc257f1652ad33068eae1da0ef9cfde8"
+    },
+    "f": {
+      "receipt.json": "a4786757113f753dcff01591fd038269839e17ea9b1a19600aee8d26b46812d2"
+    },
+    "pub": {
+      "verified-receipt.json": "29acce5693b8e0b57eb7fc5ad19a6d196d8f45e6a44aaef4e0840dd2debafec0",
+      "published-receipt.json": "da3e7981c52b9fc81d2babbb941a953bda4a8e26ac9be97e36039b7642087121"
+    }
+  },
+  "olean": "773c3f2a3ab836a6c99b6f95719a7f2e6e242dc80d60a9eeb291dc75e4554daf",
+  "formal_job": 156071269635,
+  "independent_files": 37,
+  "scope": "Every positive real spectral point of T maps by minus half log into the complex physical Hamiltonian graph spectrum, including the centered spatial plaquette ratio limit",
+  "parent_record": {
+    "commit": "674821bf7acd778acdf3be45c02a833c2058e65a",
+    "sha256": "14bcf405b77434db47d4045e2ad815c53c2dd14706b2c9ee11d6487b7243a088"
+  },
+  "evaluation_seconds": {
+    "sandbox": {
+      "mcp_seconds": 233.924,
+      "direct_seconds": 191.173
+    },
+    "independent": {
+      "mcp_seconds": 140.923,
+      "direct_seconds": 123.551
+    }
+  },
+  "repairs": [
+    {
+      "after_binder_normalization": 8,
+      "archive_sha256": "4e88d054316387fc57da06479f8fbbcd14bb14d8be432810573ea9c12593f5b0",
+      "escaped_binder": "G",
+      "failed_steps": [
+        "Verify actual canonical publication and historical parent archives"
+      ],
+      "files": {
+        "bdz-formal-leaf.zip": "61ae4d4c1386a3e6898fde03e515bc0df1f865f6b26f906f8563f0475789c4cd",
+        "bdz-independent.zip": "8fb0a7bd077f4a0ff3182d1029c89d93034ea347d9105662a92525471d4ddd7d",
+        "bdz-publication.zip": "51eafe9ecf45a40f02fe91bb6fa08645d3c2cdb62e06b629ddd565d8662a9e53",
+        "bdz-r1.zip": "76b101c70ee1218c0151f40a3bc1af9e40678c7555e767b183c86d1fae18d755",
+        "bdz-sandbox.zip": "6d47733a39d4aa4fe378bcb7c7b8ed7710b542d104bedd902f99ec5d848b7376",
+        "fixed-head.txt": "b20085ec0caab4ef02a6cca2540eda1c9c214dfdd1c4e2dac69c1d7dc419347f",
+        "fixed-pack.json": "afda36fc4a59ad4d96a98bb0040450d381a621a6f5468c3a0b3695c2c896c6e1"
+      },
+      "new_blob": "dd1fb17ce934888bca9a3a79c4f6b29546df7d63",
+      "notation_preserved": true,
+      "old_blob": "8efe64fcf1bc03e64af49dcf64d0d6ba352a9729",
+      "statements_preserved": 5
+    },
+    {
+      "after_binder_normalization": 8,
+      "archive_sha256": "52c77c98a70b91ca9c6d6675c0bbd208d96a81eab479beff2cacb57eab7335a0",
+      "escaped_binder": "G",
+      "failed_steps": [
+        "Actual same-session Lean MCP full-source observation then direct Lean"
+      ],
+      "files": {
+        "BDZBeforePrebuild.lean": "6fccf01dcbcd6f71898502908fc2a08e2aad8ef455f9899e29bda1a8fe48e18e",
+        "BEA/BEAR2A0/Candidate.lean": "d19535cf89e326b9dc3370f2a106122274065560af8391043ffea78ab92f9aa4",
+        "BEA/BEAR2A0/full-source-evaluation.json": "3b6f351c2bbce2a642193ee8f3e220d84eea599ce69c06210cd4da3e3f59cf75",
+        "BEA/BEAR2A0/mcp-observation-1.json": "a4ce1dfc82fddb229c7bb80fb2e299ee258c80993f2f9e7fdba893952e5cb965",
+        "BEA/BEAR2A0/mcp-observation-2.json": "608cba7b0029f038356886f0eaf0df3eaed80daa78de52f3dfebfdcf75ecc427",
+        "BEA/BEAR2A0/mcp-observation-3.json": "9d3cb776c6376b969ed0470892d1224084559395e6549abd561748bc4bcf56a5",
+        "BEA/BEAR2A0/mcp-observation-4.json": "7471b33b9c92f6b0882161de3a8e1bc3fa47cd6f799bc7cafbe516a2a8090b01",
+        "BEA/BEAR2A0/mcp-observation-5.json": "cdff2ebf861447abed6631af9cde362bb57df61fea8832c18cf1295084389f9d",
+        "BEA/BEAR2A0/mcp-observation-6.json": "06ebd773edea1094b82b02db7a7948041a7d36f43e91754fe03deb8cdc24314c",
+        "BEA/BEAR2A0/mcp-observation-7.json": "7843fd77b5037a77ca0d46e2101da1f60be4f0783ee301d803172df126eb745a",
+        "BEA/BEAR2A0/receipt.json": "328d10ac00b7f69bf4dd2af5876f298a00ff1abbcdb9227018f90961fae7f9ca",
+        "BEASupport.lean": "1e96baf56c4a505a35b6916bb72272d40c57ea2082aace0527d0ed7e6a1ff16d",
+        "MCPImportProbe.lean": "93c8d4bc99013f39f71bf3b7830021ebf44539d776dea275e821d6399cd13c48",
+        "actual-mcp-exec-trace.log": "6d392cb7fe82121d55b6534efb8d8e9349e7c136f1a1bf431bbe5f0309542cfc",
+        "actual-mcp-package-versions.json": "79ba9a1fdaa20b5a17a2d219a5e9371cb4d337a6fb09060ef7399dbc915f6d24",
+        "actual-mcp-processes.json": "38de0bf03794d8b5c1f9f7787ef4e72f2b3e9772416eec1761ba20cee01fe8f0",
+        "bdz-parent-reobservation.json": "4c279dcdca17d09320f397e9a10c12a84e420d04e848b288f8fd49daedbc4b94",
+        "bea-r1-repair.json": "5e34646e2fef5268bb79f3049cb08b5fe7992aadb528a7e14988fa25b520236a",
+        "bea-support-reobservation.json": "599567d908583a61eee091427eca1970b07397501dc55686677eb25306b1776c",
+        "bea-support.log": "9ff4c1c81b48e1403dd56bcb5f4887eaa800061cae653bee054eb5b19e3cf5be",
+        "canonical-dependency-prebuild.json": "f9cddb641e262b4c5299a579de2033ab5c45a3a3fe61d6098c428e18a78a0c5e",
+        "canonical-dependency-prebuild.log": "8c66ec3c2d46559d3d9e67585066861d889ae1a5b53d2545cbc4e2ce801d142d",
+        "fixed-head.txt": "f8ec1f1db9b4e4a205e4e756795ee459fd5cc247859190f9930fa7dc6d266278",
+        "fixed-pack.json": "f23ad5176e3363276ddca5a9f7c7fd06d8fe186b43a9f59a54a22c305260b726",
+        "internal-obstruction.json": "544a3c65831bdd9ceaf2ed227be12843bf883a075c1fd279974f511d4783b873",
+        "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+        "mcp-import-readiness.json": "7c50748543301c87fe448cd52f3beb3b01cd12afa524929b141abfd5192a6d36",
+        "parent-after-prebuild.log": "a6b09f8987928daa066994efb20e06d69df45142721252655f901503ad2f6db2",
+        "parent-before-prebuild.log": "a6b09f8987928daa066994efb20e06d69df45142721252655f901503ad2f6db2",
+        "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+        "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2",
+        "summary.json": "4af9368a477e1101b8e8dba0ec3a6fd67a6a5dc91287f8aa9fab2534c7acea03",
+        "verified-archive-index.json": "5884dde961d1c949dd5a57ef10c3c2c06abc5df8165b2cdc2204a3daa4273b69"
+      },
+      "new_blob": "dd1fb17ce934888bca9a3a79c4f6b29546df7d63",
+      "notation_preserved": true,
+      "old_blob": "8efe64fcf1bc03e64af49dcf64d0d6ba352a9729",
+      "statements_preserved": 5
+    },
+    {
+      "after_binder_normalization": 9,
+      "archive_sha256": "b9ff91cf8d2e592978188673fbecd09b04205e5f2165f6fbda88e8ee33434bef",
+      "escaped_binder": null,
+      "failed_steps": [
+        "Actual same-session Lean MCP full-source observation then direct Lean"
+      ],
+      "files": {
+        "BDZBeforePrebuild.lean": "6fccf01dcbcd6f71898502908fc2a08e2aad8ef455f9899e29bda1a8fe48e18e",
+        "BEA/BEAR3A0/Candidate.lean": "bfa8394148ede96864908d870b192a0eb30b61652058a981f6facb8780981401",
+        "BEA/BEAR3A0/full-source-evaluation.json": "00bb585630f1dca3782d622e98fb5fb41d743d61ca215bb502acfda1a3d6104b",
+        "BEA/BEAR3A0/mcp-observation-1.json": "6c6fdf7eb6add890845b93dfad830324b0f9119734ec73799af2f56247fd38d4",
+        "BEA/BEAR3A0/mcp-observation-2.json": "cc51a583b27275bde7513a7433ddfa91b3adb5eea2ded6e0575eb3685c5c98dd",
+        "BEA/BEAR3A0/mcp-observation-3.json": "56b6f1d1aefe69a93f480735416b9f74e2b18f8bc9be40923fa19365f24d795f",
+        "BEA/BEAR3A0/mcp-observation-4.json": "ed1849e53ab41ab83b0ef8e6a5f22c54c1653c1a18531f9d32163f48f7268942",
+        "BEA/BEAR3A0/receipt.json": "7cb0684a3e27fa30596fe5b026a827b3029f54401e21da8e3e10ce282da98db2",
+        "BEASupport.lean": "1e96baf56c4a505a35b6916bb72272d40c57ea2082aace0527d0ed7e6a1ff16d",
+        "MCPImportProbe.lean": "93c8d4bc99013f39f71bf3b7830021ebf44539d776dea275e821d6399cd13c48",
+        "actual-mcp-exec-trace.log": "1e7569bf43ee863bd5247ae3c90f336756635819d5459b4bd0352fa7b4ef6f29",
+        "actual-mcp-package-versions.json": "c68e826d3b9f0e2cece51ac9b94d3c67e75dd5935be110c2a83560c326fbe975",
+        "actual-mcp-processes.json": "391feed62410ef48ff8a00c390522574b59d813e30b482a1c4542c7e47b732e1",
+        "bdz-parent-reobservation.json": "4c279dcdca17d09320f397e9a10c12a84e420d04e848b288f8fd49daedbc4b94",
+        "bea-r1-repair.json": "15ed19b9d53a6f1473107915fd5ce9f0b0496ee3042016896174dd8f8487a7a8",
+        "bea-r2-repair.json": "d74e902cd2237ac644ea3da50f62c922488ec9203f90338af0c301df3497de77",
+        "bea-support-reobservation.json": "599567d908583a61eee091427eca1970b07397501dc55686677eb25306b1776c",
+        "bea-support.log": "9ff4c1c81b48e1403dd56bcb5f4887eaa800061cae653bee054eb5b19e3cf5be",
+        "canonical-dependency-prebuild.json": "ad8a43e598820a96ea5b8a51279fae06d9ecb6f1412dc11af3df45009f822f27",
+        "canonical-dependency-prebuild.log": "29cdd47e0bd161276016c72527238d6eb2964bb58fb982997a9da8b004243326",
+        "fixed-head.txt": "297efccc70f0771961ecdffc7109e725668e132783ed6574a62d7f0ec09db96e",
+        "fixed-pack.json": "ddffbf7945fa40ed4fcd5da23c80d45c684812567653fc619e219aeb241d5379",
+        "internal-obstruction.json": "e092a8ab31377edd2c2c73873ed131e59b867202811989eeb4d21dbd0094df5b",
+        "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+        "mcp-import-readiness.json": "cda9868b568cebdba08cf9b89c068234ebfc17185072a8af78f10cf2dddd6dc1",
+        "parent-after-prebuild.log": "a6b09f8987928daa066994efb20e06d69df45142721252655f901503ad2f6db2",
+        "parent-before-prebuild.log": "a6b09f8987928daa066994efb20e06d69df45142721252655f901503ad2f6db2",
+        "parent-history-receipt.json": "349ad3163606c8048f119e9d1a3ed3dc0cba5cd2f3cdb592432fa6cb3bc0f084",
+        "publication-receipt.json": "5dae783da7809f82b01bc3ea1c15d9dc58190a36808e7dc80dad094d00605ac2",
+        "summary.json": "b894a9f1e31c07c4ada5a69691ad4f28551f7c646b37049edd3c62bcf001d3a8",
+        "verified-archive-index.json": "5884dde961d1c949dd5a57ef10c3c2c06abc5df8165b2cdc2204a3daa4273b69"
+      },
+      "new_blob": "dd1fb17ce934888bca9a3a79c4f6b29546df7d63",
+      "notation_preserved": true,
+      "old_blob": "e2f3d3514eec2fb70a017c0d433dca8114f5684e",
+      "statements_preserved": 9
+    }
+  ],
+  "quotPrecheck_pairs": 23,
+  "cache_validation": "exact_no_build_imports_success",
+  "deferred": [
+    "odd-time physical reconstruction",
+    "area law",
+    "one-step positivity",
+    "continuum limit",
+    "global spectral edge identification",
+    "positive energy eigenstate",
+    "reverse spectral inclusion"
+  ]
+}
