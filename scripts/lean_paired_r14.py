@@ -177,8 +177,7 @@ def certify():
 
 # Re-key only after an exact relay, an unchanged math tree and checked imports.
 CI_PATHS = {".github/workflows/pr-lean-fast-check.yml", ".github/workflows/lean-paired-r14.yml",
-            ".github/actions/lean-restore/action.yml", ".github/actions/lean-restore/restore.cjs",
-            ".github/actions/lean-restore/test.cjs", "scripts/lean_paired_r14.py",
+            "scripts/lean_paired_r14.py",
             "scripts/test_lean_paired_r14.py", "docs/LEAN_PAIRED_R14.md"}
 
 
@@ -197,8 +196,12 @@ def imports():
     base = relay.sha(os.environ["CHECK_CHANGED_LEAN_BASE_REF"])
     build = Path(".lake/build")
     receipt = json.loads((build/"lean-certified-relay-v1-receipt.json").read_bytes())
-    require(receipt["merged_commit"] == base and receipt["binding"] == relay.binding(base)
-            and relay.math_binding(receipt["binding"]) == relay.math_binding(relay.binding("HEAD"))
+    origin = relay.sha(receipt["merged_commit"])
+    git(".", "merge-base", "--is-ancestor", origin, base)
+    require(set(git(".", "diff", "--name-only", origin, base).splitlines()) <= CI_PATHS
+            and receipt["binding"] == relay.binding(origin)
+            and relay.math_binding(receipt["binding"]) == relay.math_binding(relay.binding(base))
+            == relay.math_binding(relay.binding("HEAD"))
             and receipt["cache_validation"] == "exact_no_build_imports_success", "predecessor receipt")
     for entry in receipt["files"]:
         path = build / relay.safe_artifact_path(entry["path"],receipt["leaves"])

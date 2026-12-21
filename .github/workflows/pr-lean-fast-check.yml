@@ -12,7 +12,6 @@ on:
     paths:
       - ".github/workflows/pr-lean-fast-check.yml"
       - ".github/workflows/lean-paired-r14.yml"
-      - ".github/actions/lean-restore/**"
       - ".github/lean-cache-version"
       - "lean-toolchain"
       - "lakefile.lean"
@@ -27,7 +26,6 @@ on:
     paths:
       - ".github/workflows/pr-lean-fast-check.yml"
       - ".github/workflows/lean-paired-r14.yml"
-      - ".github/actions/lean-restore/**"
       - ".github/lean-cache-version"
       - "lean-toolchain"
       - "lakefile.lean"
@@ -72,7 +70,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          fetch-depth: 12
           persist-credentials: false
           show-progress: false
       - name: Bind exact successful independent PR and verified leaf delta
@@ -80,43 +78,22 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/lean_certified_merge_relay_v1.py prepare --output "$RUNNER_TEMP/leaf-relay-v1"
-      - name: Fetch pinned restore-only action
-        if: ${{ steps.bind.outputs.eligible == 'true' }}
-        continue-on-error: true
-        id: restore-source
-        uses: actions/checkout@v6
-        with:
-          repository: actions/cache
-          ref: caa296126883cff596d87d8935842f9db880ef25
-          path: _lean_restore_pinned
-          sparse-checkout: dist/restore-only
-          persist-credentials: false
-          show-progress: false
-      - name: Restore exact toolchain, dependencies and project concurrently
-        if: ${{ steps.bind.outputs.eligible == 'true' && steps.restore-source.outcome == 'success' }}
-        continue-on-error: true
-        id: fast
-        uses: ./.github/actions/lean-restore
-        with:
-          toolchain: ${{ hashFiles('lean-toolchain') }}
-          deps: ${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
-          base: ${{ steps.bind.outputs.base }}
       - name: Restore exact Lean
-        if: steps.bind.outputs.eligible == 'true' && steps.fast.outputs.elan != 'true'
+        if: steps.bind.outputs.eligible == 'true'
         id: elan
         uses: actions/cache/restore@v5
         with:
           path: ~/.elan
           key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
       - name: Restore exact mathlib
-        if: steps.bind.outputs.eligible == 'true' && steps.fast.outputs.deps != 'true'
+        if: steps.bind.outputs.eligible == 'true'
         id: deps
         uses: actions/cache/restore@v5
         with:
           path: .lake/packages
           key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
       - name: Restore exact predecessor full cache
-        if: steps.bind.outputs.eligible == 'true' && steps.fast.outputs.project != 'true'
+        if: steps.bind.outputs.eligible == 'true'
         id: base
         uses: actions/cache/restore@v5
         with:
@@ -126,9 +103,9 @@ jobs:
         if: steps.bind.outputs.eligible == 'true'
         id: verify
         env:
-          ELAN: ${{ steps.fast.outputs.elan == 'true' || steps.elan.outputs.cache-hit }}
-          DEPS: ${{ steps.fast.outputs.deps == 'true' || steps.deps.outputs.cache-hit }}
-          BASE: ${{ steps.fast.outputs.project == 'true' || steps.base.outputs.cache-hit }}
+          ELAN: ${{ steps.elan.outputs.cache-hit }}
+          DEPS: ${{ steps.deps.outputs.cache-hit }}
+          BASE: ${{ steps.base.outputs.cache-hit }}
         run: |
           set -euo pipefail
           [[ "$ELAN" == true && "$DEPS" == true && "$BASE" == true ]]
@@ -139,6 +116,8 @@ jobs:
         if: steps.bind.outputs.eligible == 'true' && steps.verify.outcome == 'success'
         id: save
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
           key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ github.sha }}
@@ -197,7 +176,6 @@ jobs:
           python3 scripts/test_lean_direct_diagnostic_routing.py
           python3 scripts/test_lean_certified_merge_relay_v1.py
           python3 scripts/test_lean_paired_r14.py
-          node .github/actions/lean-restore/test.cjs
 
       - name: Check infrastructure-only mathematical identity
         id: infra
@@ -241,10 +219,10 @@ jobs:
             required=true
           fi
 
-          echo "required=${required}" >> "${GITHUB_OUTPUT}"
           if [[ "${{ steps.infra.outputs.same }}" == true ]]; then
             required=true
           fi
+          echo "required=${required}" >> "${GITHUB_OUTPUT}"
           echo "[fast] Lake required: ${required}"
 
       - name: Run static-only changed check
@@ -255,29 +233,8 @@ jobs:
           echo "[fast] no changed Lean leaf or toolchain target; skipping Lake cache and toolchain"
           bash scripts/check_changed_lean.sh "${CHECK_CHANGED_LEAN_BASE_REF}"
 
-      - name: Fetch pinned restore-only action
-        if: ${{ steps.lake-mode.outputs.required == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
-        continue-on-error: true
-        id: restore-source
-        uses: actions/checkout@v6
-        with:
-          repository: actions/cache
-          ref: caa296126883cff596d87d8935842f9db880ef25
-          path: _lean_restore_pinned
-          sparse-checkout: dist/restore-only
-          persist-credentials: false
-          show-progress: false
-      - name: Restore exact toolchain, dependencies and project concurrently
-        if: ${{ steps.lake-mode.outputs.required == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && steps.restore-source.outcome == 'success' }}
-        continue-on-error: true
-        id: fast
-        uses: ./.github/actions/lean-restore
-        with:
-          toolchain: ${{ hashFiles('lean-toolchain') }}
-          deps: ${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
-          base: ${{ github.event.pull_request.base.sha }}
       - name: Cache elan toolchain
-        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.fast.outputs.elan != 'true' }}
+        if: ${{ steps.lake-mode.outputs.required == 'true' }}
         uses: actions/cache@v5
         with:
           path: ~/.elan
@@ -286,7 +243,7 @@ jobs:
             ${{ runner.os }}-elan-
 
       - name: Restore pinned Lean dependency cache
-        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.fast.outputs.deps != 'true' }}
+        if: ${{ steps.lake-mode.outputs.required == 'true' }}
         id: lake-deps-cache
         uses: actions/cache/restore@v5
         with:
@@ -294,7 +251,7 @@ jobs:
           key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
 
       - name: Restore MGAP4D project olean cache
-        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.fast.outputs.project != 'true' }}
+        if: ${{ steps.lake-mode.outputs.required == 'true' }}
         id: lake-project-cache
         uses: actions/cache/restore@v5
         with:
@@ -308,7 +265,7 @@ jobs:
 
       # Read the old large archive only while migrating to split caches.
       - name: Restore legacy monolithic Lake cache for migration
-        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.fast.outputs.deps != 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' }}
+        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' }}
         id: lake-legacy-cache
         uses: actions/cache/restore@v5
         with:
@@ -378,7 +335,6 @@ jobs:
           }
           retry lean --version
           retry lake --version
-          echo "[fast] concurrent exact elan/deps/base: ${{ steps.fast.outputs.elan }} ${{ steps.fast.outputs.deps }} ${{ steps.fast.outputs.project }}"
           echo "[fast] lake-deps-cache-hit=${{ steps.lake-deps-cache.outputs.cache-hit }}"
           echo "[fast] lake-project-cache-hit=${{ steps.lake-project-cache.outputs.cache-hit }}"
           echo "[fast] lake-project-cache-matched-key=${{ steps.lake-project-cache.outputs.cache-matched-key }}"
@@ -407,7 +363,7 @@ jobs:
           du -sh .lake/build .lake/packages/mathlib/.lake/build 2>/dev/null || true
 
       - name: Warm pinned dependency cache
-        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.lake-mode.outputs.cache-warm == 'true' && steps.fast.outputs.deps != 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' }}
+        if: ${{ steps.lake-mode.outputs.required == 'true' && steps.lake-mode.outputs.cache-warm == 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' }}
         shell: bash
         run: |
           set -euxo pipefail
@@ -529,7 +485,7 @@ jobs:
       # once per dependency hash. Project oleans are smaller and evolve
       # independently with PR heads / canonical branch SHAs.
       - name: Save pinned Lean dependency cache
-        if: ${{ always() && !cancelled() && steps.lake-mode.outputs.required == 'true' && steps.fast.outputs.deps != 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.ready == 'true' }}
+        if: ${{ always() && !cancelled() && steps.lake-mode.outputs.required == 'true' && steps.lake-deps-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.ready == 'true' }}
         uses: actions/cache/save@v5
         with:
           path: .lake/packages
@@ -538,13 +494,17 @@ jobs:
       - name: Save MGAP4D project olean cache for same-repository PR retries
         if: ${{ failure() && !cancelled() && steps.lake-mode.outputs.required == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && steps.lake-project-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.project-ready == 'true' }}
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
-          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-${{ env.LAKE_PROJECT_CACHE_REF }}
+          key: ${{ steps.lake-project-cache.outputs.cache-primary-key }}
 
       - name: Save MGAP4D project olean cache from trusted branches
         if: ${{ steps.lake-mode.outputs.required == 'true' && github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/formal/real-hilbert-uniform-coercive-strong-limit') && steps.lake-project-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.project-ready == 'true' }}
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
           key: ${{ steps.lake-project-cache.outputs.cache-primary-key }}
