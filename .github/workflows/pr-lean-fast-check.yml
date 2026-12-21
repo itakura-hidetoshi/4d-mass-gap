@@ -11,6 +11,7 @@ on:
   pull_request:
     paths:
       - ".github/workflows/pr-lean-fast-check.yml"
+      - ".github/workflows/lean-paired-r14.yml"
       - ".github/lean-cache-version"
       - "lean-toolchain"
       - "lakefile.lean"
@@ -24,6 +25,7 @@ on:
       - formal/real-hilbert-uniform-coercive-strong-limit
     paths:
       - ".github/workflows/pr-lean-fast-check.yml"
+      - ".github/workflows/lean-paired-r14.yml"
       - ".github/lean-cache-version"
       - "lean-toolchain"
       - "lakefile.lean"
@@ -68,7 +70,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          fetch-depth: 12
           persist-credentials: false
           show-progress: false
       - name: Bind exact successful independent PR and verified leaf delta
@@ -114,6 +116,8 @@ jobs:
         if: steps.bind.outputs.eligible == 'true' && steps.verify.outcome == 'success'
         id: save
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
           key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ github.sha }}
@@ -171,7 +175,12 @@ jobs:
           python3 scripts/test_changed_lean_dependency_check.py
           python3 scripts/test_lean_direct_diagnostic_routing.py
           python3 scripts/test_lean_certified_merge_relay_v1.py
+          python3 scripts/test_lean_paired_r14.py
 
+      - name: Check infrastructure-only mathematical identity
+        id: infra
+        if: github.event_name == 'push' && github.ref == 'refs/heads/formal/real-hilbert-uniform-coercive-strong-limit'
+        run: python3 scripts/lean_paired_r14.py identity
       - name: Detect whether Lake is required
         id: lake-mode
         shell: bash
@@ -210,6 +219,9 @@ jobs:
             required=true
           fi
 
+          if [[ "${{ steps.infra.outputs.same }}" == true ]]; then
+            required=true
+          fi
           echo "required=${required}" >> "${GITHUB_OUTPUT}"
           echo "[fast] Lake required: ${required}"
 
@@ -246,6 +258,7 @@ jobs:
           path: .lake/build
           key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-${{ env.LAKE_PROJECT_CACHE_REF }}
           restore-keys: |
+            ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ steps.infra.outputs.same == 'true' && github.event.before || 'no-alias' }}
             ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-pr-${{ github.event.pull_request.number }}-
             ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.LAKE_BASE_CACHE_REF_SHA }}
             ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-
@@ -414,6 +427,12 @@ jobs:
           done
           echo "[fast] PZ37O diagnostic passed; authoritative Lake build follows"
 
+      - name: Check exact predecessor caches after CI-only changes
+        if: steps.infra.outputs.same == 'true'
+        env:
+          ACTUAL: ${{ steps.lake-project-cache.outputs.cache-matched-key }}
+          EXPECTED: Linux-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ github.event.before }}
+        run: python3 scripts/lean_paired_r14.py imports
       - name: Run changed Lean fast check
         if: ${{ steps.lake-mode.outputs.required == 'true' }}
         shell: bash
@@ -473,8 +492,10 @@ jobs:
           key: ${{ steps.lake-deps-cache.outputs.cache-primary-key }}
 
       - name: Save MGAP4D project olean cache for same-repository PR retries
-        if: ${{ always() && !cancelled() && steps.lake-mode.outputs.required == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && steps.lake-project-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.project-ready == 'true' }}
+        if: ${{ failure() && !cancelled() && steps.lake-mode.outputs.required == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && steps.lake-project-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.project-ready == 'true' }}
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
           key: ${{ steps.lake-project-cache.outputs.cache-primary-key }}
@@ -482,6 +503,8 @@ jobs:
       - name: Save MGAP4D project olean cache from trusted branches
         if: ${{ steps.lake-mode.outputs.required == 'true' && github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/formal/real-hilbert-uniform-coercive-strong-limit') && steps.lake-project-cache.outputs.cache-hit != 'true' && steps.lake-cache-ready.outputs.project-ready == 'true' }}
         uses: actions/cache/save@v5
+        env:
+          ZSTD_CLEVEL: "1"
         with:
           path: .lake/build
           key: ${{ steps.lake-project-cache.outputs.cache-primary-key }}
