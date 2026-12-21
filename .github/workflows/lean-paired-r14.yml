@@ -1,0 +1,183 @@
+name: Paired R14 proof checks
+on:
+  workflow_call:
+    inputs:
+      pack:
+        type: string
+        required: true
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths: ['.github/workflows/lean-paired-r14.yml', '.github/actions/lean-restore/**', 'scripts/lean_paired_r14.py']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: paired-r14-${{ github.event.pull_request.number }}-${{ inputs.pack || 'replay' }}
+  cancel-in-progress: true
+env:
+  MATHLIB_NO_CACHE_ON_UPDATE: "1"
+  POLICY: ${{ github.event.pull_request.head.sha }}
+  EXACT_HEAD: ${{ inputs.pack && github.event.pull_request.head.sha || '49db0182159d07573a4e2ae2ab6720f258cef809' }}
+  PACK: ${{ inputs.pack || 'diagnostics/pz37bes/path-r4-v1/pack-r4.json' }}
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name == github.repository && (inputs.pack != '' || github.head_ref == 'ci/lean-r14-paired-20261221')
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [sandbox, independent]
+    name: R14 ${{ matrix.lane }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          fetch-depth: 0
+          show-progress: false
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.POLICY }}
+          path: _policy
+          sparse-checkout: |
+            .github/actions/lean-restore
+            scripts/lean_paired_r14.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Bind checkout and exact proof pack
+        run: |
+          set -euo pipefail
+          python3 _policy/scripts/lean_paired_r14.py bind
+      - name: Exact root, fixed candidate and source preflight
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/warm-evidence"
+          mkdir -p "$D"
+          cp "$PACK" "$D/fixed-pack.json"
+          printf '%s\n' "$EXACT_HEAD" > "$D/fixed-head.txt"
+          python3 -m py_compile "$DRIVER"/{run_codeai,verify_parents}.py
+          python3 scripts/lean_warm_sandbox_v1.py --pack "$PACK" --output "$D" --preflight
+      - name: Verify actual canonical publication and historical parent archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$DRIVER/verify_parents.py" history "$RUNNER_TEMP/warm-evidence"
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/KuuOS
+          ref: 3c3d4a9127256fff732749fdfddd3118b30e86ab
+          path: _codeai_pinned
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: itakura-hidetoshi/4d-mass-gap
+          ref: 235056b6c2451b6d3a13851c7fe080e6499a6efd
+          path: _r14_snapshot
+          sparse-checkout: diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          persist-credentials: false
+      - name: Restore pinned R14 evaluator and test fixed CodeAI boundary
+        run: |
+          set -euo pipefail
+          test "$(git -C _codeai_pinned rev-parse HEAD)" = '3c3d4a9127256fff732749fdfddd3118b30e86ab'
+          test "$(git -C _r14_snapshot rev-parse HEAD)" = '235056b6c2451b6d3a13851c7fe080e6499a6efd'
+          test ! -e diagnostics/pz37avl/codeai-r14-full-evaluation-v1
+          mkdir -p diagnostics/pz37avl
+          cp -a _r14_snapshot/diagnostics/pz37avl/codeai-r14-full-evaluation-v1 diagnostics/pz37avl/
+          test "$(git hash-object diagnostics/pz37avl/codeai-r14-full-evaluation-v1/run_codeai.py)" = '721c7e7ceca1c47f25f076ee9730e473157c6bd6'
+          python3 _codeai_pinned/tests/test_kuuos_lean_mcp_repair_loop_v1.py
+      - name: Fetch pinned restore-only action
+        if: ${{ true }}
+        continue-on-error: true
+        id: restore-source
+        uses: actions/checkout@v6
+        with:
+          repository: actions/cache
+          ref: caa296126883cff596d87d8935842f9db880ef25
+          path: _lean_restore_pinned
+          sparse-checkout: dist/restore-only
+          persist-credentials: false
+          show-progress: false
+      - name: Restore exact toolchain, dependencies and project concurrently
+        if: ${{ true && steps.restore-source.outcome == 'success' }}
+        continue-on-error: true
+        id: fast
+        uses: ./_policy/.github/actions/lean-restore
+        with:
+          toolchain: ${{ hashFiles('lean-toolchain') }}
+          deps: ${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+          base: ${{ env.BASE }}
+      - name: Restore exact Lean
+        if: steps.fast.outputs.elan != 'true'
+        id: elan
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean-toolchain') }}
+      - name: Restore exact dependencies
+        if: steps.fast.outputs.deps != 'true'
+        id: deps
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/packages
+          key: ${{ runner.os }}-lean-fast-deps-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}
+      - name: Restore exact canonical project
+        if: steps.fast.outputs.project != 'true'
+        id: project
+        uses: actions/cache/restore@v5
+        with:
+          path: .lake/build
+          key: ${{ runner.os }}-lean-fast-project-v1-${{ hashFiles('lean-toolchain', 'lakefile.lean', 'lake-manifest.json') }}-base-${{ env.BASE }}
+      - name: Reobserve parent and support axioms and explicitly build unchanged import targets
+        env:
+          ELAN_HIT: ${{ steps.fast.outputs.elan == 'true' || steps.elan.outputs.cache-hit }}
+          DEPS_HIT: ${{ steps.fast.outputs.deps == 'true' || steps.deps.outputs.cache-hit }}
+          PROJECT_HIT: ${{ steps.fast.outputs.project == 'true' || steps.project.outputs.cache-hit }}
+        run: |
+          set -euo pipefail
+          test "$ELAN_HIT" = true && test "$DEPS_HIT" = true && test "$PROJECT_HIT" = true
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version
+          python3 "$DRIVER"/verify_parents.py prebuild "$RUNNER_TEMP/warm-evidence"
+      - name: Actual same-session Lean MCP full-source observation then direct Lean
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check uv
+          command -v strace
+          strace -f -qq -s 2048 -e trace=execve,execveat,chdir,fchdir -o "$RUNNER_TEMP/warm-evidence/actual-mcp-exec-trace.log" python3 "$DRIVER"/run_codeai.py --pack "$PACK" --output "$RUNNER_TEMP/warm-evidence"
+      - name: Preserve full lane evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: r14-${{ matrix.lane }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/warm-evidence
+          if-no-files-found: error
+          retention-days: 30
+  certify:
+    name: Bind both jobs and verify the two archives
+    needs: check
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.POLICY }}
+          persist-credentials: false
+          sparse-checkout: scripts/lean_paired_r14.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ env.EXACT_HEAD }}
+          path: _source
+          persist-credentials: false
+          sparse-checkout: diagnostics
+      - name: Compare exact source, ordered audits, runner identities and archive digests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/lean_paired_r14.py certify
+      - uses: actions/upload-artifact@v7
+        with:
+          name: r14-independent-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: paired-receipt.json
+          if-no-files-found: error
+          retention-days: 30

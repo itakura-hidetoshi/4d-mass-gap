@@ -1,0 +1,22 @@
+name: Restore pinned Lean caches concurrently
+description: Report exact hits only. Misses use the caller's standard restore path.
+inputs:
+  toolchain:
+    required: true
+    description: SHA-256 key component
+  deps:
+    required: true
+    description: SHA-256 key component
+  base:
+    required: true
+    description: Exact proof baseline
+outputs:
+  elan:
+    description: Exact elan hit
+  deps:
+    description: Exact dependency hit
+  project:
+    description: Exact project hit
+runs:
+  using: node24
+  main: restore.cjs
