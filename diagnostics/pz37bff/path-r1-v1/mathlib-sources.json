@@ -1,0 +1,12 @@
+{
+  "commit": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+  "files": {
+    "Mathlib/Analysis/Normed/Lp/SmoothApprox.lean": "db401a5fba0e7ac483838b02ae14a34a53942522",
+    "Mathlib/Analysis/Fourier/FourierTransform.lean": "23f555964d804c7c58a0f0044713c6e142691c47",
+    "Mathlib/MeasureTheory/Function/L2Space.lean": "da2c62782fd65bfe6ec450690ad7a8497f0845cd",
+    "Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean": "6f1f832758d7c17f9fc58ffed97b52817240d8a6",
+    "Mathlib/Analysis/Fourier/LpSpace.lean": "7efc4420fe5ef580e36e80661b68928225d11ac1",
+    "Mathlib/MeasureTheory/Integral/Prod.lean": "184104dac5a7787740bde1cd69a420699274b81a",
+    "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean": "3ecaddcddec30e598e73d1dae25e8bfc786d4dbb"
+  }
+}
