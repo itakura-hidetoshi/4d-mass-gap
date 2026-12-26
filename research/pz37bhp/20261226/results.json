@@ -1,0 +1,85 @@
+{
+  "geometry": [
+    {
+      "L": 2,
+      "links": 64,
+      "faces": 96,
+      "residual": 56,
+      "increments": 24,
+      "periodic": 72,
+      "infinite": 168,
+      "side_tests": 384
+    },
+    {
+      "L": 3,
+      "links": 324,
+      "faces": 486,
+      "residual": 270,
+      "increments": 162,
+      "periodic": 270,
+      "infinite": 594,
+      "side_tests": 0
+    },
+    {
+      "L": 4,
+      "links": 1024,
+      "faces": 1536,
+      "residual": 832,
+      "increments": 576,
+      "periodic": 672,
+      "infinite": 1440,
+      "side_tests": 6144
+    },
+    {
+      "L": 5,
+      "links": 2500,
+      "faces": 3750,
+      "residual": 2000,
+      "increments": 1500,
+      "periodic": 1350,
+      "infinite": 2850,
+      "side_tests": 0
+    },
+    {
+      "L": 6,
+      "links": 5184,
+      "faces": 7776,
+      "residual": 4104,
+      "increments": 3240,
+      "periodic": 2376,
+      "infinite": 4968,
+      "side_tests": 31104
+    },
+    {
+      "L": 7,
+      "links": 9604,
+      "faces": 14406,
+      "residual": 7546,
+      "increments": 6174,
+      "periodic": 3822,
+      "infinite": 7938,
+      "side_tests": 0
+    },
+    {
+      "L": 8,
+      "links": 16384,
+      "faces": 24576,
+      "residual": 12800,
+      "increments": 10752,
+      "periodic": 5760,
+      "infinite": 11904,
+      "side_tests": 98304
+    },
+    {
+      "L": 9,
+      "links": 26244,
+      "faces": 39366,
+      "residual": 20412,
+      "increments": 17496,
+      "periodic": 8262,
+      "infinite": 17010,
+      "side_tests": 0
+    }
+  ],
+  "S3": 216
+}
