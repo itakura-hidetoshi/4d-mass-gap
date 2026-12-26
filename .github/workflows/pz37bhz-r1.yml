@@ -1,0 +1,14 @@
+name: PZ37BHZ R1 paired Six temporal staple exchange and weighted dissipation
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths: ['diagnostics/pz37bhz/path-r1-v1/**']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  proof:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/lean-paired-r14.yml
+    with:
+      pack: diagnostics/pz37bhz/path-r1-v1/pack-r1.json
