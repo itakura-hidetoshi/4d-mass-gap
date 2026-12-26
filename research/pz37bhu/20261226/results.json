@@ -1,0 +1,290 @@
+{
+  "cuts": [
+    {
+      "L": 2,
+      "checked": 8
+    },
+    {
+      "L": 4,
+      "checked": 32
+    },
+    {
+      "L": 6,
+      "checked": 72
+    },
+    {
+      "L": 8,
+      "checked": 128
+    },
+    {
+      "L": 10,
+      "checked": 200
+    },
+    {
+      "L": 12,
+      "checked": 288
+    },
+    {
+      "L": 14,
+      "checked": 392
+    },
+    {
+      "L": 16,
+      "checked": 512
+    },
+    {
+      "L": 18,
+      "checked": 648
+    },
+    {
+      "L": 20,
+      "checked": 800
+    },
+    {
+      "L": 22,
+      "checked": 968
+    },
+    {
+      "L": 24,
+      "checked": 1152
+    },
+    {
+      "L": 26,
+      "checked": 1352
+    },
+    {
+      "L": 28,
+      "checked": 1568
+    },
+    {
+      "L": 30,
+      "checked": 1800
+    },
+    {
+      "L": 32,
+      "checked": 2048
+    },
+    {
+      "L": 34,
+      "checked": 2312
+    },
+    {
+      "L": 36,
+      "checked": 2592
+    },
+    {
+      "L": 38,
+      "checked": 2888
+    },
+    {
+      "L": 40,
+      "checked": 3200
+    },
+    {
+      "L": 42,
+      "checked": 3528
+    },
+    {
+      "L": 44,
+      "checked": 3872
+    },
+    {
+      "L": 46,
+      "checked": 4232
+    },
+    {
+      "L": 48,
+      "checked": 4608
+    },
+    {
+      "L": 50,
+      "checked": 5000
+    },
+    {
+      "L": 52,
+      "checked": 5408
+    },
+    {
+      "L": 54,
+      "checked": 5832
+    },
+    {
+      "L": 56,
+      "checked": 6272
+    },
+    {
+      "L": 58,
+      "checked": 6728
+    },
+    {
+      "L": 60,
+      "checked": 7200
+    },
+    {
+      "L": 62,
+      "checked": 7688
+    },
+    {
+      "L": 64,
+      "checked": 8192
+    }
+  ],
+  "group": {
+    "checked_signed_words": 72,
+    "central_permutations": 3,
+    "external_words": 66,
+    "signed_actions": 12,
+    "composition_checks": 144,
+    "parity_bijections": 6,
+    "horizontal_per_swap_per_layer": 16,
+    "rows_verified": 144,
+    "cheap_swap": [
+      56,
+      4,
+      20,
+      16,
+      16
+    ],
+    "vertical": 30,
+    "layers": [
+      18,
+      18
+    ],
+    "group_order": 12,
+    "multiplicities": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6
+    ],
+    "diameter": 2,
+    "arms": 18,
+    "incidence": 72,
+    "uniform_projection_gap": "2/5"
+  },
+  "boxes": [
+    {
+      "L": 1,
+      "residual": 4,
+      "increments": 0,
+      "boundary": [
+        6,
+        18
+      ],
+      "cuts": {},
+      "internal": 0,
+      "periodic_rim": 6,
+      "infinite_rim": 18
+    },
+    {
+      "L": 2,
+      "residual": 56,
+      "increments": 24,
+      "boundary": [
+        72,
+        168
+      ],
+      "cuts": {
+        "2": 96,
+        "3": 192,
+        "1": 96
+      },
+      "internal": 24,
+      "periodic_rim": 72,
+      "infinite_rim": 168
+    },
+    {
+      "L": 3,
+      "residual": 270,
+      "increments": 162,
+      "boundary": [
+        270,
+        594
+      ],
+      "cuts": {},
+      "internal": 216,
+      "periodic_rim": 270,
+      "infinite_rim": 594
+    },
+    {
+      "L": 4,
+      "residual": 832,
+      "increments": 576,
+      "boundary": [
+        672,
+        1440
+      ],
+      "cuts": {
+        "1": 2304,
+        "2": 2304,
+        "3": 1536
+      },
+      "internal": 864,
+      "periodic_rim": 672,
+      "infinite_rim": 1440
+    },
+    {
+      "L": 5,
+      "residual": 2000,
+      "increments": 1500,
+      "boundary": [
+        1350,
+        2850
+      ],
+      "cuts": {},
+      "internal": 2400,
+      "periodic_rim": 1350,
+      "infinite_rim": 2850
+    },
+    {
+      "L": 6,
+      "residual": 4104,
+      "increments": 3240,
+      "boundary": [
+        2376,
+        4968
+      ],
+      "cuts": {
+        "1": 12960,
+        "2": 12960,
+        "3": 5184
+      },
+      "internal": 5400,
+      "periodic_rim": 2376,
+      "infinite_rim": 4968
+    },
+    {
+      "L": 7,
+      "residual": 7546,
+      "increments": 6174,
+      "boundary": [
+        3822,
+        7938
+      ],
+      "cuts": {},
+      "internal": 10584,
+      "periodic_rim": 3822,
+      "infinite_rim": 7938
+    },
+    {
+      "L": 8,
+      "residual": 12800,
+      "increments": 10752,
+      "boundary": [
+        5760,
+        11904
+      ],
+      "cuts": {
+        "1": 43008,
+        "2": 43008,
+        "3": 12288
+      },
+      "internal": 18816,
+      "periodic_rim": 5760,
+      "infinite_rim": 11904
+    }
+  ]
+}
