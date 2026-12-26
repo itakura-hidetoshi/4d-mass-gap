@@ -1,0 +1,53 @@
+{
+  "geometry": [
+    {
+      "L": 4,
+      "interval_extensions": 8,
+      "tile_axis_extensions": 23328,
+      "infinite_boundary": 1440,
+      "periodic_boundary": 672,
+      "shared_faces_per_cut": 384
+    },
+    {
+      "L": 8,
+      "interval_extensions": 24,
+      "tile_axis_extensions": 1500000,
+      "infinite_boundary": 11904,
+      "periodic_boundary": 5760,
+      "shared_faces_per_cut": 3072
+    },
+    {
+      "L": 16,
+      "interval_extensions": 64,
+      "tile_axis_extensions": 70304000,
+      "infinite_boundary": 96768,
+      "periodic_boundary": 47616,
+      "shared_faces_per_cut": 24576
+    },
+    {
+      "L": 32,
+      "interval_extensions": 160,
+      "tile_axis_extensions": 2670899840,
+      "infinite_boundary": 780288,
+      "periodic_boundary": 387072,
+      "shared_faces_per_cut": 196608
+    },
+    {
+      "L": 64,
+      "interval_extensions": 384,
+      "tile_axis_extensions": 87654336000,
+      "infinite_boundary": 6266880,
+      "periodic_boundary": 3121152,
+      "shared_faces_per_cut": 1572864
+    }
+  ],
+  "Q8": {
+    "inputs": 4096,
+    "increments": 512,
+    "fiber_size": 8
+  },
+  "finite_path": {
+    "binary_tests": 256,
+    "involutions": 7
+  }
+}
