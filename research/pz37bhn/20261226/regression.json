@@ -1,0 +1,20 @@
+[
+  {
+    "L": 4,
+    "volume": 256,
+    "stars": 1,
+    "boundary_faces": 2112,
+    "axial_variables": 832,
+    "doublings": 8,
+    "reflected_face_checks": 12288
+  },
+  {
+    "L": 8,
+    "volume": 4096,
+    "stars": 81,
+    "boundary_faces": 17664,
+    "axial_variables": 12800,
+    "doublings": 12,
+    "reflected_face_checks": 393216
+  }
+]
