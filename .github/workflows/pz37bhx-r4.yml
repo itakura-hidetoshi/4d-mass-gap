@@ -1,0 +1,14 @@
+name: PZ37BHX R4 paired Periodic cut and iterated projection budgets
+on:
+  pull_request:
+    branches: [formal/real-hilbert-uniform-coercive-strong-limit]
+    paths: ['diagnostics/pz37bhx/path-r4-v1/**']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  proof:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    uses: ./.github/workflows/lean-paired-r14.yml
+    with:
+      pack: diagnostics/pz37bhx/path-r4-v1/pack-r4.json
