@@ -1,0 +1,814 @@
+{
+  "stage": "PZ37BIS R1",
+  "revision": 1,
+  "extension": {
+    "parent": "PZ37BIR R2",
+    "prior_series_total_per_record": 951,
+    "new_leaf_theorems": 12,
+    "series_total": 963
+  },
+  "prior_root": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+  "ci_base": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+  "canonical_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+  "diagnostic_pr": 8560,
+  "prior_diagnostic_prs": [],
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.lean",
+  "parent_record_commit": "61608ddcad8d8f86d8f6274aae1c7f69c1dd4faa",
+  "diagnostic_head": "656d44009f1715a3437842cbc994a1a988717c7d",
+  "diagrun": 52144365311,
+  "formal_head": "98c671e73c3b90e00781b9beb8baddae35d1663f",
+  "formal_pr": 8561,
+  "formalrun": 52146202469,
+  "governance": {
+    "checks": {
+      "source": true,
+      "formalReceipt": true,
+      "diagnostic": true,
+      "pr": true,
+      "base": true,
+      "head": true,
+      "tree": true,
+      "leaf": true,
+      "audit": true,
+      "runs": true,
+      "statuses": true,
+      "paired": true
+    },
+    "head": "98c671e73c3b90e00781b9beb8baddae35d1663f",
+    "base": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+    "s": [
+      {
+        "context": "chatgpt-ci-receipt/PR Lean Fast Check",
+        "state": "success",
+        "target_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/52146202469"
+      }
+    ],
+    "changed_files": [
+      "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.lean"
+    ],
+    "formal_delta_members_verified": true,
+    "expected_head_enforced": true
+  },
+  "canonical": "6888aa73e7c5909e92a2c3f5f6d94cfa9ffb4839",
+  "canonical_readback": true,
+  "pubrun": 52147306560,
+  "test_merge": "677db109231bcae221c36c5e9802b584aada29ca",
+  "candidate_id": "BISR1A0",
+  "first_full_candidate": "BISR1A0",
+  "first_full_run": 52144365311,
+  "full_revision": 1,
+  "tree": "634eb7c57d100d3d56789575a386dc93ec9ed931",
+  "math_tree": "59762a823b9295a58143c80dabe6bb5cecf36125",
+  "extension_receipts": [
+    {
+      "parent": "61608ddcad8d8f86d8f6274aae1c7f69c1dd4faa",
+      "old_total": 951,
+      "new_total": 963,
+      "added": [
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop",
+        "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial"
+      ],
+      "source_blob": "388a5540e47d97d92f457dc544775fa018506193",
+      "paired_receipt_id": 17991061147
+    }
+  ],
+  "failures": [],
+  "repair_notes": [],
+  "finite_regression": {
+    "four_state_sweeps": 120,
+    "projection_words": 512,
+    "remaining_defect": 1.734723475976807e-18
+  },
+  "remaining": [
+    "derive local tail control for actual ratios",
+    "uniform normalized directions across scales",
+    "unconditional common kernel",
+    "full symmetric powers completeness and degree updates",
+    "actual invariant sector and uniform relative displacement",
+    "physical signed expansion and cumulative lower bound",
+    "unconditional tuned Yoshida O(a)"
+  ],
+  "source_blob": "388a5540e47d97d92f457dc544775fa018506193",
+  "source_sha256": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "parent_record_sha256": "479e1f444a97645401d31eff6517808917bf3ffc2cd114c4e4ce25d07dd0ceea",
+  "proof_md_sha256": "90f0413601e16e622f3adf2fe561f21b9ec36a187b93fee02bc78c84d743f8a6",
+  "bis_py_sha256": "38de3205e341dcb92bf8d2b3cf30a561a2a4ff439b4b9c1d4095d1b3661019b1",
+  "paired_receipt": {
+    "attempt": 1,
+    "benchmark": false,
+    "head": "656d44009f1715a3437842cbc994a1a988717c7d",
+    "independent_ci_success": true,
+    "lanes": {
+      "independent": {
+        "artifact": 17990333242,
+        "audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "completed_at": "2026-12-27T17:33:15Z",
+        "direct_seconds": 105.038,
+        "id": 161240399340,
+        "mcp_seconds": 174.545,
+        "members": {
+          "BIRBeforePrebuild.lean": "02b628e4bd92c8c351bceec3be9a13af035f73cf9c3da1b5483f3b4609b1f4e1",
+          "BIS/BISR1A0/Candidate.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+          "BIS/BISR1A0/Candidate.olean": "ebf4af2544255ff29272ccf00b10a44528c68e3b912a2d3e3d730aac6982b560",
+          "BIS/BISR1A0/direct-full-source-evaluation.json": "d560ff200178fe68c627ccac5a89f2db69b9204e4b6210f736c6d524bb7ebf8f",
+          "BIS/BISR1A0/direct.log": "c02cdeda41a714849515959433a2d88d4664657913939a0da1e352db471bd268",
+          "BIS/BISR1A0/full-source-evaluation.json": "fc2aaa3753592b888cc20f98956afb19441fbb31d43c7273b0eb4f309ef95bdb",
+          "BIS/BISR1A0/mcp-observation-1.json": "b83c044a4801c3b010561efa30f44e01c9eb3e22629141f5e389b5e6defa9e4a",
+          "BIS/BISR1A0/mcp-observation-2.json": "b7447f8c224823576e07805195102ed7cce705127c2242b9e27765fa3b0baa09",
+          "BIS/BISR1A0/receipt.json": "c2f9d3bae43fc49b98be4b48bf3d1bb965c4fa5c8ca4c58af563a67cc19f670e",
+          "BISSupport.lean": "3e4cdedc3a2f93f9f23c75894cb5d3bd43fe1b3136954db4a84222e043907c0e",
+          "GREEN/BIS.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+          "GREEN/receipt.json": "0882f6116cafc51877a7bfd5af43c17223d4d08a6786dc6cca984502c5deb72b",
+          "MCPImportProbe.lean": "dc2701c1d341401ea81a2e99482c8692ed68ca3483133c3af70a2c06963eedcb",
+          "actual-mcp-exec-trace.log": "3ac952eaac3ba6d445d3ccf5b7753c697340ad2d790cc1dc7d997c782796ac10",
+          "actual-mcp-package-versions.json": "5d7115f66992db3aa4564b9c969ae0ca28d89de9aa07357fba18b918aba69814",
+          "actual-mcp-processes.json": "06a06b540233d85dfa0d11d865b9442c7eff33dcca60c0b44d9425f9c93cfa94",
+          "bir-parent-reobservation.json": "aa718ec7f89690b8d602fd4c14b6767b8ec3027c78e1df9879c88ab975a2b902",
+          "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+          "bis-support.log": "9a75932601836087e4b85eb62a0f19e8c36ceba0211ae47ba7dfb6b5f9719c7e",
+          "canonical-dependency-prebuild.json": "847ec65931dc26a08be0496af53ba0a39cb1fe7cd27878f904de398ff81a9b17",
+          "canonical-dependency-prebuild.log": "8c7faa55d84438e5cfd0393c6cd68e9c0d53f7d0207784d1e7662e1a18466444",
+          "fixed-head.txt": "5b5a55a5cf323f2b418d589582d59eb04c26cf39c412f389e0e6ea583cbbe6c9",
+          "fixed-pack.json": "b12255ac838e822365ee6b46f279683173f160f051ecb710748b1a79d44badaf",
+          "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+          "mcp-import-readiness.json": "19e7633fa5f5dabb40ea556a2a16a1204df9385a0e72ac35b7fc81c4d521b714",
+          "parent-after-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+          "parent-before-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+          "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+          "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+          "summary.json": "0473387b5c80b63f2b6079e745128160171c8372869af800c9530fac866b1f84",
+          "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+        },
+        "runner_id": 1000472020,
+        "runner_name": "GitHub Actions 1000472020",
+        "sha256": "20b3a2c933c143110ff7584f94f60797e4efc6782a8aa5e7001b822b3b58e6eb",
+        "stable": {
+          "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+          "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+          "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+          "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+        },
+        "started_at": "2026-12-27T17:22:12Z"
+      },
+      "sandbox": {
+        "artifact": 17989673751,
+        "audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "completed_at": "2026-12-27T17:36:25Z",
+        "direct_seconds": 138.019,
+        "id": 161240399117,
+        "mcp_seconds": 229.336,
+        "members": {
+          "BIRBeforePrebuild.lean": "02b628e4bd92c8c351bceec3be9a13af035f73cf9c3da1b5483f3b4609b1f4e1",
+          "BIS/BISR1A0/Candidate.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+          "BIS/BISR1A0/Candidate.olean": "ebf4af2544255ff29272ccf00b10a44528c68e3b912a2d3e3d730aac6982b560",
+          "BIS/BISR1A0/direct-full-source-evaluation.json": "d560ff200178fe68c627ccac5a89f2db69b9204e4b6210f736c6d524bb7ebf8f",
+          "BIS/BISR1A0/direct.log": "c02cdeda41a714849515959433a2d88d4664657913939a0da1e352db471bd268",
+          "BIS/BISR1A0/full-source-evaluation.json": "fc2aaa3753592b888cc20f98956afb19441fbb31d43c7273b0eb4f309ef95bdb",
+          "BIS/BISR1A0/mcp-observation-1.json": "7de10595a00a65750b1cfb44fd6e295161b503d7abdcb5d85004fc6db89fa971",
+          "BIS/BISR1A0/mcp-observation-2.json": "7fbdd1f5eb84d1a285c8762dc388a681e56012b61d26edb12aec5209462ba610",
+          "BIS/BISR1A0/receipt.json": "7e6f39c975f6f9f2c666bf6e0a9f117b0678737c39991bd4380287012c2bd9c8",
+          "BISSupport.lean": "3e4cdedc3a2f93f9f23c75894cb5d3bd43fe1b3136954db4a84222e043907c0e",
+          "GREEN/BIS.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+          "GREEN/receipt.json": "78dc218bd3ca8b71e7200ddb22bb50bcbcbefc5b8af02940d9a1b8bad07e8e46",
+          "MCPImportProbe.lean": "dc2701c1d341401ea81a2e99482c8692ed68ca3483133c3af70a2c06963eedcb",
+          "actual-mcp-exec-trace.log": "68ff1a182c931ebb25e08d4679827b4f35948ea0b7ad81b0a121bf57108ada98",
+          "actual-mcp-package-versions.json": "a6b605aad0b9d924880abe7493a1a14ada535e26c0ad0e307c82e59600b54282",
+          "actual-mcp-processes.json": "e1bb6e05924be1748d57abeb3092b61269c3416e3f4c99a2495f19fb87027274",
+          "bir-parent-reobservation.json": "aa718ec7f89690b8d602fd4c14b6767b8ec3027c78e1df9879c88ab975a2b902",
+          "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+          "bis-support.log": "9a75932601836087e4b85eb62a0f19e8c36ceba0211ae47ba7dfb6b5f9719c7e",
+          "canonical-dependency-prebuild.json": "acb37aa378a70bd0ae818a451664e8582cb2204f4efb3abcedcea47ce8a39fde",
+          "canonical-dependency-prebuild.log": "9ed43f4cdefc94463e8277e2095582069afe496f4f53e584ef836522440dc091",
+          "fixed-head.txt": "5b5a55a5cf323f2b418d589582d59eb04c26cf39c412f389e0e6ea583cbbe6c9",
+          "fixed-pack.json": "b12255ac838e822365ee6b46f279683173f160f051ecb710748b1a79d44badaf",
+          "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+          "mcp-import-readiness.json": "d093c4f2a782f6e66bb936aad59a90feed205c2befd7348b753b423d5e9286e6",
+          "parent-after-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+          "parent-before-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+          "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+          "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+          "summary.json": "dea2ffd089ee32aa638ec8302fa9ee19ecffc137d7e99313c37e26692da6822a",
+          "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+        },
+        "runner_id": 1000472019,
+        "runner_name": "GitHub Actions 1000472019",
+        "sha256": "afe8856cb734307c79ee461b7174d404a155602f10f05bdbc40846acab088df7",
+        "stable": {
+          "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+          "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+          "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+          "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+        },
+        "started_at": "2026-12-27T17:22:13Z"
+      }
+    },
+    "policy": "656d44009f1715a3437842cbc994a1a988717c7d",
+    "root": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+    "run": 52144365311,
+    "schema": "paired-r14-v1",
+    "source_blob": "388a5540e47d97d92f457dc544775fa018506193",
+    "source_promoted": false,
+    "source_sha256": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef"
+  },
+  "receipt_id": 17991061147,
+  "repair_receipts": {},
+  "formal_log_sha256": "369b49043eb4508d92d807c25555c90a724f0661830f0c8c7a39378d22fcd642",
+  "olean": "5bb7c0e105ea8868c8fe2cfd1f1623bfc755f67ce9607bac688e8da3543127ce",
+  "runs": {
+    "52144365311": {
+      "jobs": [
+        [
+          161240399117,
+          "proof / R14 sandbox",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161240399340,
+          "proof / R14 independent",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161246068314,
+          "proof / Bind both jobs and verify the two archives",
+          "completed",
+          "success",
+          null
+        ]
+      ],
+      "artifacts": [
+        {
+          "id": 17991061147,
+          "name": "r14-independent-receipt-52144365311-1",
+          "size_in_bytes": 2973,
+          "digest": "sha256:4bf307e6bceac2c5d7087400fb0eff52448bd9d2ad32b9da87f300c4846d1f51",
+          "run": 52144365311
+        },
+        {
+          "id": 17990333242,
+          "name": "r14-independent-52144365311-1",
+          "size_in_bytes": 3420545,
+          "digest": "sha256:20b3a2c933c143110ff7584f94f60797e4efc6782a8aa5e7001b822b3b58e6eb",
+          "run": 52144365311
+        },
+        {
+          "id": 17989673751,
+          "name": "r14-sandbox-52144365311-1",
+          "size_in_bytes": 3420473,
+          "digest": "sha256:afe8856cb734307c79ee461b7174d404a155602f10f05bdbc40846acab088df7",
+          "run": 52144365311
+        }
+      ]
+    },
+    "52146202469": {
+      "jobs": [
+        [
+          161246307001,
+          "Changed Lean fast check",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161246307702,
+          "Relay independently certified Lean leaf outputs",
+          "completed",
+          "skipped",
+          null
+        ],
+        [
+          161249463402,
+          "Publish MCP CI completion receipt",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161249463430,
+          "Retain latest same-PR project oleans",
+          "completed",
+          "success",
+          null
+        ]
+      ],
+      "artifacts": [
+        {
+          "id": 17991150950,
+          "name": "lean-fast-check-log",
+          "size_in_bytes": 243838,
+          "digest": "sha256:386ead4e5c46eded8c31a7ebf32db64206c38b00bd4ba53270cd7c4af4a9ea89",
+          "run": 52146202469
+        },
+        {
+          "id": 17990777061,
+          "name": "lean-certified-leaf-delta-v1-52146202469-1",
+          "size_in_bytes": 4017277,
+          "digest": "sha256:d4d18e84a4d400f1c27cb8e8708e72dde36ef51905f338b7c2a6245e6f9a1d55",
+          "run": 52146202469
+        }
+      ]
+    },
+    "52147306560": {
+      "jobs": [
+        [
+          161249849690,
+          "Relay independently certified Lean leaf outputs",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161252209063,
+          "Publish MCP CI completion receipt",
+          "completed",
+          "success",
+          null
+        ],
+        [
+          161252210141,
+          "Changed Lean fast check",
+          "completed",
+          "skipped",
+          null
+        ],
+        [
+          161252211555,
+          "Retain latest same-PR project oleans",
+          "completed",
+          "skipped",
+          null
+        ]
+      ],
+      "artifacts": [
+        {
+          "id": 17991311922,
+          "name": "lean-certified-merge-relay-v1-receipt",
+          "size_in_bytes": 3031,
+          "digest": "sha256:71accbde4c3154bc53d0a9d79b4509cb8f4faa7ba1e0c9223d6138331787ad39",
+          "run": 52147306560
+        }
+      ]
+    }
+  },
+  "receipt_hashes": {
+    "17991061147": {
+      "paired-receipt.json": "09e9c1afb4c8c806bcdff808515d5422ae170b15384fc88a84cd4058a94b8da9"
+    },
+    "17990333242": {
+      "BIRBeforePrebuild.lean": "02b628e4bd92c8c351bceec3be9a13af035f73cf9c3da1b5483f3b4609b1f4e1",
+      "BIS/BISR1A0/Candidate.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+      "BIS/BISR1A0/Candidate.olean": "ebf4af2544255ff29272ccf00b10a44528c68e3b912a2d3e3d730aac6982b560",
+      "BIS/BISR1A0/direct-full-source-evaluation.json": "d560ff200178fe68c627ccac5a89f2db69b9204e4b6210f736c6d524bb7ebf8f",
+      "BIS/BISR1A0/direct.log": "c02cdeda41a714849515959433a2d88d4664657913939a0da1e352db471bd268",
+      "BIS/BISR1A0/full-source-evaluation.json": "fc2aaa3753592b888cc20f98956afb19441fbb31d43c7273b0eb4f309ef95bdb",
+      "BIS/BISR1A0/mcp-observation-1.json": "b83c044a4801c3b010561efa30f44e01c9eb3e22629141f5e389b5e6defa9e4a",
+      "BIS/BISR1A0/mcp-observation-2.json": "b7447f8c224823576e07805195102ed7cce705127c2242b9e27765fa3b0baa09",
+      "BIS/BISR1A0/receipt.json": "c2f9d3bae43fc49b98be4b48bf3d1bb965c4fa5c8ca4c58af563a67cc19f670e",
+      "BISSupport.lean": "3e4cdedc3a2f93f9f23c75894cb5d3bd43fe1b3136954db4a84222e043907c0e",
+      "GREEN/BIS.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+      "MCPImportProbe.lean": "dc2701c1d341401ea81a2e99482c8692ed68ca3483133c3af70a2c06963eedcb",
+      "actual-mcp-exec-trace.log": "3ac952eaac3ba6d445d3ccf5b7753c697340ad2d790cc1dc7d997c782796ac10",
+      "GREEN/receipt.json": "0882f6116cafc51877a7bfd5af43c17223d4d08a6786dc6cca984502c5deb72b",
+      "actual-mcp-package-versions.json": "5d7115f66992db3aa4564b9c969ae0ca28d89de9aa07357fba18b918aba69814",
+      "actual-mcp-processes.json": "06a06b540233d85dfa0d11d865b9442c7eff33dcca60c0b44d9425f9c93cfa94",
+      "bir-parent-reobservation.json": "aa718ec7f89690b8d602fd4c14b6767b8ec3027c78e1df9879c88ab975a2b902",
+      "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+      "bis-support.log": "9a75932601836087e4b85eb62a0f19e8c36ceba0211ae47ba7dfb6b5f9719c7e",
+      "canonical-dependency-prebuild.json": "847ec65931dc26a08be0496af53ba0a39cb1fe7cd27878f904de398ff81a9b17",
+      "canonical-dependency-prebuild.log": "8c7faa55d84438e5cfd0393c6cd68e9c0d53f7d0207784d1e7662e1a18466444",
+      "fixed-head.txt": "5b5a55a5cf323f2b418d589582d59eb04c26cf39c412f389e0e6ea583cbbe6c9",
+      "fixed-pack.json": "b12255ac838e822365ee6b46f279683173f160f051ecb710748b1a79d44badaf",
+      "mcp-import-readiness.json": "19e7633fa5f5dabb40ea556a2a16a1204df9385a0e72ac35b7fc81c4d521b714",
+      "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+      "parent-after-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+      "parent-before-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+      "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+      "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+      "summary.json": "0473387b5c80b63f2b6079e745128160171c8372869af800c9530fac866b1f84",
+      "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+    },
+    "17989673751": {
+      "BIRBeforePrebuild.lean": "02b628e4bd92c8c351bceec3be9a13af035f73cf9c3da1b5483f3b4609b1f4e1",
+      "BIS/BISR1A0/Candidate.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+      "BIS/BISR1A0/Candidate.olean": "ebf4af2544255ff29272ccf00b10a44528c68e3b912a2d3e3d730aac6982b560",
+      "BIS/BISR1A0/direct-full-source-evaluation.json": "d560ff200178fe68c627ccac5a89f2db69b9204e4b6210f736c6d524bb7ebf8f",
+      "BIS/BISR1A0/direct.log": "c02cdeda41a714849515959433a2d88d4664657913939a0da1e352db471bd268",
+      "BIS/BISR1A0/full-source-evaluation.json": "fc2aaa3753592b888cc20f98956afb19441fbb31d43c7273b0eb4f309ef95bdb",
+      "BIS/BISR1A0/mcp-observation-1.json": "7de10595a00a65750b1cfb44fd6e295161b503d7abdcb5d85004fc6db89fa971",
+      "BIS/BISR1A0/mcp-observation-2.json": "7fbdd1f5eb84d1a285c8762dc388a681e56012b61d26edb12aec5209462ba610",
+      "BIS/BISR1A0/receipt.json": "7e6f39c975f6f9f2c666bf6e0a9f117b0678737c39991bd4380287012c2bd9c8",
+      "BISSupport.lean": "3e4cdedc3a2f93f9f23c75894cb5d3bd43fe1b3136954db4a84222e043907c0e",
+      "GREEN/BIS.lean": "dc7c7808afd4b1ae2f6ded1c84e5af2ee77c1d3d360eab2b7f6db2d85c9a5aef",
+      "GREEN/receipt.json": "78dc218bd3ca8b71e7200ddb22bb50bcbcbefc5b8af02940d9a1b8bad07e8e46",
+      "MCPImportProbe.lean": "dc2701c1d341401ea81a2e99482c8692ed68ca3483133c3af70a2c06963eedcb",
+      "actual-mcp-exec-trace.log": "68ff1a182c931ebb25e08d4679827b4f35948ea0b7ad81b0a121bf57108ada98",
+      "actual-mcp-package-versions.json": "a6b605aad0b9d924880abe7493a1a14ada535e26c0ad0e307c82e59600b54282",
+      "actual-mcp-processes.json": "e1bb6e05924be1748d57abeb3092b61269c3416e3f4c99a2495f19fb87027274",
+      "bir-parent-reobservation.json": "aa718ec7f89690b8d602fd4c14b6767b8ec3027c78e1df9879c88ab975a2b902",
+      "bis-support-reobservation.json": "725e9b5074e522e691d174d54ffa833d5eb2c59e3ef14d2a4321c01a32b4f90c",
+      "bis-support.log": "9a75932601836087e4b85eb62a0f19e8c36ceba0211ae47ba7dfb6b5f9719c7e",
+      "canonical-dependency-prebuild.json": "acb37aa378a70bd0ae818a451664e8582cb2204f4efb3abcedcea47ce8a39fde",
+      "canonical-dependency-prebuild.log": "9ed43f4cdefc94463e8277e2095582069afe496f4f53e584ef836522440dc091",
+      "fixed-head.txt": "5b5a55a5cf323f2b418d589582d59eb04c26cf39c412f389e0e6ea583cbbe6c9",
+      "fixed-pack.json": "b12255ac838e822365ee6b46f279683173f160f051ecb710748b1a79d44badaf",
+      "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+      "mcp-import-readiness.json": "d093c4f2a782f6e66bb936aad59a90feed205c2befd7348b753b423d5e9286e6",
+      "parent-before-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+      "parent-history-receipt.json": "38d3a32901456ab5af8fdfcb541e7a1ca6e8baa3449b0cadd8dd3dfb21983a29",
+      "parent-after-prebuild.log": "fb0cf050398a35091b117ed7e9a40680ba56c81d8edf9e7c4c1cec6835ac6c88",
+      "publication-receipt.json": "177762ce8ed901e44298be0903228b70b1e309181e835f7dd3e0d7be6bbb7a56",
+      "summary.json": "dea2ffd089ee32aa638ec8302fa9ee19ecffc137d7e99313c37e26692da6822a",
+      "verified-archive-index.json": "75c9adbfde210c4d5d16efe317a03988ffd68d287969bbfbddcc9e5ee8fddb53"
+    },
+    "17991150950": {
+      "lean-fast.log": "369b49043eb4508d92d807c25555c90a724f0661830f0c8c7a39378d22fcd642"
+    },
+    "17990777061": {
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.c": "c325ff9f824e36d3aef560f5471c2fbdfd40da7d6518bc0b1e706beae7fa9505",
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.setup.json": "511e25055545e2862374db03e1a4a0f857695a3eb1af03a84324fee58ae7e63b",
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.c.hash": "3c1084d4d3b9298543aa2cfb502a6fd842f242a53129c0aac4791d4b2298e7ff",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.ilean": "358cfd11fd1401036b6b5dcf4d5c9a1f789b05f6d9f9aa2eee0a36af555ced95",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.ilean.hash": "5ef2c75fba7ab0a01dda3c14d6f1d4fa6c1d40c305ff7dce6483a531203261e0",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.olean": "5bb7c0e105ea8868c8fe2cfd1f1623bfc755f67ce9607bac688e8da3543127ce",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.olean.hash": "10e5d58c676a4c8bf9bb402c332ba52ebd716bd1faf40bd22c10100592bb28f5",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.trace": "c30795a57bad2e7d07d3661bbb50eb452a3981227340e18d7753db04f2612116",
+      "receipt.json": "90331e89da0ef349830d82cd98e9fc1fb779f79086424dc5d177ec7ce6291c16"
+    },
+    "17991311922": {
+      "verified-receipt.json": "da4df175a2ead66a84905edc6cda63ca08f201b801a05fccc2455a9cefd88cbc",
+      "published-receipt.json": "a31d11410d88439969a37133408203b49e130c492e7a5a911cbb0c95c1152c62"
+    }
+  },
+  "publication": {
+    "artifact_digest": "sha256:d4d18e84a4d400f1c27cb8e8708e72dde36ef51905f338b7c2a6245e6f9a1d55",
+    "artifact_id": 17990777061,
+    "attempt": 1,
+    "audit": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_actual": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_cone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_decay": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_diagonal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_kernel": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_loop": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_normal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_policy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_right": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_same": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_spatial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BIS_value": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "base": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "59762a823b9295a58143c80dabe6bb5cecf36125",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "634eb7c57d100d3d56789575a386dc93ec9ed931"
+    },
+    "cache_base": "8cf808cf99ca8ac0a71ceee43a33ea8ce4ca66e3",
+    "cache_proof_run": 52122405254,
+    "cache_validation": "exact_no_build_imports_success",
+    "files": [
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.c",
+        "sha256": "c325ff9f824e36d3aef560f5471c2fbdfd40da7d6518bc0b1e706beae7fa9505",
+        "size": 16021268
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.c.hash",
+        "sha256": "3c1084d4d3b9298543aa2cfb502a6fd842f242a53129c0aac4791d4b2298e7ff",
+        "size": 16
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.setup.json",
+        "sha256": "511e25055545e2862374db03e1a4a0f857695a3eb1af03a84324fee58ae7e63b",
+        "size": 6131326
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.ilean",
+        "sha256": "358cfd11fd1401036b6b5dcf4d5c9a1f789b05f6d9f9aa2eee0a36af555ced95",
+        "size": 490397
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.ilean.hash",
+        "sha256": "5ef2c75fba7ab0a01dda3c14d6f1d4fa6c1d40c305ff7dce6483a531203261e0",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.olean",
+        "sha256": "5bb7c0e105ea8868c8fe2cfd1f1623bfc755f67ce9607bac688e8da3543127ce",
+        "size": 12536768
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.olean.hash",
+        "sha256": "10e5d58c676a4c8bf9bb402c332ba52ebd716bd1faf40bd22c10100592bb28f5",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.trace",
+        "sha256": "c30795a57bad2e7d07d3661bbb50eb452a3981227340e18d7753db04f2612116",
+        "size": 17555
+      }
+    ],
+    "head": "98c671e73c3b90e00781b9beb8baddae35d1663f",
+    "independent_job_id": 161246307001,
+    "leaves": [
+      "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTransportLimitsProjectedLoopsV1_PZ37BIS.lean"
+    ],
+    "merged_commit": "6888aa73e7c5909e92a2c3f5f6d94cfa9ffb4839",
+    "pr": 8561,
+    "repository": "itakura-hidetoshi/4d-mass-gap",
+    "run_id": 52146202469,
+    "schema": 1,
+    "test_merge": "677db109231bcae221c36c5e9802b584aada29ca"
+  },
+  "publication_cache_validation": "exact_no_build_imports_success",
+  "failure_details": []
+}
