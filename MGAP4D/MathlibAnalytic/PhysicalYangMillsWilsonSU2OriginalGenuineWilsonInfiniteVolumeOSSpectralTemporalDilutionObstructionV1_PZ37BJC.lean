@@ -1,4 +1,4 @@
-import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralUniformHalvingCriterionV1_PZ37BJB
+import MGAP4D.MathlibAnalytic.PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralTemporalDilutionObstructionV1_PZ37BJC
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Integral.Bochner.Set
@@ -155,7 +155,7 @@ local notation "FlipIx" => (fun (τ : Equiv.Perm (Fin 3)) (c : Bool) (i : Ix) =>
 
 
 local notation "Single" => p4Q2PZ37AYY_single
-local instance bjcProbability (beta : ℝ) (S : Finset IE) (A : Cfg) :
+local instance bjdProbability (beta : ℝ) (S : Finset IE) (A : Cfg) :
     IsProbabilityMeasure (Single beta S A) := p4Q2PZ37AYY_single_probability beta S A
 local instance : Fact (1 ≤ (2 : ℝ≥0∞)) := ⟨by norm_num⟩
 
@@ -668,146 +668,216 @@ local notation "RefJ" => p4Q2PZ37AZF_refresh
 local notation "HaloJ" => (fun e : IE => NbrJ e ∪
   (Finset.biUnion (Inc (Singleton.singleton e : Finset IE)) p4Q2PZ37AXY_boundary))
 
-theorem p4Q2PZ37BJC_sign {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
-    (x y : H) : ∃ z : H, (z = y ∨ z = -y) ∧ ‖x‖^2 + ‖y‖^2 ≤ ‖x+z‖^2 := by
-  rcases le_total 0 ⟪x,y⟫_ℝ with h|h
-  · refine ⟨y,Or.inl rfl,?_⟩
-    rw [norm_add_sq_real]
-    linarith
-  refine ⟨-y,Or.inr rfl,?_⟩
-  rw [← sub_eq_add_neg,norm_sub_sq_real]
-  linarith
+theorem p4Q2PZ37BJD_slice (p : IP) (j : Fin 4) (e : (IR p j).2 = 0) :
+    (IR p j).1 0 = p.1 0 := by
+  have a : ∀ q : PlanesD, q.val.2 ≠ 0 := by decide +kernel
+  have d := a p.2
+  fin_cases j <;>
+    simp [integerHypercubicPlaquetteBoundaryEdge,integerHypercubicPlaquetteFirstAxis,
+      integerHypercubicPlaquetteSecondAxis,integerHypercubicShift,integerHypercubicUnit,
+      d,Ne.symm d] at e ⊢
 
-theorem p4Q2PZ37BJC_dilute {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+theorem p4Q2PZ37BJD_zone (z : Site) (l : IE) (h : l ∈ ZoneZ z) :
+    l.2 = 0 ∧ l.1 0 = z 0 := by
+  obtain ⟨e,he,rfl⟩ := Finset.mem_image.mp h
+  obtain ⟨j,_,rfl⟩ := Finset.mem_image.mp he
+  have tab : ∀ k : Ix, (MidZ k).2 = 0 ∧ (MidZ k).1 0 = 0 := by decide +kernel
+  refine ⟨(tab j).1,?_⟩
+  change ((MidZ j).1+z) 0 = z 0
+  rw [Pi.add_apply,(tab j).2,zero_add]
+
+theorem p4Q2PZ37BJD_weight (b : ℝ) (z w : Site) (ne : z 0 ≠ w 0)
+    (T : Cfg → Cfg) (ht : GoodV (ZoneZ w) T) (U : Cfg) :
+    IW b (ZoneZ z) (T U) = IW b (ZoneZ z) U := by
+  have e : Act (Inc (ZoneZ z)) (T U) = Act (Inc (ZoneZ z)) U := by
+    unfold p4Q2PZ37AYE_action
+    apply Finset.sum_congr rfl
+    intro p hp
+    obtain ⟨l,hl,j,hj⟩ := (p4Q2PZ37AYE_incident_mem _ _).mp hp
+    subst l
+    obtain ⟨a,c⟩ := p4Q2PZ37BJD_zone z _ hl
+    have h (k : Fin 4) : T U (IR p k) = U (IR p k) := by
+      apply p4Q2PZ37BHE_out _ _ ht
+      intro mem
+      obtain ⟨d,t⟩ := p4Q2PZ37BJD_zone w _ mem
+      exact ne (c.symm.trans ((p4Q2PZ37BJD_slice p j a).trans
+        ((p4Q2PZ37BJD_slice p k d).symm.trans t)))
+    simp only [p4Q2PZ37AYE_holonomy,h]
+  unfold p4Q2PZ37AYF_weight
+  rw [e]
+
+theorem p4Q2PZ37BJD_local (A : Cfg → Cfg) (ha : GoodV SixZ A)
+    (act : ∀ U i, Six (A U) Fan Slot i = Six U Fan Slot (PermZ SwitchV i))
+    (z : Site) (U V : Cfg) (same : ∀ l : IE, l.2 ≠ 0 → V l = U l)
+    (onZ : ∀ l ∈ ZoneZ z, V l = U l) :
+    ∀ l ∈ ZoneZ z, JumpZ z A V l = JumpZ z A U l := by
+  let read := fun (W : Cfg) (l : IE) => W (l.1+z,l.2)
+  have aux (l : IE) (hl : l.2 ≠ 0) : read V l = read U l := same _ hl
+  have t : ∀ j : Ix, (MidZ j).2 = 0 ∧ (Arm (j,0)).2 ≠ 0 ∧ (Arm (j,2)).2 ≠ 0 :=
+    by decide +kernel
+  have aux' (l : IE) (hl : l.2 ≠ 0) : A (read V) l = A (read U) l := by
+    have o : l ∉ SixZ := by
+      intro mem
+      obtain ⟨i,_,eq⟩ := Finset.mem_image.mp mem
+      exact hl ((congrArg Prod.snd eq).symm.trans (t i).1)
+    rw [p4Q2PZ37BHE_out _ _ ha _ _ o,p4Q2PZ37BHE_out _ _ ha _ _ o,aux l hl]
+  have lab (C D : Cfg) (h : ∀ l : IE, l.2 ≠ 0 → D l = C l) :
+      LabZ D = LabZ C ∧ BaseZ D = BaseZ C :=
+    ⟨funext fun i => congrArg (InvT i.2) (h _ (t i).2.1),
+      funext fun i => congrArg (InvT i.2) (h _ (t i).2.2)⟩
+  obtain ⟨a,b⟩ := lab _ _ aux
+  obtain ⟨c,d⟩ := lab _ _ aux'
+  intro l hl
+  obtain ⟨e,he,rfl⟩ := Finset.mem_image.mp hl
+  obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp he
+  let j := PermZ SwitchV i
+  have mem : ShiftBiz z (MidZ j) ∈ ZoneZ z :=
+    Finset.mem_image.mpr ⟨_,Finset.mem_image.mpr ⟨j,Finset.mem_univ _,rfl⟩,rfl⟩
+  have val : read V (MidZ j) = read U (MidZ j) := onZ _ mem
+  have s : Six (read V) Fan Slot j = Six (read U) Fan Slot j := by
+    rw [p4Q2PZ37BHZ_six,p4Q2PZ37BHZ_six,a,b]
+    exact congrArg (PhiZ (LabZ (read U) j) (BaseZ (read U) j)) val
+  have eq := (act (read V) i).trans (s.trans (act (read U) i).symm)
+  rw [p4Q2PZ37BHZ_six,p4Q2PZ37BHZ_six,c,d] at eq
+  change LabZ (A (read U)) i*(A (read V) (MidZ i))⁻¹*(BaseZ (A (read U)) i)⁻¹ =
+    LabZ (A (read U)) i*(A (read U) (MidZ i))⁻¹*(BaseZ (A (read U)) i)⁻¹ at eq
+  change A (read V) ((MidZ i).1+z-z,(MidZ i).2) = A (read U) ((MidZ i).1+z-z,(MidZ i).2)
+  rw [add_sub_cancel_right]
+  exact inv_injective (mul_left_cancel (mul_right_cancel eq))
+
+theorem p4Q2PZ37BJD_commute (A : Cfg → Cfg) (ha : GoodV SixZ A)
+    (act : ∀ U i, Six (A U) Fan Slot i = Six U Fan Slot (PermZ SwitchV i))
+    (z w : Site) (ne : z 0 ≠ w 0)
+    (hz : GoodV (ZoneZ z) (JumpZ z A)) (hw : GoodV (ZoneZ w) (JumpZ w A)) (U : Cfg) :
+    JumpZ z A (JumpZ w A U) = JumpZ w A (JumpZ z A U) := by
+  have sep (l : IE) (a : l ∈ ZoneZ z) (c : l ∈ ZoneZ w) : False :=
+    ne ((p4Q2PZ37BJD_zone _ _ a).2.symm.trans (p4Q2PZ37BJD_zone _ _ c).2)
+  have off (p : Site) (h : GoodV (ZoneZ p) (JumpZ p A)) (l : IE) (e : l.2 ≠ 0) :
+      JumpZ p A U l = U l :=
+    p4Q2PZ37BHE_out _ _ h U l (fun a => e (p4Q2PZ37BJD_zone _ _ a).1)
+  funext l
+  by_cases a : l ∈ ZoneZ z
+  · refine Eq.trans ?_ (p4Q2PZ37BHE_out _ _ hw (JumpZ z A U) l (sep l a)).symm
+    exact p4Q2PZ37BJD_local A ha act z U (JumpZ w A U) (off w hw)
+      (fun e m => p4Q2PZ37BHE_out _ _ hw U e (sep e m)) l a
+  refine Eq.trans (p4Q2PZ37BHE_out _ _ hz (JumpZ w A U) l a) ?_
+  by_cases c : l ∈ ZoneZ w
+  · exact (p4Q2PZ37BJD_local A ha act w U (JumpZ z A U) (off z hz)
+      (fun e m => p4Q2PZ37BHE_out _ _ hz U e (fun k => sep e k m)) l c).symm
+  exact (p4Q2PZ37BHE_out _ _ hw U l c).trans
+    ((p4Q2PZ37BHE_out _ _ hw (JumpZ z A U) l c).trans (p4Q2PZ37BHE_out _ _ hz U l a)).symm
+
+theorem p4Q2PZ37BJD_preserve (b : ℝ) (μ : Measure Cfg)
+    (z w : Site) (ne : z 0 ≠ w 0) (T S : Cfg → Cfg)
+    (hs : GoodV (ZoneZ w) S) (comm : ∀ U, T (S U) = S (T U))
+    (qt : Measure.QuasiMeasurePreserving T μ μ) (qs : Measure.QuasiMeasurePreserving S μ μ)
+    (x y : Lp ℝ 2 μ) (f : ∀ᵐ U ∂μ, x (S U) = x U)
+    (rep : ⇑y =ᵐ[μ] ProjE b (ZoneZ z) T (⇑x)) : ∀ᵐ U ∂μ, y (S U) = y U := by
+  filter_upwards [rep,qs.ae rep,f,qt.ae f] with U a c d t
+  have e : RatioX b (ZoneZ z) T (S U) = RatioX b (ZoneZ z) T U := by
+    change IW b (ZoneZ z) (T (S U))/IW b (ZoneZ z) (S U) = _
+    rw [comm,p4Q2PZ37BJD_weight b z w ne S hs,p4Q2PZ37BJD_weight b z w ne S hs]
+  refine c.trans (Eq.trans ?_ a.symm)
+  change (x (S U)+RatioX b (ZoneZ z) T (S U)*x (T (S U)))/(1+RatioX b (ZoneZ z) T (S U)) = _
+  rw [e,comm,t,d]
+
+theorem p4Q2PZ37BJD_parallel {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+    (P : ℕ → H →ₗ[ℝ] H) (sym : ∀ i f g, ⟪P i f,g⟫_ℝ = ⟪f,P i g⟫_ℝ)
+    (idem : ∀ i z, P i (P i z) = P i z) (i j : ℕ)
+    (keep : ∀ x, P j x = x → P j (P i x) = P i x) (x : H) :
+    P i (P j x) = P j (P i x) := by
+  have e (y : H) : ⟪P i (P j x),y⟫_ℝ = ⟪P j (P i x),y⟫_ℝ := by
+    calc
+      _ = ⟪P i (P j x),P j y⟫_ℝ := by rw [← sym j,keep _ (idem j x)]
+      _ = ⟪x,P i (P j y)⟫_ℝ := by rw [sym i,sym j,keep _ (idem j y)]
+      _ = _ := by rw [sym j,sym i]
+  apply sub_eq_zero.mp
+  have t : ⟪P i (P j x) - P j (P i x),P i (P j x) - P j (P i x)⟫_ℝ = 0 := by
+    rw [inner_sub_left,e,sub_self]
+  exact inner_self_eq_zero.mp t
+
+theorem p4Q2PZ37BJD_unit {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+    (P : ℕ → H →ₗ[ℝ] H) (idem : ∀ i z, P i (P i z) = P i z)
+    (K : Submodule ℝ H) (stable : ∀ i x, x ∈ K → P i x ∈ K)
+    (ker : ∀ x ∈ K, (∀ i, P i x = x) → x = 0) (τ : ℕ → ℕ)
+    (comm : ∀ i j, τ i ≠ τ j → ∀ x, P i (P j x) = P j (P i x))
+    (n : ℕ) (x : H) (hx : x ∈ K) (nz : x ≠ 0) (safe : ∀ i, τ i ≠ n → P i x = x) :
+    ∃ i, τ i = n ∧ ∃ y ∈ K, ‖y‖ = 1 ∧ P i y = 0 ∧ ∀ j, τ j ≠ n → P j y = y := by
+  have h : ¬ ∀ i, P i x = x := fun t => nz (ker x hx t)
+  obtain ⟨i,e⟩ := not_forall.mp h
+  have a : τ i = n := by
+    by_contra ne
+    exact e (safe i ne)
+  have b : x-P i x ≠ 0 := sub_ne_zero.mpr (Ne.symm e)
+  refine ⟨i,a,‖x-P i x‖⁻¹ • (x-P i x),K.smul_mem _ (K.sub_mem hx (stable i x hx)),?_,?_,?_⟩
+  · rw [norm_smul,Real.norm_eq_abs,abs_of_nonneg (by positivity),inv_mul_cancel₀ (norm_ne_zero_iff.mpr b)]
+  · rw [map_smul,map_sub,idem,sub_self,smul_zero]
+  intro j t
+  rw [map_smul,map_sub,comm j i (by rw [a]; exact t),safe j t]
+
+theorem p4Q2PZ37BJD_recover {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
     (P : ℕ → H →ₗ[ℝ] H) (sym : ∀ i f g, ⟪P i f,g⟫_ℝ = ⟪f,P i g⟫_ℝ)
     (idem : ∀ i z, P i (P i z) = P i z) (K : Submodule ℝ H) (τ : ℕ → ℕ)
-    (locality : ∀ n, ∃ y ∈ K, ‖y‖ = 1 ∧ ∀ i, τ i ≠ n → P i y = y) (n : ℕ) :
-    ∃ x ∈ K, (n:ℝ) ≤ ‖x‖^2 ∧ (∀ i, ‖x-P i x‖^2 ≤ 1) ∧
-      ∀ i, n ≤ τ i → P i x = x := by
+    (unit : ∀ n, ∃ i, τ i = n ∧ ∃ y ∈ K, ‖y‖ = 1 ∧ P i y = 0 ∧ ∀ j, τ j ≠ n → P j y = y)
+    (n : ℕ) :
+    ∃ x ∈ K, ‖x‖^2 = (n:ℝ) ∧ (∀ j, ‖x-P j x‖^2 ≤ 1) ∧
+      (∀ j, n ≤ τ j → P j x = x) ∧ ∃ S : Finset ℕ, S.card = n ∧
+        (∀ j ∈ S, τ j < n) ∧ (∀ j ∈ S, ∀ k ∈ S, τ j = τ k → j = k) ∧
+        (∑ j ∈ S, ‖x-P j x‖^2) = ‖x‖^2 ∧
+        ∃ l : List ℕ, l.length = n ∧ (∀ j ∈ l, j ∈ S) ∧ l.foldr (fun i z => P i z) x = 0 := by
   induction n with
-  | zero => exact ⟨0,K.zero_mem,by simp,by simp,by simp⟩
+  | zero =>
+    refine ⟨0,K.zero_mem,by simp,by simp,by simp,∅,rfl,by simp,by simp,by simp,[],rfl,by simp,rfl⟩
   | succ n ih =>
-    obtain ⟨x,hx,a,c,d⟩ := ih
-    obtain ⟨y,hy,u,v⟩ := locality n
-    obtain ⟨z,e,h⟩ := p4Q2PZ37BJC_sign x y
-    have hz : z ∈ K ∧ ‖z‖ = 1 ∧ ∀ i, τ i ≠ n → P i z = z := by
-      rcases e with rfl|rfl
-      · exact ⟨hy,u,v⟩
-      exact ⟨K.neg_mem hy,by rw [norm_neg,u],fun i hi => by rw [map_neg,v i hi]⟩
-    refine ⟨x+z,K.add_mem hx hz.1,?_,?_,?_⟩
-    · rw [Nat.cast_succ]
-      rw [u] at h
-      linarith
-    · intro i
-      rw [map_add]
-      by_cases t : τ i = n
-      · rw [d i t.ge,add_sub_add_left_eq_sub]
-        have l := p4Q2PZ37BJB_loss P sym idem z i
-        rw [hz.2.1] at l
-        nlinarith [sq_nonneg ‖P i z‖]
-      rw [hz.2.2 i t,add_sub_add_right_eq_sub]
-      exact c i
-    intro i hi
-    rw [map_add,d i (by omega),hz.2.2 i (by omega)]
+    obtain ⟨x,hx,a,c,d,S,size,time,inj,total,l,len,mem,kill⟩ := ih
+    obtain ⟨i,ti,y,hy,u,v,f⟩ := unit n
+    have fresh : i ∉ S := fun h => (time i h).ne ti
+    have fix := d i ti.ge
+    have orth := sym i x y
+    rw [fix,v,inner_zero_right] at orth
+    have sq : ‖x+y‖^2 = (↑(n+1 : ℕ) : ℝ) := by
+      rw [norm_add_sq_real,orth,a,u,Nat.cast_succ]
+      ring
+    have prior (j : ℕ) (t : τ j ≠ n) : x+y-P j (x+y) = x-P j x := by
+      rw [map_add,f j t,add_sub_add_right_eq_sub]
+    refine ⟨x+y,K.add_mem hx hy,sq,?_,?_,insert i S,by rw [Finset.card_insert_of_notMem fresh,size],
+      ?_,?_,?_,l ++ [i],by simp [len],?_,?_⟩
+    · intro j
+      by_cases t : τ j = n
+      · rw [map_add,d j t.ge,add_sub_add_left_eq_sub]
+        have h := p4Q2PZ37BJB_loss P sym idem y j
+        rw [u] at h
+        nlinarith [sq_nonneg ‖P j y‖]
+      rw [prior j t]
+      exact c j
+    · intro j h
+      rw [map_add,d j (by omega),f j (by omega)]
+    · intro j h
+      rcases Finset.mem_insert.mp h with rfl|h
+      · omega
+      exact Nat.lt_succ_of_lt (time j h)
+    · intro j hj k hk eq
+      rcases Finset.mem_insert.mp hj with rfl|h <;> rcases Finset.mem_insert.mp hk with rfl|g
+      · rfl
+      · have := time k g
+        omega
+      · have := time j h
+        omega
+      exact inj j h k g eq
+    · have e : (∑ j ∈ S, ‖x+y-P j (x+y)‖^2) = ‖x‖^2 := by
+        refine Eq.trans (Finset.sum_congr rfl ?_) total
+        intro j hj
+        rw [prior j (time j hj).ne]
+      rw [Finset.sum_insert fresh,e,map_add,fix,v,add_zero,add_sub_cancel_left,u,sq,a,Nat.cast_succ]
+      ring
+    · intro j hj
+      rcases List.mem_append.mp hj with h|h
+      · exact Finset.mem_insert_of_mem (mem j h)
+      exact Finset.mem_insert.mpr (Or.inl (List.mem_singleton.mp h))
+    rw [List.foldr_append,List.foldr_cons,List.foldr_nil,map_add,fix,v,add_zero]
+    exact kill
 
-theorem p4Q2PZ37BJC_escape {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
-    (P : ℕ → H →ₗ[ℝ] H) (sym : ∀ i f g, ⟪P i f,g⟫_ℝ = ⟪f,P i g⟫_ℝ)
-    (idem : ∀ i z, P i (P i z) = P i z) (K : Submodule ℝ H) (τ : ℕ → ℕ)
-    (locality : ∀ n, ∃ y ∈ K, ‖y‖ = 1 ∧ ∀ i, τ i ≠ n → P i y = y) (N : ℕ) :
-    ∃ x ∈ K, 4*(N:ℝ)+1 ≤ ‖x‖^2 ∧ (∀ i, ‖x-P i x‖^2 ≤ 1) ∧
-      ∀ l : List ℕ, l.length ≤ N → ‖x‖/2 < ‖l.foldr (fun i z => P i z) x‖ := by
-  obtain ⟨x,hx,a,c,_⟩ := p4Q2PZ37BJC_dilute P sym idem K τ locality (4*N+1)
-  push_cast at a
-  refine ⟨x,hx,a,c,?_⟩
-  intro l h
-  by_contra! e
-  obtain ⟨i,t⟩ := p4Q2PZ37BJB_necessary P sym idem N x ⟨l,h,e⟩
-  have j := mul_le_mul_of_nonneg_left (c i) (show 0 ≤ 4*(N:ℝ) by positivity)
-  linarith
-
-theorem p4Q2PZ37BJC_probe :
-    ∃ f : C(G,ℝ), ∀ c : ℝ, ¬ (∀ᵐ g ∂DH, f g = c) := by
-  let w : G := ⟨-1,by
-    apply Matrix.mem_specialUnitaryGroup_iff.mpr
-    constructor
-    · exact ⟨by simp,by simp⟩
-    · norm_num [Matrix.det_fin_two,Matrix.one_apply]⟩
-  have ne : (1 : G) ≠ w := by
-    intro e
-    have h := congrArg (fun g : G => g.val 0 0) e
-    change (1 : Matrix (Fin 2) (Fin 2) ℂ) 0 0 = (-1 : Matrix (Fin 2) (Fin 2) ℂ) 0 0 at h
-    norm_num at h
-  obtain ⟨f,u,v,_⟩ := exists_continuous_zero_one_of_isClosed
-    (isClosed_singleton (x := (1:G))) (isClosed_singleton (x := w))
-    (Set.disjoint_singleton.mpr ne)
-  refine ⟨f,?_⟩
-  intro c h
-  letI : Measure.IsHaarMeasure DH := by unfold normalizedCompactHaar; infer_instance
-  have eq : ∀ g, f g = c := by
-    intro g
-    by_contra hn
-    have op : IsOpen {x : G | f x ≠ c} := isOpen_ne_fun f.continuous continuous_const
-    have pos := op.measure_pos DH ⟨g,hn⟩
-    exact pos.ne' (ae_iff.mp h)
-  have a : f 1 = 0 := u (Set.mem_singleton _)
-  have d : f w = 1 := v (Set.mem_singleton _)
-  linarith [eq 1,eq w]
-
-theorem p4Q2PZ37BJC_edge (b : ℝ) (μ : Measure Cfg) [IsProbabilityMeasure μ]
-    (hi : ∀ S : Finset IE, SK b S ∘ₘ μ = μ)
-    (m : Set.Iic (inferInstance : MeasurableSpace Cfg))
-    (space : m.val = MeasurableSpace.comap HideE (inferInstance : MeasurableSpace Cfg))
-    (p : Site) :
-    ∃ y : Lp ℝ 2 μ, condExpL2 ℝ ℝ m.property y = 0 ∧ ‖y‖ = 1 ∧
-      ∀ T : Cfg → Cfg, Measure.QuasiMeasurePreserving T μ μ →
-        (∀ U, HideE (T U) = HideE U) → (∀ U, T U (p,0) = U (p,0)) →
-          ∀ᵐ U ∂μ, y (T U) = y U := by
-  obtain ⟨f,hf⟩ := p4Q2PZ37BJC_probe
-  let u : Obs := ⟨fun U => f (U (p,0)),f.continuous.comp (continuous_apply _)⟩
-  let x := I2[μ] u
-  let g := condExpL2 ℝ ℝ m.property x
-  let z := x-g.val
-  letI : Fact (m.val ≤ (inferInstance : MeasurableSpace Cfg)) := ⟨m.property⟩
-  have rep : ⇑x =ᵐ[μ] ⇑u := ContinuousMap.coeFn_toLp (p := (2 : ℝ≥0∞)) (μ := μ) (𝕜 := ℝ) u
-  have nz : z ≠ 0 := by
-    intro h
-    have eq : x = g.val := sub_eq_zero.mp h
-    have rot (a : G) : ∀ᵐ U ∂μ, u (LeftY (p,0) a U) = u U := by
-      have qm : Measure.QuasiMeasurePreserving (LeftY (p,0) a) μ μ := by
-        simpa only [Finset.mem_singleton] using p4Q2PZ37BIJ_quasi b μ hi {(p,0)} (fun _ => a)
-      have hid : ∀ U, HideE (LeftY (p,0) a U) = HideE U := by
-        intro U
-        funext l
-        by_cases e : l = (p,0)
-        · subst l; simp
-        simp only [if_neg e]
-      have r : ⇑g.val =ᵐ[μ] ⇑u := by rw [← eq]; exact rep
-      filter_upwards [r,qm.ae r,p4Q2PZ37BJA_hidden μ m space _ qm hid g] with U j k t
-      exact k.symm.trans (t.trans j)
-    obtain ⟨U,e⟩ := (p4Q2PZ37BIZ_resample μ u u.continuous.measurable (p,0) rot).exists
-    apply hf (u U)
-    filter_upwards [e] with a ha
-    change f (if (p,(0:Fin 4)) = (p,0) then a else U (p,0)) = u U at ha
-    simpa only [if_true] using ha
-  have cen : condExpL2 ℝ ℝ m.property z = 0 := by
-    unfold z
-    rw [map_sub,show condExpL2 ℝ ℝ m.property g.val = g from
-      Submodule.orthogonalProjection_mem_subspace_eq_self g]
-    exact sub_self g
-  refine ⟨‖z‖⁻¹ • z,by rw [map_smul,cen,smul_zero],?_,?_⟩
-  · rw [norm_smul,Real.norm_eq_abs,abs_of_nonneg (by positivity),inv_mul_cancel₀ (norm_ne_zero_iff.mpr nz)]
-  intro T qm hid safe
-  have r : ⇑(‖z‖⁻¹ • z) =ᵐ[μ] (fun U => ‖z‖⁻¹ * (u U-g.val U)) := by
-    filter_upwards [Lp.coeFn_smul ‖z‖⁻¹ z,Lp.coeFn_sub x g.val,rep] with U a c d
-    change (‖z‖⁻¹ • z : Lp ℝ 2 μ) U = ‖z‖⁻¹ * ((x-g.val : Lp ℝ 2 μ) U) at a
-    rw [a,c]
-    change ‖z‖⁻¹ * (x U-g.val U) = _
-    rw [d]
-  filter_upwards [r,qm.ae r,p4Q2PZ37BJA_hidden μ m space _ qm hid g] with U a c d
-  have e : u (T U) = u U := congrArg f (safe U)
-  exact c.trans (by rw [e,d]; exact a.symm)
-
-theorem p4Q2PZ37BJC_actual (b : ℝ) (hb : |b| < 1/72) (μ : Measure Cfg) [IsProbabilityMeasure μ]
+theorem p4Q2PZ37BJD_actual (b : ℝ) (hb : |b| < 1/72) (μ : Measure Cfg) [IsProbabilityMeasure μ]
     (hi : ∀ S : Finset IE, SK b S ∘ₘ μ = μ) :
     ∃ (m : Set.Iic (inferInstance : MeasurableSpace Cfg)) (A : Cfg → Cfg)
       (D : ℕ → Finset IE) (T : ℕ → Cfg → Cfg),
@@ -820,133 +890,224 @@ theorem p4Q2PZ37BJC_actual (b : ℝ) (hb : |b| < 1/72) (μ : Measure Cfg) [IsPro
       ∃ P : ℕ → Lp ℝ 2 μ →ₗ[ℝ] Lp ℝ 2 μ,
         (∀ i f, ⇑(P i f) =ᵐ[μ] ProjE b (D i) (T i) (⇑f)) ∧
         (∀ x, condExpL2 ℝ ℝ m.property x = 0 → x ≠ 0 → ∃ i, 0 < ‖x-P i x‖^2) ∧
-        (∀ N : ℕ, ∃ x : Lp ℝ 2 μ, condExpL2 ℝ ℝ m.property x = 0 ∧
-          4*(N:ℝ)+1 ≤ ‖x‖^2 ∧ (∀ i, ‖x-P i x‖^2 ≤ 1) ∧
-          ∀ l : List ℕ, l.length ≤ N → ‖x‖/2 < ‖l.foldr (fun i z => P i z) x‖) := by
-  obtain ⟨m,A,D,T,space,ha,act,good,inv,cover,only,ker⟩ := p4Q2PZ37BJA_actual b hb μ hi
+        ∃ τ : ℕ → ℕ, (∀ i j, τ i ≠ τ j → ∀ x, P i (P j x) = P j (P i x)) ∧
+        ∀ n : ℕ,
+    ∃ x : Lp ℝ 2 μ, condExpL2 ℝ ℝ m.property x = 0 ∧ ‖x‖^2 = (n:ℝ) ∧ (∀ j, ‖x-P j x‖^2 ≤ 1) ∧
+      (∀ j, n ≤ τ j → P j x = x) ∧ ∃ S : Finset ℕ, S.card = n ∧
+        (∀ j ∈ S, τ j < n) ∧ (∀ j ∈ S, ∀ k ∈ S, τ j = τ k → j = k) ∧
+        (∑ j ∈ S, ‖x-P j x‖^2) = ‖x‖^2 ∧
+        ∃ l : List ℕ, l.length = n ∧ (∀ j ∈ l, j ∈ S) ∧ l.foldr (fun i z => P i z) x = 0 := by
+  obtain ⟨m,A,D₀,T,space,ha,act,_,inv,cover,only,ker⟩ := p4Q2PZ37BJA_actual b hb μ hi
+  have ia : Function.Involutive A := by
+    obtain ⟨i,e⟩ := cover 0
+    have u : T i = A := by funext U; simpa only [sub_zero] using e U
+    rw [← u]
+    exact inv i
+  choose z ez using only
+  let D := fun i => ZoneZ (z i)
+  have good (i : ℕ) : GoodV (D i) (T i) := by
+    have h := p4Q2PZ37BIJ_translate SixZ (z i) A ha ia
+    simp only [neg_neg,← sub_eq_add_neg] at h
+    rw [ez i]
+    exact h.1
   obtain ⟨P,rep,idem,sym,fixed,_⟩ := p4Q2PZ37BIE_family b μ hi D T good inv
-  refine ⟨m,A,D,T,space,ha,act,good,inv,cover,only,P,rep,?_,?_⟩
+  let τ := fun i => (z i 0).natAbs
+  have qm (i : ℕ) : Measure.QuasiMeasurePreserving (T i) μ μ := by
+    refine ⟨(good i).1.measurable,?_⟩
+    rw [p4Q2PZ37BHE_map b μ hi _ _ (good i) (inv i)]
+    exact withDensity_absolutelyContinuous _ _
+  have hid (i : ℕ) (U : Cfg) : HideE (T i U) = HideE U := by
+    funext l
+    by_cases h : l.2 = 0
+    · simp [h]
+    simp only [if_neg h]
+    exact p4Q2PZ37BHE_out _ _ (good i) U l (fun t => h (p4Q2PZ37BJD_zone _ _ t).1)
+  have comm (i j : ℕ) (ne : τ i ≠ τ j) (x : Lp ℝ 2 μ) : P i (P j x) = P j (P i x) := by
+    have neq : z i 0 ≠ z j 0 := fun e => ne (congrArg Int.natAbs e)
+    have c (U : Cfg) : T i (T j U) = T j (T i U) := by
+      have gi := good i
+      have gj := good j
+      rw [ez i] at gi
+      rw [ez j] at gj
+      rw [ez i,ez j]
+      exact p4Q2PZ37BJD_commute A ha act _ _ neq gi gj U
+    refine p4Q2PZ37BJD_parallel P sym idem i j ?_ x
+    intro y hy
+    apply (fixed j _).mpr
+    exact p4Q2PZ37BJD_preserve b μ _ _ neq _ _ (good j) c (qm i) (qm j) y _
+      ((fixed j y).mp hy) (rep i y)
+  refine ⟨m,A,D,T,space,ha,act,good,inv,cover,fun i => ⟨z i,ez i⟩,P,rep,?_,τ,comm,?_⟩
   · intro x hx ne
     by_contra! h
     apply ne
     refine ker x (fun i => (fixed i x).mp ?_) hx
     by_contra e
     exact (not_lt.mpr (h i)) (sq_pos_of_pos (norm_pos_iff.mpr (sub_ne_zero.mpr (Ne.symm e))))
-  choose z ez using only
-  let τ := fun i => (z i 0).natAbs
   let K : Submodule ℝ (Lp ℝ 2 μ) := LinearMap.ker (condExpL2 ℝ ℝ (μ := μ) m.property).toLinearMap
-  intro N
-  refine p4Q2PZ37BJC_escape P sym idem K τ ?_ N
+  have spatial (i : ℕ) (g : lpMeas ℝ ℝ m.val 2 μ) : P i g.val = g.val :=
+    (fixed i _).mpr (p4Q2PZ37BJA_hidden μ m space _ (qm i) (hid i) g)
+  have st : ∀ i z, z ∈ K → P i z ∈ K := by
+    intro i z hz
+    let y := condExpL2 ℝ ℝ m.property (P i z)
+    have a := inner_condExpL2_eq_inner_fun (𝕜 := ℝ) m.property (P i z) y.val y.property
+    have c := inner_condExpL2_eq_inner_fun (𝕜 := ℝ) m.property z y.val y.property
+    change condExpL2 ℝ ℝ m.property z = 0 at hz
+    rw [hz] at c
+    change ⟪(0 : Lp ℝ 2 μ),y.val⟫_ℝ = ⟪z,y.val⟫_ℝ at c
+    rw [inner_zero_left] at c
+    rw [sym,spatial,← c] at a
+    exact Subtype.ext (inner_self_eq_zero.mp a)
+  have pk (x : Lp ℝ 2 μ) (hx : x ∈ K) (h : ∀ i, P i x = x) : x = 0 :=
+    ker x (fun i => (fixed i x).mp (h i)) hx
   intro n
-  let p : Site := fun _ => (n:ℤ)
+  refine p4Q2PZ37BJD_recover P sym idem K τ ?_ n
+  intro k
+  let p : Site := fun _ => (k:ℤ)
   obtain ⟨y,cy,ny,fy⟩ := p4Q2PZ37BJC_edge b μ hi m space p
-  refine ⟨y,cy,ny,?_⟩
+  refine p4Q2PZ37BJD_unit P idem K st pk τ comm k y cy (norm_ne_zero_iff.mp (by rw [ny]; norm_num)) ?_
   intro i hn
   apply (fixed i y).mpr
-  have qm : Measure.QuasiMeasurePreserving (T i) μ μ := by
-    refine ⟨(good i).1.measurable,?_⟩
-    rw [p4Q2PZ37BHE_map b μ hi _ _ (good i) (inv i)]
-    exact withDensity_absolutelyContinuous _ _
-  have out (U : Cfg) (l : IE) (h : l.2 ≠ 0 ∨ l.1 0 ≠ z i 0) : T i U l = U l := by
-    rw [ez i]
-    refine (p4Q2PZ37BHE_out SixZ A ha (fun e : IE => U (e.1+z i,e.2)) (l.1-z i,l.2) ?_).trans ?_
-    · intro mem
-      obtain ⟨j,_,e⟩ := Finset.mem_image.mp mem
-      have t : ∀ k : Ix, (MidZ k).2 = 0 ∧ (MidZ k).1 0 = 0 := by decide +kernel
-      have a : l.2 = 0 := (congrArg Prod.snd e).symm.trans (t j).1
-      have c : (l.1-z i) 0 = 0 := (congrArg (fun q : IE => q.1 0) e).symm.trans (t j).2
-      rw [Pi.sub_apply] at c
-      exact h.elim (fun r => r a) (fun r => r (sub_eq_zero.mp c))
-    · change U (l.1-z i+z i,l.2) = U l
-      rw [sub_add_cancel]
-  apply fy (T i) qm
-  · intro U
-    funext l
-    by_cases h : l.2 = 0
-    · simp [h]
-    simp only [if_neg h]
-    exact out U l (Or.inl h)
+  refine fy (T i) (qm i) (hid i) ?_
   intro U
-  apply out U (p,0)
-  right
-  intro e
+  apply p4Q2PZ37BHE_out _ _ (good i)
+  intro mem
+  have e : (k:ℤ) = z i 0 := (p4Q2PZ37BJD_zone _ _ mem).2
   apply hn
-  change (n:ℤ) = z i 0 at e
   unfold τ
   rw [← e,Int.natAbs_natCast]
 
-theorem p4Q2PZ37BJC_degree (i j : ℕ) :
-    (∫ g, Mv (i+1) j g ∂DH) + (∫ g, Mv i (j+1) g ∂DH) = ∫ g, Mv i j g ∂DH := by
+theorem p4Q2PZ37BJD_block {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+    (P : ℕ → H →ₗ[ℝ] H) (sym : ∀ i f g, ⟪P i f,g⟫_ℝ = ⟪f,P i g⟫_ℝ)
+    (idem : ∀ i z, P i (P i z) = P i z) (x : H) (l : List ℕ)
+    (nd : l.Nodup) (comm : ∀ i ∈ l, ∀ j ∈ l, ∀ y, P i (P j y) = P j (P i y)) :
+    ‖x‖^2 - ‖l.foldr (fun i z => P i z) x‖^2 ≤ ∑ i ∈ l.toFinset, ‖x-P i x‖^2 := by
+  induction l generalizing x with
+  | nil => simp
+  | cons i l ih =>
+    obtain ⟨fresh,nodup⟩ := List.nodup_cons.mp nd
+    have sub := ih (P i x) nodup (fun j a k b =>
+      comm j (List.mem_cons_of_mem _ a) k (List.mem_cons_of_mem _ b))
+    have shift (s : List ℕ) (h : ∀ j ∈ s, j ∈ l) :
+        P i (s.foldr (fun k z => P k z) x) = s.foldr (fun k z => P k z) (P i x) := by
+      induction s with
+      | nil => rfl
+      | cons j s it =>
+        rw [List.foldr_cons,comm i (by simp) j (List.mem_cons_of_mem _ (h j (by simp))),
+          it (fun k m => h k (List.mem_cons_of_mem _ m))]
+        rfl
+    rw [List.foldr_cons,shift l (fun _ a => a),List.toFinset_cons,
+      Finset.sum_insert (by simpa using fresh : i ∉ l.toFinset)]
+    have t : (∑ j ∈ l.toFinset, ‖P i x-P j (P i x)‖^2) ≤ ∑ j ∈ l.toFinset, ‖x-P j x‖^2 := by
+      apply Finset.sum_le_sum
+      intro j m
+      rw [comm j (List.mem_cons_of_mem _ (List.mem_toFinset.mp m)) i (by simp),← map_sub]
+      have a := p4Q2PZ37BJB_loss P sym idem (x-P j x) i
+      linarith [sq_nonneg ‖x-P j x-P i (x-P j x)‖]
+    linarith [p4Q2PZ37BJB_loss P sym idem x i]
+
+theorem p4Q2PZ37BJD_gap {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+    (P : ℕ → H →ₗ[ℝ] H) (sym : ∀ i f g, ⟪P i f,g⟫_ℝ = ⟪f,P i g⟫_ℝ)
+    (idem : ∀ i z, P i (P i z) = P i z) (K : Submodule ℝ H) (r : ℝ)
+    (blocks : ∀ x ∈ K, ∃ l : List ℕ, l.Nodup ∧
+      (∀ i ∈ l, ∀ j ∈ l, ∀ y, P i (P j y) = P j (P i y)) ∧
+      ‖l.foldr (fun i z => P i z) x‖^2 ≤ (1-r)*‖x‖^2) :
+    ∀ x ∈ K, ∃ S : Finset ℕ, ∀ F : Finset ℕ, S ⊆ F →
+      r*‖x‖^2 ≤ ∑ i ∈ F, ‖x-P i x‖^2 := by
+  intro x hx
+  obtain ⟨l,nd,c,h⟩ := blocks x hx
+  refine ⟨l.toFinset,?_⟩
+  intro F sub
+  have t := p4Q2PZ37BJD_block P sym idem x l nd c
+  refine le_trans ?_ (Finset.sum_le_sum_of_subset_of_nonneg sub (fun i _ _ => sq_nonneg ‖x-P i x‖))
+  linarith
+
+theorem p4Q2PZ37BJD_haar (i j : ℕ) :
+    (↑(i+j+2 : ℕ) : ℂ) * ((∫ g, Mv (i+1) j g ∂DH) - (∫ g, Mv i (j+1) g ∂DH)) =
+      ((i:ℂ)-j)*(∫ g, Mv i j g ∂DH) := by
   obtain ⟨a,c⟩ := p4Q2PZ37BIZ_ladder i j
-  apply mul_left_cancel₀ (show (↑(i+j+2 : ℕ) : ℂ) ≠ 0 by positivity)
-  rw [mul_add,a,c,← add_mul]
+  rw [mul_sub,a,c]
   push_cast
   ring
 
-theorem p4Q2PZ37BJC_mix (q C : ℝ) (hq : 0 ≤ q) (small : 6*q < 1)
+theorem p4Q2PZ37BJD_shell (q C : ℝ) (hq : 0 ≤ q) (small : 6*q < 1)
     (u : ℕ → ℝ) (h : u 0 ≤ C)
     (v : ℕ → Fin 6 → ℝ) (step : ∀ n, u (n+1) ≤ ∑ j, v n j)
-    (bound : ∀ n j, v n j ≤ q*u n) (n L : ℕ) :
-    (1-6*q)*(∑ k ∈ Finset.range L, u (n+k)) ≤ (6*q)^n*C - (6*q)^(n+L)*C := by
+    (bound : ∀ n j, v n j ≤ q*u n) (n : ℕ) :
+    ∀ ε : ℝ, 0 < ε → ∃ d : ℕ, ∀ L : ℕ, (∑ k ∈ Finset.range L, u (n+d+k)) < ε := by
+  intro ε he
+  have lim := tendsto_pow_atTop_nhds_zero_of_lt_one (show 0 ≤ 6*q by positivity) small
+  have t : Tendsto (fun d : ℕ => (6*q)^d*((6*q)^n*C)) atTop (𝓝 0) := by
+    simpa using lim.mul_const ((6*q)^n*C)
+  obtain ⟨d,hd⟩ := (t.eventually (gt_mem_nhds (mul_pos (sub_pos.mpr small) he))).exists
+  change (6*q)^d*((6*q)^n*C) < (1-6*q)*ε at hd
+  refine ⟨d,?_⟩
+  intro L
+  have a := p4Q2PZ37BJC_mix q C hq small u h v step bound (n+d) L
+  apply lt_of_mul_lt_mul_left _ (sub_nonneg.mpr small.le)
+  by_cases hc : 0 ≤ C
+  · rw [pow_add (6*q) n d] at a
+    have z : 0 ≤ (6*q)^(n+d+L)*C := by positivity
+    linarith only [a,z,hd]
   have b (m : ℕ) : u (m+1) ≤ 6*q*u m := by
     refine (step m).trans ((Finset.sum_le_sum (fun j _ => bound m j)).trans ?_)
     simp [mul_assoc]
-  induction L with
-  | zero => simp
-  | succ L ih =>
-    rw [Finset.sum_range_succ,mul_add,← Nat.add_assoc,pow_succ (6*q) (n+L)]
-    have a := mul_le_mul_of_nonneg_left (p4Q2PZ37BJB_paths q C hq u h b (n+L))
-      (sub_nonneg.mpr small.le)
-    linarith
+  have y : (∑ k ∈ Finset.range L, u (n+d+k)) ≤ 0 := by
+    apply Finset.sum_nonpos
+    intro k _
+    exact (p4Q2PZ37BJB_paths q C hq u h b _).trans
+      (mul_nonpos_of_nonneg_of_nonpos (by positivity) (le_of_not_ge hc))
+  exact mul_lt_mul_of_pos_left (y.trans_lt he) (sub_pos.mpr small)
 
-theorem p4Q2PZ37BJC_rate (b : ℝ) (hb : |b| < 1/72) (F : Finset IE) (n L : ℕ)
-    (f : Obs) (loc : Local F f) (U : ℕ → Cfg) (same : ∀ j, HideE (U j) = HideE (U (j+1))) :
-    ∃ S : ℕ → Finset IE, (∀ j, ∀ e ∈ S j, e.2 = 0) ∧
-      (1-RateJ b)*(∑ j ∈ Finset.range L,
-        |RefJ b (S j) f (U j) - RefJ b (S j) f (U (j+1))|) ≤
-      4*‖f‖*F.card*((RateJ b)^(n+1)-(RateJ b)^(n+L+1))/(1-RateJ b) := by
-  choose S t e using fun j : ℕ => p4Q2PZ37BJB_depth b hb F (n+j) f loc
-  refine ⟨S,t,?_⟩
-  have q := p4Q2PZ37AYV_rate_lt_one b hb
-  have u : 0 < 1-RateJ b := sub_pos.mpr q
-  induction L with
-  | zero => simp
-  | succ L ih =>
-    rw [Finset.sum_range_succ,mul_add,show n+L.succ+1 = (n+L+1)+1 by omega,
-      pow_succ (RateJ b) (n+L+1)]
-    have a := mul_le_mul_of_nonneg_left (e L (U L) (U (L+1)) (same L)) u.le
-    refine (add_le_add ih a).trans (le_of_eq ?_)
-    rw [pow_succ (RateJ b) (n+L)]
-    field_simp
-    ring
-
-theorem p4Q2PZ37BJC_signed (b : ℝ) (J : Finset ℕ) (D : ℕ → Finset IE)
-    (U V : ℕ → Cfg) (p q : ℕ → ℝ) (R : ℝ)
-    (k N : ℕ) (r a C E : ℝ) (ha : 0 < a) (hc : 0 ≤ C)
-    (cost : (k:ℝ)*Real.log 4 + Real.log (1/a) ≤ N*r)
-    (count : (J.card:ℝ) ≤ 6^k)
-    (defect : ∀ i ∈ J, |p i-q i| ≤ C*((2/3:ℝ)^k*Real.exp (-(N*r))))
-    (rem : |R| ≤ a*E) :
-    |(∑ i ∈ J, (p i*(1-2/(1+IW b (D i) (V i)/IW b (D i) (U i)))+
-      q i*(1-2/(1+IW b (D i) (U i)/IW b (D i) (V i)))))+R| ≤ a*(C+E) := by
-  refine (p4Q2PZ37BJB_sum b J D U V p q R).trans ?_
-  refine le_trans (add_le_add ?_ rem) (p4Q2PZ37BJB_budget k N r a C E ha hc cost)
-  refine (Finset.sum_le_sum defect).trans ?_
-  rw [Finset.sum_const,nsmul_eq_mul]
-  refine (mul_le_mul_of_nonneg_right count (by positivity)).trans (le_of_eq ?_)
-  rw [show (4:ℝ)^k = 6^k*(2/3:ℝ)^k by rw [← mul_pow]; norm_num]
+theorem p4Q2PZ37BJD_current (b : ℝ) (D : Finset IE) (U V : Cfg) :
+    IW b D U*(1-2/(1+IW b D V/IW b D U)) + IW b D V*(1-2/(1+IW b D U/IW b D V)) =
+      -((IW b D V-IW b D U)^2/(IW b D V+IW b D U)) := by
+  obtain ⟨h,e⟩ := p4Q2PZ37BJA_current b D U V
+  rw [show 1-2/(1+IW b D U/IW b D V) = -(1-2/(1+IW b D V/IW b D U)) by linarith,e]
   ring
+
+theorem p4Q2PZ37BJD_cancel (b : ℝ) (J : Finset ℕ) (D : ℕ → Finset IE)
+    (U V : ℕ → Cfg) (c : ℕ → ℝ) (hc : ∀ j ∈ J, 0 ≤ c j) :
+    (∑ j ∈ J, c j*(IW b (D j) (U j)*(1-2/(1+IW b (D j) (V j)/IW b (D j) (U j))) +
+      IW b (D j) (V j)*(1-2/(1+IW b (D j) (U j)/IW b (D j) (V j))))) ≤ 0 := by
+  apply Finset.sum_nonpos
+  intro j hj
+  rw [p4Q2PZ37BJD_current]
+  exact mul_nonpos_of_nonneg_of_nonpos (hc j hj) (neg_nonpos.mpr
+    (div_nonneg (sq_nonneg _) (add_nonneg (Real.exp_pos _).le (Real.exp_pos _).le)))
+
+theorem p4Q2PZ37BJD_tuned (b : ℕ → ℝ) (a F : ℕ → ℝ) (C E : ℝ)
+    (ha : ∀ n, 0 < a n) (hc : 0 ≤ C)
+    (near : ∀ᶠ n in atTop, ∀ s : ℝ, s = 1 ∨ s = -1 →
+      ∃ (J : Finset ℕ) (D : ℕ → Finset IE) (U V : ℕ → Cfg) (c : ℕ → ℝ) (k N : ℕ) (r : ℝ),
+        (∀ j ∈ J, 0 ≤ c j) ∧ (k:ℝ)*Real.log 4+Real.log (1/a n) ≤ N*r ∧
+        s*F n ≤ (∑ j ∈ J, c j*(IW (b n) (D j) (U j)*(1-2/(1+IW (b n) (D j) (V j)/IW (b n) (D j) (U j))) +
+          IW (b n) (D j) (V j)*(1-2/(1+IW (b n) (D j) (U j)/IW (b n) (D j) (V j))))) +
+          C*((4:ℝ)^k*Real.exp (-(N*r))) + a n*E) :
+    ∀ᶠ n in atTop, |F n| ≤ a n*(C+E) := by
+  filter_upwards [near] with n h
+  have aux (s : ℝ) (hs : s = 1 ∨ s = -1) : s*F n ≤ a n*(C+E) := by
+    obtain ⟨J,D,U,V,c,k,N,r,d,cost,e⟩ := h s hs
+    linarith only [e,p4Q2PZ37BJD_cancel (b n) J D U V c d,
+      p4Q2PZ37BJB_budget k N r (a n) C E (ha n) hc cost]
+  exact abs_le.mpr ⟨by linarith [aux (-1) (Or.inr rfl)],by linarith [aux 1 (Or.inl rfl)]⟩
 
 end
 end MGAP4D.MathlibAnalytic
 
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_sign
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_dilute
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_escape
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_probe
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_edge
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_actual
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_degree
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_mix
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_rate
-#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJC_signed
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_slice
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_zone
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_weight
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_local
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_commute
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_preserve
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_parallel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_unit
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_recover
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_actual
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_block
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_gap
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_haar
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_shell
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_current
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_cancel
+#print axioms MGAP4D.MathlibAnalytic.p4Q2PZ37BJD_tuned
