@@ -1,0 +1,6 @@
+p = -a**4*m1**2*sin(z)*cos(x)**2*cos(y)
+Z, p at witness 0 -a**4*m1**2*cos(u)
+torus t 3.644717552178174 orthogonality identity error -3.113189141082161e-05 SE 6.589048997228899e-05
+torus 0 mean absolute acceleration 0.34995688622459087 q 0.24633952096954204
+torus 0.9111793880445435 mean absolute acceleration 0.3466612543500232 q 0.2486814163128654
+torus 3.644717552178174 mean absolute acceleration 0.3433030482664076 q 0.2511140292749733
