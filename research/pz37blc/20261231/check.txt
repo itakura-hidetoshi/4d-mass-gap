@@ -1,0 +1,5 @@
+7 127 [28, 28, 28] diagonal incidence OK, separate spectator OK
+8 145 [32, 32, 32] diagonal incidence OK, separate spectator OK
+16 289 [64, 64, 64] diagonal incidence OK, separate spectator OK
+32 577 [128, 128, 128] diagonal incidence OK, separate spectator OK
+128 2305 [512, 512, 512] diagonal incidence OK, separate spectator OK
