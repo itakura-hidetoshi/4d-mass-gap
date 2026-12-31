@@ -1,0 +1,7 @@
+Walsh trace, squared sum, diagonal comparison 2
+Walsh trace, squared sum, diagonal comparison 4
+Walsh trace, squared sum, diagonal comparison 8
+Walsh trace, squared sum, diagonal comparison 16
+Walsh trace, squared sum, diagonal comparison 32
+Walsh trace, squared sum, diagonal comparison 64
+Convex and ratio bounds N=3..34, replica off-diagonal -1
