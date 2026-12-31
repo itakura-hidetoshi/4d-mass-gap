@@ -1,0 +1,7 @@
+fusion 700 and center 70: exact OK
+t, fundamental, upper 0.5 0.1237179283 0.25
+t, fundamental, upper 2 0.4331274267 0.5714285714
+t, fundamental, upper 10 0.8541853083 0.8695652174
+t, fundamental, upper 60 0.9751059419 0.9756097561
+t, fundamental, upper 300 0.9950041806 0.9950248756
+dimension series OK
