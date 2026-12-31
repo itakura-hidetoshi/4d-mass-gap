@@ -1,0 +1,15 @@
+dimension 1 coefficient vectors 4 min squared factor 1
+dimension 2 coefficient vectors 24 min squared factor 1/2
+dimension 3 coefficient vectors 124 min squared factor 1/2
+dimension 4 coefficient vectors 624 min squared factor 1/2
+dimension 5 coefficient vectors 3124 min squared factor 1/2
+matrix size 2 second moment 58
+matrix size 3 second moment 52
+matrix size 4 second moment 153
+matrix size 5 second moment 246
+matrix size 6 second moment 268
+matrix size 7 second moment 378
+ramp n 2 A 3/4 B 4 EZ2 32 q 9/64
+ramp n 16 A 31/32 B 4 EZ2 256 q 961/4096
+ramp n 128 A 255/256 B 4 EZ2 2048 q 65025/262144
+ramp n 1024 A 2047/2048 B 4 EZ2 16384 q 4190209/16777216
