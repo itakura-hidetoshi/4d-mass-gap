@@ -1,0 +1,3 @@
+500 exact quaternion identities and twisted trace cancellations. Closed-loop ordered Hessian at k = -4.
+500 integer optima against 100 trial widths each.
+300 exact surrogate windows (not Wilson samples).
