@@ -1,0 +1,12 @@
+1 2 1 orthogonal
+2 4 2 orthogonal
+3 8 4 orthogonal
+4 16 7 orthogonal
+5 32 11 orthogonal
+6 64 16 orthogonal
+7 128 22 orthogonal
+N 12 fields 3 shifts 3 triples 9
+N 16 fields 4 shifts 131 triples 524
+N 32 fields 8 shifts 2563 triples 20504
+N 64 fields 16 shifts 26627 triples 426032
+N 128 fields 32 shifts 237571 triples 7602272
