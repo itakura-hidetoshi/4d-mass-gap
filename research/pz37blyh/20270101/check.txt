@@ -1,0 +1,10 @@
+1000 rational parity, time-scale and two-mode checks passed
+beta=4 rho=0.6580472674 Delta=2.62503931
+beta=6 rho=0.7627260757 Delta=4.21914205
+beta=10 rho=0.8541853083 Delta=7.64128310
+beta=20 rho=0.9259877486 Delta=16.43228700
+beta=50 rho=0.9701530816 Delta=43.03981228
+beta=100 rho=0.9850378800 Delta=87.46439595
+beta=500 rho=0.9970015030 Delta=443.00399801
+beta=1000 rho=0.9985003754 Delta=887.44644395
+200 exact two-point moment checks. No differential score assumed.
