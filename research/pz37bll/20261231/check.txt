@@ -1,0 +1,9 @@
+interleaved supports N=2..299: OK
+N, K/N^2, common margin upper 4 0.3382848 -0.288
+N, K/N^2, common margin upper 8 0.3329613094541162 -0.4504265028688248
+N, K/N^2, common margin upper 16 0.3334253662211885 -0.5383983054254282
+N, K/N^2, common margin upper 32 0.33450648848005154 -0.5844695500353436
+N, K/N^2, common margin upper 64 0.3352687058359717 -0.6080877183878339
+N, K/N^2, common margin upper 128 0.3357064666857235 -0.6200510028926798
+amplification algebra: all 510 subset cases OK
+two centered correction channels: squared drop OK
