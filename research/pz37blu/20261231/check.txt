@@ -1,0 +1,4 @@
+300 SU2 faces and temporal pairs, max second difference error 8.384099112745957e-07
+64 exact tent identities
+24 positive matrices, 34 exact ratio contractions each
+4 weighted circle acceleration identities
