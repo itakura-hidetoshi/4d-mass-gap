@@ -1,0 +1,4 @@
+open side, faces, rank, average diagonal 2 24 17 0.7083333
+open side, faces, rank, average diagonal 3 216 136 0.6296296
+open side, faces, rank, average diagonal 4 864 513 0.59375
+exact mirror kernel controls: OK
