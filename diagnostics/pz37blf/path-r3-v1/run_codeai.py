@@ -107,7 +107,7 @@ def evaluate_blf(root,output,pack,groups,client):
     client.codeai_deadline=start+cfg["max_wall_seconds"]
     require(cfg["internal_gate_order"]==["real_lean_mcp","direct_lean","output"],"gate order")
     hist=json.loads((output/"parent-history-receipt.json").read_text())
-    require(hist["canonical"]==pack["baseline_commit"] and hist["actual_archive_checked"] is True and hist["parent_source_blob"]==cfg["parent"]["source_blob"] and hist["paired_verified"] is True and hist["formal_leaf_members"]==8 and hist["failure_archives"]==0 and hist["prior_lane_archives"]==4,"exact BLE history gate")
+    require(hist["canonical"]==pack["baseline_commit"] and hist["actual_archive_checked"] is True and hist["parent_source_blob"]==cfg["parent"]["source_blob"] and hist["paired_verified"] is True and hist["formal_leaf_members"]==8 and hist["failure_archives"]==0 and hist["prior_lane_archives"]==2,"exact BLE history gate")
     parent=json.loads((output/"ble-parent-reobservation.json").read_text())
     publication=json.loads((output/"publication-receipt.json").read_text())
     ready=json.loads((output/"canonical-dependency-prebuild.json").read_text())
