@@ -1,0 +1,4 @@
+Gram strict improvements 766
+Response tests 2500
+Moment windows 5000
+Mixed UV counterexamples OK
