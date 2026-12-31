@@ -1,0 +1,3 @@
+600 exact rational elimination and invariant checks.
+36 constrained matrix solves vs elimination and reversible Gaussian formula.
+500 exact Gaussian window checks. Comparison models only.
