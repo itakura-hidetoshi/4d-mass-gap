@@ -1,0 +1,5 @@
+exact window and periodic tests 9696
+4 moment bound 1/1024 difference 0.17575672
+16 moment bound 1/1024 difference 0.17312402
+64 moment bound 1/1024 difference 0.17248252
+256 moment bound 1/1024 difference 0.17232316
