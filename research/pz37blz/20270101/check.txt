@@ -1,0 +1,3 @@
+500 rational SU(2) edge, second derivative, time and residual checks passed
+100 reversible arrays, 400 Gaussian endpoint tests passed
+500 signed spatial summation checks passed
