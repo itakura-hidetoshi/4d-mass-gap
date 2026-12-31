@@ -1,0 +1,2 @@
+1000 rational checks of scale, budget and obstruction.
+500 Gaussian two-time score checks (comparison model only).
