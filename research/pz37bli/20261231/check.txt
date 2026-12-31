@@ -1,0 +1,8 @@
+two-layer reach: all 144 capacity cases
+N,n,p,hub capacity 4096 1024 3632818 4398046511104
+N,n,p,hub capacity 16384 4096 29059878 1125899906842624
+N,n,p,hub capacity 65536 16384 232473698 288230376151711744
+N,n,p,hub capacity 1048576 262144 14878210242 18889465931478580854784
+N,n,p,hub capacity 1073741824 268435456 487528960949147 20769187434139310514121985316880384
+moving predictor endpoint and cube inequality OK
+joint cost sign identity and L1/L2 counterexample OK
