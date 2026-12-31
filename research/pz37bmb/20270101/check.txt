@@ -1,0 +1,10 @@
+250 finite probability, variational and interior projection checks passed
+300 exact AR(1) and optimal taper checks passed
+scalar normal equations passed
+k=4  quadrature of lower bound on relay ratio 0.3548229
+k=8  quadrature of lower bound on relay ratio 0.8323030
+k=16  quadrature of lower bound on relay ratio 1.7888638
+k=32  quadrature of lower bound on relay ratio 3.7032640
+k=64  quadrature of lower bound on relay ratio 7.5327689
+k=128  quadrature of lower bound on relay ratio 15.1921449
+240 exact reverse covariance tests passed
