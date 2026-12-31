@@ -1,0 +1,4 @@
+500 exact twisted SU(2) Hessian tests. Frozen mismatch count 497
+120 rank-deficient projections. Maximum absolute discrepancy 5.3290705182007514e-14
+250 normalized transfer tests.
+Rounded window check up to N=1000. Surrogates only.
