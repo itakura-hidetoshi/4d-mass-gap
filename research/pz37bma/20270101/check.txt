@@ -1,0 +1,4 @@
+200 exact color, corner, quaternion trace and defect cases passed
+160 exact signed sums, taper weights and gradient thresholds passed
+80 two-mode endpoint comparisons passed
+100 fixed-mode cancellation examples passed
