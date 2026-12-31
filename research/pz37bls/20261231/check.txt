@@ -1,0 +1,8 @@
+256 singular Gram tests passed
+beta 0 max abs second derivative 3.66192006055887e-17
+beta 0.125 max abs second derivative 0.1329437707996019
+beta 1 max abs second derivative 1.0639180009018647
+beta 8 max abs second derivative 2.2022845602775742
+beta 64 max abs second derivative 2.211064404363481
+beta 512 max abs second derivative 2.212037833213382
+beta 4096 max abs second derivative 2.212120862881431
