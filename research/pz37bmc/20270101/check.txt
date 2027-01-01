@@ -1,0 +1,3 @@
+250 backward recursions, 1250 weighted orthogonality checks passed
+300 product sphere tangent identities passed
+500 exact rational joint budget checks passed
