@@ -1,0 +1,9 @@
+8472 periodic SU(2) face checks, 48 single and 12 paired loop checks passed
+L, loss, P, W, total 2 7.40060624 0.01094404 0.01082745 0.02177149
+L, loss, P, W, total 4 7.18716586 0.01573572 0.010905 0.02664072
+L, loss, P, W, total 8 7.07523624 0.01847349 0.01095053 0.02942402
+L, loss, P, W, total 16 7.01835937 0.01992881 0.0109748 0.03090361
+L, loss, P, W, total 32 6.98973698 0.0206782 0.01098729 0.03166549
+L, loss, P, W, total 64 6.975385 0.02105835 0.01099361 0.03205196
+6 two-observation tests passed
+250 single-field tests passed
