@@ -1,0 +1,8 @@
+signed recurrence 27000
+beta, guaranteed coefficient (m=3,t=1) 0.01 1.666658222265007e-06
+beta, guaranteed coefficient (m=3,t=1) 1.0 0.0005714285714285715
+beta, guaranteed coefficient (m=3,t=1) 10.0 0.00017013283972125437
+beta, guaranteed coefficient (m=3,t=1) 100.0 1.9530515469519765e-05
+passing moment cases 1331
+quaternion pairs 256
+uniform gain and rank-three projection checks passed
