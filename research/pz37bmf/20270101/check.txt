@@ -1,0 +1,3 @@
+14 one-link covariance checks and 112 radial Bochner checks passed
+59049 spatial plaquette color checks passed
+2000 noncommuting projection, dual and loss checks passed
