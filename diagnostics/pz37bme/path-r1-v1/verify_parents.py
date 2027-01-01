@@ -89,7 +89,7 @@ if sys.argv[1]=="history":
         ir=json.loads(raw)
         req(H(raw)==par["independent_receipt_sha256"] and ir["independent_ci_success"] is True and ir["benchmark"] is False and ir["policy"]==ir["head"]==par["sandbox_head"] and ir["run"]==par["sandbox_run"] and ir["root"]==par["math_root"] and ir["source_blob"]==par["source_blob"],"paired parent binding")
     job_ok(ir["run"],par["comparison_job"],None,["Compare exact source, ordered audits, runner identities and archive digests"])
-    packraw=subprocess.check_output(["git","show",ir["head"]+":diagnostics/pz37bmd/path-r2-v1/pack-r2.json"])
+    packraw=subprocess.check_output(["git","show",ir["head"]+":diagnostics/pz37bmd/path-r1-v1/pack-r1.json"])
     pp=json.loads(packraw)
     gg,=pp["groups"]
     cc,=gg["candidates"]
