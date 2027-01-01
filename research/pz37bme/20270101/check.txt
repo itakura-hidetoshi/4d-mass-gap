@@ -1,0 +1,4 @@
+600 SU(2) gauge and trace comparisons passed
+400 forward transport, path enumeration, variance and twin checks passed
+1200 exact Gaussian inverse sums and 40 lost-start counterexamples passed
+100 bridge-control Gram comparisons passed
