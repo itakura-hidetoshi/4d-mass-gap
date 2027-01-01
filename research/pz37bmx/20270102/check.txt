@@ -1,0 +1,8 @@
+k=0 mean=0.00000000 var=0.250000000 cost/var=0.3333333 max(kh)=0.000000 max|h'|=0.666617 rms(Z²u)/var^(3/2)=0.496904 mixed21=0.33945 mixed12=0.81650 transverse=0.81650
+k=0.1 mean=0.02498959 var=0.249687825 cost/var=0.3330904 max(kh)=0.033321 max|h'|=0.683273 rms(Z²u)/var^(3/2)=0.497263 mixed21=0.33942 mixed12=0.81663 transverse=0.81670
+k=1 mean=0.24019372 var=0.221725803 cost/var=0.3106166 max(kh)=0.322492 max|h'|=0.826699 rms(Z²u)/var^(3/2)=0.531864 mixed21=0.33650 mixed12=0.82942 transverse=0.83605
+k=5 mean=0.71934058 var=0.050944779 cost/var=0.1218792 max(kh)=1.049924 max|h'|=1.145842 rms(Z²u)/var^(3/2)=0.929963 mixed21=0.20550 mixed12=1.07067 transverse=1.06201
+k=20 mean=0.92598775 var=0.003648527 cost/var=0.0263143 max(kh)=1.538775 max|h'|=1.282417 rms(Z²u)/var^(3/2)=1.050989 mixed21=0.12565 mixed12=1.53541 transverse=1.31025
+k=50 mean=0.97015308 var=0.000593813 cost/var=0.0102041 max(kh)=1.713601 max|h'|=1.309476 rms(Z²u)/var^(3/2)=1.053671 mixed21=0.14988 mixed12=1.65363 transverse=1.37205
+k=100 mean=0.98503788 var=0.000149239 cost/var=0.0050505 max(kh)=1.798852 max|h'|=1.315434 rms(Z²u)/var^(3/2)=1.053992 mixed21=0.15829 mixed12=1.69295 transverse=1.39306
+k=200 mean=0.99250942 var=0.000037406 cost/var=0.0025126 max(kh)=1.858147 max|h'|=1.312522 rms(Z²u)/var^(3/2)=1.054068 mixed21=0.16249 mixed12=1.71253 transverse=1.40362
