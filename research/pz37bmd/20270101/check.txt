@@ -1,0 +1,3 @@
+240 optimality gaps and derivative identities, 1200 trial comparisons passed
+1200 exact Gaussian recurrence checks passed
+200 centered score derivative checks passed
