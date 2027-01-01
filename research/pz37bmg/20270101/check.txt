@@ -1,0 +1,4 @@
+640 nonlinear sweeps and 80 implicit steps passed
+10 axial covariances and 90 nonlinear spherical tests passed
+noncommuting counterexample passed
+100 exact Gaussian locality and loss checks passed
