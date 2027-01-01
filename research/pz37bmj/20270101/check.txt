@@ -1,0 +1,9 @@
+two-sided brackets 15625
+full, scalar 3/5 5/7
+inverse observation 10000
+Gaussian m, value 4 0.013007529924743766
+Gaussian m, value 8 0.017766658395046923
+Gaussian m, value 16 0.020354957563475853
+Gaussian m, value 32 0.02169712584945015
+Gaussian m, value 64 0.022379726217614818
+full, restricted lift 9/19 5/7
