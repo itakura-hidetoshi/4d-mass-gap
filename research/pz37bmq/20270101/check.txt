@@ -1,0 +1,5 @@
+1024 rational SU(2) center orbits, all 3 cross terms zero
+400 correlation boundaries passed
+300 exact deficit and penalized Bellman identities passed
+200 two-coordinate weighted resolvent comparisons passed
+150 terminal tests and spectral partial sum bounds passed
