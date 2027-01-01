@@ -1,0 +1,5 @@
+1024 rational SU(2) commutators, center and tangent tests passed
+120 spectra, first hit range 1 151 post-filter mass passed
+120 exact weighted score minima passed
+500 gauge obstruction boundaries passed
+150 tuned mode and approximation margins passed
