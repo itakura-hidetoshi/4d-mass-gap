@@ -1,0 +1,843 @@
+{
+  "stage": "PZ37BMW R2",
+  "revision": 2,
+  "prior_root": "667d27dea55a40482ab5a9b7a20421f202fc9423",
+  "ci_base": "667d27dea55a40482ab5a9b7a20421f202fc9423",
+  "canonical_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+  "diagnostic_pr": 8951,
+  "diagnostic_head": "acda99a8c051a57ec770d0f913736d95fee3e3e1",
+  "diagrun": 53191229937,
+  "pack_path": "diagnostics/pz37bmw/path-r2-v1/pack-r2.json",
+  "candidate_id": "BMWR2A0",
+  "source": "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.lean",
+  "prior_diagnostic_prs": [
+    8950
+  ],
+  "failures": [
+    {
+      "revision": 1,
+      "head": "d66e0db6a65967c8a83ed29754030f9f85a7e7e1",
+      "run": 53191119713,
+      "blob": "7ac32277c83952d38a40d8b5f4baabed863f02b2",
+      "reason": "Metadata repair. Derived publication, formal and comparison job IDs from BMV successful runs instead of BMU jobs. Lean bytes unchanged.",
+      "artifacts": [
+        [
+          18422058668,
+          "sha256:cfbfc9a0c8e3017b80b90d918d2df8f97d71f2a79d1769712b782656d1c6e1d4",
+          "r14-independent-53191119713-1"
+        ],
+        [
+          18421762331,
+          "sha256:b081f8355e288a513387a78e05e50f6536889076c95aa3665b2d536b7988812b",
+          "r14-sandbox-53191119713-1"
+        ]
+      ]
+    }
+  ],
+  "remaining": "Actual Wilson kernel identification, Haar differentiation on S3, longitudinal score, conditional field approximation, normalized common fee and derivative bounds, full form core, common reflection state, nontrivial continuum and positive physical mass.",
+  "formal_pr": 8952,
+  "formal_head": "84152af71e84da1d578545c6dc7e495af029317c",
+  "formalrun": 53192496253,
+  "governance": {
+    "checks": {
+      "source": true,
+      "formalReceipt": true,
+      "diagnostic": true,
+      "pr": true,
+      "base": true,
+      "head": true,
+      "tree": true,
+      "leaf": true,
+      "audit": true,
+      "runs": true,
+      "statuses": true,
+      "paired": true
+    },
+    "s": [
+      {
+        "context": "chatgpt-ci-receipt/PR Lean Fast Check",
+        "state": "success",
+        "target_url": "https://github.com/itakura-hidetoshi/4d-mass-gap/actions/runs/53192496253"
+      }
+    ],
+    "head": "84152af71e84da1d578545c6dc7e495af029317c",
+    "base": "667d27dea55a40482ab5a9b7a20421f202fc9423"
+  },
+  "canonical": "9e388725234a902ed2d3a0df467a12a8fdbec12a",
+  "canonical_readback": "9e388725234a902ed2d3a0df467a12a8fdbec12a",
+  "pubrun": 53193372879,
+  "parent_record_commit": "07c8800cff1fd2cae6ee946b92ac9d8e71469c66",
+  "source_blob": "7ac32277c83952d38a40d8b5f4baabed863f02b2",
+  "runs": {
+    "53191229937": {
+      "jobs": [
+        [
+          164716838232,
+          "proof / R14 sandbox",
+          "completed",
+          "success"
+        ],
+        [
+          164716838632,
+          "proof / R14 independent",
+          "completed",
+          "success"
+        ],
+        [
+          164720664147,
+          "proof / Bind both jobs and verify the two archives",
+          "completed",
+          "success"
+        ]
+      ]
+    },
+    "53192496253": {
+      "jobs": [
+        [
+          164720859158,
+          "Changed Lean fast check",
+          "completed",
+          "success"
+        ],
+        [
+          164720861157,
+          "Relay independently certified Lean leaf outputs",
+          "completed",
+          "skipped"
+        ],
+        [
+          164723471852,
+          "Publish MCP CI completion receipt",
+          "completed",
+          "success"
+        ],
+        [
+          164723471930,
+          "Retain latest same-PR project oleans",
+          "completed",
+          "success"
+        ]
+      ]
+    },
+    "53193372879": {
+      "jobs": [
+        [
+          164723652973,
+          "Relay independently certified Lean leaf outputs",
+          "completed",
+          "success"
+        ],
+        [
+          164726066445,
+          "Publish MCP CI completion receipt",
+          "completed",
+          "success"
+        ],
+        [
+          164726067937,
+          "Changed Lean fast check",
+          "completed",
+          "skipped"
+        ],
+        [
+          164726069104,
+          "Retain latest same-PR project oleans",
+          "completed",
+          "skipped"
+        ]
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "id": 18422391970,
+      "name": "r14-sandbox-53191229937-1",
+      "size_in_bytes": 563084,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18422391970",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18422391970/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:06:01Z",
+      "expires_at": "2027-01-31T20:06:00Z",
+      "updated_at": "2027-01-01T20:06:01Z",
+      "digest": "sha256:14f736649f8bf273bb54bfec404fce61fa56f7f85f12e4b179260ae903248fa6",
+      "workflow_run": {
+        "id": 53191229937,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "diagnostics/pz37bmw-r2-20270102",
+        "head_sha": "acda99a8c051a57ec770d0f913736d95fee3e3e1"
+      }
+    },
+    {
+      "id": 18422701418,
+      "name": "r14-independent-53191229937-1",
+      "size_in_bytes": 563326,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18422701418",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18422701418/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:03:29Z",
+      "expires_at": "2027-01-31T20:03:28Z",
+      "updated_at": "2027-01-01T20:03:29Z",
+      "digest": "sha256:42457886019f0a40f37c21278aacb39a373dc937f3b7c71bed858c2e25eb692f",
+      "workflow_run": {
+        "id": 53191229937,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "diagnostics/pz37bmw-r2-20270102",
+        "head_sha": "acda99a8c051a57ec770d0f913736d95fee3e3e1"
+      }
+    },
+    {
+      "id": 18423290301,
+      "name": "r14-independent-receipt-53191229937-1",
+      "size_in_bytes": 2970,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423290301",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423290301/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:06:19Z",
+      "expires_at": "2027-01-31T20:06:19Z",
+      "updated_at": "2027-01-01T20:06:19Z",
+      "digest": "sha256:92e6f80751277aa1c1e16ed98a2b711989051fbe5e09d1bcfc1244e806ddc334",
+      "workflow_run": {
+        "id": 53191229937,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "diagnostics/pz37bmw-r2-20270102",
+        "head_sha": "acda99a8c051a57ec770d0f913736d95fee3e3e1"
+      }
+    },
+    {
+      "id": 18423506059,
+      "name": "lean-certified-leaf-delta-v1-53192496253-1",
+      "size_in_bytes": 522302,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423506059",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423506059/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:13:15Z",
+      "expires_at": "2027-01-15T20:13:15Z",
+      "updated_at": "2027-01-01T20:13:15Z",
+      "digest": "sha256:56c10010a981c06fecf13717faf3841aa545920963171b017468c1accd87e2e0",
+      "workflow_run": {
+        "id": 53192496253,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "formal/pz37bmw-r2-leaf-20270102",
+        "head_sha": "84152af71e84da1d578545c6dc7e495af029317c"
+      }
+    },
+    {
+      "id": 18423291221,
+      "name": "lean-fast-check-log",
+      "size_in_bytes": 263282,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423291221",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423291221/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:13:14Z",
+      "expires_at": "2027-04-01T20:06:33Z",
+      "updated_at": "2027-01-01T20:13:14Z",
+      "digest": "sha256:df031069281d8ea771f4e0e45c8ae38a3acde9767c7b2b384ce942b099fd3df6",
+      "workflow_run": {
+        "id": 53192496253,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "formal/pz37bmw-r2-leaf-20270102",
+        "head_sha": "84152af71e84da1d578545c6dc7e495af029317c"
+      }
+    },
+    {
+      "id": 18423401208,
+      "name": "lean-certified-merge-relay-v1-receipt",
+      "size_in_bytes": 3063,
+      "url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423401208",
+      "archive_download_url": "https://api.github.com/repos/itakura-hidetoshi/4d-mass-gap/actions/artifacts/18423401208/zip",
+      "expired": false,
+      "created_at": "2027-01-01T20:19:58Z",
+      "expires_at": "2027-01-31T20:19:58Z",
+      "updated_at": "2027-01-01T20:19:58Z",
+      "digest": "sha256:66ff3bc7f01d98a9deb0614f169dea4fdf0dfbd5b1b16c20e985a9b8c7516675",
+      "workflow_run": {
+        "id": 53193372879,
+        "repository_id": 1234470827,
+        "head_repository_id": 1234470827,
+        "head_branch": "formal/real-hilbert-uniform-coercive-strong-limit",
+        "head_sha": "9e388725234a902ed2d3a0df467a12a8fdbec12a"
+      }
+    }
+  ],
+  "receipt_hashes": {
+    "18423290301": {
+      "paired-receipt.json": "b7ab2eceeda529fcf63635ee4ec405b2e4195f5539360bfecb4e381a97f30df2"
+    },
+    "18423506059": {
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.c": "ca14dfb82026a3c7b825c3e3863f68a2252d906a337609779ec10ac341d27142",
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.c.hash": "cf59f8e5bf85bae7319a04a13221b9a61ca11b8d324d477071c85f3ef96eab2c",
+      "delta/ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.setup.json": "292386b5e5cfdfc413f56bbf1df53b6a395fe876443d5bbe0b1e1a902e793e55",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.ilean": "2178c40819650083a6347c7768b980f39ff85da7ed5567223f88a7574afdc447",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.ilean.hash": "4f2c36c984098b724b6ff98e3c607c175df6d649b40426cf21a825bea2e99aee",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.olean": "e5927b55c7da2cbedbc4516ded22c6b08eb1bf4ee9e0c257ac96fd24f528bbc3",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.olean.hash": "781d89a625dcb1671bd4647c627c3cc37ac08d72b60255fd37988a61b14af93d",
+      "delta/lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.trace": "221ef47af80021a9d841032ca359d8e84c816adac8e887a5a95fafcec83951bc",
+      "receipt.json": "3b1643a5ab68e28eb36861de01ac3d91fe259bdbeaeb21ddf34d85256bb68233"
+    },
+    "18423291221": {
+      "lean-fast.log": "a77b38ebedd2f241d2f780ab3a15550155c30ede15a72385d431334eaa92f507"
+    },
+    "18423401208": {
+      "verified-receipt.json": "6d58dcdc299b162fa6da5e35f7456ef89f9c23bcd53fbf44777925e6bf728d76",
+      "published-receipt.json": "949395650b1e7ba0cb671351043a390bf9d112d1c1224e5623339b661ab37036"
+    }
+  },
+  "paired_receipt": {
+    "attempt": 1,
+    "benchmark": false,
+    "head": "acda99a8c051a57ec770d0f913736d95fee3e3e1",
+    "independent_ci_success": true,
+    "lanes": {
+      "independent": {
+        "artifact": 18422701418,
+        "audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "completed_at": "2027-01-01T20:03:33Z",
+        "direct_seconds": 47.949,
+        "id": 164716838632,
+        "mcp_seconds": 58.728,
+        "members": {
+          "BMVBeforePrebuild.lean": "09ac72d911ba0d06eb3aeeae51fae2dc40fd4b3362dc6350a58d15dc5fec83c8",
+          "BMVSupport.lean": "b5130d70c3600a72fd57c1e70ea9cd05aaae83d82ebdae5bcfce5bfe22fb83b6",
+          "BMW/BMWR2A0/Candidate.lean": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d",
+          "BMW/BMWR2A0/Candidate.olean": "4545a8a05ba9a84891317a0425a66cd7f9076e1242aa9e57388fda983c8d32ba",
+          "BMW/BMWR2A0/direct-full-source-evaluation.json": "6ac8cd21b5d7e2e353354b17dd2980cb1a5d6519b3af212cc2e06cf71f7cab58",
+          "BMW/BMWR2A0/direct.log": "e39977dd045d14baea3483a9dd1fa6cb573cc53c07b560104b7a91b6646658dc",
+          "BMW/BMWR2A0/full-source-evaluation.json": "a49b845a658ad6ac9736a19dd2c63dc82f4cfb91e1d1f34295d413ea69db4051",
+          "BMW/BMWR2A0/mcp-observation-1.json": "3a5de3f980589cb0cfe9a5a5979e9f7937e3b11a2c36b028617da962c4d57002",
+          "BMW/BMWR2A0/receipt.json": "138f80e1c57279c84cff4f2c8ac62b8505eb393d4a4189238691be40654a2dd6",
+          "GREEN/BMW.lean": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d",
+          "GREEN/receipt.json": "559bdb02212e201c79cca3ad6d08ec50690ffdd97a084ac162af3d5d0443f82e",
+          "MCPImportProbe.lean": "ce0bccc7d39330f1cc7bb4444dccf54b4ec4d57369a094d04c1c5e9809f34297",
+          "actual-mcp-exec-trace.log": "c753f804a0375bc071df1ab51bd7ae8e75673e2d0a0edcd0c91dd2fbde7206bb",
+          "actual-mcp-package-versions.json": "8dc42386b4fdbb7fe4fd823d73d7a34a76360a8a9a16f5bf5a548ebd3d89eb4e",
+          "actual-mcp-processes.json": "7b6814fc738f7ad2bb85405869c55bd980a61497911aa2c425c5433ad06168fa",
+          "bmv-parent-reobservation.json": "cf9912c0c9e2ab9dbb3158ecf2172f822bcc88ae2c29538f6513f2428e50dc83",
+          "bmw-r1-repair.json": "fff038c793f21977640f58a07e26b06185e185185aad489bf0e3d647612643cd",
+          "bmw-support-reobservation.json": "9bac6c4a83de7d81eae75bed02c885944e3771e9d7ed27f033d3bc67591474be",
+          "bmw-support.log": "ce68aad88aa136cbd03f1b4ce9f601dda9ae579b7dc12b7511836516af97b118",
+          "canonical-dependency-prebuild.json": "0dd796f1ebb7828ce44242bad3601fc7b7ffb0b3c997901381ca8a2670b039c8",
+          "canonical-dependency-prebuild.log": "a535c744f5567493789f45a5a9db90663adbe5a69df1d91720cf7daf0bb41732",
+          "fixed-head.txt": "5bc69b02da2b4c82c71621c8e171acc8ccf4d656e560353c4709fed500359824",
+          "fixed-pack.json": "c653b8aaab35d68ed6a1a4fffead393be7ce58052d5ff83d40b0e1df7e768ed3",
+          "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+          "mcp-import-readiness.json": "7fe3377f7e3b3c967a4bb3c37589cb7e934b6e84afb68dc1b13d370c51fd3702",
+          "parent-after-prebuild.log": "f9e2cba2a6319f524781153af27f11d3c0bfec8aeccebb11109f3ca3eaa71c4d",
+          "parent-before-prebuild.log": "f9e2cba2a6319f524781153af27f11d3c0bfec8aeccebb11109f3ca3eaa71c4d",
+          "parent-history-receipt.json": "32df0abd019d6e75c7470697866747c0d0ce7f15170ba35e6ef79988f262aa3c",
+          "publication-receipt.json": "23ae79382397e99bfc6358d58fe641a33d744112d74ca0212bade08d8c2451a5",
+          "summary.json": "6bc6ca44966d09333975bf1717fd81cbee90cef3e59bab48a20d72ccd279d03a",
+          "verified-archive-index.json": "e9982fc68a38df69650aa078091bbff7c841e96d422fe3d06b969f0a5b1b00e1"
+        },
+        "runner_id": 1000488700,
+        "runner_name": "GitHub Actions 1000488700",
+        "sha256": "42457886019f0a40f37c21278aacb39a373dc937f3b7c71bed858c2e25eb692f",
+        "stable": {
+          "bmw-r1-repair.json": "fff038c793f21977640f58a07e26b06185e185185aad489bf0e3d647612643cd",
+          "bmw-support-reobservation.json": "9bac6c4a83de7d81eae75bed02c885944e3771e9d7ed27f033d3bc67591474be",
+          "parent-history-receipt.json": "32df0abd019d6e75c7470697866747c0d0ce7f15170ba35e6ef79988f262aa3c",
+          "publication-receipt.json": "23ae79382397e99bfc6358d58fe641a33d744112d74ca0212bade08d8c2451a5",
+          "verified-archive-index.json": "e9982fc68a38df69650aa078091bbff7c841e96d422fe3d06b969f0a5b1b00e1"
+        },
+        "started_at": "2027-01-01T19:56:11Z"
+      },
+      "sandbox": {
+        "artifact": 18422391970,
+        "audit": {
+          "audited_declarations": [
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust",
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend"
+          ],
+          "axioms": {
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "error_count": 0,
+          "sorryAx": false,
+          "warning_count": 0
+        },
+        "completed_at": "2027-01-01T20:06:04Z",
+        "direct_seconds": 44.703,
+        "id": 164716838232,
+        "mcp_seconds": 55.862,
+        "members": {
+          "BMVBeforePrebuild.lean": "09ac72d911ba0d06eb3aeeae51fae2dc40fd4b3362dc6350a58d15dc5fec83c8",
+          "BMVSupport.lean": "b5130d70c3600a72fd57c1e70ea9cd05aaae83d82ebdae5bcfce5bfe22fb83b6",
+          "BMW/BMWR2A0/Candidate.lean": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d",
+          "BMW/BMWR2A0/Candidate.olean": "4545a8a05ba9a84891317a0425a66cd7f9076e1242aa9e57388fda983c8d32ba",
+          "BMW/BMWR2A0/direct-full-source-evaluation.json": "6ac8cd21b5d7e2e353354b17dd2980cb1a5d6519b3af212cc2e06cf71f7cab58",
+          "BMW/BMWR2A0/direct.log": "e39977dd045d14baea3483a9dd1fa6cb573cc53c07b560104b7a91b6646658dc",
+          "BMW/BMWR2A0/full-source-evaluation.json": "a49b845a658ad6ac9736a19dd2c63dc82f4cfb91e1d1f34295d413ea69db4051",
+          "BMW/BMWR2A0/mcp-observation-1.json": "3a5de3f980589cb0cfe9a5a5979e9f7937e3b11a2c36b028617da962c4d57002",
+          "BMW/BMWR2A0/receipt.json": "75b5499037ea1f05f086d24c90272c12564b632347508e9de0e5bfe549e16f76",
+          "GREEN/BMW.lean": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d",
+          "GREEN/receipt.json": "be1b4fab85c160913e702ef51cbaa17cc38559f563fe79a198ef76e1517dfb0a",
+          "MCPImportProbe.lean": "ce0bccc7d39330f1cc7bb4444dccf54b4ec4d57369a094d04c1c5e9809f34297",
+          "actual-mcp-exec-trace.log": "2d85cdced72ebe35927e8e8e150f7c6d6fb3433e05adf9b34060b4fe18666d6e",
+          "actual-mcp-package-versions.json": "cff28ee73ad59498405b3d558b491bc95f1ed69199cbb6f242b3513a53364525",
+          "actual-mcp-processes.json": "c52c56a55180d4c2f0adc3aed952d92d88cf5e69ed9ef0631223ca0d8ce01e34",
+          "bmv-parent-reobservation.json": "cf9912c0c9e2ab9dbb3158ecf2172f822bcc88ae2c29538f6513f2428e50dc83",
+          "bmw-r1-repair.json": "fff038c793f21977640f58a07e26b06185e185185aad489bf0e3d647612643cd",
+          "bmw-support-reobservation.json": "9bac6c4a83de7d81eae75bed02c885944e3771e9d7ed27f033d3bc67591474be",
+          "bmw-support.log": "ce68aad88aa136cbd03f1b4ce9f601dda9ae579b7dc12b7511836516af97b118",
+          "canonical-dependency-prebuild.json": "c0f3aa0b04b7ed564ebdbd016c1bd11303d9979ba8dcdfba6e58f14e76b3f602",
+          "canonical-dependency-prebuild.log": "22822a547b2f0aeb101937e8569e26248223fa767483cd7a06a5ea7aaeecffb8",
+          "fixed-head.txt": "5bc69b02da2b4c82c71621c8e171acc8ccf4d656e560353c4709fed500359824",
+          "fixed-pack.json": "c653b8aaab35d68ed6a1a4fffead393be7ce58052d5ff83d40b0e1df7e768ed3",
+          "mcp-import-probe-1.json": "89c2ac174f87c34dcb6ba7d9a8a55d34e9ccd426913a25e29f4b5868e5b4df78",
+          "mcp-import-readiness.json": "e78635f6b9832def6c16ee230a4f48d0e424609fe8468948a11c71b1e2da370f",
+          "parent-after-prebuild.log": "f9e2cba2a6319f524781153af27f11d3c0bfec8aeccebb11109f3ca3eaa71c4d",
+          "parent-before-prebuild.log": "f9e2cba2a6319f524781153af27f11d3c0bfec8aeccebb11109f3ca3eaa71c4d",
+          "parent-history-receipt.json": "32df0abd019d6e75c7470697866747c0d0ce7f15170ba35e6ef79988f262aa3c",
+          "publication-receipt.json": "23ae79382397e99bfc6358d58fe641a33d744112d74ca0212bade08d8c2451a5",
+          "summary.json": "1813f1cf039525f95722da7414a527fe486303eb42f8e339bb60dfdb54ded384",
+          "verified-archive-index.json": "e9982fc68a38df69650aa078091bbff7c841e96d422fe3d06b969f0a5b1b00e1"
+        },
+        "runner_id": 1000488699,
+        "runner_name": "GitHub Actions 1000488699",
+        "sha256": "14f736649f8bf273bb54bfec404fce61fa56f7f85f12e4b179260ae903248fa6",
+        "stable": {
+          "bmw-r1-repair.json": "fff038c793f21977640f58a07e26b06185e185185aad489bf0e3d647612643cd",
+          "bmw-support-reobservation.json": "9bac6c4a83de7d81eae75bed02c885944e3771e9d7ed27f033d3bc67591474be",
+          "parent-history-receipt.json": "32df0abd019d6e75c7470697866747c0d0ce7f15170ba35e6ef79988f262aa3c",
+          "publication-receipt.json": "23ae79382397e99bfc6358d58fe641a33d744112d74ca0212bade08d8c2451a5",
+          "verified-archive-index.json": "e9982fc68a38df69650aa078091bbff7c841e96d422fe3d06b969f0a5b1b00e1"
+        },
+        "started_at": "2027-01-01T19:56:10Z"
+      }
+    },
+    "policy": "acda99a8c051a57ec770d0f913736d95fee3e3e1",
+    "root": "667d27dea55a40482ab5a9b7a20421f202fc9423",
+    "run": 53191229937,
+    "schema": "paired-r14-v1",
+    "source_blob": "7ac32277c83952d38a40d8b5f4baabed863f02b2",
+    "source_promoted": false,
+    "source_sha256": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d"
+  },
+  "receipt_id": 18423290301,
+  "olean": "e5927b55c7da2cbedbc4516ded22c6b08eb1bf4ee9e0c257ac96fd24f528bbc3",
+  "publication": {
+    "artifact_digest": "sha256:56c10010a981c06fecf13717faf3841aa545920963171b017468c1accd87e2e0",
+    "artifact_id": 18423506059,
+    "attempt": 1,
+    "audit": {
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "base": "667d27dea55a40482ab5a9b7a20421f202fc9423",
+    "binding": {
+      "cache_version": "1132f06ca00d7c3f88a49cfb0b1aca1a4b16be9c",
+      "math_tree": "4dcdaae77785b02fb06ac0d6081a53ba74e43861",
+      "pins": {
+        "lake-manifest.json": "01260678b674ab241e753563e913c7ce9c6ba659",
+        "lakefile.lean": "22126bb16f47cf92042d6166dd7b0daddd2ca1b3",
+        "lean-toolchain": "6c7e31fffe3e03be3e0d7021acd9cd848e44db26"
+      },
+      "root_lean": "036b534e283b84ef3d9ffb6d45f311213f5b4ecf",
+      "tree": "2bf1769e2f55478e09b1ed60c9a69a1a5554188d"
+    },
+    "cache_base": "667d27dea55a40482ab5a9b7a20421f202fc9423",
+    "cache_proof_run": 53154287220,
+    "cache_validation": "exact_no_build_imports_success",
+    "files": [
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.c",
+        "sha256": "ca14dfb82026a3c7b825c3e3863f68a2252d906a337609779ec10ac341d27142",
+        "size": 19307
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.c.hash",
+        "sha256": "cf59f8e5bf85bae7319a04a13221b9a61ca11b8d324d477071c85f3ef96eab2c",
+        "size": 16
+      },
+      {
+        "path": "ir/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.setup.json",
+        "sha256": "292386b5e5cfdfc413f56bbf1df53b6a395fe876443d5bbe0b1e1a902e793e55",
+        "size": 6167933
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.ilean",
+        "sha256": "2178c40819650083a6347c7768b980f39ff85da7ed5567223f88a7574afdc447",
+        "size": 30974
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.ilean.hash",
+        "sha256": "4f2c36c984098b724b6ff98e3c607c175df6d649b40426cf21a825bea2e99aee",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.olean",
+        "sha256": "e5927b55c7da2cbedbc4516ded22c6b08eb1bf4ee9e0c257ac96fd24f528bbc3",
+        "size": 716632
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.olean.hash",
+        "sha256": "781d89a625dcb1671bd4647c627c3cc37ac08d72b60255fd37988a61b14af93d",
+        "size": 16
+      },
+      {
+        "path": "lib/lean/MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.trace",
+        "sha256": "221ef47af80021a9d841032ca359d8e84c816adac8e887a5a95fafcec83951bc",
+        "size": 20421
+      }
+    ],
+    "head": "84152af71e84da1d578545c6dc7e495af029317c",
+    "independent_job_id": 164720859158,
+    "leaves": [
+      "MGAP4D/MathlibAnalytic/PhysicalYangMillsWilsonSU2OriginalGenuineWilsonInfiniteVolumeOSSpectralWilsonHaarRotationV1_PZ37BMW.lean"
+    ],
+    "merged_commit": "9e388725234a902ed2d3a0df467a12a8fdbec12a",
+    "pr": 8952,
+    "repository": "itakura-hidetoshi/4d-mass-gap",
+    "run_id": 53192496253,
+    "schema": 1,
+    "test_merge": "dbd0f6260a87963784825782e66bbc29c3f84d55"
+  },
+  "publication_cache_validation": "exact_no_build_imports_success",
+  "source_sha256": "905a91e9a3c5b20feaf55afe087e026c48663bb357de8ac831382cb50719ac6d",
+  "tree": "2bf1769e2f55478e09b1ed60c9a69a1a5554188d",
+  "math_tree": "4dcdaae77785b02fb06ac0d6081a53ba74e43861",
+  "test_merge": "dbd0f6260a87963784825782e66bbc29c3f84d55",
+  "axioms": {
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_acceleration": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_amplitude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_meanFee": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_modes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_robust": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_speed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_tangent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_trial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_variation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_ward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MGAP4D.MathlibAnalytic.p4Q2PZ37BMW_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "series_total": 2681,
+  "proof_md_sha256": "fbfb2e05be316dea9add7f880ab3f83d496146a38b981ec21f5e3849887667b6",
+  "parent_record_sha256": "bebfa0b9b41593543dc43f04938582506cf6c6646d8fee9db370f1ec959b0a97",
+  "formal_log_sha256": "a77b38ebedd2f241d2f780ab3a15550155c30ede15a72385d431334eaa92f507"
+}

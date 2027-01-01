@@ -1,0 +1,14 @@
+1000 rational S3 tangent, speed and derivative checks passed
+1010 exact angular Ward checks passed
+kappa,m,b 0 0.25 0.104166667
+kappa,m,b 0.25 0.249351491 0.103761454
+kappa,m,b 1 0.240193724 0.098062761
+kappa,m,b 4 0.164511817 0.053430114
+kappa,m,b 16 0.056738428 0.00754928
+kappa,m,b 64 0.015260242 0.000573095
+model L, J, total 2 18.2268677 0.0124322
+model L, J, total 4 14.1573219 0.0159861
+model L, J, total 8 10.8274661 0.0179145
+model L, J, total 16 7.9910097 0.0188257
+model L, J, total 32 5.5855595 0.0191725
+model L, J, total 64 3.6424766 0.0192129
