@@ -1,0 +1,8 @@
+8472 periodic SU(2) face checks, 48 single and 12 paired loop checks passed
+L, R, score, velocity, total 2 95.77455184 0.01044119 0.00629066 0.01673185
+L, R, score, velocity, total 4 67.7368501 0.01476301 0.00642455 0.02118756
+L, R, score, velocity, total 8 58.20686434 0.0171801 0.00649954 0.02367964
+L, R, score, velocity, total 16 54.1969754 0.01845121 0.00653908 0.0249903
+L, R, score, velocity, total 32 52.34983903 0.01910226 0.00655937 0.02566162
+L, R, score, velocity, total 64 51.46248577 0.01943163 0.00656963 0.02600126
+16 off-band window counterexamples passed
