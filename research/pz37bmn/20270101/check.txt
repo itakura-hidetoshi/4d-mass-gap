@@ -1,0 +1,10 @@
+1024 normalized product tests passed
+80 signed prefix identities and taper costs passed
+150 early response and tariff boundary tests passed
+3000 exact joint response square decompositions passed
+1500 axial and transverse lower checks passed
+necessary effective support at a, beta 1/1000 1 10 ceiling 10
+necessary effective support at a, beta 1/10000 3 2500/143 ceiling 18
+necessary effective support at a, beta 1/1000000 10 15625/82 ceiling 191
+spectral fee constant enclosed in (2.13762,2.13763)
+lazy filter and independent polynomial band witness passed
