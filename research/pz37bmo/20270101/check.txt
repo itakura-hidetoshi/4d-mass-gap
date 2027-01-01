@@ -1,0 +1,9 @@
+805 pointwise spectral checks passed
+160 positive witnesses including tiny mass passed
+negative witness despite band mass confirmed
+2871 reversible projection bounds passed
+2000 bridge budgets passed
+499 signed curvature boundary identities passed
+rational exponential and fee threshold passed
+99 lower bounds on uniform-contraction estimates passed
+296 scale and joint budget consistency checks passed
