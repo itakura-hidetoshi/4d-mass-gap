@@ -1,0 +1,7 @@
+parallel map checks, identities 4096 128
+projection pairs 576
+r, minimum 1 4/525
+r, minimum 2 2/525
+r, minimum 3 4/1575
+matrix minimization checks 3125
+tetrahedron equality verified
