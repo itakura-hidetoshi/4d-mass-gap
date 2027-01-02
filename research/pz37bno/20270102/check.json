@@ -1,0 +1,12 @@
+{
+  "midpoint": 507,
+  "resolvent": 3060,
+  "commutators": 735,
+  "mixed_coefficients": [
+    24,
+    64,
+    64
+  ],
+  "upper_constant": 696,
+  "wilson_sampling": false
+}
