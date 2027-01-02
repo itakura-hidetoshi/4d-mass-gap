@@ -1,0 +1,9 @@
+{
+  "exact_trace_checks": {
+    "2": 63,
+    "4": 603
+  },
+  "endpoint_cases": 1000,
+  "separated_lower_bound": "7/1296",
+  "wilson_sampling": false
+}
