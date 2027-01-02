@@ -1,0 +1,12 @@
+{
+  "sizes": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "compressions": 64,
+  "replica_checks": 128,
+  "reflections": 128,
+  "wilson_sampling": false
+}
