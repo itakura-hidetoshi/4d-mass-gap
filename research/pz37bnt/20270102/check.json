@@ -1,0 +1,7 @@
+{
+  "boundary_cases": 384,
+  "ridge_cases": 16,
+  "best_affine_projection_error_squared": "14/5",
+  "quadratic_error_squared": "0",
+  "wilson_sampling": false
+}
