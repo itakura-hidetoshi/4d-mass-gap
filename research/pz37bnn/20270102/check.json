@@ -1,0 +1,8 @@
+{
+  "kernel": 4900,
+  "curvature": 1001,
+  "diagonal": 1000,
+  "covariance_ratio_lower": "1019/16384",
+  "correlation_ratio_lower": "1/9248",
+  "wilson_sampling": false
+}
