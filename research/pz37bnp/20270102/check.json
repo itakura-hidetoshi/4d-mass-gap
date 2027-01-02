@@ -1,0 +1,37 @@
+{
+  "parallel_pairs": {
+    "4": 768,
+    "5": 1875,
+    "6": 3888,
+    "9": 19683
+  },
+  "graph": [
+    {
+      "N": 4,
+      "faces": 192,
+      "max_closed": 34,
+      "colors": 17
+    },
+    {
+      "N": 5,
+      "faces": 375,
+      "max_closed": 35,
+      "colors": 18
+    },
+    {
+      "N": 6,
+      "faces": 648,
+      "max_closed": 35,
+      "colors": 18
+    },
+    {
+      "N": 9,
+      "faces": 2187,
+      "max_closed": 35,
+      "colors": 19
+    }
+  ],
+  "finite_field": 400,
+  "multiplier": 10100,
+  "wilson_sampling": false
+}
