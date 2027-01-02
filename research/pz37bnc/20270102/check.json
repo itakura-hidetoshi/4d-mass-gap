@@ -1,0 +1,73 @@
+{
+  "ratio": "289/1276644",
+  "layer": "10616832/3881104147",
+  "layer_upper": 0.0027355184498737443,
+  "noncommuting": [
+    {
+      "n": 128,
+      "gram": 0.13331227312722288,
+      "response": 0.10833596585909713,
+      "endpoint_information": 0.011737392453504828,
+      "path_information": 0.03124515549877188,
+      "single_color_unit_sum_response_ceiling": 0.006771756540002747
+    },
+    {
+      "n": 188,
+      "gram": 0.1339901220798549,
+      "response": 0.10825123474001815,
+      "endpoint_information": 0.011719041036084196,
+      "path_information": 0.03124515549877188,
+      "single_color_unit_sum_response_ceiling": 0.004606952162185312
+    },
+    {
+      "n": 256,
+      "gram": 0.13437373845222925,
+      "response": 0.10820328269347135,
+      "endpoint_information": 0.011708661743775526,
+      "path_information": 0.03124515549877188,
+      "single_color_unit_sum_response_ceiling": 0.0033817320326165637
+    },
+    {
+      "n": 512,
+      "gram": 0.13490343837814656,
+      "response": 0.10813707020273168,
+      "endpoint_information": 0.011694337508323768,
+      "path_information": 0.03124515549877188,
+      "single_color_unit_sum_response_ceiling": 0.001689831473414037
+    }
+  ],
+  "haar_exact_formula": [
+    {
+      "n": 128,
+      "response": 0.04333924185601758,
+      "endpoint_info": 0.001878289884654386,
+      "mesh_cost": 49.98594588140252,
+      "active_only": "4/75",
+      "both": "1/1200"
+    },
+    {
+      "n": 188,
+      "response": 0.04330535032454193,
+      "endpoint_info": 0.001875353366731304,
+      "mesh_cost": 33.26633558353342,
+      "active_only": "47/600",
+      "both": "1/1200"
+    },
+    {
+      "n": 256,
+      "response": 0.043286170017492014,
+      "endpoint_info": 0.0018736925147832249,
+      "mesh_cost": 24.11796107540473,
+      "active_only": "8/75",
+      "both": "1/1200"
+    },
+    {
+      "n": 512,
+      "response": 0.04325968571939935,
+      "endpoint_info": 0.0018714004085412042,
+      "mesh_cost": 11.847409873101128,
+      "active_only": "16/75",
+      "both": "1/1200"
+    }
+  ]
+}
