@@ -1,0 +1,9 @@
+{
+  "seed": 70102,
+  "edge_frames": 100,
+  "singular": 3,
+  "trace_pairs": 900,
+  "span": 3528,
+  "rms": 2046,
+  "wilson_sampling": false
+}
